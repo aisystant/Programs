@@ -1,0 +1,414 @@
+id: LR.ADD.04
+name: Participant Action Registry — candidate actions for S0–S3 practicums and steps for mastering IWE
+status: hypothesis
+actions:
+- id: LR.ACT.071
+  name: The person records an undertaking, a problem, or a dissatisfaction
+  evidence: The person's record of the undertaking, problem, or dissatisfaction they plan to work on
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.072
+  name: The person saves the record and opens it again in a new session
+  evidence: The saved record and evidence that the person opens it again in a new session
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.073
+  name: The plan identifies the main undertaking for the week
+  evidence: A version of the week plan that explicitly identifies one undertaking as the main undertaking
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.074
+  name: The person reviews the week plan
+  evidence: A new version of the week plan with a review date no more than seven days ago
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.075
+  name: The person checks the IWE structure against the stage profile
+  evidence: A record of the comparison between the current IWE structure and the stage profile, including any differences found
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.076
+  name: The person makes a catch-up plan for setting up IWE
+  evidence: A catch-up plan for setting up IWE that specifies what the person will do
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.077
+  name: The person records the recipient's response to the result
+  evidence: A record of the recipient's response after delivery, or an explicit note that the recipient has not responded
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.078
+  name: The person schedules self-development slots to work on the chosen undertaking
+  evidence: Scheduled self-development slots for work on the chosen undertaking
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.079
+  name: The person compares the first and last comparable attempts
+  evidence: A record comparing the first and last attempts against the same criteria
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.080
+  name: The person completes a new trial without a hint
+  evidence: The result of a new trial without a hint, distinguishing what the person does from any help they receive from others or AI
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.081
+  name: The person compares the IWE structure at entry and at the defense
+  evidence: A record comparing two versions of the IWE structure and showing what changes
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.082
+  name: The person demonstrates how they resume work after a missed session
+  evidence: The undertaking reopened after a missed session, the first new edit, and the scheduled time for the next work session
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.083
+  name: The person saves the original version and the first trial
+  evidence: The original version, the result of the first trial, and the actual time spent
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.084
+  name: The person chooses a next step and a date for each gap
+  evidence: A list of the remaining gaps, with a next step and a date for each
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.083
+  status: hypothesis
+- id: LR.ACT.085
+  name: The person makes an overall plan for all projects and undertakings and checks it against actual time use
+  evidence: 'An overall plan that shows the decision for each project and undertaking: continue, pause, or close. For each active item, the plan identifies the work product, recipient, deadline, and time allocation. It also records a comparison with actual time use.'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.086
+  name: The description covers the working environment, the limits of the agent's permissions, and how to recover
+  evidence: A description of the parts of the working environment and how they connect, the available materials, the limits of the agent's permissions, and a tested recovery method
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.087
+  name: The agent completed the task on a safe copy using the person's method, and the fix and rerun passed verification
+  evidence: 'A full cycle on a safe copy: a task that follows the person''s method, a saved fix, and a rerun in a new session that makes clear which decisions the person makes'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.088
+  name: The person demonstrates that the agent works after a model change
+  evidence: A result from the agent after a model change that shows the work can continue where it left off
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.089
+  name: A colleague demonstrates a result they achieved independently
+  evidence: A result the colleague achieves independently, with a clear distinction between the colleague's contribution and the participant's help
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.090
+  name: The person asks about their own work and gets an answer from IWE
+  evidence: The person's question about their own undertaking and IWE's answer in the same conversation
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.091
+  name: The person identifies what they will apply from the answer and to which undertaking
+  evidence: The person's own words explaining how they will apply the answer to their undertaking
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.090
+  status: hypothesis
+- id: LR.ACT.092
+  name: The person sees what they already have and what a subscription unlocks
+  evidence: A one-time demonstration in the same conversation, after the person's question about their work. The person can decide whether to subscribe later.
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.090
+  status: hypothesis
+- id: LR.ACT.093
+  name: The person sets up their own VS Code environment with the IWE template and a GitHub repository
+  evidence: A verified installation of VS Code and the IWE template, plus the person's GitHub account and private repository
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.003
+  - LR.ACT.005
+  status: hypothesis
+- id: LR.ACT.094
+  name: 'The person runs the full cycle on their own: opens the day, does the work, and closes the day'
+  evidence: The person opens the day, completes an undertaking, and closes the day on the same day. They say what they open, what they do, and how they close the day. The closing is visible in their environment.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.100
+  status: hypothesis
+- id: LR.ACT.095
+  name: The person lists the records and sorts them into four types
+  evidence: 'A list of the person''s records and the type they assign to each: stable fact, operational stream, personal formalized knowledge, or material that cannot be formalized'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.094
+  status: hypothesis
+- id: LR.ACT.096
+  name: Each record type has a place in the person's own environment
+  evidence: The person shows where each of the four record types belongs in their environment
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.095
+  status: hypothesis
+- id: LR.ACT.097
+  name: The person identifies where information about them in the digital twin comes from
+  evidence: The person shows what information about them appears in the digital twin summary and where it comes from
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.096
+  status: hypothesis
+- id: LR.ACT.098
+  name: The person distinguishes the persona from the other digital twin data
+  evidence: The person identifies the information about themselves that they explicitly approve—their goals, values, and principles—and distinguishes it from the rest of the summary
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.097
+  status: hypothesis
+- id: LR.ACT.099
+  name: The person closes the week with a summary and a next step
+  evidence: 'A record of the week close: what the person completes, what comes next, the next work product, and the date they resume work'
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.100
+  name: The person connects their VS Code environment to the Community of Engineer-Managers server and makes the first request
+  evidence: A connection to the Community of Engineer-Managers server from the person's own VS Code environment and the first request from that environment while the subscription is active
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.093
+  status: hypothesis
+- id: LR.ACT.101
+  name: The person names the week's work product in the weekly session at the start of the week
+  evidence: A record of the weekly session at the start of the week, including the work product the person formulates using PD.METHOD.070
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.033
+  status: hypothesis
+- id: LR.ACT.102
+  name: The person files the next new record in the right place
+  evidence: The new record is in the location the person chooses for that record type in their environment
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.098
+  status: hypothesis
+- id: LR.ACT.103
+  name: The person reviews project dependencies and shared resources and updates the overall plan
+  evidence: A map of project dependencies, a record of the conflict over a shared resource, and the updated overall plan showing the consequences of the decision for each project
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.085
+  status: hypothesis
+- id: LR.ACT.104
+  name: The person creates a stakeholder map for one project and tries using it
+  evidence: A map of one project showing roles, expectations, and handoffs. A record names whom the person checks an expectation with or agrees a handoff with and what they learn.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.105
+  name: The person updates stakeholder maps for their work projects based on what happens when they act
+  evidence: Maps of work projects with an update date and a record of which agreement or handoff changes and why
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.104
+  status: hypothesis
+- id: LR.ACT.106
+  name: The agent completed a bounded assignment on a copy of the material and found a solution after restarting
+  evidence: An assignment with clear limits for the agent, a change on a copy that the person verifies, and the saved solution the person finds after restarting
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis

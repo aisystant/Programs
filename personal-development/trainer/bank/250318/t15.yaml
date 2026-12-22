@@ -1,0 +1,498 @@
+collection: '250318'
+block: t15
+title: Practice Session 15
+domain: general
+tasks:
+- id: lr-250318-t15-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: voice assistant
+    correct: false
+    explanation: No, this is a software agent that interacts with the user.
+  - text: robotic arm
+    correct: false
+    explanation: No, this is a physical object that performs mechanical tasks.
+  - text: machine learning specialist
+    correct: true
+    explanation: 'Yes, this is a role that a person performs. The other items are technical systems: devices and programs.'
+  - text: automated checkout
+    correct: false
+    explanation: No, this is a device that processes payments.
+  - text: automated industrial machine
+    correct: false
+    explanation: No, this is a system that performs predefined functions.
+- id: lr-250318-t15-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: numerical analysis
+    correct: false
+    explanation: No, this is a method of mathematical modeling.
+  - text: machine learning
+    correct: false
+    explanation: No, this is a method that uses algorithms to process data.
+  - text: statistical data processing
+    correct: false
+    explanation: No, this is a method for analyzing information.
+  - text: algorithmic optimization
+    correct: false
+    explanation: No, this is a method for finding the best solutions.
+  - text: data processing specialist
+    correct: true
+    explanation: Yes, this is not a method. It is a role that a person performs.
+- id: lr-250318-t15-03
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - work
+  - characteristic
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: mentoring, strategic planning, data analysis.'
+  options:
+  - text: Optimization
+    correct: true
+    explanation: Yes. Here, optimization means work that improves system characteristics. When it means a way to improve systems, optimization is a method. This list contains only types of work.
+  - text: Engineer
+    correct: false
+    explanation: No, engineer is a role. This list contains only types of work.
+  - text: Verification
+    correct: true
+    explanation: Yes, verification is work that checks whether something meets requirements. This list contains only types of work.
+- id: lr-250318-t15-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role
+  - document
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: engineer, marketer, teacher.'
+  options:
+  - text: Analyst
+    correct: true
+    explanation: Yes, an analyst processes information. This list contains only roles.
+  - text: Document
+    correct: false
+    explanation: No, a document is a physical object. This list contains only roles.
+  - text: Facilitator
+    correct: true
+    explanation: Yes, a facilitator organizes group work. This list contains only roles.
+- id: lr-250318-t15-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - method
+  - work product
+  - technology
+  prompt: 'Classify each of the following items as work, a method, a work product, or a technology:'
+  categories:
+  - work
+  - method
+  - work product
+  - technology
+  options:
+  - text: Training new employees at a company
+    category: work
+    explanation: This is work.
+  - text: Design thinking
+    category: method
+    explanation: This is a method.
+  - text: Company brand guidelines
+    category: work product
+    explanation: This is a work product.
+  - text: Machine learning
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t15-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - method
+  - work product
+  - technology
+  prompt: 'Classify each of the following items as work, a method, a work product, or a technology:'
+  categories:
+  - work
+  - method
+  - work product
+  - technology
+  options:
+  - text: Training new employees at a company
+    category: work
+    explanation: Training employees is work because it is an action that takes place over a period of time. A method is the way you carry out the training, not the training itself.
+  - text: Design thinking
+    category: method
+    explanation: Design thinking is a method because it is a way to solve problems. It is not work because work is the action itself over a period of time.
+  - text: Company brand guidelines
+    category: work product
+    explanation: Brand guidelines are a work product because they are an observable result of work recorded on a medium. They are not a method because they are not a way of acting.
+  - text: Machine learning
+    category: technology
+    explanation: Machine learning is a technology because it brings together multiple methods. It is not a single method because it includes many ways of acting, not just one.
+- id: lr-250318-t15-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: 'Classify each of the following items as a financial instrument, a system characteristic, a system, or a role:'
+  categories:
+  - financial instrument
+  - system characteristic
+  - system
+  - role
+  options:
+  - text: Company shares traded on a stock exchange
+    category: financial instrument
+    explanation: This is a financial instrument.
+  - text: Business liquidity
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Bank
+    category: system
+    explanation: This is a system.
+  - text: Investment analyst
+    category: role
+    explanation: This is a role.
+- id: lr-250318-t15-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: 'Classify each of the following items as a financial instrument, a system characteristic, a system, or a role:'
+  categories:
+  - financial instrument
+  - system characteristic
+  - system
+  - role
+  options:
+  - text: Company shares traded on a stock exchange
+    category: financial instrument
+    explanation: Shares are a financial instrument because people trade them as securities on a stock exchange. They are an investment, not a system that operates.
+  - text: Business liquidity
+    category: system characteristic
+    explanation: Liquidity is a system characteristic because it is a measurable characteristic of a business. It is not a system because it does not do anything on its own.
+  - text: Bank
+    category: system
+    explanation: A bank is a system because it exists and operates. It is not a characteristic of an operating object. It is the operating object itself.
+  - text: Investment analyst
+    category: role
+    explanation: Investment analyst is a role because it is a functional position in the work. It is not a system because the position does not operate on its own. A person fills it.
+- id: lr-250318-t15-07
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - knowledge
+  prompt: How do the concepts “generation,” “experience,” “adaptation,” and “development” relate to one another?
+  options:
+  - text: The experience of one generation makes adaptation unnecessary, and development happens on its own.
+    correct: false
+    explanation: Incorrect. The world constantly changes, and even experienced people need to adapt to stay competitive.
+  - text: Experience helps people adapt to change, and the ability to develop determines how successful different generations are.
+    correct: true
+    explanation: Correct. People who adapt and learn new things keep their knowledge and skills relevant.
+- id: lr-250318-t15-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - planning
+  prompt: How do the concepts “capital,” “assets,” “debt,” and “financial planning” relate to one another?
+  options:
+  - text: Debt is money lost, and capital builds on its own.
+    correct: false
+    explanation: Incorrect. Debt can support growth when people invest borrowed money wisely, and capital requires management.
+  - text: Financial planning helps people allocate assets efficiently and manage debt so they can build capital.
+    correct: true
+    explanation: Correct. Sound financial management helps people build assets while minimizing the risks of carrying debt.
+- id: lr-250318-t15-09
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - role
+  - role entry
+  prompt: 'Give examples of role identification and role entry that help you in your work and communication:'
+  reference: Role identification means understanding which functions different agents perform, including people on a team or in a group. For example, in a work project, identify who handles analysis, who handles communication, and who handles the technical work. Role entry means deliberately taking on a role that suits the situation. For example, at a business meeting, you act as the leader who makes decisions. When you are with friends, you take part in the conversation informally.
+  rubric: []
+- id: lr-250318-t15-10
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - agency
+  prompt: 'Give examples of agency and following instructions that matter at work and in everyday life:'
+  reference: Agency is a characteristic that reflects, among other things, the ability to propose ideas independently and take responsibility. For example, you suggest a new way to organize the team's work. Following instructions means carrying out tasks according to a clearly defined procedure. For example, you follow safety rules when operating equipment.
+  rubric: []
+- id: lr-250318-t15-11
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - strategy
+  - strategizing
+  - planning
+  prompt: Explain how personal strategy, the practice of strategizing, and work-life balance relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: A personal strategy defines a person''s long-term goals in their professional and personal life. Strategizing helps them choose which projects to pursue and what to drop. Planning then spreads tasks across the week to maintain work-life balance. For example, a specialist chooses projects through strategizing and then uses planning to schedule work and personal tasks so they stay productive and avoid burnout.'
+  rubric: []
+- id: lr-250318-t15-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - work product
+  - work
+  - method
+  - planning
+  prompt: Explain how work products, planning methods, and a systematic approach relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: A work product is a concrete result of work. Applying domain methods in the work produces the result. Planning methods only schedule the work. A systematic approach helps organize tasks and improve the quality of results. For example, when planning, a specialist sets aside extra time to handle possible errors. This makes it easier to complete work tasks reliably.'
+  rubric: []
+- id: lr-250318-t15-13
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - agent
+  - system
+  - document
+  prompt: Explain the difference between the concepts “agent,” “system,” and “document.”
+  parts:
+  - question: Agent.
+    reference: An agent is an active physical object, such as a person or a robot, that can act and make decisions independently and influence processes in a system.
+  - question: System.
+    reference: A system is a whole that physically exists and operates, such as a car or a business. It consists of subsystems and is itself part of a supersystem.
+  - question: Document.
+    reference: A document is a physical medium that contains information about an agent or a system. A contract or report, for example, records knowledge for later use.
+  rubric: []
+- id: lr-250318-t15-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - discipline
+  - project
+  - work
+  prompt: Explain the difference between the concepts “discipline,” “project,” and “work.”
+  parts:
+  - question: Discipline.
+    reference: A discipline, such as biology, is an area of scientific knowledge. It provides the theoretical basis for a method of describing or explaining part of the physical world and a framework for studying phenomena.
+  - question: Project.
+    reference: A project is a temporary, unique undertaking with specific goals and deadlines. It involves planning for and achieving a specific result, such as developing a new product.
+  - question: Work.
+    reference: Work is a recurring sequence of actions or events that keeps a system operating reliably over time. One example is making products on a production line.
+  rubric: []
+- id: lr-250318-t15-01
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - system
+  prompt: At a sorting station, a person or a robot can take on the inspector's duties. What stays the same when the role performer changes?
+  options:
+  - text: Inspector role
+    correct: true
+    explanation: The inspector remains responsible for checking quality.
+  - text: Robot on the line
+    correct: false
+    explanation: When a person replaces the robot, the role performer changes.
+  - text: Employee on shift
+    correct: false
+    explanation: In the other case, a robot performs the check.
+- id: lr-250318-t15-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: An operator needs to look for unusual values. Which option describes how the operator looks for them?
+  options:
+  - text: Comparing each value with a threshold
+    correct: true
+    explanation: This describes a repeatable action.
+  - text: Inspection operator
+    correct: false
+    explanation: This identifies who is responsible for the search.
+  - text: Shift report
+    correct: false
+    explanation: The report already contains the results.
+- id: lr-250318-t15-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: Yesterday, a technician spent an hour setting up a machine using a template and measured its accuracy. Which option names the work the technician performed?
+  options:
+  - text: The technician's machine setup yesterday
+    correct: true
+    explanation: This names what the role performer did during a specific period.
+  - text: Machine accuracy
+    correct: false
+    explanation: This names a measurable property.
+  - text: Plan for next week
+    correct: false
+    explanation: The plan states an intention. It does not confirm that anyone has done the work.
+- id: lr-250318-t15-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  - role performer
+  prompt: Nikita holds the job position of editor and checks a manuscript as a reviewer. Which option names his role when he checks the manuscript?
+  options:
+  - text: Reviewer
+    correct: true
+    explanation: This names the role responsible for checking the manuscript.
+  - text: Nikita
+    correct: false
+    explanation: This is the name of the person assigned the work.
+  - text: Editor
+    correct: false
+    explanation: In this case, this is the job position.
+- id: lr-250318-t15-05
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A layout designer received a cover mockup, processed it in layout software, and sent a print-ready file to the print shop. The print shop produced the copies later. Focus on the layout designer's work. Identify the input the role performer received for processing, the tool they used, and the work product they delivered.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Cover mockup
+    category: input
+    explanation: The role performer received this material for processing and used its content to prepare the result.
+  - text: Layout software
+    category: tool
+    explanation: The role performer used this tool to create the result.
+  - text: Print-ready file
+    category: output
+    explanation: This is what the role performer created and delivered. It can serve a different purpose in later work.
+- id: lr-250318-t15-06
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: A bank reviews applications. Anna performs the reviewer role. Which option describes how long applicants wait for a response?
+  options:
+  - text: Time from application submission to decision
+    correct: true
+    explanation: You can measure the interval between these two events.
+  - text: The bank as it processes applications
+    correct: false
+    explanation: This is the organization under study.
+  - text: Reviewer role on the shift
+    correct: false
+    explanation: This names a responsibility in application processing.
+- id: lr-250318-t15-12
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - work product
+  - work
+  - method
+  - planning
+  prompt: A coordinator agreed on deadlines using the backward planning method and gave the repair plan to the crew. What is the work product, who created it, and how does it relate to the other concepts in the task? Use the example to explain.
+  reference: The coordinator set the deadlines by working backward from the handover date to the start of the work. The coordinator gave the crew the plan, which the crew then uses to guide its work.
+  rubric: []
+- id: lr-250318-t15-13
+  edition: 2
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - agent
+  - system
+  - document
+  prompt: Use the example of an operator, a communications system, and a schedule file to explain whose decision you can check for independence and what facts you would look for.
+  parts:
+  - question: Agent.
+    reference: The operator can accept or decline the duty shift. Check which options the operator had, who made the decision, and how the operator responded.
+  - question: System.
+    reference: A communications system connects subscribers through the interaction of equipment and running software. Switching according to a schedule does not in itself prove an independent choice to take on a role.
+  - question: Document.
+    reference: The schedule file stores information about the assignment. A record of the assignment does not confirm that the person agreed to it.
+  rubric: []
+- id: lr-250318-t15-10
+  edition: 2
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - agency
+  prompt: Give an example of a person who took on a role and followed instructions. How might that person have shown agency?
+  reference: A supervisor offered Ilya the reviewer role. Ilya assessed the timing, suggested moving the check to the morning, and accepted the role on that condition. In the morning, he followed the instructions exactly. Ilya decided to take on the role under the agreed conditions. The author of the instructions set the procedure for the check.
+  rubric: []
+- id: lr-250318-t15-12
+  edition: 3
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - work product
+  - work
+  - method
+  - planning
+  prompt: Irina, the coordinator, started with the handover date and worked backward to agree on deadlines for each stage of the repair. She created the repair plan and gave it to the crew. Name the work product, its author, and its recipient. Explain which planning method Irina used, what work she already completed, and what work the crew needs the plan for.
+  reference: 'Irina completed the repair planning: she agreed on deadlines for the stages and created the plan. She gave the crew the repair plan as the work product of planning. To agree on deadlines, Irina used the backward planning method, which sets deadlines for each stage by working backward from the handover date to the start. The crew needs the plan to carry out the repair within the agreed timeframe.'
+  rubric:
+  - The answer identifies the repair plan as the work product of planning.
+  - The answer identifies the crew as the recipient of the plan.
+  - The answer identifies Irina as the author of the plan.
+  - 'The answer states that Irina already completed the planning: she agreed on deadlines for the stages and created the plan.'
+  - The answer names the backward planning method or describes setting deadlines by working backward from the handover date to the start. It states that Irina used this method to agree on deadlines.
+  - The answer states that the crew needs the plan for the upcoming repair.

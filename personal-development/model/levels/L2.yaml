@@ -1,0 +1,407 @@
+id: LR.L2.CARD
+level_ref: LR.L2
+status: in preparation
+portrait:
+  id: LR.L2.PORTRAIT
+  status: active
+  who: Regularly sets aside time for development after the marathon or keeps up the rhythm independently. Has plenty to do but finishes little. Taking on a project is optional.
+  hard:
+  - Everything is urgent, and their own work stalls
+  - Starts a lot and finishes little
+  - Starts from scratch every time they work with AI
+  typical_situations:
+  - By Wednesday, requests, chats, and other people's expectations have taken over the week
+  - Does not know what counts as a result for the week
+  - Falls out of their routine and does not know how to get back on track
+  within_reach: Completes all the main undertakings for the week
+state:
+  id: LR.L2.NORM
+  status: active
+  now:
+    source_ref: PD.FORM.089
+    note: The two-path rule uses the higher of the stages indicated by activity and by diagnostic assessment to determine whether to award stage 2. PD.FORM.089 §13.3–§13.3b and §5.1 define the thresholds. The model does not repeat them.
+  future:
+    note: The scale runs from 0 to 5 and has three markers. The related work defines the values for this stage.
+ai_environment:
+  id: LR.L2.AI
+  status: active
+  relation: I run a project with AI that connects to my materials
+  environment: Vendor-hosted AI connects to the materials through open access and remembers the week's undertakings
+mastery_focus:
+  note: The attention allocations follow those set for the S1 practicum in the 13 December decision. For the independent path at stage 2, they serve as provisional guidance.
+impacts:
+- id: LR.L2.ACT.01
+  performer: Cohort Mentor
+  does: Teaches the participant to distinguish an instance of work, a work product, and a completion criterion. Using the plan for their main undertakings, the participant compares two versions of the same work product, tests the idea “A to-do list is a plan,” and applies the same check to another undertaking.
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: 'First week of the Composure practicum: assignment on the plan for the main undertakings'
+  status: active
+- id: LR.L2.ACT.02
+  performer: Cohort Mentor
+  does: Helps the participant define a work product for each undertaking and start a stop list
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S1 practicum, week 2
+  status: active
+- id: LR.L2.ACT.03
+  performer: Cohort Mentor
+  does: Covers how to start work, manage attention, stop, and resume
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S1 practicum, week 3
+  status: active
+- id: LR.L2.ACT.04
+  performer: Cohort Mentor
+  does: Teaches the participant to take notes and record dissatisfactions
+  mastery_ref: LR.MK.ENV_MANAGE
+  via: S1 practicum, week 4
+  status: active
+- id: LR.L2.ACT.05
+  performer: Cohort Mentor
+  does: Teaches the participant to notice the role, method, and style in use, write down what they notice, and make a change
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: S1 practicum, week 5
+  status: active
+- id: LR.L2.ACT.06
+  performer: Cohort Mentor
+  does: Lets the participant choose a week and identify who the future project is for
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: S1 practicum, week 6
+  status: active
+- id: LR.L2.ACT.07
+  performer: Assistant in the Secretary role
+  does: Keeps track of the participant's undertakings, commitments, and reminders
+  mastery_ref: LR.MK.ENV_MANAGE
+  via: The bot and the participant's AI environment
+  status: in preparation
+- id: LR.L2.ACT.08
+  performer: Concept Trainer
+  does: Provides exercises on program concepts and checks the answers
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: Concept Trainer
+  status: in preparation
+stuck:
+- id: LR.L2.STUCK.01
+  sign: For several weeks in a row, the participant starts work products but does not complete them
+  hint: Use a stop list and choose one main work product for the week with a completion criterion
+  status: in preparation
+- id: LR.L2.STUCK.02
+  sign: By midweek, other people's requests crowd out the plan
+  hint: Put your own slot first and requests second. Renegotiate deadlines.
+  status: in preparation
+- id: LR.L2.STUCK.03
+  sign: The participant starts from scratch with AI every time because it does not connect to their materials
+  hint: Connect AI to your materials and keep notes on the week's undertakings
+  status: in preparation
+transition:
+  id: LR.TR.L2-L3
+  to_ref: LR.L3
+  status: active
+  rule_now:
+    source_ref: PD.FORM.089
+    note: The same two-path rule applies to advancement to stage 3. The participant does not move down a stage.
+  shows_with_practicum:
+    note: The S1 defense is not a requirement for advancement. The stage depends on the data.
+    from_ref: LR.PR.S1
+practicum_ref: LR.PR.S1
+roles:
+- id: LR.L2.ROLE.01
+  name: Person who carries out their week plan and completes their work products
+  status: in preparation
+key_work_products:
+- id: LR.L2.WP.01
+  name: Weekly work product plan for the main undertakings
+  self_name: I have a weekly work product plan for my main undertakings
+  self_evidence: The week plan lists 3–5 work products for the main undertakings, each with a completion criterion. I reviewed the plan within the past 7 days. I complete the week's main undertaking or deliberately reschedule it.
+  wp_ref: PD.WP.021
+  mastery_refs:
+  - LR.MS.PLANNING
+  done_when:
+  - The week plan lists 3–5 work products for the main undertakings, each with a completion criterion
+  - The participant reviews the plan within the past 7 days
+  - The participant completes the week's main undertaking or deliberately postpones it
+  verification:
+    mode: assessor_data
+    evidence: A version of the plan and a record of the main undertaking's outcome or the reason for postponing it. Before awarding stage 3, the Assessor separately checks whether the participant completes the main undertaking.
+    affects_level: true
+  status: hypothesis
+- id: LR.L2.WP.02
+  name: Time budget
+  self_name: I keep a time budget
+  self_evidence: I allocate my time for the week across my roles, undertakings, and development. At the end of the week, I compare the allocation with how I actually spent my time.
+  wp_ref: PD.WP.001
+  mastery_refs:
+  - LR.MS.PLANNING
+  - LR.MS.ATTENTION
+  done_when:
+  - The participant allocates time for the week across their roles, undertakings, and development
+  - At the end of the week, the participant compares the allocation with how they actually spent their time
+  verification:
+    mode: mentor
+    evidence: Review at an S1 practicum meeting
+    affects_level: false
+  status: hypothesis
+- id: LR.L2.WP.03
+  name: Attention Leaks List
+  self_name: I have an Attention Leaks List
+  self_evidence: I name my three biggest attention leaks and write down the method I use to stop each one
+  wp_ref: PD.WP.023
+  mastery_refs:
+  - LR.MS.ATTENTION
+  done_when:
+  - The participant names their three biggest attention leaks and identifies a method to stop each one
+  verification:
+    mode: practicum_defense
+    evidence: The work product for that week of the S1 practicum
+    affects_level: false
+  status: hypothesis
+- id: LR.L2.WP.04
+  name: Environment checklist
+  self_name: I have an environment checklist
+  self_evidence: I write down the minimum conditions I need for my work slot to happen
+  wp_ref: PD.WP.025
+  mastery_refs:
+  - LR.MS.ATTENTION
+  done_when:
+  - The participant writes down the minimum conditions they need for a work slot to happen
+  verification:
+    mode: self
+    evidence: A record in the AI environment
+    affects_level: false
+  status: hypothesis
+- id: LR.L2.WP.05
+  name: Fleeting notes connected to AI
+  self_name: My fleeting notes are connected to AI
+  self_evidence: I collect my notes in one place that AI can access. Once a week, I review them and turn them into a Work Product List.
+  wp_ref: PD.WP.010
+  mastery_refs:
+  - LR.MS.ENV_OPERATING
+  done_when:
+  - The participant collects notes in one place that AI can access
+  - Once a week, the participant reviews the notes and turns them into a Work Product List
+  verification:
+    mode: assessor_data
+    evidence: The notes and the record of their review in the activity data
+    affects_level: false
+  status: hypothesis
+worldview:
+  id: LR.L2.WORLDVIEW
+  source_ref: SA.CAT.001
+  blocked_transition_refs:
+  - 2→3
+  memes:
+  - id: LR.L2.MEME.01
+    unproductive_ref: M-088
+    blocks_work_product_refs:
+    - LR.L2.WP.01
+    status: hypothesis
+  - id: LR.L2.MEME.02
+    catalog_proposal: true
+    name: “When am I supposed to live?” — treating development and getting things done as separate from living
+    diagnostic: “If I have to make time for development too, when am I supposed to live?” or “Work, slots, plans—when am I supposed to live?” The person gives up the development slot and time budget to “just live.”
+    blocks_work_product_refs:
+    - LR.L2.WP.02
+    status: hypothesis
+  - id: LR.L2.MEME.03
+    unproductive_ref: M-094
+    blocks_work_product_refs:
+    - LR.L2.WP.01
+    status: hypothesis
+  - id: LR.L2.MEME.04
+    unproductive_ref: M-031
+    blocks_work_product_refs:
+    - LR.L2.WP.02
+    status: hypothesis
+  - id: LR.L2.MEME.05
+    unproductive_ref: M-019
+    blocks_work_product_refs:
+    - LR.L2.WP.03
+    - LR.L2.WP.04
+    status: hypothesis
+  - id: LR.L2.MEME.06
+    unproductive_ref: M-016
+    productive_ref: P-004
+    blocks_work_product_refs:
+    - LR.L2.WP.05
+    status: hypothesis
+  - id: LR.L2.MEME.07
+    unproductive_ref: M-068
+    blocks_work_product_refs:
+    - LR.L2.WP.05
+    status: hypothesis
+  status: hypothesis
+offered:
+- id: LR.L2.OFFER.01
+  kind: concept
+  name: Attention
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.03
+  status: hypothesis
+- id: LR.L2.OFFER.02
+  kind: concept
+  name: Time budget
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.02
+  status: hypothesis
+- id: LR.L2.OFFER.03
+  kind: concept
+  name: 'Distinction: state versus task'
+  status: hypothesis
+- id: LR.L2.OFFER.04
+  kind: method
+  ref: LMS.M.005
+  name: Attention Control
+  status: hypothesis
+- id: LR.L2.OFFER.05
+  kind: method
+  ref: LMS.M.008
+  name: ORZ (Opening–Work–Closing)
+  status: hypothesis
+- id: LR.L2.OFFER.06
+  kind: method
+  ref: LMS.M.010
+  name: Work Product per Task
+  status: hypothesis
+- id: LR.L2.OFFER.07
+  kind: method
+  ref: LMS.M.036
+  name: Work Product Formulation
+  status: hypothesis
+- id: LR.L2.OFFER.08
+  kind: method
+  ref: LMS.M.037
+  name: Work Product List Keeping
+  status: hypothesis
+- id: LR.L2.OFFER.09
+  kind: method
+  ref: LMS.M.052
+  name: Note-taking
+  status: hypothesis
+- id: LR.L2.OFFER.10
+  kind: meme
+  ref: M-046
+  name: “I do not know enough yet to do an excellent project” — present it with the catalog's counterstatement as a self-assessment prompt
+  status: hypothesis
+- id: LR.L2.OFFER.11
+  kind: concept
+  name: Rhythmicity
+  status: in preparation
+- id: LR.L2.OFFER.12
+  kind: concept
+  name: Completion
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.01
+  status: in preparation
+- id: LR.L2.OFFER.13
+  kind: concept
+  name: Incompleteness
+  status: in preparation
+- id: LR.L2.OFFER.14
+  kind: concept
+  name: Cost of switching attention
+  status: in preparation
+- id: LR.L2.OFFER.15
+  kind: concept
+  name: Work cadence
+  status: in preparation
+- id: LR.L2.OFFER.16
+  kind: concept
+  name: Review cadence
+  status: in preparation
+- id: LR.L2.OFFER.17
+  kind: concept
+  name: Frequency
+  status: in preparation
+- id: LR.L2.OFFER.18
+  kind: concept
+  name: Event
+  status: in preparation
+- id: LR.L2.OFFER.19
+  kind: concept
+  name: Deviation
+  status: in preparation
+- id: LR.L2.OFFER.20
+  kind: concept
+  name: Failure
+  status: in preparation
+- id: LR.L2.OFFER.21
+  kind: concept
+  name: Cost of changing a decision
+  status: in preparation
+- id: LR.L2.OFFER.22
+  kind: method
+  name: Reviewing the week plan at a scheduled time or when a significant event occurs
+  status: in preparation
+- id: LR.L2.OFFER.23
+  kind: meme
+  name: “I have a better idea, so I need to switch right away” → “I can save the idea until it is time to decide”
+  status: hypothesis
+- id: LR.L2.OFFER.24
+  kind: meme
+  name: “The more I start, the more I will get done” → “Each new undertaking competes for my time”
+  status: hypothesis
+- id: LR.L2.OFFER.25
+  kind: meme
+  name: “I need to keep improving how I work” → “It is worth testing my current way of working before changing it”
+  status: hypothesis
+- id: LR.L2.OFFER.26
+  kind: meme
+  name: “When am I supposed to live?” → “I set aside time for recovery and things I enjoy in advance”
+  status: hypothesis
+- id: LR.L2.OFFER.27
+  kind: concept
+  name: Work Product
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.01
+  - LR.L2.WP.05
+  status: hypothesis
+- id: LR.L2.OFFER.28
+  kind: concept
+  name: Completion criterion
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.01
+  status: hypothesis
+- id: LR.L2.OFFER.29
+  kind: concept
+  name: Main undertaking
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.01
+  status: hypothesis
+- id: LR.L2.OFFER.30
+  kind: concept
+  name: Method
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.03
+  status: hypothesis
+- id: LR.L2.OFFER.31
+  kind: concept
+  name: Role
+  tier: required
+  work_product_refs:
+  - LR.L2.WP.02
+  status: hypothesis
+required:
+- id: LR.L2.REQ.01
+  kind: method
+  name: The person makes a first attempt to apply at least one method from the catalog
+  checked_by:
+  - assessor_data
+  - mentor_defense
+  evidence: The Assessor looks in your activity data for an attempt to apply a method from the catalog. Completing a lesson or submitting an assignment does not in itself confirm an attempt. If the data are insufficient, the Assessor displays “No data.” You can show the Mentor your attempt at the marathon defense.
+  status: in preparation
+checklist:
+- id: LR.L2.REQ.02
+  kind: work_product
+  ref: LR.L1.WP.01
+  name: Daily schedule with a development slot — the person keeps the slot
+  self_name: I keep my development slot
+  self_evidence: I log my development slot on at least 5 out of 7 days in each of the past two weeks
+  checked_by:
+  - assessor_data
+  evidence: Development slot records for the past two weeks
+  status: hypothesis

@@ -1,0 +1,2533 @@
+collection: '250318'
+block: no-training
+title: Tasks without practice drills
+domain: general
+tasks:
+- id: lr-250318-no-training-01
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - technology
+  - job position
+  - work
+  - role performer
+  prompt: 'Classify each of the following objects as a technology, a job position, work, or a role performer:'
+  categories:
+  - technology
+  - job position
+  - work
+  - role performer
+  options:
+  - text: Artificial intelligence
+    category: technology
+    explanation: This is a technology.
+  - text: Editor-in-chief
+    category: job position
+    explanation: This is a job position.
+  - text: Purchasing goods
+    category: work
+    explanation: This is work.
+  - text: Robot assistant
+    category: role performer
+    explanation: This is a role performer.
+- id: lr-250318-no-training-01
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - technology
+  - job position
+  - work
+  - role performer
+  prompt: 'Classify each of the following objects as a technology, a job position, work, or a role performer:'
+  categories:
+  - technology
+  - job position
+  - work
+  - role performer
+  options:
+  - text: Artificial intelligence
+    category: technology
+    explanation: 'Artificial intelligence is a technology because it provides a way to solve problems. It is not a role performer: the system built with the technology performs the role.'
+  - text: Editor-in-chief
+    category: job position
+    explanation: 'Editor-in-chief is a job position because it is a formal position in an organization. It is not a role performer: a role performer is a specific person or system.'
+  - text: Purchasing goods
+    category: work
+    explanation: 'Purchasing goods is work because it is an action that someone carries out over a period of time. It is not a technology: a technology is a way to carry out the action, not the action itself.'
+  - text: Robot assistant
+    category: role performer
+    explanation: 'A robot assistant is a role performer because it is a functioning system that can perform a role. It is not a job position: a job position is a position in an organization.'
+- id: lr-250318-no-training-02
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - characteristic
+  - method
+  prompt: 'Classify each of the following objects as a resource, work, a system characteristic, or a method:'
+  categories:
+  - resource
+  - work
+  - system characteristic
+  - method
+  options:
+  - text: Employee time
+    category: resource
+    explanation: 'This is a resource: employees spend time on work.'
+  - text: Automating accounting
+    category: work
+    explanation: This is work.
+  - text: Security system reliability
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Risk management method
+    category: method
+    explanation: This is a method.
+- id: lr-250318-no-training-02
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - characteristic
+  - method
+  prompt: 'Classify each of the following objects as a resource, work, a system characteristic, or a method:'
+  categories:
+  - resource
+  - work
+  - system characteristic
+  - method
+  options:
+  - text: Employee time
+    category: resource
+    explanation: 'This is a resource: employees spend time on work.'
+  - text: Automating accounting
+    category: work
+    explanation: 'Automating accounting is work because it is an action that someone carries out over a period of time. It is not a method: a method is a way to carry out the action, not the action itself.'
+  - text: Security system reliability
+    category: system characteristic
+    explanation: 'Reliability is a system characteristic because it is a measurable aspect of the system. It is not work: it is a measure, not an action.'
+  - text: Risk management method
+    category: method
+    explanation: 'A risk management method is a method because it describes a way to act. It is not work: the work is what someone does when they apply the method over a period of time.'
+- id: lr-250318-no-training-03
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - agent
+  - technology
+  - tool
+  prompt: 'Classify each of the following objects as a financial instrument, a work product, an agent, or a technology:'
+  categories:
+  - financial instrument
+  - work product
+  - agent
+  - technology
+  options:
+  - text: Credit card
+    category: financial instrument
+    explanation: This is a financial instrument.
+  - text: Market research report
+    category: work product
+    explanation: 'This is a marketer''s work product: the result of their work.'
+  - text: Virtual assistant
+    category: agent
+    explanation: This is an agent.
+  - text: Neural network data analysis
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-no-training-03
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - agent
+  - method
+  prompt: 'Classify each of the following objects as a work product, an agent, or a method:'
+  categories:
+  - work product
+  - agent
+  - method
+  options:
+  - text: Market research report
+    category: work product
+    explanation: 'A research report is a work product because it is the result of a marketer''s work. It is not a method: it is a result, not a way to act.'
+  - text: Virtual assistant that carries on conversations and makes decisions on its own
+    category: agent
+    explanation: 'The virtual assistant is an agent because it is a functioning system that carries on conversations and makes decisions on its own. It is not a method: a method is a way to act, not a system.'
+  - text: Step-by-step approach to conducting research
+    category: method
+    explanation: 'A step-by-step approach is a method because it specifies how to act in a series of steps. It is not a work product: it is a way to act, not the result of work.'
+  - text: Team of analysts that sets its own tasks and conducts research
+    category: agent
+    explanation: 'The team of analysts is an agent because it is a functioning system that sets its own goals and acts on them. It is not a work product: it is not the result of work.'
+- id: lr-250318-no-training-04
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - work
+  - method
+  - characteristic
+  prompt: 'Classify each of the following objects as a document, work, a method, or a system characteristic:'
+  categories:
+  - document
+  - work
+  - method
+  - system characteristic
+  options:
+  - text: Cloud data storage
+    category: document
+    explanation: This is a document.
+  - text: Implementing a CRM system
+    category: work
+    explanation: This is work.
+  - text: Design sprint
+    category: method
+    explanation: This is a method.
+  - text: Speed of a web application
+    category: system characteristic
+    explanation: This is a system characteristic.
+- id: lr-250318-no-training-04
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - work
+  - method
+  - characteristic
+  prompt: 'Classify each of the following objects as a document, work, a method, or a system characteristic:'
+  categories:
+  - document
+  - work
+  - method
+  - system characteristic
+  options:
+  - text: Cloud data storage
+    category: document
+    explanation: This is a document.
+  - text: Implementing a CRM system
+    category: work
+    explanation: 'Implementing a CRM system is work because it is an action that someone carries out over a period of time. It is not a method: a method only describes how to act.'
+  - text: Design sprint
+    category: method
+    explanation: 'A design sprint is a method because it specifies how to act in a series of steps. It is not work: the work is what someone does when they apply the method over a period of time.'
+  - text: Speed of a web application
+    category: system characteristic
+    explanation: 'Speed is a system characteristic because it is a measurable aspect of the application. It is not work: it is a measure, not an action.'
+- id: lr-250318-no-training-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - work
+  - tool
+  - system
+  prompt: 'Classify each of the following objects as a work product, work, a tool, or a system:'
+  categories:
+  - work product
+  - work
+  - tool
+  - system
+  options:
+  - text: Completed startup presentation
+    category: work product
+    explanation: 'This is a work product: the result of the startup team''s work.'
+  - text: Organizing a business conference
+    category: work
+    explanation: This is work.
+  - text: Power BI analytics dashboard
+    category: tool
+    explanation: This is a tool.
+  - text: Microsoft 365 ecosystem
+    category: system
+    explanation: This is a system.
+- id: lr-250318-no-training-05
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - work
+  - tool
+  - system
+  prompt: 'Classify each of the following objects as a work product, work, a tool, or a system:'
+  categories:
+  - work product
+  - work
+  - tool
+  - system
+  options:
+  - text: Completed startup presentation
+    category: work product
+    explanation: 'This is a work product: the result of the startup team''s work.'
+  - text: Organizing a business conference
+    category: work
+    explanation: 'Organizing a conference is work because it is an action that someone carries out over a period of time. It is not a work product: a work product is the result, not the action.'
+  - text: Power BI analytics dashboard
+    category: tool
+    explanation: Power BI is a tool because people use it to obtain a result. It is not a work product because it is not the result of a specific piece of work.
+  - text: Microsoft 365 ecosystem
+    category: system
+    explanation: This is a system.
+- id: lr-250318-no-training-06
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - method
+  - work product
+  - theory
+  prompt: Explain how a method, a work product, and a theory relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A method is a way to carry out an activity that produces a work product. A theory establishes the principles behind the method. For example, an architectural method for designing buildings draws on the theory of structural mechanics, and the building design is the work product.'
+  rubric: []
+- id: lr-250318-no-training-07
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - role
+  - characteristic
+  - work
+  prompt: Explain how a role, a system characteristic, and work relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A role is the functional behavior an agent exhibits in their work. A system characteristic specifies a parameter that affects how the agent performs the role. For example, teaching requires the person in the teacher role to demonstrate competency and mastery of teaching.'
+  rubric: []
+- id: lr-250318-no-training-08
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - role performer
+  - method
+  - work product
+  prompt: Explain how role performers, a method, and a work product relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A role performer applies a method to produce a work product. For example, Ivan takes on the role of carpenter. As the role performer, he uses a woodworking method to make a table, which is the work product.'
+  rubric: []
+- id: lr-250318-no-training-09
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - agent
+  - system
+  - characteristic
+  - role
+  prompt: Explain how an agent, a system, and a system characteristic relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: An agent is a system in its own right and can be part of a larger system. For example, Anna (an agent) works at a company (a system). Her productivity is a characteristic that affects the result of her work. "Employee" is Anna''s role in the company, not the agent.'
+  rubric: []
+- id: lr-250318-no-training-10
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - physical object
+  - document
+  - work
+  - system
+  prompt: Explain how a physical object, a document, and work relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A passport is a document: it is a physical object that carries a description of a person (name, date of birth, and citizenship). The work consists of a government employee issuing the passport. The person is a system, not just a physical object.'
+  rubric: []
+- id: lr-250318-no-training-11
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - theory
+  - job position
+  - method
+  prompt: Explain how a theory, a job position, and a method relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A theory defines the knowledge that people draw on to develop methods. A job position specifies which methods to apply as part of its duties. For example, a chief engineer (a job position) uses design methods based on the theory of strength of materials.'
+  rubric: []
+- id: lr-250318-no-training-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - project
+  - work product
+  - system
+  prompt: Explain how a project, a work product, and a system relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A project is a temporary activity that creates a functioning system. The work product is the result of the project. For example, a software development project produces an ERP system (the work product) that a company (a system) uses.'
+  rubric: []
+- id: lr-250318-no-training-13
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - mastery
+  - role
+  - thinking through writing
+  - practice
+  prompt: Explain how professional mastery, role behavior, and the practice of thinking through writing relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: People develop professional mastery by deliberately practicing role behavior. The practice of thinking through writing helps them structure their knowledge and reflect on their professional experience. For example, a specialist who keeps learning notes on projects finds solutions to complex problems faster and masters new roles on the team.'
+  rubric: []
+- id: lr-250318-no-training-14
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - environment
+  - practice
+  prompt: Explain how the environment as a system, the practice of shaping the environment, and personal productivity relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: The environment affects a person''s productivity. By shaping their environment, people can deliberately choose the people, tools, and information streams that support their development. For example, a specialist becomes much more productive by working with colleagues who actively pursue self-development, using effective digital tools (an exocortex), and filtering out information noise.'
+  rubric: []
+- id: lr-250318-no-training-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - autonomy
+  - agency
+  prompt: Explain how autonomy, agency, and professional independence relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Autonomy is the ability to make decisions and act independently of external circumstances. Agency reflects how much awareness and initiative a person brings to their tasks. People gain professional independence by developing autonomy and agency. For example, a specialist who develops their mastery systematically can manage their own work processes. They do not have to rely on rigid corporate structures and can work as a consultant or start their own projects.'
+  rubric: []
+- id: lr-250318-no-training-16
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - method
+  - second literacy
+  prompt: Explain how learner methods, second literacy, and professional growth relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Learner methods help people gain new knowledge quickly. Second literacy includes the ability to work with information, think strategically, and learn effectively on one''s own. These skills are necessary for professional growth. For example, a specialist who reads slowly and systematically and keeps learning notes adapts to market changes and acquires new skills faster.'
+  rubric: []
+- id: lr-250318-no-training-17
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - intelligence stack
+  - strategizing
+  - transdiscipline
+  prompt: Explain how the intelligence stack, the practice of strategizing, and long-term development relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: The intelligence stack is a set of fundamental transdisciplines of thinking. The course covers 16 of them. People master them as a foundation for learning any other discipline. The practice of strategizing helps people deliberately build and update their intelligence stack to support long-term development. For example, a specialist who analyzes market trends and makes a strategic time investment in learning new technologies becomes more competitive in their profession.'
+  rubric: []
+- id: lr-250318-no-training-18
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - mastery
+  - role
+  - thinking through verbalization
+  prompt: Explain how role mastery, the practice of thinking through verbalization, and negotiation skills relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Role mastery helps a person perform their role effectively on a team. The practice of thinking through verbalization helps people articulate their ideas and practice making arguments. This builds negotiation skills that are important for working with clients and partners. For example, a manager who regularly talks through their ideas and analyzes feedback becomes a more confident negotiator and secures better terms.'
+  rubric: []
+- id: lr-250318-no-training-19
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - personal caliber
+  - systems thinking
+  prompt: Explain how personal caliber, systems thinking, and professional adaptability relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Personal caliber describes how broadly a person considers whose interests they act for: themselves, their loved ones, their community, their region, their country, or humanity. Systems thinking helps people see connections and adapt to change. Professional adaptability is the ability to switch quickly between tasks and learn new skills. For example, a specialist who practices systems thinking can adjust their work strategy and stay in demand in a rapidly changing market.'
+  rubric: []
+- id: lr-250318-no-training-20
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - time accounting
+  - time investment
+  - practice
+  prompt: Explain how time accounting for time investment, the practice of planning leisure, and emotional burnout relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Time accounting shows where a person''s main resource goes. The practice of planning leisure helps people balance their workload and prevent emotional burnout. For example, a specialist who uses time accounting and deliberately plans time to rest can alternate periods of intense work with recovery practices. This helps them stay productive without becoming exhausted.'
+  rubric: []
+- id: lr-250318-no-training-21
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  prompt: How do the concepts "mission", "values", "goals", and "system" relate to one another?
+  options:
+  - text: Goals determine the mission, and values are secondary to the system.
+    correct: false
+    explanation: Incorrect. Values form the basis of the mission, and goals help fulfill it within the system.
+  - text: The mission defines why the system exists, and values guide its principles and direction of development.
+    correct: true
+    explanation: Correct. Understanding the mission and following the values help build sustainable systems that support long-term development.
+- id: lr-250318-no-training-22
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - attention
+  - state
+  prompt: How do the concepts "flow", "focus of attention", "energy", and "effectiveness" relate to one another?
+  options:
+  - text: The more energy you put in, the more effective you are. Flow does not matter.
+    correct: false
+    explanation: Incorrect. You need to direct your energy toward the right tasks, and a flow state helps you work as efficiently as possible.
+  - text: Focused attention and a flow state help you use your energy efficiently and achieve better results.
+    correct: true
+    explanation: Correct. Flow is a state of deep concentration that helps you work productively without wasting energy.
+- id: lr-250318-no-training-23
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - second brain
+  - knowledge
+  prompt: How do the concepts "second brain", "knowledge management", "systematic thinking", and "learning speed" relate to one another?
+  options:
+  - text: Learning speed depends only on memory, and a second brain does not help you think more systematically.
+    correct: false
+    explanation: Incorrect. Managing knowledge with an exocortex (a second brain) helps you think more systematically and learn faster.
+  - text: Building a second brain and managing knowledge help you learn faster and understand complex systems more deeply.
+    correct: true
+    explanation: Correct. Collecting information in a structured way and using it deliberately make learning more effective.
+- id: lr-250318-no-training-24
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - intelligence
+  prompt: How do the concepts "intelligence", "experience", "flexible thinking", and "decision-making" relate to one another?
+  options:
+  - text: Experience matters more than intelligence, and flexible thinking does not affect decision-making.
+    correct: false
+    explanation: Incorrect. People need to use experience and intelligence together. Flexible thinking helps them adapt to new situations and find better solutions.
+  - text: Well-developed intelligence and flexible thinking help people draw on their experience to make effective decisions.
+    correct: true
+    explanation: Correct. Experience provides a foundation, but managing complex systems also requires flexible thinking and careful reasoning about decisions.
+- id: lr-250318-no-training-25
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - attention
+  prompt: How do the concepts "deep work", "productivity", "artificial constraints", and "results" relate to one another?
+  options:
+  - text: Artificial constraints reduce productivity, and deep work does not affect results.
+    correct: false
+    explanation: Incorrect. Constraints help you focus, and deep work helps you achieve the best possible results.
+  - text: Deep work and the ability to set artificial constraints increase productivity and improve results.
+    correct: true
+    explanation: Correct. Artificial constraints help you eliminate distractions and concentrate on important tasks.
+- id: lr-250318-no-training-26
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - attention
+  - awareness
+  prompt: How do the concepts "attention management", "priorities", "concentration", and "awareness" relate to one another?
+  options:
+  - text: You can set priorities by intuition, and awareness does not affect concentration.
+    correct: false
+    explanation: Incorrect. Relying on intuition often leads to a loss of focus, while awareness helps you manage your attention and stay focused.
+  - text: Awareness helps you manage your attention, set priorities, and concentrate on key tasks.
+    correct: true
+    explanation: Correct. Attention management is a skill that increases productivity and helps you achieve your goals.
+- id: lr-250318-no-training-27
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - function
+  - role
+  prompt: How do the concepts "system", "architect", "structure", and "functionality" relate to one another?
+  options:
+  - text: The architect defines the system's structure, but the structure does not affect its functionality.
+    correct: false
+    explanation: Incorrect. The system's structure directly affects its functionality and how it can develop.
+  - text: The architect designs a system by creating a structure that determines its functionality.
+    correct: true
+    explanation: Correct. A systems approach helps you design structures that perform the required functions as effectively as possible.
+- id: lr-250318-no-training-28
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  prompt: How do the concepts "vision", "scale", "resources", and "implementation" relate to one another?
+  options:
+  - text: A vision is an abstraction, and implementation depends only on resources.
+    correct: false
+    explanation: Incorrect. The vision sets the strategic direction. Resources are only a tool for putting it into practice.
+  - text: The larger the vision, the more carefully you need to manage resources to put it into practice.
+    correct: true
+    explanation: Correct. Creating large systems requires a vision at that scale, and managing resources helps turn ideas into reality.
+- id: lr-250318-no-training-29
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - attention
+  prompt: The process of identifying priorities and recognizing which tasks really matter is called ___.
+  options:
+  - text: directing attention
+    correct: true
+    explanation: Yes, this fits.
+  - text: attention management
+    correct: true
+    explanation: Yes, this fits.
+  - text: intelligence
+    correct: false
+    explanation: No. Intelligence is a functional subsystem of a person, not a process for identifying priorities.
+  - text: cyberpersona
+    correct: false
+    explanation: No. A cyberpersona is not a thinking process.
+- id: lr-250318-no-training-30
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - strategizing
+  prompt: Systematically managing your personal development and deliberately directing your learning and career trajectory is called ___.
+  options:
+  - text: personal strategizing
+    correct: true
+    explanation: Yes, this fits.
+  - text: emotions
+    correct: false
+    explanation: No. Emotions are states, not a process for managing development.
+  - text: memory management
+    correct: false
+    explanation: No. This is not a method for managing your self-development.
+- id: lr-250318-no-training-31
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - systems thinking
+  prompt: A person who can analyze complex systems and design them at different levels is a ___.
+  options:
+  - text: systems thinker
+    correct: true
+    explanation: Yes, this fits.
+  - text: enterprise architect
+    correct: true
+    explanation: Yes, this fits.
+  - text: consumer
+    correct: false
+    explanation: No. A consumer does not create or develop systems.
+- id: lr-250318-no-training-32
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: A person responsible for an organization's strategic development and for implementing innovative solutions holds the job position of ___.
+  options:
+  - text: director of development
+    correct: true
+    explanation: Yes, this fits.
+  - text: systems thinker
+    correct: false
+    explanation: No. Systems thinker is unlikely to be a job position. The person responsible for organizational development needs to act as well as think.
+  - text: engineer
+    correct: false
+    explanation: No. Engineer is a role, not a management job position.
+- id: lr-250318-no-training-33
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - thinking through writing
+  - method
+  prompt: A method that helps you create knowledge and analyze information is called ___.
+  options:
+  - text: thinking through writing
+    correct: true
+    explanation: Yes, this fits.
+  - text: memory
+    correct: false
+    explanation: No. Memory is not a method.
+  - text: emotion management
+    correct: false
+    explanation: No. Emotion management is a way to work with internal states, not a method for creating and analyzing information.
+- id: lr-250318-no-training-34
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  - description
+  - system
+  prompt: A document that explains why a system exists, describes it, and sets out the key principles of its operation and development is called ___.
+  options:
+  - text: system documentation
+    correct: true
+    explanation: Yes, this fits.
+  - text: system description
+    correct: false
+    explanation: No. A system description is not a document.
+  - text: intelligence
+    correct: false
+    explanation: No. Intelligence is a functional subsystem of a person, not a document.
+  - text: attention
+    correct: false
+    explanation: No. Attention is a process, not a document.
+- id: lr-250318-no-training-35
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  prompt: A physical object that contains information and helps transfer knowledge is called a ___.
+  options:
+  - text: medium for carrying information
+    correct: true
+    explanation: Yes, this fits.
+  - text: document
+    correct: true
+    explanation: Yes. A document is a specific type of medium for carrying information.
+  - text: thinking
+    correct: false
+    explanation: No. Thinking is a process for handling information, not a physical object.
+  - text: system
+    correct: false
+    explanation: No. The word "system" is too general. A medium can also be a system, as in the case of a book, but the question asks about the object in its role as the carrier of a description.
+- id: lr-250318-no-training-36
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - job position
+  prompt: A person who designs, develops, and optimizes complex systems performs the role of ___.
+  options:
+  - text: engineer
+    correct: true
+    explanation: Yes, this fits.
+  - text: director of development
+    correct: false
+    explanation: No. Director of development is a job position, not a design role.
+  - text: document
+    correct: false
+    explanation: No, a document is a physical object, not a role.
+- id: lr-250318-no-training-37
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - description
+  - model
+  - system
+  prompt: A description of the key characteristics of a system, its structure, and the relationships between its elements is called ___.
+  options:
+  - text: system description
+    correct: true
+    explanation: Yes, this fits.
+  - text: system model
+    correct: true
+    explanation: Yes, a model is also a system description. A model can also be physical, such as a mock-up.
+  - text: role
+    correct: false
+    explanation: No, a role is a functional position that defines what to do and what authority goes with it. It is neither a system characteristic nor a system description.
+  - text: emotions
+    correct: false
+    explanation: No, emotions are part of a person's state, not a system description.
+- id: lr-250318-no-training-38
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  prompt: A physical object used to store, process, and transmit data in digital form is called ___.
+  options:
+  - text: digital data medium
+    correct: true
+    explanation: Yes, this fits.
+  - text: database
+    correct: false
+    explanation: No, a database refers to how information is organized, not to the medium that holds it.
+- id: lr-250318-no-training-39
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - method
+  - practice
+  prompt: Organizing knowledge involves taking notes, structuring information, and reflecting on experience. One method for doing this is ___.
+  options:
+  - text: personal knowledge base
+    correct: false
+    explanation: No, this is not a method.
+  - text: the practice of taking learning notes
+    correct: true
+    explanation: Yes, this fits.
+  - text: emotions
+    correct: false
+    explanation: No, emotions are part of a person's state, not a method for organizing knowledge.
+  - text: memory
+    correct: false
+    explanation: No, memory is not a method.
+- id: lr-250318-no-training-40
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - job position
+  prompt: A person whose role is to manage resources, projects, and processes in an organization is called ___.
+  options:
+  - text: manager
+    correct: true
+    explanation: Yes, this fits.
+  - text: operations manager
+    correct: true
+    explanation: Yes, this fits.
+  - text: document
+    correct: false
+    explanation: No, a document is a physical object, not a person.
+  - text: intelligence
+    correct: false
+    explanation: No, intelligence is not a management role.
+  - text: company director
+    correct: false
+    explanation: No, director is not a role.
+  - text: director of development
+    correct: false
+    explanation: No, director and executive titles name job positions, not roles.
+- id: lr-250318-no-training-41
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: The job position responsible for managing the company's development and implementing new strategies is called ___.
+  options:
+  - text: director of development
+    correct: true
+    explanation: Yes, this fits.
+  - text: Organizational Development Manager
+    correct: false
+    explanation: No, this is a role.
+  - text: engineer
+    correct: false
+    explanation: No, an engineer's role has more to do with design than with managing development. In a broad sense, though, any role can be called an engineering role.
+  - text: day-to-day operations manager
+    correct: false
+    explanation: No, a day-to-day operations manager handles ongoing processes, not strategic development.
+- id: lr-250318-no-training-42
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - systems thinking
+  - method
+  prompt: A method for analysis and decision-making that considers all the factors affecting a situation as parts of a system is called ___.
+  options:
+  - text: systems thinking
+    correct: true
+    explanation: Yes, this fits.
+  - text: reflective thinking
+    correct: false
+    explanation: No, reflection focuses more on your personal perspective than on finding a systemic solution.
+  - text: emotions
+    correct: false
+    explanation: No, emotions are part of a person's state, not a method of analysis.
+  - text: role performer
+    correct: false
+    explanation: No, a role performer is an agent, not a decision-making method.
+- id: lr-250318-no-training-43
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  - strategy
+  - strategizing
+  prompt: A document that sets out an organization's strategic goals and directions for development is called ___.
+  options:
+  - text: development strategy
+    correct: true
+    explanation: Yes, this fits.
+  - text: strategizing
+    correct: false
+    explanation: No, strategizing is a method, not a document.
+  - text: attention
+    correct: false
+    explanation: No, attention is not a document.
+  - text: memory
+    correct: false
+    explanation: No, memory is not a document.
+- id: lr-250318-no-training-44
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - time accounting
+  - time investment
+  - method
+  prompt: A method for managing time and tracking productivity is called ___.
+  options:
+  - text: time accounting
+    correct: true
+    explanation: Yes, this fits.
+  - text: time investment
+    correct: true
+    explanation: Yes, this fits.
+  - text: intelligence
+    correct: false
+    explanation: No, intelligence is not a method.
+  - text: flow
+    correct: false
+    explanation: No, flow is a state of deep focus, not a method.
+- id: lr-250318-no-training-45
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - job position
+  prompt: A person who coordinates a team's work and manages projects performs the role of ___.
+  options:
+  - text: manager
+    correct: true
+    explanation: Yes, this fits.
+  - text: operations manager
+    correct: true
+    explanation: Yes, this fits.
+  - text: document
+    correct: false
+    explanation: No, a document is a physical object that contains information, not the role performer in a management role.
+  - text: director of development
+    correct: false
+    explanation: No, this is not a role.
+- id: lr-250318-no-training-46
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - maker
+  - action
+  - description
+  prompt: 'Classify each example as a thing, maker, action, or description:'
+  categories:
+  - thing
+  - maker
+  - action
+  - description
+  options:
+  - text: A carpenter assembling a table
+    category: maker
+    explanation: This is a maker.
+  - text: A description of the table's characteristics
+    category: description
+    explanation: This is a description.
+  - text: A wooden table made in a factory
+    category: thing
+    explanation: This is a thing.
+  - text: Assembling the table parts
+    category: action
+    explanation: This is an action.
+- id: lr-250318-no-training-46
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - maker
+  - action
+  - description
+  prompt: 'Classify each example as a thing, maker, action, or description:'
+  categories:
+  - thing
+  - maker
+  - action
+  - description
+  options:
+  - text: A carpenter assembling a table
+    category: maker
+    explanation: The carpenter is the maker because they assemble the table. The action is assembling it.
+  - text: A description of the table's characteristics
+    category: description
+    explanation: 'Description of the characteristics: a description, because it gives information about the table; not a thing, because it tells about the table and is not the table itself.'
+  - text: A wooden table made in a factory
+    category: thing
+    explanation: The wooden table is a thing because it is a physical object. It is the table itself, not a description of it.
+  - text: Assembling the table parts
+    category: action
+    explanation: Assembling the parts is an action because it takes place over a period of time. The maker is the person who assembles them.
+- id: lr-250318-no-training-47
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - maker
+  - action
+  prompt: 'Classify each example as a thing, property, maker, or action:'
+  categories:
+  - thing
+  - property
+  - maker
+  - action
+  options:
+  - text: A potter making a cup
+    category: maker
+    explanation: This is a maker.
+  - text: A porcelain cup
+    category: thing
+    explanation: This is a thing.
+  - text: The strength of the cup
+    category: property
+    explanation: This is a property.
+  - text: Firing clay in a kiln
+    category: action
+    explanation: This is an action.
+- id: lr-250318-no-training-47
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - maker
+  - action
+  prompt: 'Classify each example as a thing, property, maker, or action:'
+  categories:
+  - thing
+  - property
+  - maker
+  - action
+  options:
+  - text: A potter making a cup
+    category: maker
+    explanation: The potter is the maker because they make the cup. The action is making it.
+  - text: A porcelain cup
+    category: thing
+    explanation: The porcelain cup is a thing because it is a physical object. A property is a feature of the cup, not the cup itself.
+  - text: The strength of the cup
+    category: property
+    explanation: Strength is a property because it is a feature that does not exist apart from the cup. It is not a thing you can hold in your hands.
+  - text: Firing clay in a kiln
+    category: action
+    explanation: Firing clay is an action because it is a manufacturing process that takes place over a period of time. The maker is the person who fires the clay.
+- id: lr-250318-no-training-48
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - description
+  - action
+  - maker
+  prompt: 'Classify each example as a thing, description, action, or maker:'
+  categories:
+  - thing
+  - description
+  - action
+  - maker
+  options:
+  - text: A machinist at a factory
+    category: maker
+    explanation: This is a maker.
+  - text: Technical characteristics of a bolt
+    category: description
+    explanation: This is a description.
+  - text: Milling metal
+    category: action
+    explanation: This is an action.
+  - text: A metal bolt
+    category: thing
+    explanation: This is a thing.
+- id: lr-250318-no-training-48
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - description
+  - action
+  - maker
+  prompt: 'Classify each example as a thing, description, action, or maker:'
+  categories:
+  - thing
+  - description
+  - action
+  - maker
+  options:
+  - text: A machinist at a factory
+    category: maker
+    explanation: The machinist is the maker because they use a machine tool to make the part. The action is the work they perform.
+  - text: Technical characteristics of a bolt
+    category: description
+    explanation: 'Technical characteristics: a description, because they give information about the bolt; not a thing, because they tell about the bolt and are not the bolt itself.'
+  - text: Milling metal
+    category: action
+    explanation: Milling is an action because it involves machining metal over a period of time. The maker is the person who does the milling.
+  - text: A metal bolt
+    category: thing
+    explanation: The metal bolt is a thing because it is a physical object. It is the bolt itself, not a description of it.
+- id: lr-250318-no-training-49
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - action
+  - description
+  - document
+  prompt: 'Classify each example as a maker, action, description, or document:'
+  categories:
+  - maker
+  - action
+  - description
+  - document
+  options:
+  - text: Designing a company logo
+    category: action
+    explanation: This is an action.
+  - text: The finished logo in vector format (file)
+    category: document
+    explanation: This is a document.
+  - text: A graphic designer
+    category: maker
+    explanation: This is a maker.
+  - text: A list of the logo colors and their codes
+    category: description
+    explanation: This is a description.
+- id: lr-250318-no-training-49
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - action
+  - description
+  - document
+  prompt: 'Classify each example as a maker, action, description, or document:'
+  categories:
+  - maker
+  - action
+  - description
+  - document
+  options:
+  - text: Designing a company logo
+    category: action
+    explanation: Designing the logo is an action because it is work that takes place over a period of time. The maker is the person who does the work.
+  - text: The finished logo in vector format (file)
+    category: document
+    explanation: The logo file is a document because it is the medium that stores the image. A description is the content, not the medium.
+  - text: A graphic designer
+    category: maker
+    explanation: The graphic designer is the maker because they come up with the logo and draw it. The action is designing the logo.
+  - text: A list of the logo colors and their codes
+    category: description
+    explanation: The list of colors and codes is a description because it gives information about the logo colors. The list is the content, while the document is the medium that holds it.
+- id: lr-250318-no-training-50
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - description
+  - document
+  prompt: 'Classify each example as a thing, property, description, or document:'
+  categories:
+  - thing
+  - property
+  - description
+  - document
+  options:
+  - text: Characteristics of the material
+    category: description
+    explanation: This is a description.
+  - text: A leather wallet
+    category: thing
+    explanation: This is a thing.
+  - text: A leather quality certificate
+    category: document
+    explanation: This is a document.
+  - text: The elasticity of the leather
+    category: property
+    explanation: This is a property.
+- id: lr-250318-no-training-50
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - description
+  - document
+  prompt: 'Classify each example as a thing, property, description, or document:'
+  categories:
+  - thing
+  - property
+  - description
+  - document
+  options:
+  - text: Characteristics of the material
+    category: description
+    explanation: The material characteristics are a description because they give information about the leather. A property is the feature itself, not the words that describe it.
+  - text: A leather wallet
+    category: thing
+    explanation: The leather wallet is a thing because it is a physical object. It holds money rather than recording information, so it is not a document.
+  - text: A leather quality certificate
+    category: document
+    explanation: The quality certificate is a document because it is the medium that records information about the leather. A description is the content, not the medium.
+  - text: The elasticity of the leather
+    category: property
+    explanation: Elasticity is a property because it is a feature that does not exist apart from the leather. It is not a thing you can hold in your hands.
+- id: lr-250318-no-training-51
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - document
+  - thing
+  - action
+  prompt: 'Classify each example as a maker, document, thing, or action:'
+  categories:
+  - maker
+  - document
+  - thing
+  - action
+  options:
+  - text: A completed office complex
+    category: thing
+    explanation: This is a thing.
+  - text: An architect
+    category: maker
+    explanation: This is a maker.
+  - text: Erecting the building frame
+    category: action
+    explanation: This is an action.
+  - text: A drawing of the building
+    category: document
+    explanation: This is a document.
+- id: lr-250318-no-training-51
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - document
+  - thing
+  - action
+  prompt: 'Classify each example as a maker, document, thing, or action:'
+  categories:
+  - maker
+  - document
+  - thing
+  - action
+  options:
+  - text: A completed office complex
+    category: thing
+    explanation: The office complex is a thing because it is a physical building. It is the completed structure itself, not a document that holds information about it.
+  - text: An architect
+    category: maker
+    explanation: The architect is the maker because they design the building. The action is designing it.
+  - text: Erecting the building frame
+    category: action
+    explanation: Erecting the frame is an action because it is work that takes place over a period of time. The maker is whoever performs the work.
+  - text: A drawing of the building
+    category: document
+    explanation: The drawing is a document because it is the medium that depicts the building. It records information about the building and is not the building itself.
+- id: lr-250318-no-training-52
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - maker
+  - description
+  - action
+  prompt: 'Classify each example as a thing, maker, description, or action:'
+  categories:
+  - thing
+  - maker
+  - description
+  - action
+  options:
+  - text: Algorithms that describe how the system works
+    category: description
+    explanation: This is a description.
+  - text: A software developer
+    category: maker
+    explanation: This is a maker.
+  - text: Writing code
+    category: action
+    explanation: This is an action.
+  - text: A computer running accounting software
+    category: thing
+    explanation: This is a thing.
+- id: lr-250318-no-training-52
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - maker
+  - description
+  - action
+  prompt: 'Classify each example as a thing, maker, description, or action:'
+  categories:
+  - thing
+  - maker
+  - description
+  - action
+  options:
+  - text: Algorithms that describe how the system works
+    category: description
+    explanation: The algorithms are a description because they record how the system works. They are written down, not being executed, so they are not an action.
+  - text: A software developer
+    category: maker
+    explanation: The developer is the maker because they write the code. The action is writing it.
+  - text: Writing code
+    category: action
+    explanation: Writing code is an action because it is work that takes place over a period of time. The maker is the person who writes the code.
+  - text: A computer running accounting software
+    category: thing
+    explanation: The computer is a thing because it is a physical object. It is the equipment itself, not a description of the system.
+- id: lr-250318-no-training-53
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - document
+  - maker
+  - action
+  prompt: 'Classify each example as a thing, document, maker, or action:'
+  categories:
+  - thing
+  - document
+  - maker
+  - action
+  options:
+  - text: A cast-iron barbell plate
+    category: thing
+    explanation: This is a thing.
+  - text: A technical data sheet for the manufactured item
+    category: document
+    explanation: This is a document.
+  - text: A foundry process engineer
+    category: maker
+    explanation: This is a maker.
+  - text: Casting metal in a mold
+    category: action
+    explanation: This is an action.
+- id: lr-250318-no-training-53
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - document
+  - maker
+  - action
+  prompt: 'Classify each example as a thing, document, maker, or action:'
+  categories:
+  - thing
+  - document
+  - maker
+  - action
+  options:
+  - text: A cast-iron barbell plate
+    category: thing
+    explanation: The cast-iron plate is a thing because it is a physical object. It is the finished manufactured item, not a document that holds information about it.
+  - text: A technical data sheet for the manufactured item
+    category: document
+    explanation: The technical data sheet is a document because it records information about the manufactured item. It is the record, not the manufactured item itself.
+  - text: A foundry process engineer
+    category: maker
+    explanation: The process engineer is the maker because they oversee production of the manufactured item. The action is the casting they organize.
+  - text: Casting metal in a mold
+    category: action
+    explanation: Casting metal is an action because it is work that takes place over a period of time. The maker is whoever performs the work.
+- id: lr-250318-no-training-54
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - description
+  - document
+  prompt: 'Classify each example as a thing, property, description, or document:'
+  categories:
+  - thing
+  - property
+  - description
+  - document
+  options:
+  - text: An electric light bulb
+    category: thing
+    explanation: This is a thing.
+  - text: A technical specifications sheet
+    category: document
+    explanation: This is a document.
+  - text: A description of energy consumption
+    category: description
+    explanation: This is a description.
+  - text: The bulb's energy efficiency
+    category: property
+    explanation: This is a property.
+- id: lr-250318-no-training-54
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - description
+  - document
+  prompt: 'Classify each example as a thing, property, description, or document:'
+  categories:
+  - thing
+  - property
+  - description
+  - document
+  options:
+  - text: An electric light bulb
+    category: thing
+    explanation: The electric light bulb is a thing because it is a physical object. A property is a feature of the bulb, not the bulb itself.
+  - text: A technical specifications sheet
+    category: document
+    explanation: The specifications sheet is a document because it is the medium that records information about the bulb. The description is the content.
+  - text: A description of energy consumption
+    category: description
+    explanation: The description of energy consumption gives information about how much energy the bulb uses. A property is the feature itself, not the record of it.
+  - text: The bulb's energy efficiency
+    category: property
+    explanation: Energy efficiency is a property because it is a feature that does not exist apart from the bulb. It is not a thing you can hold in your hands.
+- id: lr-250318-no-training-55
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - thing
+  - action
+  - document
+  prompt: 'Classify each example as a maker, thing, action, or document:'
+  categories:
+  - maker
+  - thing
+  - action
+  - document
+  options:
+  - text: Baking dough in an oven
+    category: action
+    explanation: This is an action.
+  - text: A baker
+    category: maker
+    explanation: This is a maker.
+  - text: A recipe process sheet
+    category: document
+    explanation: This is a document.
+  - text: Fresh bread
+    category: thing
+    explanation: This is a thing.
+- id: lr-250318-no-training-55
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - thing
+  - action
+  - document
+  prompt: 'Classify each example as a maker, thing, action, or document:'
+  categories:
+  - maker
+  - thing
+  - action
+  - document
+  options:
+  - text: Baking dough in an oven
+    category: action
+    explanation: Baking the dough is an action because it is work that takes place over a period of time. The maker is the person who does the baking.
+  - text: A baker
+    category: maker
+    explanation: The baker is the maker because they bake the bread. The action is baking it.
+  - text: A recipe process sheet
+    category: document
+    explanation: The process sheet is a document because it is the medium that records the recipe. It is the record, not the bread itself.
+  - text: Fresh bread
+    category: thing
+    explanation: Fresh bread is a thing because it is a physical object. It is the bread itself, not a document that holds information about it.
+- id: lr-250318-no-training-56
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - thing
+  - description
+  - characteristic
+  prompt: 'Give examples of things and their descriptions that help you distinguish physical objects from their descriptions:'
+  reference: A thing is a physical object that exists independently of its description. A laptop you can touch and use is an example. A description gives information about a thing and conveys its characteristics. For example, the laptop documentation lists technical characteristics such as its processor, memory capacity, and weight.
+  rubric: []
+- id: lr-250318-no-training-57
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - maker
+  - action
+  - agent
+  - role
+  prompt: 'Give examples of makers and their actions that help you understand the role of agents in manufacturing and service delivery:'
+  reference: A maker is a person or system that makes things or provides services. For example, Ivan works as a cook in a restaurant. A maker's action is work that produces a new thing or changes an existing one. For example, Ivan chops vegetables, fries meat, and serves the finished dish to a customer.
+  rubric: []
+- id: lr-250318-no-training-58
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - action
+  - description
+  - agent
+  prompt: 'Give examples that contrast actions with their descriptions and help you distinguish work from its description:'
+  reference: 'An action is work that an agent actually performs. For example, an engineer designs a new part at a factory. A description of an action is text or a record that explains what happened. For example, a log entry reads: "On 12 March, engineer Petrov designed the K-12 bracket."'
+  rubric: []
+- id: lr-250318-no-training-59
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - thing
+  - characteristic
+  prompt: 'Give examples of physical objects and their properties that help you understand how characteristics relate to things:'
+  reference: A physical object is a thing that exists in the real world. A wooden table is an example. A property is a characteristic of an object that does not exist apart from it. For example, the smoothness of the tabletop depends on how well the surface is finished.
+  rubric: []
+- id: lr-250318-no-training-60
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - agent
+  - role
+  - maker
+  prompt: 'Give examples that contrast makers with their functions and help you distinguish an agent from their role:'
+  reference: A maker is a person or system that performs specific tasks. For example, Vasya works in a coffee shop. The maker's function is their role in the process. For example, in the role of barista, Vasya makes coffee and serves it to customers.
+  rubric: []
+- id: lr-250318-no-training-61
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - thing
+  - description
+  - document
+  prompt: 'Give examples of things your company produces and their descriptions that help distinguish physical products from the documentation about them:'
+  reference: A thing a company produces is a physical object that leaves the company. Cars made in a factory are an example. A description of a thing gives information about it, such as its characteristics, color, and production date. A technical data sheet is a document that holds this information. For example, a car's technical data sheet records its engine details, body color, and production date.
+  rubric: []
+- id: lr-250318-no-training-62
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - characteristic
+  - description
+  prompt: 'Give examples that contrast an object''s properties with their descriptions and help you analyze the characteristics of things accurately:'
+  reference: A property is a characteristic of a physical thing. For example, the metal used to make parts has a certain hardness. A description of a property is written or spoken information about that characteristic. For example, a test report records the results of metal hardness testing.
+  rubric: []
+- id: lr-250318-no-training-63
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - maker
+  - action
+  - thing
+  prompt: 'Give examples of makers'' actions and their results that help you understand how people make things:'
+  reference: A maker's action is work that produces a thing. For example, a lathe operator machines a metal blank on a lathe. The result of the action is the physical object the maker creates. In this example, it is a finished part that goes into a machine assembly.
+  rubric: []
+- id: lr-250318-no-training-64
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - agent
+  - role
+  prompt: 'Give examples that distinguish an agent from the role they perform and help you understand how roles are assigned:'
+  reference: Vasya is the agent (a person and a system). Mechanic is the role. Vasya performs this role when he repairs cars.
+  rubric: []
+- id: lr-250318-no-training-65
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - description
+  - document
+  - characteristic
+  prompt: 'Give examples that distinguish what an enterprise makes from how it describes what it makes. Use the examples to show the difference between physical objects and their descriptions:'
+  reference: The object the enterprise makes is the finished product that leaves the enterprise. A smartphone that the enterprise ships is one example. The description of the smartphone includes information about its functions, characteristics, and operating instructions. The user guide is the document that records this information.
+  rubric: []
+- id: lr-250318-no-training-01
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - technology
+  - job position
+  - work
+  - role performer
+  prompt: 'Classify each item as a technology, a job position, work, or a role performer:'
+  categories:
+  - technology
+  - job position
+  - work
+  - role performer
+  options:
+  - text: Artificial intelligence technologies
+    category: technology
+    explanation: Artificial intelligence is a technology because it provides a way to solve problems. It is not a role performer. A system built with the technology performs the role.
+  - text: An editor position listed on the staffing plan
+    category: job position
+    explanation: The staffing plan identifies a job position in the organization.
+  - text: The purchase of goods that a procurement officer made yesterday in response to a request
+    category: work
+    explanation: The example identifies a specific action, who performed it, and when.
+  - text: An assistant robot
+    category: role performer
+    explanation: The assistant robot is a role performer because it is a system that can act in a role. It is not a job position, which is a place in the organization.
+- id: lr-250318-no-training-02
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - resource
+  prompt: An accountant followed instructions to check a payment statement, spent two hours on the check, and handed over a reconciliation report. Match each item to what guided the check, what the accountant checked, what the accountant used up, or what the accountant produced.
+  categories:
+  - output
+  - subject of the work
+  - prescription
+  - resource
+  options:
+  - text: Reconciliation instructions
+    category: prescription
+    explanation: The instructions specify how to perform the check.
+  - text: Payment statement
+    category: subject of the work
+    explanation: The accountant checked this statement. Checking it does not mean using it up.
+  - text: The accountant's time
+    category: resource
+    explanation: The example specifies how much time the check took. You can account for it separately.
+  - text: Reconciliation report
+    category: output
+    explanation: The accountant prepared this report after completing the check.
+- id: lr-250318-no-training-03
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: An analyst received completed customer questionnaires, processed the responses in a spreadsheet editor, and delivered a survey report to the client. Identify what the analyst received for processing, what tool the analyst used, and what the analyst delivered as the work product.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Completed customer questionnaires
+    category: input
+    explanation: The analyst received this material for processing and used its content to prepare the result.
+  - text: Spreadsheet editor
+    category: tool
+    explanation: The analyst used this tool to produce the result.
+  - text: Survey report
+    category: output
+    explanation: The analyst produced and delivered this report. It may serve a different purpose in later work.
+- id: lr-250318-no-training-04
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: An engineer checks how cloud storage nodes distribute records and restore copies. An accountant opens a cost estimate file in the same storage system and reads the cost forecast. Identify which item concerns the interaction between devices, which serves as the medium for the record, and which is the content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: Cloud storage during copy restoration
+    category: system
+    explanation: The engineer checks how distinct elements work together to keep the whole system functioning.
+  - text: Cost estimate file
+    category: document
+    explanation: What matters here is the medium that holds this specific record.
+  - text: Cost forecast in the estimate
+    category: description
+    explanation: This is the meaning of the record. You can convey it through a different medium.
+- id: lr-250318-no-training-05
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A founder received the team's calculations and used a slide editor to prepare a presentation for an investor. The investor received the slide file. Identify what the founder received for processing, what tool the founder used, and what the founder delivered as the work product.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: The team's calculations
+    category: input
+    explanation: The founder received this material for processing and used its content to prepare the result.
+  - text: Slide editor
+    category: tool
+    explanation: The founder used this tool to produce the result.
+  - text: Presentation file
+    category: output
+    explanation: The founder produced and delivered this file. It may serve a different purpose in later work.
+- id: lr-250318-no-training-06
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - method
+  - work product
+  - theory
+  prompt: An engineer used heat transfer theory to choose a method for calculating heat loss and delivered a table of results to the client. What is the work product, who created it, and how does it relate to the other concepts in the task? Use the case to explain your answer.
+  reference: The theory explains why the relationships hold. The method specifies the calculation steps. The engineer delivered the table of results.
+  rubric: []
+- id: lr-250318-no-training-08
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - role performer
+  - method
+  - work product
+  prompt: An editor used a line-by-line comparison method to check a manuscript and delivered a list of discrepancies. What is the work product, who created it, and how does it relate to the other concepts in the task? Use the case to explain your answer.
+  reference: The editor used the chosen method to check the manuscript. The editor received the manuscript to check and delivered the list of discrepancies.
+  rubric: []
+- id: lr-250318-no-training-12
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - project
+  - work product
+  - system
+  prompt: As part of a project, a team built and delivered a water purification unit. What is the work product, who created it, and how does it relate to the other concepts in the task? Use the case to explain your answer.
+  reference: The team delivered the unit to the client as part of the project. In operation, the unit is a system in which a filter and a pump work together.
+  rubric: []
+- id: lr-250318-no-training-30
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - strategizing
+  prompt: Maria chooses a direction for her own development over the next few years and decides which goals to drop. What practice is she using?
+  options:
+  - text: The practice of personal strategizing
+    correct: true
+    explanation: Maria chooses a long-term direction for her development.
+  - text: Checking tomorrow's calendar
+    correct: false
+    explanation: The calendar shows when activities are scheduled.
+  - text: Counting pages read
+    correct: false
+    explanation: The count shows how much someone has read.
+- id: lr-250318-no-training-31
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - systems thinking
+  prompt: 'Choose the terms that fit this description: a person who can analyze complex systems and design them at different levels.'
+  options:
+  - text: The concept of a systems thinker
+    correct: true
+    explanation: Yes, this fits.
+  - text: The concept of an enterprise architect
+    correct: true
+    explanation: Yes, this fits.
+  - text: The concept of a consumer
+    correct: false
+    explanation: No. A consumer does not create or develop systems.
+- id: lr-250318-no-training-32
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: An official order states that Igor was appointed director of development. At a meeting, he serves as the meeting facilitator. What job position does Igor hold according to the order?
+  options:
+  - text: Director of development
+    correct: true
+    explanation: The order names this job position.
+  - text: Meeting facilitator
+    correct: false
+    explanation: The duty to facilitate applies only to this meeting.
+  - text: Igor
+    correct: false
+    explanation: This is the employee's name.
+- id: lr-250318-no-training-38
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - document
+  - system
+  - description
+  prompt: An engineer checks how the server's nodes interact. An editor opens a technical datasheet file for a manufactured item on the server and reads the requirements. Which item serves as a document here?
+  options:
+  - text: The technical datasheet file for the manufactured item
+    correct: true
+    explanation: This file records information about the manufactured item.
+  - text: The server during the check of how its nodes interact
+    correct: false
+    explanation: The engineer examines the server as a working system.
+  - text: Requirements for the manufactured item
+    correct: false
+    explanation: The editor reads the content of the document.
+- id: lr-250318-no-training-39
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - method
+  - practice
+  prompt: A method for organizing knowledge that involves taking notes, structuring information, and reflecting on experience includes methods such as ___.
+  options:
+  - text: a person's knowledge base
+    correct: false
+    explanation: No, this is not a method.
+  - text: the practice of taking learning notes
+    correct: true
+    explanation: Yes, this fits.
+  - text: emotions
+    correct: false
+    explanation: No. Emotions are part of a person's state, not a method for organizing knowledge.
+  - text: memory
+    correct: false
+    explanation: No. Memory is not a method.
+- id: lr-250318-no-training-40
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: The department's staffing plan lists an operations manager. Viktor holds this job position and moderates a discussion at a meeting. What is the name of his job position?
+  options:
+  - text: Operations manager
+    correct: true
+    explanation: The scenario gives this as the name of the job position.
+  - text: Discussion moderator
+    correct: false
+    explanation: This is a temporary duty at the meeting.
+  - text: Viktor
+    correct: false
+    explanation: This is the person's name.
+- id: lr-250318-no-training-41
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: The staffing plan lists a development manager. Alina holds this job position. Her assignment today is to agree on delivery dates. The day's duty roster calls this role “launch coordinator.” What does the staffing plan call Alina's job position?
+  options:
+  - text: Development manager
+    correct: true
+    explanation: The scenario gives this as the name of the job position.
+  - text: Launch coordinator
+    correct: false
+    explanation: This is the name of the duty for the day.
+  - text: Alina
+    correct: false
+    explanation: This names the person who carries out the assignment.
+- id: lr-250318-no-training-42
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - systems thinking
+  - method
+  prompt: 'Choose the terms that fit this description: a method for analyzing a situation and making decisions by considering all the factors that affect it as part of a system.'
+  options:
+  - text: The concept of systems thinking
+    correct: true
+    explanation: Yes, this fits.
+  - text: The concept of reflective thinking
+    correct: false
+    explanation: No. Reflection focuses more on one's own perspective than on making a decision based on the system as a whole.
+  - text: The concept of emotions
+    correct: false
+    explanation: No. Emotions are part of a person's state, not a method of analysis.
+  - text: The concept of a role performer
+    correct: false
+    explanation: No. A role performer is an agent, not a decision-making method.
+- id: lr-250318-no-training-45
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: Vera holds the job position of director of development. She was assigned to coordinate the team's work as project manager for the duration of the project. What role does she perform in this project?
+  options:
+  - text: Project manager
+    correct: true
+    explanation: This names Vera's responsibility in this project.
+  - text: Director of development
+    correct: false
+    explanation: This is the job position in the staffing plan.
+  - text: Vera
+    correct: false
+    explanation: This is the person's name.
+- id: lr-250318-no-training-46
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - maker
+  - action
+  - description
+  prompt: 'Classify each item as a thing, a maker, an action, or a description:'
+  categories:
+  - thing
+  - maker
+  - action
+  - description
+  options:
+  - text: A carpenter assembling a table
+    category: maker
+    explanation: The carpenter is the maker because the carpenter assembles the table. The action is the assembly, not the person who performs it.
+  - text: Information about the table's dimensions in the specification
+    category: description
+    explanation: What matters here is what the statements about the dimensions mean.
+  - text: A wooden table made in a factory
+    category: thing
+    explanation: This refers to the manufactured object itself.
+  - text: Assembling the parts of the table
+    category: action
+    explanation: Assembling the parts is an action because it takes place over a period of time. The maker is whoever assembles the parts.
+- id: lr-250318-no-training-47
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - maker
+  - action
+  prompt: 'Classify each item as a thing, a property, a maker, or an action:'
+  categories:
+  - thing
+  - property
+  - maker
+  - action
+  options:
+  - text: A potter making a cup
+    category: maker
+    explanation: The potter is the maker because the potter makes the cup. The action is making the cup, not the person who makes it.
+  - text: A porcelain cup
+    category: thing
+    explanation: This refers to the manufactured item the potter makes.
+  - text: The strength of the cup
+    category: property
+    explanation: This property indicates how much load the manufactured item can withstand.
+  - text: Firing clay in a kiln
+    category: action
+    explanation: Firing clay is an action because it is a manufacturing process that takes place over a period of time. The maker is whoever performs it.
+- id: lr-250318-no-training-48
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: An inspector measured a manufactured item and recorded the result. What did the inspector measure, what property did the inspector determine, what statement did the inspector record, and where?
+  categories:
+  - document
+  - manufactured item
+  - description
+  - characteristic
+  options:
+  - text: A steel bolt
+    category: manufactured item
+    explanation: The inspector examined this object.
+  - text: The length of the bolt
+    category: characteristic
+    explanation: This names a property that can take different values.
+  - text: The statement “The bolt measured 40 mm in length”
+    category: description
+    explanation: The inspector recorded a statement about a specific measurement, including its numerical value.
+  - text: The sheet with the measurement record
+    category: document
+    explanation: The inspector recorded the measurement result on this medium.
+- id: lr-250318-no-training-49
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - action
+  - description
+  - document
+  prompt: 'Classify each item as a maker, an action, a description, or a document:'
+  categories:
+  - maker
+  - action
+  - description
+  - document
+  options:
+  - text: The logo design work that the designer completed yesterday using a sketch
+    category: action
+    explanation: The example identifies a specific action, who performed it, and when.
+  - text: A vector file containing the logo
+    category: document
+    explanation: The logo file is a document because it is the medium that holds the image. A description is the content, not the medium.
+  - text: The designer who created the logo
+    category: maker
+    explanation: This identifies the person who created the logo.
+  - text: A list of the logo colors and their codes
+    category: description
+    explanation: The list of colors and codes is a description because it provides information about the logo's colors. The list is the content. The document is the medium that holds it.
+- id: lr-250318-no-training-50
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: An inspector measured a manufactured item and recorded the result. What did the inspector measure, what property did the inspector determine, what statement did the inspector record, and where?
+  categories:
+  - document
+  - manufactured item
+  - description
+  - characteristic
+  options:
+  - text: A leather wallet
+    category: manufactured item
+    explanation: The inspector examined this object.
+  - text: The mass of the wallet
+    category: characteristic
+    explanation: This names a property that can take different values.
+  - text: The statement “The measured mass of the wallet was 85 g”
+    category: description
+    explanation: The inspector recorded a statement about a specific measurement, including its numerical value.
+  - text: The card with the measurement record
+    category: document
+    explanation: The inspector recorded the measurement result on this medium.
+- id: lr-250318-no-training-51
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - document
+  - thing
+  - action
+  prompt: 'Classify each item as a maker, a document, a thing, or an action:'
+  categories:
+  - maker
+  - document
+  - thing
+  - action
+  options:
+  - text: A completed office complex
+    category: thing
+    explanation: The office complex is a thing because it is a physical building. It is the finished structure itself, not a document that holds information about it.
+  - text: An architect
+    category: maker
+    explanation: The architect is the maker because the architect designs the building. The action is designing the building, not the person who designs it.
+  - text: Erecting the building frame
+    category: action
+    explanation: Erecting the frame is an action because the work takes place over a period of time. The maker is whoever performs the work.
+  - text: A drawing of the building
+    category: document
+    explanation: The drawing is a document because it is the medium that shows the building. It is a record of the building, not the building itself.
+- id: lr-250318-no-training-53
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - document
+  - maker
+  - action
+  prompt: 'Classify each item as a thing, a document, a maker, or an action:'
+  categories:
+  - thing
+  - document
+  - maker
+  - action
+  options:
+  - text: A cast-iron barbell plate
+    category: thing
+    explanation: The cast-iron plate is a thing because it is a physical object. It is the finished manufactured item itself, not a document that holds information about it.
+  - text: A technical datasheet with data about the manufactured item
+    category: document
+    explanation: The datasheet is the medium that records the parameters of the manufactured item.
+  - text: A foundry process engineer
+    category: maker
+    explanation: The process engineer is the maker because the engineer oversees production of the manufactured item. The action is casting, which the engineer organizes.
+  - text: Casting metal in a mold
+    category: action
+    explanation: Casting metal is an action because the work takes place over a period of time. The maker is whoever performs the work.
+- id: lr-250318-no-training-54
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - thing
+  - property
+  - description
+  - document
+  prompt: 'Classify each item as a thing, a property, a description, or a document:'
+  categories:
+  - thing
+  - property
+  - description
+  - document
+  options:
+  - text: A mains-powered light bulb
+    category: thing
+    explanation: This is a manufactured item that you can install in a light fixture.
+  - text: A technical datasheet listing the characteristics
+    category: document
+    explanation: The datasheet is a document because it is the medium that records information about the bulb. The description is the content.
+  - text: Information about power consumption in the datasheet
+    category: description
+    explanation: This refers to the content of the record.
+  - text: The energy efficiency of the light bulb
+    category: property
+    explanation: You can compare the bulb's light output with the power it draws.
+- id: lr-250318-no-training-55
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - thing
+  - action
+  - document
+  prompt: 'Classify each item as a maker, a thing, an action, or a document:'
+  categories:
+  - maker
+  - thing
+  - action
+  - document
+  options:
+  - text: Baking dough in an oven
+    category: action
+    explanation: Baking dough is an action because the work takes place over a period of time. The maker is whoever performs the work.
+  - text: A baker
+    category: maker
+    explanation: The baker is the maker because the baker bakes the bread. The action is baking, not the person who performs it.
+  - text: A recipe sheet for a food technologist
+    category: document
+    explanation: The recipe sheet is a document because it is the medium that holds the recipe. It is a record, not the bread itself.
+  - text: Bread from the oven
+    category: thing
+    explanation: Fresh bread is a thing because it is a physical object. It is the bread itself, not a document that holds information about it.
+- id: lr-250318-no-training-42
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - systems thinking
+  - method
+  prompt: Which option names a way to analyze a situation by considering system boundaries, relationships, and how factors influence one another?
+  options:
+  - text: The concept of systems thinking
+    correct: true
+    explanation: This approach examines the whole, its boundaries, and how its parts interact.
+  - text: The concept of a role performer
+    correct: false
+    explanation: This identifies who performs the role. It does not specify an analysis method or whether the performer chose the role independently.
+  - text: The concept of an emotion
+    correct: false
+    explanation: An emotion can influence a decision but does not specify how to analyze relationships.
+  - text: The concept of a result of work
+    correct: false
+    explanation: Different methods can produce the same result.
+- id: lr-250318-no-training-07
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - role
+  - characteristic
+  - work
+  prompt: Connect a role, a characteristic of the role performer, and a specific piece of work. Show why the role name alone does not tell you how the performer acts.
+  reference: A logistics coordinator is expected to select a route. How quickly the role performer compares routes is a characteristic of their performance under the given conditions. Yesterday, between 8 a.m. and 8:07 a.m., Vera compared two routes and told the driver which one she chose. The role name alone does not tell you how she acted or whether she completed the work.
+  rubric: []
+- id: lr-250318-no-training-09
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - agent
+  - system
+  - characteristic
+  - role
+  prompt: Use an example of a person in an organization to explain how an agent, a system, and a characteristic relate. What facts can you use to assess how independently the person acts?
+  reference: Anna works in the procurement department. You can treat Anna and the department as systems with different boundaries. You can measure the share of orders for which Anna chooses a supplier without approval. To assess her choice of role separately, find out whether she volunteered to handle purchases or was assigned the role, and how she responded if it was assigned.
+  rubric: []
+- id: lr-250318-no-training-15
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - autonomy
+  - agency
+  prompt: How do you distinguish agency from independence in a specific professional decision? Analyze an example involving an assigned role.
+  reference: A manager assigned Irina the role of reviewer. She could have declined, but she accepted. She had to follow a prescribed review method, but she chose the order in which to review the documents. Independence varies by decision. Agreeing to take on the role does not prove that she was fully independent in choosing how to do the work.
+  rubric: []
+- id: lr-250318-no-training-01
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - technology
+  - job position
+  - work
+  - role performer
+  prompt: Classify each example as a technology, a job position, work, or a role performer.
+  categories:
+  - technology
+  - job position
+  - work
+  - role performer
+  options:
+  - text: Speech recognition technology
+    category: technology
+    explanation: This technology uses a set of methods and tools to convert speech to text.
+  - text: An editor position listed on the staffing plan
+    category: job position
+    explanation: The staffing plan identifies a job position in the organization.
+  - text: The purchase of goods that a procurement officer made yesterday in response to a request
+    category: work
+    explanation: The example identifies a specific action, who performed it, and when.
+  - text: An assistant robot that greeted visitors in the morning
+    category: role performer
+    explanation: The robot performed the role of greeter when it welcomed visitors in the morning.
+- id: lr-250318-no-training-06
+  edition: 3
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - method
+  - work product
+  - theory
+  prompt: An engineer drew on heat transfer theory to calculate heat loss using a component-by-component calculation method. The engineer delivered a table of results to the client. Name who performed the calculation, the work product, and the recipient. Explain what the theory and method each contributed.
+  reference: The engineer calculated the heat loss and delivered a table of results to the client. The table was the work product of the calculation. The method specified how to calculate the loss for each component. Heat transfer theory provided the relationships that the calculation used.
+  rubric:
+  - Identifies the engineer as the person who performed the calculation.
+  - Identifies the table of results as the work product that the engineer delivered to the client.
+  - Distinguishes the relationships that the theory provides from the calculation steps that the method specifies.
+- id: lr-250318-no-training-08
+  edition: 3
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - role performer
+  - method
+  - work product
+  prompt: Olga, acting as editor, compared a manuscript with its source line by line. She compiled a list of discrepancies and gave it to the author. Name the work product, the role performer, and the method. Explain how they relate in this case.
+  reference: Olga performed the role of editor and checked the manuscript. The line-by-line comparison method calls for checking each line of the manuscript against the source. Olga used the method and gave the author the list of discrepancies. The list was the work product of the comparison.
+  rubric:
+  - Identifies the list of discrepancies as the work product of the comparison.
+  - Identifies Olga as the role performer for the editor role.
+  - Names the line-by-line comparison method or explains that the editor compares each line with the source.
+  - Shows that Olga used this method and compiled the list of discrepancies from the results.
+- id: lr-250318-no-training-12
+  edition: 3
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - project
+  - work product
+  - system
+  prompt: A project team assembled a water purification unit and delivered it to the client. The unit's pump moves water through a filter. Name who performed the assembly, the work product, and the recipient. Explain how to view the same unit in operation.
+  reference: The project team assembled the water purification unit and delivered it to the client. The unit was the work product of the assembly. In operation, it functions as a system. The pump moves water through the filter, and the two components work together to purify the water.
+  rubric:
+  - Identifies the project team as the group that assembled the unit.
+  - Identifies the unit as the work product of the assembly and the client as its recipient.
+  - Identifies the unit in operation as a system. Explains how the pump moves water through the filter and how this purifies the water.
+- id: lr-250318-no-training-31
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - systems thinking
+  prompt: An enterprise is designing how it receives and fulfills orders. The work calls for a role that aligns the structure of its departments, their processes, and the information systems that support them. Which role fits this description?
+  options:
+  - text: Enterprise architect
+    correct: true
+    explanation: The person in this role designs the enterprise structure and aligns its departments, processes, and information systems.
+  - text: Order intake operator
+    correct: false
+    explanation: The role performer takes orders according to the standard procedure.
+  - text: Company customer
+    correct: false
+    explanation: The customer states their needs and receives the order.
+- id: lr-250318-no-training-41
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: The staffing plan lists Alina's job position as "development manager." For the day, Alina was assigned the role of launch coordinator to agree on delivery deadlines. What is her job position called?
+  options:
+  - text: Development manager
+    correct: true
+    explanation: This is the job position listed in the staffing plan.
+  - text: Launch coordinator
+    correct: false
+    explanation: This is the role Alina was assigned for the day.
+  - text: Alina
+    correct: false
+    explanation: This is the name of the employee who received the assignment.
+- id: lr-250318-no-training-51
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - work
+  - document
+  prompt: A construction crew built the frame of an office building in May using a drawing. By autumn, the crew had finished the building. Identify the maker, the work performed, the object under construction, and the medium that carries information about it.
+  categories:
+  - maker
+  - work
+  - object under construction
+  - document
+  options:
+  - text: Construction crew
+    category: maker
+    explanation: The crew built the frame and finished the building.
+  - text: The crew's construction of the frame in May
+    category: work
+    explanation: This states what the crew did that month.
+  - text: Office building
+    category: object under construction
+    explanation: The office building was the result of the construction work.
+  - text: Sheet of paper with the building drawing
+    category: document
+    explanation: The sheet shows how the building is put together.
+- id: lr-250318-no-training-53
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - work
+  - document
+  prompt: In the morning, a foundry worker used a mold to cast a cast-iron weight plate for a barbell. A paper specification sheet was prepared for the finished plate. Identify the maker, the work performed, the manufactured item, and the medium on which information about the item is recorded.
+  categories:
+  - maker
+  - work
+  - manufactured item
+  - document
+  options:
+  - text: Cast-iron barbell plate
+    category: manufactured item
+    explanation: The plate was the result of casting.
+  - text: Paper specification sheet for the plate
+    category: document
+    explanation: The paper records the specifications of the manufactured item.
+  - text: Foundry worker
+    category: maker
+    explanation: The foundry worker made the plate.
+  - text: The foundry worker's casting of the plate in the morning
+    category: work
+    explanation: This identifies the action and when it took place.
+- id: lr-250318-no-training-54
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - description
+  - document
+  prompt: An engineer compares lamps for a light fixture and reads their specification sheets. Identify the manufactured item, the medium that carries the information, the content of the record, and a characteristic that can be compared.
+  categories:
+  - manufactured item
+  - characteristic
+  - description
+  - document
+  options:
+  - text: Mains-powered lamp
+    category: manufactured item
+    explanation: The lamp was made for installation in a light fixture.
+  - text: Paper specification sheet for the lamp
+    category: document
+    explanation: The paper records information about the lamp's power consumption.
+  - text: Power consumption information on the specification sheet
+    category: description
+    explanation: The information can be transferred to another medium.
+  - text: The power the lamp draws
+    category: characteristic
+    explanation: You can measure the power in watts and compare it across lamps.
+- id: lr-250318-no-training-55
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - maker
+  - work
+  - document
+  prompt: In the morning, a baker followed a recipe card to bake bread in an oven. Identify the maker, the work performed, the manufactured item, and the medium that carries the recipe.
+  categories:
+  - maker
+  - work
+  - manufactured item
+  - document
+  options:
+  - text: The baker's baking of the bread in the morning
+    category: work
+    explanation: This identifies a specific instance of baking and when it took place.
+  - text: Baker
+    category: maker
+    explanation: The baker made the bread.
+  - text: Sheet of paper with the recipe
+    category: document
+    explanation: The sheet lists the ingredients and the sequence of actions.
+  - text: Bread after baking
+    category: manufactured item
+    explanation: The bread was the result of baking.

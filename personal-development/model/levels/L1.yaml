@@ -1,0 +1,311 @@
+id: LR.L1.CARD
+level_ref: LR.L1
+status: in preparation
+portrait:
+  id: LR.L1.PORTRAIT
+  status: active
+  who: Makes changes now and then. Wants to try this on their own undertakings. No AI experience or project is required. Everyday undertakings and tasks are enough.
+  hard:
+  - Puts off important things until “later”
+  - Starts on Monday and gives up by Wednesday
+  - Loses their rhythm after a single disruption
+  typical_situations:
+  - Goes weeks without working on their résumé or thesis or getting any exercise
+  - Spends the day on small tasks and makes no progress on their own undertaking
+  - Tries planning but does not stick with it
+  within_reach: One manageable undertaking at their own pace
+state:
+  id: LR.L1.NORM
+  status: active
+  now:
+    source_ref: PD.FORM.089
+    note: Stage 1 follows the two-path rule. Use the higher stage indicated by activity or by the diagnostic assessment. See PD.FORM.089 §13.3–§13.3b and §5.1 for the thresholds. The model does not repeat them.
+  future:
+    note: A 0–5 scale with three markers. The values are specific to the stage.
+ai_environment:
+  id: LR.L1.AI
+  status: active
+  relation: I start working with AI
+  environment: Connecting your own AI to the Community of Engineer-Managers open-access server (Open MCP) gives you a starting point for your own AI environment. You can also proceed without AI.
+mastery_focus:
+  note: The shares of attention match those set for the S0 marathon on 13 December. For the independent path at stage 1, treat them as a tentative guide.
+impacts:
+- id: LR.L1.ACT.01
+  performer: Marathon facilitator
+  does: Helps you identify what is getting in the way, choose a work product with a completion criterion, and define the AI roles
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S0 marathon kickoff
+  status: active
+- id: LR.L1.ACT.02
+  performer: Marathon facilitator
+  does: 'Teaches you to structure your day: choose a work product, get started, manage your attention, and return to work'
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S0 marathon, week 1
+  status: active
+- id: LR.L1.ACT.03
+  performer: Marathon facilitator
+  does: Teaches you to maintain your rhythm by resuming work after a break, thinking through writing, and managing load and recovery
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S0 marathon, week 2
+  status: active
+- id: LR.L1.ACT.04
+  performer: Marathon facilitator
+  does: Gives you a week to work on a weak point without introducing new material
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: S0 marathon, reinforcement week
+  status: active
+- id: LR.L1.ACT.05
+  performer: Assistant in the Mentor role
+  does: Helps you work through a difficulty, stay motivated, and understand the method
+  mastery_ref: LR.MK.ENV_MANAGE
+  via: bot
+  status: active
+- id: LR.L1.ACT.07
+  performer: Community of Engineer-Managers open-access server (Open MCP)
+  does: Connects Community of Engineer-Managers methods to your own AI and gives you a first useful result on one of your own undertakings
+  mastery_ref: LR.MK.ENV_DEVELOP
+  via: your own AI (Claude, ChatGPT)
+  status: in preparation
+- id: LR.L1.ACT.06
+  performer: Diagnostic Bot
+  does: Uses six questions to determine your stage and shows which practicum to start with
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: bot, /diagnose command
+  status: active
+stuck:
+- id: LR.L1.STUCK.01
+  sign: More than a week passes after you start without any record of work
+  hint: Return to one manageable undertaking for 20 minutes. Resuming after a disruption is part of the method.
+  status: in preparation
+- id: LR.L1.STUCK.02
+  sign: Work happens in bursts. You log work on Monday, but by Wednesday there are no new entries.
+  hint: Build your day around one work product with a completion criterion. Make the next step smaller.
+  status: in preparation
+- id: LR.L1.STUCK.03
+  sign: Small tasks fill the day, and you make no progress on your own undertaking
+  hint: Set aside a slot for your own undertaking at the start of the day. Leave small tasks until afterward.
+  status: in preparation
+transition:
+  id: LR.TR.L1-L2
+  to_ref: LR.L2
+  status: active
+  rule_now:
+    source_ref: PD.FORM.089
+    note: The same two-path rule applies to the transition to stage 2. Your stage does not go down.
+  shows_with_practicum:
+    note: The S0 marathon outcome is not a condition for moving to the next stage. The data determines your stage.
+    from_ref: LR.PR.S0
+practicum_ref: LR.PR.S0
+roles:
+- id: LR.L1.ROLE.01
+  name: Person who handles their own undertakings at their own pace
+  status: in preparation
+key_work_products:
+- id: LR.L1.WP.01
+  name: Daily schedule with a development slot
+  self_name: I have a daily schedule with a development slot
+  self_evidence: My daily schedule includes a development slot with a start time. I used it on at least 5 of 7 days in each of the past two weeks.
+  wp_ref: PD.WP.014
+  mastery_refs:
+  - LR.MS.RHYTHM
+  done_when:
+  - The daily schedule includes a development slot with a start time
+  - The development slot took place on at least 5 of 7 days in each of the past two weeks
+  verification:
+    mode: assessor_data
+    evidence: development slot entries in the activity data
+    affects_level: true
+  status: hypothesis
+- id: LR.L1.WP.02
+  name: Dissatisfaction List
+  self_name: I have a dissatisfaction list
+  self_evidence: I have written down at least five of my dissatisfactions in my own words and chosen one manageable undertaking from the list for the week
+  wp_ref: PD.WP.005
+  mastery_refs:
+  - LR.MS.PLANNING
+  done_when:
+  - You write down at least five dissatisfactions in your own words
+  - You choose one manageable undertaking from the list for the week
+  verification:
+    mode: mentor
+    evidence: list in the AI environment or bot; review during the S0 marathon
+    affects_level: false
+  status: hypothesis
+- id: LR.L1.WP.03
+  name: My leisure practices
+  self_name: I have my own leisure practices
+  self_evidence: I have written down the leisure and recovery practices I chose and recorded when I used them this week
+  wp_ref: PD.WP.013
+  mastery_refs:
+  - LR.MS.RHYTHM
+  done_when:
+  - You write down the leisure and recovery practices you choose for yourself
+  - You record when you used them this week
+  - You record where your state falls on the scale before and after the practice
+  verification:
+    mode: self
+    evidence: record in the AI environment or bot
+    affects_level: false
+  status: hypothesis
+worldview:
+  id: LR.L1.WORLDVIEW
+  source_ref: SA.CAT.001
+  blocked_transition_refs:
+  - 0→1
+  - 1→2
+  memes:
+  - id: LR.L1.MEME.01
+    unproductive_ref: M-056
+    productive_ref: P-039
+    blocks_work_product_refs:
+    - LR.L1.WP.03
+    status: hypothesis
+  - id: LR.L1.MEME.02
+    unproductive_ref: M-059
+    productive_ref: P-011
+    blocks_work_product_refs:
+    - LR.L1.WP.01
+    status: hypothesis
+  - id: LR.L1.MEME.03
+    unproductive_ref: M-062
+    blocks_work_product_refs:
+    - LR.L1.WP.03
+    status: hypothesis
+  - id: LR.L1.MEME.04
+    catalog_proposal: true
+    name: “I will get to it when the time is right” — waiting for an ideal time that rarely comes
+    diagnostic: “I need to find the time,” “I need to get myself together,” “Once I submit this project,” “I will get to it on vacation,” “I will do it someday”
+    variant_refs:
+    - M-029
+    - M-020
+    - M-061
+    - M-058
+    - M-564
+    - M-446
+    - M-466
+    blocks_work_product_refs:
+    - LR.L1.WP.01
+    - LR.L1.WP.02
+    status: hypothesis
+  - id: LR.L1.MEME.05
+    unproductive_ref: M-057
+    blocks_work_product_refs:
+    - LR.L1.WP.03
+    status: hypothesis
+  status: hypothesis
+offered:
+- id: LR.L1.OFFER.01
+  kind: concept
+  name: Dissatisfaction
+  tier: required
+  work_product_refs:
+  - LR.L1.WP.02
+  status: hypothesis
+- id: LR.L1.OFFER.02
+  kind: concept
+  name: Development slot
+  tier: required
+  work_product_refs:
+  - LR.L1.WP.01
+  status: hypothesis
+- id: LR.L1.OFFER.03
+  kind: concept
+  name: Work Product
+  status: hypothesis
+- id: LR.L1.OFFER.04
+  kind: method
+  ref: LMS.M.011
+  name: Daily Self-Development Slots
+  status: hypothesis
+- id: LR.L1.OFFER.05
+  kind: method
+  ref: LMS.M.001
+  name: Consistent sleep
+  status: hypothesis
+- id: LR.L1.OFFER.06
+  kind: method
+  ref: LMS.M.004
+  name: Layered leisure
+  status: hypothesis
+- id: LR.L1.OFFER.07
+  kind: concept
+  name: Rhythmicity
+  status: in preparation
+- id: LR.L1.OFFER.08
+  kind: concept
+  name: Rhythm
+  status: in preparation
+- id: LR.L1.OFFER.09
+  kind: concept
+  name: Regularity
+  tier: required
+  work_product_refs:
+  - LR.L1.WP.01
+  status: in preparation
+- id: LR.L1.OFFER.10
+  kind: concept
+  name: Speed
+  status: in preparation
+- id: LR.L1.OFFER.11
+  kind: concept
+  name: Work slot
+  status: in preparation
+- id: LR.L1.OFFER.12
+  kind: concept
+  name: Break
+  status: in preparation
+- id: LR.L1.OFFER.13
+  kind: concept
+  name: Disruption
+  status: in preparation
+- id: LR.L1.OFFER.14
+  kind: concept
+  name: Recovery
+  tier: required
+  work_product_refs:
+  - LR.L1.WP.03
+  status: in preparation
+- id: LR.L1.OFFER.15
+  kind: concept
+  name: Cumulative effect
+  status: in preparation
+- id: LR.L1.OFFER.16
+  kind: concept
+  name: Load
+  status: in preparation
+- id: LR.L1.OFFER.17
+  kind: method
+  name: Resuming work after a break using the daily schedule and a written first step
+  status: in preparation
+- id: LR.L1.OFFER.18
+  kind: meme
+  name: “I will start when the time is right” → “I can gradually create the right conditions”
+  status: hypothesis
+- id: LR.L1.OFFER.19
+  kind: meme
+  name: “I missed a day, so I ruined everything” → “I can pick up at the next slot”
+  status: hypothesis
+- id: LR.L1.OFFER.20
+  kind: meme
+  name: “Doing a little gets me nowhere” → “I can repeat a small action many times”
+  status: hypothesis
+- id: LR.L1.OFFER.21
+  kind: meme
+  name: “I need more motivation” → “I can make it easier for myself to get started”
+  status: hypothesis
+- id: LR.L1.OFFER.22
+  kind: concept
+  name: Leisure
+  tier: required
+  work_product_refs:
+  - LR.L1.WP.03
+  status: hypothesis
+- id: LR.L1.OFFER.23
+  kind: concept
+  name: Productive state
+  tier: required
+  work_product_refs:
+  - LR.L1.WP.03
+  status: hypothesis
+required: []
+required_note: Stage 1 has no mandatory actions. An Assessor, Mentor, or Diagnostician can assign the stage.

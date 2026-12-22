@@ -1,0 +1,446 @@
+collection: '250318'
+block: t16
+title: Practice Session 16
+domain: general
+tasks:
+- id: lr-250318-t16-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: car manufacturing plant
+    correct: true
+    explanation: Yes. It is a system that organizes production, not a characteristic.
+  - text: electric motor power
+    correct: false
+    explanation: No. It is a characteristic of how the system operates.
+  - text: battery capacity
+    correct: false
+    explanation: No. It is a characteristic of a power system.
+  - text: processor computing power
+    correct: false
+    explanation: No. It is a characteristic of a computing device.
+  - text: crane lifting capacity
+    correct: false
+    explanation: No. It is a characteristic of construction equipment.
+- id: lr-250318-t16-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: transport network
+    correct: false
+    explanation: No. It is a system that moves goods and passengers.
+  - text: banking system
+    correct: false
+    explanation: No. It is a system that manages financial flows.
+  - text: production line
+    correct: false
+    explanation: No. It is a system that organizes the production of goods.
+  - text: equipment supply contract
+    correct: true
+    explanation: Yes. It is a document that records the terms under which the parties work together, not a system.
+  - text: personnel management system
+    correct: false
+    explanation: No. It is an information system that manages human resources processes.
+- id: lr-250318-t16-03
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - document
+  prompt: 'Choose which concepts belong in this list and explain your choices in writing: company charter, passport, technical specification.'
+  options:
+  - text: License
+    correct: true
+    explanation: Yes. A license is a document that sets out legal provisions, and the list contains only documents.
+  - text: Optimization
+    correct: false
+    explanation: No. Optimization is a method, but the list contains only documents.
+  - text: Contract
+    correct: true
+    explanation: Yes. A contract records an agreement between parties, and the list contains only documents.
+- id: lr-250318-t16-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - discipline
+  - theory
+  prompt: 'Choose which concepts belong in this list and explain your choices in writing: systems thinking, knowledge management, economics.'
+  options:
+  - text: Cybernetics
+    correct: true
+    explanation: Yes. Cybernetics studies the control of complex systems, and the list contains only theories and disciplines.
+  - text: Business model
+    correct: false
+    explanation: No. A business model is a concept, but the list contains only theories and disciplines.
+  - text: Sociology
+    correct: true
+    explanation: Yes. Sociology analyzes the behavior of social systems, and the list contains only theories and disciplines.
+- id: lr-250318-t16-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - characteristic
+  - system
+  - description
+  prompt: 'Classify each of the following as a document, system characteristic, system, or description:'
+  categories:
+  - document
+  - system characteristic
+  - system
+  - description
+  options:
+  - text: A book on management
+    category: document
+    explanation: It is a document.
+  - text: Database loading speed
+    category: system characteristic
+    explanation: It is a system characteristic.
+  - text: The ideas about management presented in the book
+    category: description
+    explanation: They are a description.
+  - text: ChatGPT
+    category: system
+    explanation: It is a system (an AI agent).
+- id: lr-250318-t16-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - characteristic
+  - system
+  - description
+  prompt: 'Classify each of the following as a document, system characteristic, system, or description:'
+  categories:
+  - document
+  - system characteristic
+  - system
+  - description
+  options:
+  - text: A book on management
+    category: document
+    explanation: 'The book is a document because it is a physical medium you can hold. It is not a description: the description is the content, not the object.'
+  - text: Database loading speed
+    category: system characteristic
+    explanation: Loading speed is a system characteristic because it is a measurable property of the database. It is not a system because it does not do anything on its own.
+  - text: The ideas about management presented in the book
+    category: description
+    explanation: 'The ideas about management are a description because they are the content of the book. They are not a document: the document is the medium, and you can record the same ideas on another medium.'
+  - text: ChatGPT
+    category: system
+    explanation: ChatGPT is a system (an AI agent) because it is a running program that generates responses on its own. It is not a description because it acts.
+- id: lr-250318-t16-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - tool
+  - method
+  - system
+  - project
+  prompt: 'Classify each of the following as a tool, method, system, or project:'
+  categories:
+  - tool
+  - method
+  - system
+  - project
+  options:
+  - text: Trello
+    category: tool
+    explanation: It is a tool.
+  - text: Scrum
+    category: method
+    explanation: It is a method.
+  - text: An online learning platform
+    category: system
+    explanation: It is a system.
+  - text: Developing a company portal
+    category: project
+    explanation: It is a project.
+- id: lr-250318-t16-06
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - tool
+  - method
+  - system
+  - project
+  prompt: 'Classify each of the following as a tool, method, system, or project:'
+  categories:
+  - tool
+  - method
+  - system
+  - project
+  options:
+  - text: Trello
+    category: tool
+    explanation: 'Trello is a tool because it is software that helps you manage tasks. It is not a method: it gives you a means to manage tasks, not a way of organizing them.'
+  - text: Scrum
+    category: method
+    explanation: 'Scrum is a method because it provides a way to organize work. It is not a tool: it defines how to act rather than providing an object to use.'
+  - text: An online learning platform
+    category: system
+    explanation: 'An online platform is a system because it exists and operates. It is not a project: it is a functioning object, not a temporary activity.'
+  - text: Developing a company portal
+    category: project
+    explanation: 'Developing the portal is a project because it is a temporary activity with a unique result. It is not a system: the portal is still under development.'
+- id: lr-250318-t16-07
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - personal caliber
+  - agency
+  prompt: How do the concepts of "personal caliber", "agency", "responsibility", and "influence" relate to one another?
+  options:
+  - text: Agency and responsibility are the same thing, and influence depends on external factors.
+    correct: false
+    explanation: Incorrect. Agency is the ability to act, while responsibility means recognizing the consequences of your decisions. Influence comes from taking action, not just from external circumstances.
+  - text: Personal caliber sets the scope. Agency and responsibility determine how much a person does within that scope. Together, they give the person influence.
+    correct: true
+    explanation: Correct. Developing agency and taking responsibility for decisions help a person expand their influence and create successful systems.
+- id: lr-250318-t16-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - systems thinking
+  - system
+  prompt: How do the concepts of "thinking in systems", "strategic vision", "complexity", and "adaptability" relate to one another?
+  options:
+  - text: The more complex a system is, the less it needs strategic vision.
+    correct: false
+    explanation: Incorrect. Complex systems call for a strategic approach. Their complexity does not make that approach harder to apply.
+  - text: Thinking in systems helps you adapt to complex conditions and develop a strategic vision.
+    correct: true
+    explanation: Correct. Vision helps you manage complexity, and adaptability helps you respond effectively to change.
+- id: lr-250318-t16-09
+  edition: 1
+  status: checked
+  format: give_examples
+  level: explain
+  concepts:
+  - method
+  - role
+  prompt: 'Give examples of methods learners use to learn and methods teachers use to share knowledge:'
+  reference: Learner methods help people acquire knowledge effectively. For example, learners can think through writing to organize information and remember it better. Teaching methods help people share knowledge with others. For example, teachers can use persuasive speaking to engage listeners and get the main point across when explaining complex topics.
+  rubric: []
+- id: lr-250318-t16-10
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - mastery
+  - role
+  - method
+  prompt: 'Give examples of role mastery and method management that help you reach your goals at work and in life:'
+  reference: Role mastery is the ability to perform different roles effectively as the situation demands. For example, you can shift from carrying out tasks to leading the team when you manage a project. Method management means deliberately choosing how to carry out tasks. For example, you can use strategizing to decide which projects to take on and time tracking to improve efficiency.
+  rubric: []
+- id: lr-250318-t16-11
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - document
+  - description
+  - theory
+  prompt: Explain how a document, a description, and a theory relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A document is a physical medium that contains a description of reality. A description records the properties and characteristics of objects. A theory explains the patterns on which the description is based. For example, a physics textbook (a document) contains a description of physical phenomena based on Newton''s theory.'
+  rubric: []
+- id: lr-250318-t16-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - work
+  - job position
+  - system
+  - state
+  prompt: Explain how work, a job position, and a system relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Work is an activity that changes the states of systems. A job position is the formal position an agent holds in a system. It defines the agent''s authority in that work. A system is a whole that physically exists and operates, such as a car or a company. It consists of subsystems and is itself part of a supersystem. For example, in a company, the HR manager (a job position) carries out the work of hiring employees by conducting interviews and making decisions.'
+  rubric: []
+- id: lr-250318-t16-13
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - physical object
+  - system
+  - agent
+  prompt: Explain the difference between a physical object, a system, and an agent.
+  parts:
+  - question: Physical object.
+    reference: A physical object is a material entity that exists in space and time and has specific physical characteristics. A machine part is one example.
+  - question: System.
+    reference: A system is a whole that physically exists and operates, such as a car or a company. It consists of subsystems and is itself part of a supersystem.
+  - question: Agent.
+    reference: An agent is a system that sets or accepts goals, makes decisions, and plays a key role in how a system behaves over time. A person or a robot can be an agent. For example, a person behind the wheel performs the role of driver.
+  rubric: []
+- id: lr-250318-t16-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - description
+  - characteristic
+  - document
+  prompt: Explain the difference between a description, a system characteristic, and a document.
+  parts:
+  - question: Description.
+    reference: 'A description consists of statements about the properties or states of objects and phenomena. For example, "Car price: 2 million rubles." A description lets you assess those properties or states.'
+  - question: System characteristic.
+    reference: A system characteristic is a measurable aspect of a system, such as a car's speed. It is not a description. You can use its value to assess whether the system works as expected.
+  - question: Document.
+    reference: A document holds a description so you can preserve and share the information. A technical data sheet is one example. It records the values of characteristics, not the characteristics themselves.
+  rubric: []
+- id: lr-250318-t16-01
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which characteristic of a running conveyor can you measure in items per minute?
+  options:
+  - text: Conveyor throughput
+    correct: true
+    explanation: This characteristic shows how many items the conveyor delivers per unit of time.
+  - text: Conveyor motor
+    correct: false
+    explanation: The motor drives the belt.
+  - text: Conveyor belt
+    correct: false
+    explanation: The belt is a moving part of the conveyor.
+- id: lr-250318-t16-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: An engineer checks the warehouse network. Where does the engineer record the result?
+  options:
+  - text: The test report file
+    correct: true
+    explanation: The file contains a record of the check.
+  - text: The warehouse network while it transmits packets
+    correct: false
+    explanation: The engineer checked how the network operated.
+  - text: The router while it forwards packets
+    correct: false
+    explanation: The engineer examined how the device operated.
+- id: lr-250318-t16-03
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - document
+  prompt: 'Choose which concepts belong in this list: company charter, passport, development brief.'
+  options:
+  - text: License
+    correct: true
+    explanation: Yes. A license is a document that sets out legal provisions, and the list contains only documents.
+  - text: Optimization
+    correct: false
+    explanation: No. Optimization is a method, but the list contains only documents.
+  - text: Contract
+    correct: true
+    explanation: Yes. A contract records an agreement between parties, and the list contains only documents.
+- id: lr-250318-t16-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - discipline
+  prompt: A student is choosing a discipline that studies society and how it is organized. Which option fits?
+  options:
+  - text: Sociology
+    correct: true
+    explanation: It is a field of study with its own subject matter and methods.
+  - text: Research questionnaire
+    correct: false
+    explanation: A questionnaire helps researchers collect information.
+  - text: Lecture notes
+    correct: false
+    explanation: The notes record the content of a single lecture.
+- id: lr-250318-t16-05
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - characteristic
+  - system
+  - description
+  prompt: 'Classify each of the following as a document, system characteristic, system, or description:'
+  categories:
+  - document
+  - system characteristic
+  - system
+  - description
+  options:
+  - text: A book on management as a medium for the text
+    category: document
+    explanation: The pages hold the book's content.
+  - text: Database loading speed
+    category: system characteristic
+    explanation: Loading speed is a system characteristic because it is a measurable property of the database. It is not a system because it does not do anything on its own.
+  - text: The ideas about management presented in the book
+    category: description
+    explanation: 'The ideas about management are a description because they are the content of the book. They are not a document: the document is the medium, and you can record the same ideas on another medium.'
+  - text: The ChatGPT service while the application and server exchange data
+    category: system
+    explanation: The service nodes interact to process the request.
+- id: lr-250318-t16-06
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - tool
+  prompt: A dispatcher uses Trello to make a plan. An engineer studies how the application and server exchange data. In which case do you view the service specifically as the dispatcher's tool?
+  options:
+  - text: Making a plan with a task board
+    correct: true
+    explanation: The dispatcher uses the service to make a plan.
+  - text: Studying how the service nodes exchange data
+    correct: false
+    explanation: The engineer studies how the system itself operates.
+  - text: Measuring the latency of card transfers
+    correct: false
+    explanation: This measures a characteristic of the service.

@@ -1,0 +1,658 @@
+collection: '250318'
+block: t08
+title: Practice Session 8
+domain: general
+tasks:
+- id: lr-250318-t08-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: vehicle passport
+    correct: false
+    explanation: No, it is a document that records the vehicle's main characteristics.
+  - text: mathematics textbook
+    correct: false
+    explanation: No, it is a document that contains theoretical information.
+  - text: electrical equipment safety standard
+    correct: false
+    explanation: No, it is a document that sets requirements for equipment.
+  - text: certificate of conformity
+    correct: false
+    explanation: No, it is a document that confirms that a product meets the applicable standards.
+  - text: equipment failure statistics
+    correct: true
+    explanation: Yes, this is a description (failure data), not a document. Reliability is the equipment characteristic that the data describe.
+- id: lr-250318-t08-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - theory
+  - document
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: theory of relativity
+    correct: false
+    explanation: No, it is a theory in physics that explains the laws of space and time.
+  - text: quantum mechanics
+    correct: false
+    explanation: No, it is a scientific discipline that studies the laws that govern the microscopic world.
+  - text: systems analysis
+    correct: false
+    explanation: No, it is a discipline for studying complex systems.
+  - text: business plan for a startup
+    correct: true
+    explanation: Yes, it is not a scientific theory. It is a document that describes the strategy for developing the business.
+  - text: game theory
+    correct: false
+    explanation: No, it is a mathematical theory that describes strategic behavior.
+- id: lr-250318-t08-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: transportation network
+    correct: false
+    explanation: No, it is a system that moves goods and passengers.
+  - text: banking system
+    correct: false
+    explanation: No, it is a system that manages financial flows.
+  - text: production line
+    correct: false
+    explanation: No, it is a system that organizes the production of goods.
+  - text: equipment supply contract
+    correct: true
+    explanation: Yes, it is not a system. It is a document that records the terms under which the parties work together.
+  - text: personnel management system
+    correct: false
+    explanation: No, it is better understood as an information system that manages personnel processes.
+- id: lr-250318-t08-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  - AI agent
+  prompt: 'Choose which concepts belong in this list and explain your choice in writing: manager, marketer, engineer.'
+  options:
+  - text: Physician
+    correct: true
+    explanation: Yes, a physician is a role. The list contains roles.
+  - text: Performer
+    correct: false
+    explanation: No, performer is a general term. The list contains specific roles.
+  - text: AI agent
+    correct: false
+    explanation: No, an AI agent is a role performer. The list contains roles.
+- id: lr-250318-t08-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  prompt: 'Choose which concepts belong in this list and explain your choice in writing: chief financial officer, chief engineer, department head.'
+  options:
+  - text: Chief operating officer
+    correct: true
+    explanation: Yes, the chief operating officer manages internal processes. The list contains job positions.
+  - text: Architect
+    correct: false
+    explanation: No, architect is better understood here as a role. The list contains job positions.
+  - text: Director of development
+    correct: true
+    explanation: Yes, the director of development is responsible for the company's strategic development. The list contains job positions.
+- id: lr-250318-t08-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - project
+  - method
+  - work product
+  - agent
+  prompt: 'Classify each of the following as a project, method, work product, or agent:'
+  categories:
+  - project
+  - method
+  - work product
+  - agent
+  options:
+  - text: Developing a new mobile app
+    category: project
+    explanation: This is a project.
+  - text: Kanban
+    category: method
+    explanation: This is a method.
+  - text: Prototype of a new product
+    category: work product
+    explanation: This is a work product.
+  - text: Support AI agent (chatbot)
+    category: agent
+    explanation: This is an agent.
+- id: lr-250318-t08-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - project
+  - method
+  - work product
+  - agent
+  prompt: 'Classify each of the following as a project, method, work product, or agent:'
+  categories:
+  - project
+  - method
+  - work product
+  - agent
+  options:
+  - text: Developing a new mobile app
+    category: project
+    explanation: Developing the app is a project because it is an activity aimed at producing a new result. It is not a method because it does not describe how to act.
+  - text: Kanban
+    category: method
+    explanation: Kanban is a method because it is a reusable way to organize work. It is not a project because it is not a separate undertaking with a beginning and an end.
+  - text: Prototype of a new product
+    category: work product
+    explanation: A prototype is a work product because it results from completed work. It is not a method because it does not describe how to act.
+  - text: Support AI agent (chatbot)
+    category: agent
+    explanation: An AI agent is an agent because it is a running program that acts on its own. It is not a work product in this context because it performs the work itself.
+- id: lr-250318-t08-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role performer
+  - tool
+  - method
+  - system
+  prompt: 'Classify each of the following as a role performer, tool, method, or system:'
+  categories:
+  - role performer
+  - tool
+  - method
+  - system
+  options:
+  - text: Food delivery robot
+    category: role performer
+    explanation: This is a role performer.
+  - text: Graphics tablet for a designer
+    category: tool
+    explanation: This is a tool.
+  - text: A/B testing method
+    category: method
+    explanation: This is a method.
+  - text: Apple ecosystem
+    category: system
+    explanation: This is a system.
+- id: lr-250318-t08-07
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - role performer
+  - tool
+  - method
+  - system
+  prompt: 'Classify each of the following as a role performer, tool, method, or system:'
+  categories:
+  - role performer
+  - tool
+  - method
+  - system
+  options:
+  - text: Food delivery robot
+    category: role performer
+    explanation: A food delivery robot is a role performer because it is a specific system that performs the role of a courier. It is not a method because it does not describe how to act.
+  - text: Graphics tablet for a designer
+    category: tool
+    explanation: This is a tool.
+  - text: A/B testing method
+    category: method
+    explanation: A/B testing is a method because it is a reusable way to act. It is not a tool because it is a way of doing something, not a thing.
+  - text: Apple ecosystem
+    category: system
+    explanation: The Apple ecosystem is a system because it functions as an organized whole. It is not a method because it does not describe how to act.
+- id: lr-250318-t08-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - project
+  - method
+  - tool
+  - work product
+  prompt: How do the concepts "project", "method", "tool", and "work product" relate to one another?
+  options:
+  - text: A project is a way to do work, and a method is a tool that creates a work product.
+    correct: false
+    explanation: Incorrect. A project is a temporary activity that brings together multiple methods. A method is a way to do work, not a tool. A tool only supports the application of a method.
+  - text: In a project, you use a method to produce a work product, and a tool helps you apply the method.
+    correct: true
+    explanation: Correct. A method is a way to do work. A project is an activity in which you apply methods. A tool helps you apply them. The work product is the end result of applying the method.
+  - text: A tool creates a work product on its own, and a method sets the project goals.
+    correct: false
+    explanation: Incorrect. A tool does not create a work product on its own. It only helps you apply the method. A method does not set the project goals. It describes how to reach them.
+  - text: A work product is a tool that you use in a project to apply a method.
+    correct: false
+    explanation: Incorrect. A work product is the result of work, not a tool. It can be the final result or an intermediate artifact of the project, but it is not a way to apply a method.
+- id: lr-250318-t08-09
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - motivation
+  prompt: How do the concepts "leadership", "team", "motivation", and "effectiveness" relate to one another?
+  options:
+  - text: Motivation is a quality of the leader, and the team works without it.
+    correct: false
+    explanation: 'Incorrect. Motivation is a state of the people on the team: their readiness to act. It is not a tool or a quality of the leader.'
+  - text: The leader influences the team's motivation, and motivation affects how effectively the team works.
+    correct: true
+    explanation: Correct. A team works less effectively without motivation. Leadership involves helping people get into the right frame of mind for the work.
+- id: lr-250318-t08-10
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - state
+  prompt: How do the concepts "occupational burnout", "workload", "stress", and "balance" relate to one another?
+  options:
+  - text: The heavier the workload, the lower the risk of burnout, and stress is a personal choice.
+    correct: false
+    explanation: Incorrect. A heavy workload can lead to burnout. Stress is a response in the body, not a conscious choice.
+  - text: Balancing workload with rest helps reduce stress and prevent occupational burnout.
+    correct: true
+    explanation: Correct. Balance workload with rest. Managing stress is key to long-term productivity.
+- id: lr-250318-t08-11
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - intelligence
+  - mastery
+  prompt: The ability to identify the key elements of a situation, analyze them, and find relationships among them is called ___.
+  options:
+  - text: thinking mastery
+    correct: true
+    explanation: Yes, this fits.
+  - text: intelligence
+    correct: true
+    explanation: 'Yes, with one qualification: intelligence is the functional subsystem of the person that provides this ability.'
+  - text: emotions
+    correct: false
+    explanation: No, emotions are part of a person's state, not a cognitive skill.
+  - text: memory capacity
+    correct: false
+    explanation: No, memory capacity is a characteristic of a system. The question is about the ability to analyze.
+- id: lr-250318-t08-12
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - strategizing
+  - planning
+  - project
+  prompt: The process of understanding and managing your goals, projects, and resources is called ___.
+  options:
+  - text: personal strategizing
+    correct: true
+    explanation: Yes, this means choosing goals and projects.
+  - text: planning
+    correct: false
+    explanation: No, planning schedules tasks. It does not determine goals and projects.
+  - text: perception
+    correct: false
+    explanation: No, perception is a process for interpreting information, not for managing resources.
+  - text: intuition
+    correct: false
+    explanation: No, intuition is a way of thinking, not a management process.
+- id: lr-250318-t08-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - hypothesis
+  prompt: 'Give examples from your own life of a hypothesis you use and a probability you assign to a prediction:'
+  reference: A hypothesis is an assumption that you need to test and confirm. For example, you might predict that regular exercise will increase your energy level. The probability of a prediction is an estimate of how likely the predicted event is to occur. For example, you might use the weather forecast to estimate the chance of rain before deciding whether to take an umbrella.
+  rubric: []
+- id: lr-250318-t08-14
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - agent
+  - role performer
+  - role
+  prompt: 'Give examples of an agent and a role performer that you encounter in everyday life:'
+  reference: An agent is a system (a person, team, or organization) that acts in an environment and makes decisions. Anna, a person, and the company Romashka are examples of agents. A role performer is an agent that performs a specific function in a given context. Anna acting as an entrepreneur and Pyotr Ivanovich teaching a class are examples of role performers.
+  rubric: []
+- id: lr-250318-t08-15
+  edition: 1
+  status: retired
+  format: relate_concepts
+  level: explain
+  concepts:
+  - state
+  prompt: Explain how training, physical fitness, and athletic performance relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: Training helps improve physical fitness, which in turn affects athletic performance. For example, a runner who trains regularly builds endurance and records faster race times.'
+  rubric: []
+- id: lr-250318-t08-16
+  edition: 1
+  status: retired
+  format: relate_concepts
+  level: explain
+  concepts:
+  - role
+  - work product
+  prompt: Explain how a work of art, an artist, and an exhibition relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: An artist creates a work of art, and an exhibition puts it on display. For example, Van Gogh painted "The Starry Night", and a museum displays it for visitors to see.'
+  rubric: []
+- id: lr-250318-t08-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - document
+  - method
+  prompt: Explain the difference between a "document" and a "method".
+  parts:
+  - question: Document.
+    reference: A document is a physical medium that contains descriptions or data and records knowledge for later use. A report or a contract is an example.
+  - question: Method.
+    reference: A method is a way or technique for doing work. It defines the sequence of steps that lead to a result, or work product. A structured interview is one example. A theory defines the principles on which a method rests.
+  rubric: []
+- id: lr-250318-t08-18
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - theory
+  - system
+  prompt: Explain the difference between a "theory" and a "system".
+  parts:
+  - question: Theory.
+    reference: A theory provides scientific explanations for phenomena in the physical world. It also provides rules for writing descriptions of parts of the physical world, applying a method, or both.
+  - question: System.
+    reference: A system is a whole that physically exists and functions, such as a car or an enterprise. It consists of subsystems and forms part of a supersystem.
+  rubric: []
+- id: lr-250318-t08-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: vehicle passport
+    correct: false
+    explanation: No, it is a document that records the vehicle's main characteristics.
+  - text: mathematics textbook
+    correct: false
+    explanation: No, it is a document that contains theoretical information.
+  - text: electrical equipment safety standard
+    correct: false
+    explanation: No, it is a document that sets requirements for equipment.
+  - text: certificate of conformity
+    correct: false
+    explanation: No, it is a document that confirms that a product meets the applicable standards.
+  - text: equipment failure statistics
+    correct: true
+    explanation: Yes, this is a description (failure data), not a document. Reliability is the equipment characteristic that the data describe.
+- id: lr-250318-t08-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - theory
+  - document
+  prompt: Which item does not belong in this list?
+  options:
+  - text: theory of relativity
+    correct: false
+    explanation: No, it is a theory in physics that explains the laws of space and time.
+  - text: quantum mechanics, a branch of physics
+    correct: false
+    explanation: No, it is a scientific discipline that studies the laws that govern the microscopic world.
+  - text: analysis of systems
+    correct: false
+    explanation: No, it is a discipline for studying complex systems.
+  - text: business plan for a startup
+    correct: true
+    explanation: Yes, it is not a scientific theory. It is a document that describes the strategy for developing the business.
+  - text: game theory
+    correct: false
+    explanation: No, it is a mathematical theory that describes strategic behavior.
+- id: lr-250318-t08-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: Which item does not belong in this list?
+  options:
+  - text: network of transportation routes
+    correct: false
+    explanation: No, it is a system that moves goods and passengers.
+  - text: system of banks
+    correct: false
+    explanation: No, it is a system that manages financial flows.
+  - text: production line
+    correct: false
+    explanation: No, it is a system that organizes the production of goods.
+  - text: equipment supply contract
+    correct: true
+    explanation: Yes, it is not a system. It is a document that records the terms under which the parties work together.
+  - text: personnel management system
+    correct: false
+    explanation: No, it is better understood as an information system that manages personnel processes.
+- id: lr-250318-t08-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  - role performer
+  prompt: Sergei holds a teaching position at a school and helps a new colleague as a mentor. What role does the assignment to help define?
+  options:
+  - text: Mentor
+    correct: true
+    explanation: This role names the responsibility to help the new colleague.
+  - text: Sergei
+    correct: false
+    explanation: This is the name of the person who received the assignment.
+  - text: Teacher
+    correct: false
+    explanation: Here, this names the job position.
+- id: lr-250318-t08-05
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  prompt: Two employees with different job positions took turns running a planning meeting. Irina ran it yesterday, and Andrei ran it today. What role did both employees perform?
+  options:
+  - text: Planning meeting facilitator
+    correct: true
+    explanation: Both took turns guiding the meeting.
+  - text: Department director
+    correct: false
+    explanation: The question does not specify the employees' job positions.
+  - text: Meeting secretary
+    correct: false
+    explanation: The question does not mention anyone taking minutes.
+- id: lr-250318-t08-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: The team followed rules for configuring dialogue while building a bot in a bot builder. The team handed the bot over to the support team. Identify what guided the performer, what tool they used, and what they delivered as the work product.
+  categories:
+  - output
+  - tool
+  - prescription
+  options:
+  - text: Dialogue configuration rules
+    category: prescription
+    explanation: These are the instructions the performer followed.
+  - text: Bot builder
+    category: tool
+    explanation: The performer used this tool to create the result.
+  - text: The bot at handover to the support team
+    category: output
+    explanation: This is what the performer created and delivered. It may serve a different purpose in later work.
+- id: lr-250318-t08-07
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - tool
+  prompt: A graphics tablet helps a user prepare a sketch. An engineer studies how the pen sensor and screen interact while the user draws. Choose the correct explanation.
+  options:
+  - text: A system when studying how its elements interact, and a tool for the user
+    correct: true
+    explanation: The engineer studies how the whole device works. The user applies it to their task.
+  - text: A tool that loses its characteristics as a system when someone uses it
+    correct: false
+    explanation: Using the device does not stop its elements from interacting.
+  - text: A document because the device can store records
+    correct: false
+    explanation: The question concerns how the whole device works. It does not concern the medium that carries a specific record.
+- id: lr-250318-t08-08
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work product
+  prompt: Yesterday, a method specialist developed a template. Today, an editor used it to format the author's notes and deliver the article file. What was the editor's work product today?
+  options:
+  - text: Article file
+    correct: true
+    explanation: This is the result the editor prepared and delivered in the work described.
+  - text: Author's notes
+    correct: false
+    explanation: The editor received these notes for processing at the start of the work.
+  - text: Method specialist's template
+    correct: false
+    explanation: The editor used this during the work.
+- id: lr-250318-t08-11
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - intelligence
+  - mastery
+  prompt: The program names a form of mastery related to thinking alongside intelligence. What is this concept?
+  options:
+  - text: The concept of "thinking mastery"
+    correct: true
+    explanation: This is the program's term for mastery in thinking.
+  - text: The concept of "mastery of guitar playing"
+    correct: false
+    explanation: 'This names an applied skill: playing a musical instrument.'
+  - text: The concept of "memory capacity"
+    correct: false
+    explanation: This names one parameter of memory.
+- id: lr-250318-t08-12
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - strategizing
+  - planning
+  prompt: Ilya has already chosen a direction for his development. Now he is scheduling study sessions for next week. What is the second step called?
+  options:
+  - text: Planning study sessions
+    correct: true
+    explanation: Ilya decides when each session will take place.
+  - text: Choosing a direction for development
+    correct: false
+    explanation: Ilya did this before scheduling the sessions.
+  - text: Assessing completed assignments
+    correct: false
+    explanation: The study sessions have not taken place yet.
+- id: lr-250318-t08-14
+  edition: 2
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - agent
+  - role performer
+  - role
+  prompt: Give an example in which someone received a role assignment and a device was used for its intended purpose. How would you distinguish a refusal by the role performer from a device failure?
+  reference: A coordinator assigned Vera to make phone calls. Vera replied that she would not take on the role. The phone's battery ran out. Vera's reply made her decision clear, while the phone ran out of power. The absence of a call alone does not tell you which happened.
+  rubric: []
+- id: lr-250318-t08-01
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  prompt: Which option names the content of an equipment record rather than a medium that carries a record?
+  options:
+  - text: Blank vehicle passport form
+    correct: false
+    explanation: The form serves as a medium for the vehicle record.
+  - text: Copy of a mathematics textbook
+    correct: false
+    explanation: This copy contains printed formulas, explanations, and exercises.
+  - text: File containing an electrical equipment safety standard
+    correct: false
+    explanation: The file records the requirements for the equipment.
+  - text: Paper certificate of conformity
+    correct: false
+    explanation: The paper certificate carries a record that the product meets the applicable standards.
+  - text: Information on the number of engine failures in a month
+    correct: true
+    explanation: The information tells you how many failures occurred during the month. You can record it on paper or in a file.

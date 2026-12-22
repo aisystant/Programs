@@ -1,0 +1,647 @@
+collection: '250318'
+block: t01
+title: Practice Session 1
+domain: general
+tasks:
+- id: lr-250318-t01-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: Which item does not belong, and why?
+  options:
+  - text: microscope
+    correct: false
+    explanation: No, it is a system (an instrument) that researchers use.
+  - text: telescope
+    correct: false
+    explanation: No, it is also a system (an instrument) for observing the physical world.
+  - text: barometer
+    correct: false
+    explanation: No, it is a system (a measuring instrument) that meteorologists use.
+  - text: theory of relativity
+    correct: true
+    explanation: Yes. The theory of relativity is a description (a scientific theory). A microscope, a telescope, and a barometer are systems (instruments).
+- id: lr-250318-t01-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong, and why?
+  options:
+  - text: A person's personality
+    correct: false
+    explanation: No, it is a system that shapes behavior and worldview.
+  - text: Enterprise
+    correct: false
+    explanation: No, it is a system that organizes people's work and the use of resources.
+  - text: State
+    correct: false
+    explanation: No, it is a large system that regulates how people interact.
+  - text: A car's speed
+    correct: true
+    explanation: Yes, it is a characteristic (a measurable aspect of the car), not a system.
+  - text: Developer community
+    correct: false
+    explanation: No, it is a system that brings together specialists with shared interests.
+- id: lr-250318-t01-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong, and why?
+  options:
+  - text: a car's mass
+    correct: false
+    explanation: No, it is a characteristic of a physical object.
+  - text: battery charge level
+    correct: false
+    explanation: No, it is a numerical characteristic of the power supply system.
+  - text: engine temperature
+    correct: false
+    explanation: No, it is a characteristic of the engine.
+  - text: operating manual
+    correct: true
+    explanation: 'Yes, it is a document, not a characteristic. It carries a description: the operating instructions.'
+  - text: range of a radar station
+    correct: false
+    explanation: No, it is a characteristic of what the system can do.
+- id: lr-250318-t01-04
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - document
+  prompt: Which item does not belong, and why?
+  options:
+  - text: Teacher
+    correct: false
+    explanation: 'No, it is a role: passing on knowledge to learners.'
+  - text: Mentor
+    correct: false
+    explanation: 'No, it is a role: supporting a learner''s development.'
+  - text: Consultant
+    correct: false
+    explanation: 'No, it is a role: giving expert advice.'
+  - text: Interactive textbook
+    correct: true
+    explanation: Yes, it is a learning program that carries a description, not a role. The other items are roles.
+  - text: Trainer
+    correct: false
+    explanation: 'No, it is a role: developing learners'' skills.'
+- id: lr-250318-t01-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: 'Choose which concepts fit this list and explain your choices in writing: a car, an enterprise, a personality.'
+  options:
+  - text: Team
+    correct: true
+    explanation: Yes, a team is a system of people who work together to achieve a goal. The list contains systems.
+  - text: Decision
+    correct: false
+    explanation: No, a decision is the result of a thinking process, not a system. The list contains only systems.
+  - text: Community
+    correct: true
+    explanation: Yes, a community is also a system. It brings people together based on specific criteria. The list contains systems.
+  - text: Information
+    correct: false
+    explanation: No, information is a description of something, not a system. The list contains only systems.
+- id: lr-250318-t01-06
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  - AI agent
+  - description
+  prompt: 'Choose which concepts fit this list and explain your choices in writing: an exocortex, an AI agent, a person.'
+  options:
+  - text: Collective intelligence
+    correct: true
+    explanation: Yes, if collective intelligence means a team of people and AI agents. Such a team is a system and can perform roles. The list contains only role performers.
+  - text: Process description
+    correct: false
+    explanation: No, a process description is a description, not a role performer. The list contains only role performers.
+  - text: Robot
+    correct: true
+    explanation: Yes, a robot can perform a role autonomously. The list contains only role performers.
+- id: lr-250318-t01-07
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  prompt: 'Choose which concepts fit this list and explain your choices in writing: a car, an enterprise, a personality.'
+  options:
+  - text: Organization
+    correct: true
+    explanation: Yes, an organization is a system that brings together people and processes. The list contains only systems.
+  - text: Methodology
+    correct: false
+    explanation: No, methodology is a theory. The list contains only systems.
+  - text: Ecosystem
+    correct: true
+    explanation: Yes, an ecosystem is also a system. It brings together living and nonliving elements. The list contains only systems.
+- id: lr-250318-t01-08
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - work
+  - job position
+  prompt: 'Classify each item as a system, a description, work, or a job position:'
+  categories:
+  - system
+  - description
+  - work
+  - job position
+  options:
+  - text: Chief engineer
+    category: job position
+    explanation: It is a job position.
+  - text: Computer
+    category: system
+    explanation: It is a system.
+  - text: Job description
+    category: description
+    explanation: It is a description. The paper or file that carries it is a document.
+  - text: Development of a mobile app
+    category: work
+    explanation: It is work.
+- id: lr-250318-t01-08
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - work
+  - job position
+  prompt: 'Classify each item as a system, a description, work, or a job position:'
+  categories:
+  - system
+  - description
+  - work
+  - job position
+  options:
+  - text: Chief engineer
+    category: job position
+    explanation: Chief engineer is a job position because it is a formal place in an organization with defined duties and rights. It is not work because it is not an action.
+  - text: Computer
+    category: system
+    explanation: A computer is a system because it is a physical object that operates. It is not a description because the computer itself does not describe anything.
+  - text: Job description
+    category: description
+    explanation: It is a description. The paper or file that carries it is a document.
+  - text: Development of a mobile app
+    category: work
+    explanation: Developing an app is work because it is an action that takes place over time. It is not a description because it is not text about the app.
+- id: lr-250318-t01-09
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  prompt: 'Classify each item as a system, a system characteristic, or a method:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  options:
+  - text: Battery life
+    category: system characteristic
+    explanation: It is a system characteristic.
+  - text: Phone
+    category: system
+    explanation: It is a system.
+  - text: Programming in Python
+    category: method
+    explanation: It is a method.
+- id: lr-250318-t01-09
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  prompt: 'Classify each item as a system, a system characteristic, or a method:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  options:
+  - text: Battery life
+    category: system characteristic
+    explanation: Battery life is a system characteristic because it is a measurable aspect of the phone. It is not a method because it is not a way of doing something.
+  - text: Phone
+    category: system
+    explanation: A phone is a system because it is a physical object that operates. It has measurable characteristics but is not itself a characteristic.
+  - text: Programming in Python
+    category: method
+    explanation: Programming in Python is a method because it is a repeatable way of doing something. It is not a system because it is not a physical object.
+- id: lr-250318-t01-10
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - knowledge
+  - description
+  - document
+  - tool
+  prompt: How do the concepts of "knowledge," "information," "document," and "tool" relate to one another?
+  options:
+  - text: Knowledge is information stored on a medium, and a tool is a way to remember it.
+    correct: false
+    explanation: Incorrect. A tool is a physical object, not a method. A tool can support a method for remembering information, but it is not the method itself.
+  - text: A medium stores information. People develop knowledge by processing that information, and a tool helps them work with it.
+    correct: true
+    explanation: Correct. Information is a description of something. A document is a physical object that carries information, such as a book or a flash drive. A tool, such as a computer, lets you process the information.
+- id: lr-250318-t01-11
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - method
+  - role
+  - agent
+  - system
+  prompt: How do the concepts of "school," "course," "method," and "teacher" relate to one another?
+  options:
+  - text: A course is a method that a school uses to teach learners.
+    correct: false
+    explanation: Incorrect. A method is a way of teaching. A course is a structured program that teaches one or more methods.
+  - text: A teacher applies methods in a course that the school offers.
+    correct: true
+    explanation: Correct. A course organizes knowledge according to a defined approach. Teacher is a role that a person (an agent) performs by working with the course methods.
+  - text: A school is a teacher who uses a course to pass on knowledge.
+    correct: false
+    explanation: Incorrect. A school is an organization (a system) made up of people. Teacher is a role that people in the organization perform.
+- id: lr-250318-t01-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - time accounting
+  - time investment
+  - practice
+  - role entry
+  prompt: 'Give examples of how the Time Accounting and Time Investment practice and the Pomodoro Technique help you be more productive:'
+  reference: Time Accounting and Time Investment is a practice of deliberately allocating time. It includes a role-entry ritual. This is one difference from the Pomodoro Technique, which focuses mainly on staying focused. For example, before starting a time tracker, you decide to spend the next 25 minutes practicing thinking through writing in the learner role to produce a draft for a learning task.
+  rubric: []
+- id: lr-250318-t01-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - environment
+  prompt: 'Give examples of how shaping your environment and networking help you develop professionally and personally:'
+  reference: Shaping your environment means creating conditions that support your development. For example, seek out colleagues and friends who share your interests and encourage you to grow. Networking means actively building useful connections. For example, attend conferences and professional meetings to meet people who can help you develop your career.
+  rubric: []
+- id: lr-250318-t01-14
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - time investment
+  - time accounting
+  - role entry
+  - mastery
+  prompt: 'As part of the Time Accounting and Time Investment practice, give examples of time investment and time accounting that help you analyze your productivity:'
+  reference: 'Time investment means deliberately setting aside time to develop mastery. For example, take a course in systems thinking or start a new project that requires you to learn new things and develop mastery in a new area. In this practice, you perform a role-entry ritual when you start the time tracker. That makes the time you spend intentional: you know in advance which role you plan to perform, which method you will use, and which work product you intend to produce. For example, start a Pomodoro timer and perform the role-entry ritual when you take part in a meeting.'
+  rubric: []
+- id: lr-250318-t01-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - system
+  - document
+  - work
+  - method
+  prompt: Explain how the internet, information, and search relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: The internet is a system (a network of computers) that stores and transmits documents. In this example, search is the work a person does with a search engine using a method for writing queries. For example, a learner uses a search engine to find information about Newton''s laws while preparing for a test.'
+  rubric: []
+- id: lr-250318-t01-16
+  edition: 1
+  status: retired
+  format: relate_concepts
+  level: explain
+  concepts:
+  - system
+  prompt: Explain how electric current, a conductor, and a light bulb relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: An electric current is a flow of charged particles through a conductor. A light bulb glows when an electric current flows through its filament. For example, when you connect a light bulb to a battery in a closed circuit with copper wire, the bulb lights up because current flows through it.'
+  rubric: []
+- id: lr-250318-t01-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - agent
+  - job position
+  - role performer
+  - role
+  prompt: Explain the difference between an "agent," a "job position," and a "role performer."
+  parts:
+  - question: Agent.
+    reference: An agent is a system that sets or accepts goals, plans actions, and carries them out. A person, an AI agent, a team, or an organization can be an agent. An agent can perform different roles using a method.
+  - question: Job position.
+    reference: A job position is a formal appointment, such as chief executive officer. It defines authority, responsibilities, and resources. The person in the position may or must perform various roles.
+  - question: Role performer.
+    reference: A role performer is a system (an agent) with an assigned role. For example, Ivan performs the role of a marketing specialist. He can draw on what his job position provides to perform the role.
+  rubric: []
+- id: lr-250318-t01-18
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - document
+  - project
+  prompt: Explain the difference between a "document" and a "project."
+  parts:
+  - question: Document.
+    reference: A document is a physical medium that carries descriptions or data about a system or process. A report or contract is an example. A document lets people preserve and share information.
+  - question: Project.
+    reference: 'A project is a temporary initiative with a defined scope and a specific goal: to create a work product or a system. Developing a new IT system is one example.'
+  rubric: []
+- id: lr-250318-t01-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: Which item does not belong?
+  options:
+  - text: microscope
+    correct: false
+    explanation: No, it is a system (an instrument) that researchers use.
+  - text: telescope
+    correct: false
+    explanation: No, it is also a system (an instrument) for observing the physical world.
+  - text: barometer
+    correct: false
+    explanation: No, it is a system (a measuring instrument) that meteorologists use.
+  - text: theory of relativity
+    correct: true
+    explanation: Yes. The theory of relativity is a description (a scientific theory). A microscope, a telescope, and a barometer are systems (instruments).
+- id: lr-250318-t01-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong?
+  options:
+  - text: A person's personality
+    correct: false
+    explanation: No, it is a system that shapes behavior and worldview.
+  - text: Enterprise
+    correct: false
+    explanation: No, it is a system that organizes people's work and the use of resources.
+  - text: State
+    correct: false
+    explanation: No, it is a large system that regulates how people interact.
+  - text: A car's speed
+    correct: true
+    explanation: Yes, it is a characteristic (a measurable aspect of the car), not a system.
+  - text: Developer community
+    correct: false
+    explanation: No, it is a system that brings together specialists with shared interests.
+- id: lr-250318-t01-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong?
+  options:
+  - text: a car's mass
+    correct: false
+    explanation: No, it is a characteristic of a physical object.
+  - text: battery charge level
+    correct: false
+    explanation: No, it is a numerical characteristic of the power supply system.
+  - text: engine temperature
+    correct: false
+    explanation: No, it is a characteristic of the engine.
+  - text: operating manual
+    correct: true
+    explanation: 'Yes, it is a document, not a characteristic. It carries a description: the operating instructions.'
+  - text: range of a radar station
+    correct: false
+    explanation: No, it is a characteristic of what the system can do.
+- id: lr-250318-t01-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - document
+  prompt: A mentor and a trainer lead sessions. Which option names the medium that stores the assignments?
+  options:
+  - text: Textbook file with interactive assignments
+    correct: true
+    explanation: The textbook file stores the assignments.
+  - text: Mentor during a session
+    correct: false
+    explanation: The mentor helps the learner.
+  - text: Trainer reviewing an assignment
+    correct: false
+    explanation: The trainer reviews the completed assignment.
+- id: lr-250318-t01-05
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - characteristic
+  prompt: Which option shows a whole at work, with its parts interacting to produce a common result?
+  options:
+  - text: A crew working together to assemble machine tools
+    correct: true
+    explanation: This option identifies the participants and the work they do together.
+  - text: The crew's productivity
+    correct: false
+    explanation: This option names a measurable aspect.
+  - text: A sheet that records output
+    correct: false
+    explanation: This option names the medium that carries the record.
+- id: lr-250318-t01-06
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  prompt: A robot received an assignment to check that an order contained all required items. Which object carried out the assignment?
+  options:
+  - text: Robot on the line
+    correct: true
+    explanation: The robot carried out the check.
+  - text: Order checker as an assigned duty
+    correct: false
+    explanation: This option names the duty involved in the check.
+  - text: List of items
+    correct: false
+    explanation: The list records what to check.
+- id: lr-250318-t01-07
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  prompt: 'Choose which concepts fit this list: a car, an enterprise, a personality.'
+  options:
+  - text: Organization
+    correct: true
+    explanation: Yes, an organization is a system that brings together people and processes. The list contains only systems.
+  - text: Methodology
+    correct: false
+    explanation: No, methodology is a theory. The list contains only systems.
+  - text: Ecosystem
+    correct: true
+    explanation: Yes, an ecosystem is also a system. It brings together living and nonliving elements. The list contains only systems.
+- id: lr-250318-t01-08
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - work
+  - job position
+  prompt: 'Classify each item as a system, a description, work, or a job position:'
+  categories:
+  - system
+  - description
+  - work
+  - job position
+  options:
+  - text: Engineer listed in the staffing table
+    category: job position
+    explanation: The staffing table identifies a place in the organization.
+  - text: Computer
+    category: system
+    explanation: A computer is a system because it is a physical object that operates. It is not a description because the computer itself does not describe anything.
+  - text: Contents of a job description
+    category: description
+    explanation: This option refers to the instructions in the job description.
+  - text: Development of an app that the team completed in May as planned
+    category: work
+    explanation: This option identifies a specific action, who performed it, and when.
+- id: lr-250318-t01-17
+  edition: 2
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - agent
+  - job position
+  - role performer
+  - role
+  prompt: 'Distinguish the agent, the job position, and the role performer in this example: Ivan, an engineer in the department, volunteered to facilitate a meeting.'
+  parts:
+  - question: Agent.
+    reference: Ivan noticed on his own that the meeting needed a facilitator and offered to take the role. He could have suggested a colleague or chosen not to facilitate the meeting himself.
+  - question: Job position.
+    reference: Ivan's job position in the department is engineer. The job position does not tell you who agreed to facilitate a particular meeting.
+  - question: Role performer.
+    reference: If Ivan led the discussion, he performed the role of meeting facilitator. The offer to lead and the act of leading the discussion require different evidence.
+  rubric: []
+- id: lr-250318-t01-06
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  prompt: A robot on the line received the role of order checker. The robot read the tags on the items and checked them against the order list. Who performed the check?
+  options:
+  - text: Robot on the line
+    correct: true
+    explanation: The robot read the tags and checked them against the order list. It performed the role of order checker.
+  - text: Role of order checker
+    correct: false
+    explanation: The assignment names the role of order checker. The robot that received the assignment performed the check.
+  - text: Order list
+    correct: false
+    explanation: The list specifies which items belong in the order.
+- id: lr-250318-t01-08
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - work
+  - job position
+  prompt: Sort the examples into the categories "system," "description," "work," and "job position."
+  categories:
+  - system
+  - description
+  - work
+  - job position
+  options:
+  - text: Engineer listed in the staffing table
+    category: job position
+    explanation: The staffing table identifies a place in the organization.
+  - text: Computer processing a file
+    category: system
+    explanation: The processor executes instructions using data from memory and storage. These parts work together to process the file.
+  - text: Contents of the safety instructions
+    category: description
+    explanation: This option focuses on what the safety instructions say to do.
+  - text: Development of an app that the team completed in May as planned
+    category: work
+    explanation: This option identifies a specific action, who performed it, and when.

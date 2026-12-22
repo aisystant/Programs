@@ -1,0 +1,638 @@
+collection: '250318'
+block: t07
+title: Practice Session 7
+domain: general
+tasks:
+- id: lr-250318-t07-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: age of a hydroelectric power plant
+    correct: true
+    explanation: Yes, this is a characteristic of the hydroelectric power plant (a measurable aspect), not a system.
+  - text: power plant
+    correct: false
+    explanation: No, this is a physical object that occupies space and converts energy.
+  - text: oil rig
+    correct: false
+    explanation: No, this is a physical object designed to extract resources.
+  - text: satellite in space
+    correct: false
+    explanation: No, this is a physical object used for navigation and communication.
+  - text: railway bridge
+    correct: false
+    explanation: No, this is a physical object that forms part of the transport infrastructure.
+- id: lr-250318-t07-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: operating manual
+    correct: true
+    explanation: Yes, this is a document with instructions for using the system, not a characteristic.
+  - text: air temperature
+    correct: false
+    explanation: No, this is a characteristic of the air.
+  - text: mass of a car
+    correct: false
+    explanation: No, this is a characteristic of the vehicle.
+  - text: engine power
+    correct: false
+    explanation: No, this is a characteristic of the engine.
+  - text: battery charge level
+    correct: false
+    explanation: No, this is a characteristic of the battery.
+- id: lr-250318-t07-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: car manufacturing plant
+    correct: true
+    explanation: Yes, this is a system that organizes production, not a characteristic.
+  - text: electric motor power
+    correct: false
+    explanation: No, this is a characteristic of how the system works.
+  - text: battery capacity
+    correct: false
+    explanation: No, this is a characteristic of the power system.
+  - text: processor computing power
+    correct: false
+    explanation: No, this is a characteristic of the computing device.
+  - text: crane lifting capacity
+    correct: false
+    explanation: No, this is a characteristic of the construction equipment.
+- id: lr-250318-t07-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: car, enterprise, computer.'
+  options:
+  - text: Platform
+    correct: true
+    explanation: Yes, a platform is a complex system that brings together services and products. The list contains only systems.
+  - text: Data
+    correct: false
+    explanation: No, data is a description, not a system. The list contains only systems.
+  - text: Ecosystem
+    correct: true
+    explanation: Yes, an ecosystem is a group of interconnected systems. The list contains only systems.
+- id: lr-250318-t07-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - document
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: instructions, procedure, technical specification.'
+  options:
+  - text: Security policy
+    correct: true
+    explanation: Yes, a security policy is a document that governs processes. The list contains only documents.
+  - text: Risk assessment
+    correct: false
+    explanation: No, risk assessment is work. The list contains only documents.
+  - text: Job description
+    correct: true
+    explanation: Yes, a job description is a document that records duties. The list contains only documents.
+- id: lr-250318-t07-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: 'Classify each of the following items as a system characteristic, system, work, or role:'
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Website loading speed
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Organizational Development Manager
+    category: role
+    explanation: This is a role.
+  - text: AWS virtual infrastructure
+    category: system
+    explanation: This is a system.
+  - text: Running a marketing campaign
+    category: work
+    explanation: This is work.
+- id: lr-250318-t07-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: 'Classify each of the following items as a system characteristic, system, work, or role:'
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Website loading speed
+    category: system characteristic
+    explanation: Loading speed is a system characteristic because it is a measurable aspect of the website. It is not work because it is not an action.
+  - text: Organizational Development Manager
+    category: role
+    explanation: An Organizational Development Manager is a role because it is a functional position that defines what to do. It is not a system because it is not a physical object.
+  - text: AWS virtual infrastructure
+    category: system
+    explanation: AWS infrastructure is a system because it functions as an organized whole. It is not a characteristic because it is not a measurable aspect.
+  - text: Running a marketing campaign
+    category: work
+    explanation: Running a campaign is work because it is an action that takes place over time. It is not a role because it is an action, not a position.
+- id: lr-250318-t07-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  - technology
+  prompt: 'Classify each of the following items as a document, description, system, or technology:'
+  categories:
+  - document
+  - description
+  - system
+  - technology
+  options:
+  - text: Customer database export file
+    category: document
+    explanation: This is a document.
+  - text: Customer records in the database
+    category: description
+    explanation: This is a description.
+  - text: Server hardware
+    category: system
+    explanation: This is a system.
+  - text: Blockchain
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t07-07
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  - technology
+  prompt: 'Classify each of the following items as a document, description, system, or technology:'
+  categories:
+  - document
+  - description
+  - system
+  - technology
+  options:
+  - text: Customer database export file
+    category: document
+    explanation: The export file is a document because it is a digital object that stores a description. It is not a system because it does nothing on its own.
+  - text: Customer records in the database
+    category: description
+    explanation: 'Customer records form a description because they contain statements about customers that do nothing on their own. They are not a document: the document is only the medium that holds the description.'
+  - text: Server hardware
+    category: system
+    explanation: Server hardware is a system because it is a physical object that works. It is not a document because it is not the medium that holds a description.
+  - text: Blockchain
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t07-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - methodology
+  - method
+  - project
+  prompt: How do the concepts of "project management," "methodology," "resources," and "result" relate to each other?
+  options:
+  - text: Methodology is the result of project management, and resources do not matter.
+    correct: false
+    explanation: Incorrect. A methodology is a description of a set of methods, not a tool. Resources are essential to achieving the result.
+  - text: Project management relies on a methodology that helps people use resources effectively to achieve the result.
+    correct: true
+    explanation: Correct. A methodology is a description of a set of methods, not a tool. Project management is work that follows these methods. Resources are what the work consumes, and the result is what the work achieves.
+- id: lr-250318-t07-09
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - characteristic
+  prompt: How do the concepts of "investment," "risk," "return," and "time" relate to each other?
+  options:
+  - text: The higher the return, the lower the risk, and time does not affect investment outcomes.
+    correct: false
+    explanation: Incorrect. Higher returns usually come with higher risk, and time has a major effect on financial outcomes.
+  - text: Investing requires assessing risk and time because the return depends on how they interact.
+    correct: true
+    explanation: Correct. The higher the expected return, the higher the risk usually is. A longer investment horizon helps investors ride out price fluctuations.
+- id: lr-250318-t07-10
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - creator
+  - role
+  prompt: A person who creates new products, technologies, and systems that change the world is called a(n) ___.
+  options:
+  - text: creator
+    correct: true
+    explanation: Yes, this fits. The Personal Development (LR) program calls such a person a creator.
+  - text: engineer
+    correct: true
+    explanation: Yes, this fits.
+  - text: consumer
+    correct: false
+    explanation: No, a consumer uses existing systems rather than changing the world.
+- id: lr-250318-t07-11
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - agency
+  - autonomy
+  - personality
+  prompt: The term ___ characterizes a person's ability to manage themselves, make decisions, and interact deliberately with their environment.
+  options:
+  - text: agency
+    correct: true
+    explanation: Yes, this fits.
+  - text: memory
+    correct: false
+    explanation: No, memory does not characterize the ability to manage oneself.
+  - text: autonomy
+    correct: true
+    explanation: Yes, this fits.
+  - text: thinking
+    correct: false
+    explanation: No, thinking is a process (computation or behavior), not a personality characteristic.
+- id: lr-250318-t07-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - time investment
+  - attention
+  prompt: 'Give examples of time investment and attention management that affect your productivity:'
+  reference: Time investment means deliberately allocating resources to gain a future benefit. For example, you set aside several hours a day to study English so you can pass an international exam later. Attention management is the ability to focus on important tasks. For example, you turn off phone notifications while studying so that social media does not distract you.
+  rubric: []
+- id: lr-250318-t07-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - hypothesis
+  prompt: 'Give examples of a hypothesis and a prediction probability that you use in your life:'
+  reference: A hypothesis is an assumption that needs testing. For example, if you exercise every day, your energy level will rise. A prediction probability estimates the chance of a specific event. For example, a weather forecast based on data from meteorological services helps you decide whether to take an umbrella.
+  rubric: []
+- id: lr-250318-t07-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - role
+  - method
+  prompt: Explain the difference between a "role" and a "method."
+  parts:
+  - question: Role.
+    reference: A role is the functional behavior or set of actions expected of an agent in a specific context. For example, the role of a marketer or teacher defines what function the agent serves.
+  - question: Method.
+    reference: A method is a way of doing work that defines the steps needed to produce a result (a work product). A structured interview is one example. Theory defines the principles behind the method.
+  rubric: []
+- id: lr-250318-t07-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - strategy
+  - mastery
+  - self-development
+  prompt: Explain how personal strategy, self-development mastery, and professional growth relate to each other. Give an example.
+  reference: 'Compare your answer with the reference answer: A personal strategy defines a person''s long-term development and career goals. Self-development mastery helps people acquire new competencies faster, which supports professional growth. For example, a specialist who regularly practices systematic slow reading and maintains a personal creative pipeline learns new technologies faster and earns a promotion at work.'
+  rubric: []
+- id: lr-250318-t07-16
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - mastery
+  - role
+  - culture
+  prompt: Explain how corporate culture, role mastery, and employee engagement relate to each other. Give an example.
+  reference: 'Compare your answer with the reference answer: Corporate culture sets the values and norms within a company. Developing role mastery helps employees perform their roles better, which increases their engagement. For example, when a company encourages deliberate time management and strategizing, employees perform their roles more effectively and increase overall productivity.'
+  rubric: []
+- id: lr-250318-t07-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - role performer
+  - document
+  - agent
+  prompt: Explain the difference between a "role performer" and a "document."
+  parts:
+  - question: Role performer.
+    reference: A role performer is an agent, such as a person or an AI agent, who carries out a specified function or role in a process and demonstrates specific behavior.
+  - question: Document.
+    reference: A document is a physical medium that records information, including knowledge and descriptions. A contract or report is an example.
+  rubric: []
+- id: lr-250318-t07-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: age of a hydroelectric power plant
+    correct: true
+    explanation: Yes, this is a characteristic of the hydroelectric power plant (a measurable aspect), not a system.
+  - text: power plant
+    correct: false
+    explanation: No, this is a physical object that occupies space and converts energy.
+  - text: rig for drilling oil wells
+    correct: false
+    explanation: No, this is a physical object designed to extract resources.
+  - text: satellite in orbit
+    correct: false
+    explanation: No, this is a physical object used for navigation and communication.
+  - text: bridge for trains
+    correct: false
+    explanation: No, this is a physical object that forms part of the transport infrastructure.
+- id: lr-250318-t07-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  prompt: Which item does not belong in this list?
+  options:
+  - text: operating manual
+    correct: true
+    explanation: Yes, this is a document with instructions for using the system, not a characteristic.
+  - text: air temperature
+    correct: false
+    explanation: No, this is a characteristic of the air.
+  - text: mass of a car
+    correct: false
+    explanation: No, this is a characteristic of the vehicle.
+  - text: engine power
+    correct: false
+    explanation: No, this is a characteristic of the engine.
+  - text: battery charge level
+    correct: false
+    explanation: No, this is a characteristic of the battery.
+- id: lr-250318-t07-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list?
+  options:
+  - text: car manufacturing plant
+    correct: true
+    explanation: Yes, this is a system that organizes production, not a characteristic.
+  - text: electric motor power
+    correct: false
+    explanation: No, this is a characteristic of how the system works.
+  - text: battery capacity
+    correct: false
+    explanation: No, this is a characteristic of the power system.
+  - text: processor computing power
+    correct: false
+    explanation: No, this is a characteristic of the computing device.
+  - text: crane lifting capacity
+    correct: false
+    explanation: No, this is a characteristic of the construction equipment.
+- id: lr-250318-t07-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - characteristic
+  prompt: Which option shows how the parts of a whole work together to produce a shared result?
+  options:
+  - text: A platform where a server and an application process payments
+    correct: true
+    explanation: This option names the parts involved and the work they do together.
+  - text: Payment speed
+    correct: false
+    explanation: This option names a measurable aspect.
+  - text: Payment report file
+    correct: false
+    explanation: This option names the medium that holds the record.
+- id: lr-250318-t07-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: An administrator checked how a server and badge readers worked together. An employee opened an instruction file and reviewed the entry rules. Identify which option refers to the interaction between devices, which refers to the medium that holds the record, and which refers to the content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: Access control system in operation
+    category: system
+    explanation: The administrator checked how the individual parts worked together to make the whole system function.
+  - text: Instruction file
+    category: document
+    explanation: This option focuses on the medium that holds this particular record.
+  - text: Entry rules stated in the instructions
+    category: description
+    explanation: This option refers to what the record means. Another medium can convey the same meaning.
+- id: lr-250318-t07-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: 'Classify each of the following items as a system characteristic, system, work, or role:'
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Website loading speed
+    category: system characteristic
+    explanation: Loading speed is a system characteristic because it is a measurable aspect of the website. It is not work because it is not an action.
+  - text: Change coordinator appointed by the director
+    category: role
+    explanation: The director asked the employee to coordinate the departments' actions.
+  - text: AWS virtual machine infrastructure
+    category: system
+    explanation: AWS infrastructure is a system because it functions as an organized whole. It is not a characteristic because it is not a measurable aspect.
+  - text: The ad launch that the marketer carried out yesterday as planned
+    category: work
+    explanation: This option names a specific action, who carried it out, and when it took place.
+- id: lr-250318-t07-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  - technology
+  prompt: 'Classify each of the following items as a document, description, system, or technology:'
+  categories:
+  - document
+  - description
+  - system
+  - technology
+  options:
+  - text: Customer database export file
+    category: document
+    explanation: The file records information.
+  - text: Customer information stated in the records
+    category: description
+    explanation: This option refers to the content of the records.
+  - text: A server exchanging data with an application
+    category: system
+    explanation: The server components work together to exchange data.
+  - text: Blockchain
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t07-11
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - agency
+  - autonomy
+  - personality
+  prompt: Sasha noticed on his own that no one was coordinating deadlines and offered to take on the role. Which concept in the program describes the initiative and the ability to choose a role shown here? Sasha demonstrated ___.
+  options:
+  - text: memory
+    correct: false
+    explanation: The scenario does not test recall.
+  - text: agency
+    correct: true
+    explanation: Sasha noticed that a contribution was missing and volunteered to make it himself.
+  - text: reaction speed
+    correct: false
+    explanation: No one measured how quickly Sasha responded.
+  - text: endurance
+    correct: false
+    explanation: The scenario does not say how long Sasha worked under load.
+- id: lr-250318-t07-17
+  edition: 2
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - role performer
+  - document
+  - agent
+  prompt: The schedule listed Andrey as the person on duty. He said he would not take the shift. His colleague Vika agreed to cover it and worked the shift. Distinguish the role performer from the document.
+  parts:
+  - question: Role performer.
+    reference: Vika performed the role of the person on duty. The decision to assign Andrey and his response are separate events. Andrey's entry on the schedule does not prove that he agreed or showed up for the shift.
+  - question: Document.
+    reference: The schedule sheet holds the description of the original shift assignments. To find out who actually worked the shift, you need information about the substitution and Vika's work.
+  rubric: []
+- id: lr-250318-t07-14
+  edition: 2
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - role
+  - method
+  prompt: Lena agreed to facilitate a meeting. She decided to give each person two minutes to speak. Explain what relates to the role and what relates to the method.
+  parts:
+  - question: Role.
+    reference: The meeting facilitator's role is to organize the discussion. Lena agreed to take on this role and could choose among different ways to facilitate the meeting.
+  - question: Method.
+    reference: The method organizes the discussion by having people take turns and limiting each person's speaking time. Lena can change the method and still be the meeting facilitator.
+  rubric: []
+- id: lr-250318-t07-03
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: An engineer inspected a refrigerated chamber. Which option names the equipment that maintains the chamber's operating conditions rather than a measurable characteristic?
+  options:
+  - text: Cooling unit with a compressor
+    correct: true
+    explanation: The compressor circulates the refrigerant, and the other components remove heat from the chamber.
+  - text: Air temperature in the chamber
+    correct: false
+    explanation: A sensor measures how warm the air is in the chamber.
+  - text: Compressor startup frequency
+    correct: false
+    explanation: The engineer can count how many times the compressor starts in an hour.
+  - text: Air humidity in the chamber
+    correct: false
+    explanation: The measurement shows how much moisture the air contains.
+  - text: Power of the unit during cooling
+    correct: false
+    explanation: The engineer can measure the power while the unit runs.

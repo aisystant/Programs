@@ -1,0 +1,558 @@
+collection: '250318'
+block: t05
+title: Practice Session 5
+domain: general
+tasks:
+- id: lr-250318-t05-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - model
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Scrum
+    correct: false
+    explanation: No, this is a project management method.
+  - text: computer model of an enterprise
+    correct: true
+    explanation: Yes, this is a description of an enterprise (a model), not a method. When it runs on a computer, the program serves as a tool.
+  - text: Kanban
+    correct: false
+    explanation: No, this is a method for visualizing a workflow.
+  - text: Agile
+    correct: false
+    explanation: No, this is a management philosophy that brings together different methods.
+- id: lr-250318-t05-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: car speed
+    correct: false
+    explanation: No, this is a system characteristic of the car.
+  - text: hydroelectric power plant
+    correct: true
+    explanation: Yes, this is not a system characteristic. It is the system itself, which converts energy.
+  - text: crane lifting capacity
+    correct: false
+    explanation: No, this is a system characteristic of a piece of construction equipment.
+  - text: processor computing power
+    correct: false
+    explanation: No, this is a system characteristic of the computer.
+- id: lr-250318-t05-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: marketing specialist
+    correct: false
+    explanation: No, this is a role that involves market research and product promotion.
+  - text: department head
+    correct: true
+    explanation: Yes, this is a job position with managerial authority, not a role.
+  - text: teacher
+    correct: false
+    explanation: No, this is a role that involves passing on knowledge.
+  - text: programmer
+    correct: false
+    explanation: No, this is a role that involves writing code.
+- id: lr-250318-t05-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  prompt: 'Choose which concepts fit in this list and explain your choices in writing: chief executive officer, department head, chief engineer.'
+  options:
+  - text: Chief Financial Officer
+    correct: true
+    explanation: Yes, chief financial officer is a job position that involves managing resources. The list contains job positions.
+  - text: Visionary
+    correct: false
+    explanation: No, a visionary is better understood as an entrepreneurial role than as a job position. The list contains job positions.
+  - text: Chief Architect
+    correct: true
+    explanation: Yes, chief architect is a job position that involves designing systems. The list contains job positions.
+- id: lr-250318-t05-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts fit in this list and explain your choices in writing: a person''s age, the cost of a car, water temperature.'
+  options:
+  - text: Mass of an object
+    correct: true
+    explanation: Yes, mass is a characteristic of an object. Mass and weight are different quantities. The list contains characteristics.
+  - text: Product
+    correct: false
+    explanation: No, a product is not a characteristic. The list contains characteristics.
+  - text: Density of a substance
+    correct: true
+    explanation: Yes, density is a characteristic of a substance. The list contains characteristics.
+- id: lr-250318-t05-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - work
+  - characteristic
+  - technology
+  prompt: 'Classify each of the following as a role, work, a system characteristic, or a technology:'
+  categories:
+  - role
+  - work
+  - system characteristic
+  - technology
+  options:
+  - text: Doctor
+    category: role
+    explanation: This is a role.
+  - text: Treating a patient
+    category: work
+    explanation: This is work.
+  - text: Recovery time after surgery
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Laser surgery
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t05-06
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - work
+  - characteristic
+  - technology
+  prompt: 'Classify each of the following as a role, work, a system characteristic, or a technology:'
+  categories:
+  - role
+  - work
+  - system characteristic
+  - technology
+  options:
+  - text: Doctor
+    category: role
+    explanation: 'A doctor is a role because it is a functional position that specifies what to do. It is not work: it names the position from which someone performs the action, not the action itself.'
+  - text: Treating a patient
+    category: work
+    explanation: 'Treating a patient is work because it is an action that takes place over time. It is not a technology: it is the action itself, not a way of performing it.'
+  - text: Recovery time after surgery
+    category: system characteristic
+    explanation: Recovery time is a system characteristic because it is a measurable aspect of the patient. It is not work because it is not an action.
+  - text: Laser surgery
+    category: technology
+    explanation: Laser surgery is a technology because it is a way to perform surgery using equipment. It is not work because it does not refer to a specific action.
+- id: lr-250318-t05-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - work
+  - tool
+  prompt: 'Classify each of the following as a document, a description, work, or a tool:'
+  categories:
+  - document
+  - description
+  - work
+  - tool
+  options:
+  - text: Hard drive
+    category: document
+    explanation: This is a document.
+  - text: Lecture content (what the lecturer says)
+    category: description
+    explanation: This is a description.
+  - text: Video editing
+    category: work
+    explanation: This is work.
+  - text: Premiere Pro video editor
+    category: tool
+    explanation: This is a tool.
+- id: lr-250318-t05-07
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - work
+  - tool
+  prompt: 'Classify each of the following as a document, a description, work, or a tool:'
+  categories:
+  - document
+  - description
+  - work
+  - tool
+  options:
+  - text: Hard drive
+    category: document
+    explanation: This is a document.
+  - text: Lecture content (what the lecturer says)
+    category: description
+    explanation: 'Lecture content is a description because it consists of statements that do not act on their own. It is not a document: the document is only the medium that carries the content.'
+  - text: Video editing
+    category: work
+    explanation: 'Video editing is work because it is an action that takes place over time. It is not a tool: it is the action itself, not what someone uses to perform it.'
+  - text: Premiere Pro video editor
+    category: tool
+    explanation: 'Premiere Pro is a tool because it is a program people use to edit video. It is not work: it is what they use to perform the action, not the action itself.'
+- id: lr-250318-t05-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - method
+  - tool
+  prompt: How are the concepts of "music," "performer," "instrument," and "method" related?
+  options:
+  - text: The instrument creates the music, and the method determines who the performer is.
+    correct: false
+    explanation: Incorrect. The instrument does not create music on its own. The method is a way of playing, not what defines the performer.
+  - text: The performer uses a particular method to play the instrument and create music.
+    correct: true
+    explanation: Correct. The method of playing shapes the performance style, the instrument supports the process, and the performer creates the music.
+- id: lr-250318-t05-09
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work
+  prompt: How are the concepts of "business," "product," "customer," and "sales" related?
+  options:
+  - text: The customer creates a product that the business sells.
+    correct: false
+    explanation: Incorrect. The business creates the product, and the customer buys it.
+  - text: The business creates a product and sells it to the customer.
+    correct: true
+    explanation: Correct. The business develops the product, and sales is the process of transferring it to the customer.
+- id: lr-250318-t05-10
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - time accounting
+  - time investment
+  - method
+  prompt: To plan effectively and manage the team's activities strategically, use ___.
+  options:
+  - text: time accounting
+    correct: true
+    explanation: Yes, this works as a method.
+  - text: mood
+    correct: false
+    explanation: No, mood is an emotional state of an agent. This question focuses on what people do in their roles.
+  - text: time investment
+    correct: true
+    explanation: Yes, this works as a method.
+- id: lr-250318-t05-11
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role entry
+  - role
+  prompt: The process of adapting to a new activity and taking on a new social or professional role is called ___.
+  options:
+  - text: role entry
+    correct: true
+    explanation: Yes, this fits.
+  - text: transition between states
+    correct: false
+    explanation: No, a transition between states is too broad to describe this process precisely.
+  - text: concept
+    correct: false
+    explanation: No, a concept is an object of thought, not a process of adaptation.
+  - text: operations manager
+    correct: false
+    explanation: No, operations manager is a job position, not a process of changing roles.
+- id: lr-250318-t05-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - second brain
+  - creative pipeline
+  prompt: 'Give examples of a personal creative pipeline and a second brain that help you with your studies or hobbies:'
+  reference: 'A second brain is a system for storing and processing information that helps you remember and use knowledge. For example, you can use OneNote or Google Docs to keep notes on important ideas, study materials, and plans. A personal creative pipeline takes you from consuming information to creating new meaning. First, you read articles, listen to lectures, or watch videos. Then you take notes, turn them into drafts, and develop those drafts into seeds. Some seeds become the basis for publications, essays, or projects. A blog is one example of a creative pipeline: you capture ideas, develop them, and publish them as complete articles.'
+  rubric: []
+- id: lr-250318-t05-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - culture
+  - self-development
+  - method
+  prompt: 'Give examples of a culture of self-development and study notes that help you learn:'
+  reference: A culture of self-development means making a habit of learning and improving. One example is exploring new topics on your own through online courses, books, and podcasts. Taking study notes is a method for structuring knowledge. The notes themselves are descriptions; the notebooks or files that carry them are documents. Examples include a diagram of chemical reactions in a notebook or a table of key dates in history. Both help you remember information.
+  rubric: []
+- id: lr-250318-t05-14
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - project
+  - hypothesis
+  - document
+  prompt: Explain how a research project, data, and a scientific publication are related. Give an example.
+  reference: 'Compare your answer with the reference answer: A research project is work that involves collecting data to test a hypothesis. Researchers then analyze the data and present it in a scientific publication. For example, in a biology study, researchers might measure plant growth under different lighting conditions and report the results in a scientific article.'
+  rubric: []
+- id: lr-250318-t05-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - description
+  - work
+  - job position
+  - system
+  prompt: Explain how an organizational process, a job position, and a management system are related. Give an example.
+  reference: 'Compare your answer with the reference answer: A description of an organizational process sets out the sequence of actions needed to achieve a result. The process itself is the work people do by following that description. A job position defines an employee''s responsibilities in the process, and a management system coordinates the tasks. For example, during hiring, the HR manager (a job position) uses a human resources management system to process resumes.'
+  rubric: []
+- id: lr-250318-t05-16
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - system
+  - method
+  - document
+  prompt: Explain the difference between a system, a method, and a document. In tasks like this, the results screen shows all answers as correct. Explain each concept first, then compare your explanations with the reference answers on your own.
+  parts:
+  - question: System.
+    reference: A system is a whole that physically exists and functions, such as a car or an enterprise. It consists of subsystems and is itself part of a supersystem.
+  - question: Method.
+    reference: A method is a way or technique that sets the order in which someone performs work to produce a result (a work product). Structured interviewing is one example. A theory defines the principles behind the method.
+  - question: Document.
+    reference: A document is a physical medium that contains descriptions or data and records knowledge for later use. A contract or report is an example.
+  rubric: []
+- id: lr-250318-t05-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - project
+  - work
+  - method
+  prompt: Explain the difference between a project, work, and a method.
+  parts:
+  - question: Project.
+    reference: A project is a temporary, unique activity with specific goals and deadlines. It ends when it achieves its result. Developing a new product is an example.
+  - question: Work.
+    reference: Work is a recurring sequence of actions that maintains or develops a system and stays consistent over time. Manufacturing at an enterprise is an example.
+  - question: Method.
+    reference: A method is a way or technique that sets the order in which someone performs work to produce a result (a work product). Structured interviewing is one example. A theory defines the principles behind the method.
+  rubric: []
+- id: lr-250318-t05-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - model
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Scrum approach
+    correct: false
+    explanation: You can reuse this way of organizing development.
+  - text: computer model of an enterprise
+    correct: true
+    explanation: Yes, this is a description of an enterprise (a model), not a method. When it runs on a computer, the program serves as a tool.
+  - text: Kanban approach
+    correct: false
+    explanation: You can use a board to organize work and limit the number of tasks in progress.
+  - text: Agile approach
+    correct: false
+    explanation: This is an approach to organizing development.
+- id: lr-250318-t05-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list?
+  options:
+  - text: car speed
+    correct: false
+    explanation: No, this is a system characteristic of the car.
+  - text: hydroelectric power plant
+    correct: true
+    explanation: Yes, this is not a system characteristic. It is the system itself, which converts energy.
+  - text: crane lifting capacity
+    correct: false
+    explanation: No, this is a system characteristic of a piece of construction equipment.
+  - text: processor computing power
+    correct: false
+    explanation: No, this is a system characteristic of the computer.
+- id: lr-250318-t05-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  prompt: The agency listed Artyom as a marketing specialist on its staffing roster. He facilitated one meeting and took minutes at the next. Which two duties did the same employee perform at the two meetings?
+  options:
+  - text: Facilitating the meeting and recording decisions
+    correct: true
+    explanation: Artyom facilitated the first meeting and recorded decisions at the second.
+  - text: Reviewing the cost estimate and facilitating the meeting
+    correct: false
+    explanation: The case does not mention anyone reviewing a cost estimate.
+  - text: Recruiting staff and recording decisions
+    correct: false
+    explanation: The case does not mention anyone recruiting staff.
+- id: lr-250318-t05-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  prompt: 'The staffing roster listed two job positions: finance director and architect. The architect moderated that day''s meeting. Select both job positions on the roster.'
+  options:
+  - text: Finance Director
+    correct: true
+    explanation: This is the first job position listed.
+  - text: Architect
+    correct: true
+    explanation: This job position appears on the staffing roster.
+  - text: Meeting moderator
+    correct: false
+    explanation: This describes the architect's duty that day.
+- id: lr-250318-t05-05
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts fit in this list: a person''s age, the cost of a car, water temperature.'
+  options:
+  - text: Mass of an object
+    correct: true
+    explanation: Yes, mass is a characteristic of an object. Mass and weight are different quantities. The list contains characteristics.
+  - text: Product
+    correct: false
+    explanation: No, a product is not a characteristic. The list contains characteristics.
+  - text: Density of a substance
+    correct: true
+    explanation: Yes, density is a characteristic of a substance. The list contains characteristics.
+- id: lr-250318-t05-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - work
+  - characteristic
+  - technology
+  prompt: 'Classify each of the following as a role, work, a system characteristic, or a technology:'
+  categories:
+  - role
+  - work
+  - system characteristic
+  - technology
+  options:
+  - text: Doctor assigned to be on duty
+    category: role
+    explanation: This identifies who is responsible for seeing patients.
+  - text: Patient examination that the doctor performed that morning according to the protocol
+    category: work
+    explanation: This names a specific action, who performed it, and when.
+  - text: Recovery time after surgery
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Surgery using a laser
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t05-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: As the drive read the lecture recording, an engineer checked how the controller, motor, and read head worked together. A listener opened the file and discussed the lecturer's arguments. Identify which item illustrates how the parts of the drive interact, which is the medium that carries the recording, and which is the content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: Drive while reading data
+    category: system
+    explanation: The engineer checks how distinct parts work together to make the whole function.
+  - text: Lecture file
+    category: document
+    explanation: The focus here is on the medium that carries this particular recording.
+  - text: Lecturer's arguments
+    category: description
+    explanation: The focus is on what the recording means. A different medium can convey the same meaning.
+- id: lr-250318-t05-11
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role entry
+  - role
+  prompt: The process of adapting to a new activity and taking on a new social or professional role is called ___.
+  options:
+  - text: role entry
+    correct: true
+    explanation: Yes, this fits.
+  - text: transition between states
+    correct: false
+    explanation: No, a transition between states is too broad to describe this process precisely.
+  - text: concept
+    correct: false
+    explanation: No, a concept is an object of thought, not a process of adaptation.
+  - text: operations manager
+    correct: false
+    explanation: No, operations manager is a job position, not a process of changing roles.

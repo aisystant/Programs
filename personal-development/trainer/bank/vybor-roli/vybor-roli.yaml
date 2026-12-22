@@ -1,0 +1,354 @@
+collection: vybor-roli
+block: vybor-roli
+title: Role choice
+domain: general
+tasks:
+- id: lr-vybor-roli-01
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: The manager put Oleg's name on the duty roster. Oleg had not yet seen the roster. Which conclusion does the evidence support?
+  options:
+  - text: Oleg agreed to take the shift.
+    correct: false
+    explanation: The roster shows the manager's decision. Oleg has not responded yet.
+  - text: The manager assigned Oleg to the shift.
+    correct: true
+    explanation: We know who assigned the shifts. Check separately whether Oleg accepted the role and whether he showed up for the shift.
+  - text: Oleg chose to take the shift himself.
+    correct: false
+    explanation: The scenario does not say whether Oleg took the initiative.
+  - text: Oleg declined the shift.
+    correct: false
+    explanation: A lack of response does not mean Oleg declined.
+- id: lr-vybor-roli-02
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: The manager assigned Irina the role of meeting facilitator. Irina replied, "I will not facilitate the meeting. I can record the decisions." What can you establish? Select all correct conclusions.
+  options:
+  - text: Irina declined to facilitate the meeting.
+    correct: true
+    explanation: Irina explicitly declined the role of meeting facilitator.
+  - text: Irina offered to contribute to the team's work in a different way.
+    correct: true
+    explanation: She offered to record the decisions.
+  - text: Irina already wrote the meeting minutes.
+    correct: false
+    explanation: Offering to record the decisions does not show that she recorded them.
+  - text: Irina refused to take any part in the meeting.
+    correct: false
+    explanation: She offered to participate in a different role.
+- id: lr-vybor-roli-03
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: The owner uses a smartphone as a phone and enabled blocking for calls from unknown numbers. Why does a rejected call not prove that the smartphone declined the role of a phone?
+  options:
+  - text: The smartphone applied the call-handling rule set by the owner.
+    correct: true
+    explanation: The owner chose the rule for this mode, and the device applied it to the number.
+  - text: The smartphone considered the offer to act as a phone and preferred a different role.
+    correct: false
+    explanation: Nothing shows that the device considered different roles and chose among them.
+  - text: The owner decided to stop using the phone for calls altogether.
+    correct: false
+    explanation: The block applies to only one group of numbers.
+  - text: The smartphone lost the ability to receive any calls.
+    correct: false
+    explanation: The scenario gives the filter setting. It does not say whether calls from other numbers went through.
+- id: lr-vybor-roli-04
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: The dispatcher assigned Vera to be the logistics coordinator for a trip. Vera replied, "I agree," compared two routes, and chose the detour. Which decisions did Vera make herself?
+  options:
+  - text: Assigning Vera as logistics coordinator for the trip
+    correct: false
+    explanation: The dispatcher assigned the role.
+  - text: Accepting the role of logistics coordinator
+    correct: true
+    explanation: Vera explicitly agreed. She could have objected.
+  - text: Choosing the detour from two routes
+    correct: true
+    explanation: Vera made this decision in the role of logistics coordinator.
+  - text: Setting the goal of the trip
+    correct: false
+    explanation: The scenario does not say who set the goal.
+- id: lr-vybor-roli-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: The team needs someone to facilitate a discussion. What does each statement show? Match it to the most precise description of the decision.
+  categories:
+  - Accepting a role
+  - Declining a role
+  - Decision in role
+  - Initiative in role choice
+  - Role assignment
+  options:
+  - text: The manager announced that Anna would facilitate the discussion.
+    category: Role assignment
+    explanation: The manager named the role performer. We do not know how Anna responded.
+  - text: Anna responded to the assignment, "I will take this role."
+    category: Accepting a role
+    explanation: Anna agreed to contribute as proposed.
+  - text: Boris responded to the assignment, "I will not facilitate the meeting."
+    category: Declining a role
+    explanation: Boris declined the role itself, not the way the meeting would run.
+  - text: Vera is already facilitating the meeting. She decides who speaks in what order.
+    category: Decision in role
+    explanation: Vera decides how to run the discussion.
+  - text: Denis noticed that no one had looked for a facilitator, so he volunteered to facilitate the meeting.
+    category: Initiative in role choice
+    explanation: Denis was the first to offer to take the role.
+- id: lr-vybor-roli-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: In four cases, a call to a customer did not go through or did not take place. What cause, if any, can you establish in each case?
+  categories:
+  - Resource shortage
+  - Applying a rule
+  - Lack of information
+  - Declining a role
+  options:
+  - text: Anton told the manager, "I will not take responsibility for making the calls."
+    category: Declining a role
+    explanation: Anton explicitly declined to take responsibility for the calls.
+  - text: The phone battery ran out. The phone shut down.
+    category: Resource shortage
+    explanation: The phone did not have enough charge to operate. No one made a decision about a role.
+  - text: The phone system blocked the number based on a list set by the administrator.
+    category: Applying a rule
+    explanation: The administrator chose which numbers to block. The system applied the setting to the number.
+  - text: The log shows zero outgoing calls. No other information is available.
+    category: Lack of information
+    explanation: The absence of calls alone does not establish the cause.
+- id: lr-vybor-roli-07
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: Vera noticed that the road was closed. No one had asked her to change the route. Which actions directly show that she took on another role on her own initiative?
+  options:
+  - text: Vera offered to take responsibility for finding a detour and started comparing routes.
+    correct: true
+    explanation: She saw that someone needed to find a detour and took on the role of logistics coordinator.
+  - text: As the driver, Vera slowed down before the barrier.
+    correct: false
+    explanation: Choosing the speed is part of driving the car.
+  - text: Vera received a message from the dispatcher with the customer's address.
+    correct: false
+    explanation: Receiving the address does not show that Vera chose an additional role.
+  - text: Vera knows how to read a map of road closures.
+    correct: false
+    explanation: This is an ability. It does not show that Vera chose a new role.
+- id: lr-vybor-roli-08
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: On this team, the strategist sets the goal and destination for the trip, the logistics coordinator selects the route, and the driver drives the car. Vera performs all three roles. In which role does she make each decision?
+  categories:
+  - Logistics coordinator
+  - Driver
+  - Strategist
+  options:
+  - text: Vera decides to go to the shop floor to see the equipment in operation.
+    category: Strategist
+    explanation: Vera sets the goal and destination.
+  - text: Vera compares arrival times and chooses the route over the bridge.
+    category: Logistics coordinator
+    explanation: She compares routes to the chosen destination.
+  - text: Vera slows down before a turn.
+    category: Driver
+    explanation: She controls the movement of the car.
+  - text: Vera decides to change the destination to meet a different customer.
+    category: Strategist
+    explanation: The person she plans to meet and the goal of the trip both change. This example specifies which role makes each kind of decision.
+- id: lr-vybor-roli-09
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: The manager asked Vera to plan a route. Vera replied, "I will do it if you give me a map of road closures." She does not have the map yet. Which conclusions does the evidence support?
+  options:
+  - text: Vera set a condition for accepting the role.
+    correct: true
+    explanation: She said she was willing to accept if she had access to the map.
+  - text: Vera accepted the role unconditionally.
+    correct: false
+    explanation: Her response includes a condition that no one has met yet.
+  - text: Vera declined the role under all circumstances.
+    correct: false
+    explanation: She explicitly stated the condition under which she would accept.
+  - text: Vera already chose a route.
+    correct: false
+    explanation: The scenario does not say whether Vera started work or chose a route.
+- id: lr-vybor-roli-10
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  - declared role ≠ recognized role ≠ assigned role
+  prompt: Lev declared himself the meeting facilitator. The team recognized that he knew how to facilitate a discussion. The manager assigned Nina as meeting facilitator. Nina has not responded yet. Select all conclusions that the evidence supports.
+  options:
+  - text: Lev called himself the meeting facilitator.
+    correct: true
+    explanation: Lev declared the role. That does not establish whom the manager assigned.
+  - text: The team assigned Lev as meeting facilitator.
+    correct: false
+    explanation: The team assessed Lev's skill. The manager made the assignment and chose Nina.
+  - text: The manager assigned Nina as meeting facilitator.
+    correct: true
+    explanation: The scenario states the manager's decision directly.
+  - text: Nina already accepted the role.
+    correct: false
+    explanation: Nina has not responded. Someone else's decision does not establish her agreement.
+- id: lr-vybor-roli-11
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  - instructions and operating rules for an AI agent
+  prompt: The AI assistant's instructions say, "If the application has no date, return the text 'I decline the role of verifier.'" The application had no date. The assistant returned that line. What does the evidence confirm?
+  options:
+  - text: The assistant independently chose a different role.
+    correct: false
+    explanation: The record does not mention a different role. The instructions set the response in advance.
+  - text: The response matched the prescription for an application without a date.
+    correct: true
+    explanation: The response matches the one specified for that condition. The author of the instructions chose the wording in advance.
+  - text: The first-person wording proves that the assistant independently declined the role.
+    correct: false
+    explanation: The instructions prescribed that exact phrase in advance. You need more information to conclude that the assistant made a choice.
+  - text: The assistant cannot check applications that include a date.
+    correct: false
+    explanation: The scenario does not test applications that include a date.
+- id: lr-vybor-roli-12
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  - instructions and operating rules for an AI agent
+  prompt: In the first project, the scenario author instructed the AI assistant to check the estimate after calculating it. In the second project, the author asked for a reliable estimate and left the next steps open. What information would show that the assistant independently chose the role of verifier in the second project?
+  options:
+  - text: A list of actions available and constraints in effect before the choice
+    correct: true
+    explanation: Check that the assistant had more than one way to proceed and that no one had already assigned the role.
+  - text: A record showing that the assistant found a discrepancy and chose to check it before receiving a human prompt
+    correct: true
+    explanation: This links the choice to the information the assistant had before the human prompt.
+  - text: The label "Agent" in the interface
+    correct: false
+    explanation: The label does not show what options were available or who made the decision.
+  - text: Matching final estimates in the two projects
+    correct: false
+    explanation: Different ways of assigning roles can produce the same result.
+- id: lr-vybor-roli-13
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  - agent intent ≠ role preference
+  prompt: Olga usually prefers the role of analyst. Today the manager assigned her as meeting facilitator, and she agreed so the team could reach a decision on time. A colleague suggested a vote. Olga decided to continue the discussion. What does each fact show?
+  categories:
+  - Agent intent
+  - Accepting a role
+  - Decision in role
+  - Role preference
+  options:
+  - text: Olga usually prefers to analyze data.
+    category: Role preference
+    explanation: This is her usual preference. It does not determine what she chooses at today's meeting.
+  - text: Olga wants the team to reach a decision before lunch.
+    category: Agent intent
+    explanation: Olga states the result she wants to achieve.
+  - text: Olga agreed to facilitate the meeting at the manager's request.
+    category: Accepting a role
+    explanation: She agreed to the proposed division of work.
+  - text: Olga rejected the suggestion to vote and continued the discussion.
+    category: Decision in role
+    explanation: She rejected a way of working and kept the role of meeting facilitator.
+- id: lr-vybor-roli-14
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role choice
+  - agency
+  - role
+  prompt: An engineer agreed to check the calculations. In which statement does he decline the role of verifier itself?
+  options:
+  - text: The engineer says, "I will not accept this table. It contains an error. Send me a corrected version and I will check it."
+    correct: false
+    explanation: The verifier rejects the result and stays in the role.
+  - text: The engineer says, "I will no longer check the calculations. Assign someone else."
+    correct: true
+    explanation: He states that he has decided to stop performing the role. Check separately whether someone else receives the assignment.
+  - text: The engineer says, "I will check it in the morning instead of the evening."
+    correct: false
+    explanation: Only the timing of the check changes.
+  - text: The engineer says, "I will use a different method to check it."
+    correct: false
+    explanation: The engineer changes the method and keeps the role.

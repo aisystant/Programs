@@ -1,0 +1,875 @@
+collection: rody-ponyatiy
+block: rody-ponyatiy
+title: Kinds of concepts
+domain: general
+tasks:
+- id: lr-rody-ponyatiy-01
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - document
+  prompt: 'Which kind does each object belong to: system, description, or document?'
+  categories:
+  - system
+  - description
+  - document
+  options:
+  - text: vacuum cleaner
+    category: system
+    explanation: You can unplug the vacuum cleaner and carry it away. It still works when you reconnect it. It is a system.
+  - text: vacation packing checklist
+    category: description
+    explanation: The checklist only lists what to pack. It does not do anything by itself. It is a description.
+  - text: file containing a rental agreement
+    category: document
+    explanation: The file stores the text of the agreement, so it carries a description. It is a document.
+  - text: coffee machine
+    category: system
+    explanation: You can unplug the coffee machine and carry it away. It still works when you reconnect it. It is a system.
+  - text: rules of chess
+    category: description
+    explanation: The rules contain statements about the game and do not do anything by themselves. They are a description.
+- id: lr-rody-ponyatiy-02
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - work
+  prompt: 'Which kind does each object belong to: system, method, or work?'
+  categories:
+  - system
+  - method
+  - work
+  options:
+  - text: bicycle
+    category: system
+    explanation: The bicycle is a physical object that works and that you can carry away. It is a system.
+  - text: spaced repetition method
+    category: method
+    explanation: This is a way of doing something that you can use repeatedly. It is a method.
+  - text: the faucet washer replacement that Petrov, the plumber, performed yesterday using a tried-and-tested procedure
+    category: work
+    explanation: The example names who did it, the procedure they followed, and when they did it. It is one instance of work.
+  - text: memorization technique based on associations
+    category: method
+    explanation: This is a way of doing something that you can repeat many times. It is a method.
+  - text: radio receiver
+    category: system
+    explanation: You can unplug the radio receiver and carry it away. It still works when you reconnect it. It is a system.
+- id: lr-rody-ponyatiy-03
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - document
+  - method
+  prompt: 'Which kind does each object belong to: description, document, or method?'
+  categories:
+  - description
+  - document
+  - method
+  options:
+  - text: encyclopedia volume
+    category: document
+    explanation: The volume is a physical object that holds written text. It is a document that carries a description.
+  - text: theory of evolution
+    category: description
+    explanation: The theory consists of statements about the living world. The statements do not do anything by themselves. The theory is a description.
+  - text: Eisenhower method
+    category: method
+    explanation: This is a reusable way to organize tasks, not a text about how to organize them. It is a method.
+  - text: attendance register
+    category: document
+    explanation: The register holds attendance records. It is a document.
+  - text: technique for quick mental arithmetic
+    category: method
+    explanation: This is a way of doing something that you can use again and again. It is a method.
+- id: lr-rody-ponyatiy-04
+  edition: 1
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - method
+  - work
+  - state
+  prompt: 'Which kind does each object belong to: method, work, or state?'
+  categories:
+  - method
+  - work
+  - state
+  options:
+  - text: pour-through method for brewing tea
+    category: method
+    explanation: This is a reusable way of doing something, not a single instance of doing it. It is a method.
+  - text: Mom making borscht today from 5 to 6 p.m. using Grandma's recipe
+    category: work
+    explanation: The example names who did it, how they did it, and when they did it. It is a specific instance of work over a period of time.
+  - text: 'phone right now: battery at 15 percent, screen off'
+    category: state
+    explanation: This is the phone at a given moment, with a set of values. It is a state.
+  - text: Five Whys method
+    category: method
+    explanation: This is a way of doing something that you can use repeatedly. It is a method.
+  - text: 'washing machine right now: door closed, 3 kg of laundry in the drum'
+    category: state
+    explanation: This is the washing machine at a given moment, with a set of values. It is a state.
+- id: lr-rody-ponyatiy-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - state
+  - characteristic
+  prompt: 'Which kind does each object belong to: system, state, or characteristic?'
+  categories:
+  - system
+  - state
+  - characteristic
+  options:
+  - text: tank capacity
+    category: characteristic
+    explanation: Capacity is an aspect of the tank that you can measure. It is a characteristic.
+  - text: 'refrigerator right now: door open, 9 °C inside'
+    category: state
+    explanation: The example refers to the refrigerator with its current door position and temperature, not just to the refrigerator itself. It is a state.
+  - text: laptop
+    category: system
+    explanation: You can unplug the laptop and carry it away. It still works. It is a system.
+  - text: suitcase weight
+    category: characteristic
+    explanation: Weight is an aspect of the suitcase that you can measure. It is a characteristic.
+  - text: 'kettle right now: water boiling at 100 °C'
+    category: state
+    explanation: 'The example refers to the kettle with its current values: the water is boiling and its temperature is 100 °C. It is a state, not just the kettle itself.'
+- id: lr-rody-ponyatiy-06
+  edition: 1
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - characteristic
+  - system
+  - state
+  prompt: 'Which kind does each object belong to: description, characteristic, system, or state?'
+  categories:
+  - description
+  - characteristic
+  - system
+  - state
+  options:
+  - text: theory of evolution
+    category: description
+    explanation: The theory consists of statements and does not do anything by itself. It is a description.
+  - text: speaker volume
+    category: characteristic
+    explanation: Volume is an aspect of the speaker that you can measure. It is a characteristic.
+  - text: Ivan, the gardener
+    category: system
+    explanation: Ivan is a specific person who physically exists and acts. The word "gardener" only names his role. Ivan is a system.
+  - text: 'bicycle right now: tires flat, in the garage'
+    category: state
+    explanation: This is the bicycle at a given moment, with a set of values. It is a state.
+  - text: traffic rules
+    category: description
+    explanation: The rules are statements about road traffic. They do not do anything by themselves. They are a description.
+- id: lr-rody-ponyatiy-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - system
+  - work
+  - method
+  prompt: 'Which kind does each object belong to: document, system, work, or method?'
+  categories:
+  - document
+  - system
+  - work
+  - method
+  options:
+  - text: attendance register
+    category: document
+    explanation: The register holds records. It is a document, not work or a method.
+  - text: toaster
+    category: system
+    explanation: You can unplug the toaster and carry it away. It still works when you reconnect it. It is a system.
+  - text: the yard cleanup that Ahmed, the groundskeeper, performed last Saturday from 10 a.m. to noon, working section by section
+    category: work
+    explanation: The example names who did it, how they did it, and when they did it. It is one instance of work.
+  - text: Five Whys method
+    category: method
+    explanation: This is a reusable way of doing something. It is a method.
+  - text: encyclopedia volume
+    category: document
+    explanation: The volume is a physical object that holds text. It is a document.
+- id: lr-rody-ponyatiy-08
+  edition: 1
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - role in the work
+  prompt: 'How do you classify each object: system, method, or role in the work?'
+  categories:
+  - system
+  - method
+  - role in the work
+  options:
+  - text: resource
+    category: role in the work
+    explanation: The word "resource" names how a thing participates in a particular instance of work, not what the thing is. It is a role in the work.
+  - text: vacuum cleaner
+    category: system
+    explanation: You can unplug the vacuum cleaner and carry it away. It is a system. It is a resource only in the context of work.
+  - text: memorization technique based on associations
+    category: method
+    explanation: This is a reusable way of doing something. It is a method.
+  - text: prescription
+    category: role in the work
+    explanation: The word "prescription" names what the performer follows in a particular instance of work. That can change from one instance of work to another. It is a role.
+  - text: input to the work
+    category: role in the work
+    explanation: An input is what goes into a particular instance of work. That can change from one instance of work to another. It is a role.
+- id: lr-rody-ponyatiy-09
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: Which item does not belong, and why?
+  options:
+  - text: laptop
+    correct: false
+    explanation: No. You can unplug the laptop and carry it away. It belongs with the other systems.
+  - text: coffee machine
+    correct: false
+    explanation: 'No. The coffee machine is also a system: a physical object that works.'
+  - text: bicycle
+    correct: false
+    explanation: No. The bicycle belongs with the other systems.
+  - text: rules of chess
+    correct: true
+    explanation: Yes. The rules are a description. They consist of statements that do not do anything by themselves, while the other three objects work.
+- id: lr-rody-ponyatiy-10
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - document
+  prompt: Which item does not belong, and why?
+  options:
+  - text: vacation packing checklist
+    correct: false
+    explanation: 'No. The checklist is a description: a list of statements that does not do anything by itself.'
+  - text: rules of chess
+    correct: false
+    explanation: No. Like the other sets of statements in the list, the rules are a description.
+  - text: theory of evolution
+    correct: false
+    explanation: 'No. The theory is a description: a set of statements about the living world.'
+  - text: file containing a rental agreement
+    correct: true
+    explanation: Yes. The file is a document. It holds a description but is not itself a description.
+- id: lr-rody-ponyatiy-11
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - work
+  prompt: Which item does not belong, and why?
+  options:
+  - text: Eisenhower method
+    correct: false
+    explanation: No. This is a reusable way of doing something. It is a method.
+  - text: technique for quick mental arithmetic
+    correct: false
+    explanation: No. This is a way of doing something that you can use repeatedly. It is a method.
+  - text: memorization technique based on associations
+    correct: false
+    explanation: 'No. This is also a method: a repeatable way of doing something.'
+  - text: Mom making borscht today from 5 to 6 p.m. using Grandma's recipe
+    correct: true
+    explanation: 'Yes. This is work: it names who did it, how they did it, and when they did it on one occasion. The other items are reusable methods.'
+- id: lr-rody-ponyatiy-12
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong, and why?
+  options:
+  - text: suitcase weight
+    correct: false
+    explanation: No. Weight is a measurable aspect of the suitcase. It is a characteristic.
+  - text: tank capacity
+    correct: false
+    explanation: No. Capacity is a measurable aspect. It is a characteristic.
+  - text: route length
+    correct: false
+    explanation: No. Length is a measurable aspect of the route. It is a characteristic.
+  - text: vacuum cleaner
+    correct: true
+    explanation: 'Yes. You can unplug the vacuum cleaner and carry it away. It still works when you reconnect it. It is a system. The other items are characteristics: aspects you can measure.'
+- id: lr-rody-ponyatiy-13
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - role in the work
+  prompt: Which item does not belong, and why?
+  options:
+  - text: vacuum cleaner
+    correct: false
+    explanation: No. You can unplug the vacuum cleaner and carry it away. It is a system.
+  - text: laptop
+    correct: false
+    explanation: No. You can carry the laptop away, and it still works. It is a system.
+  - text: toaster
+    correct: false
+    explanation: No. The toaster is a physical object that works. It is a system.
+  - text: resource
+    correct: true
+    explanation: 'Yes. A resource is a role in the work: how a thing participates in that work. The words "vacuum cleaner", "laptop", and "toaster" name what a thing is.'
+- id: lr-rody-ponyatiy-14
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - role in the work
+  prompt: Which item does not belong, and why?
+  options:
+  - text: file containing a rental agreement
+    correct: false
+    explanation: No. The file holds text. It is a document.
+  - text: encyclopedia volume
+    correct: false
+    explanation: No. The volume holds written content. It is a document.
+  - text: attendance register
+    correct: false
+    explanation: No. The register holds records. It is a document.
+  - text: object of the work
+    correct: true
+    explanation: Yes. The object of the work is a role in the work, not a kind. The other items hold written content, so they are documents.
+- id: lr-rody-ponyatiy-15
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - method
+  - description
+  - work
+  prompt: Select the correct statements about how the concepts relate to each other.
+  options:
+  - text: A system follows a method.
+    correct: true
+    explanation: Correct. A method is a reusable way of doing something. The system follows it.
+  - text: A system can follow a description.
+    correct: true
+    explanation: Correct. A system can act according to a description, such as a set of rules.
+  - text: A method is part of a system.
+    correct: false
+    explanation: Incorrect. Only a system can be part of another system. A method is a way of doing something, not a part of a device.
+  - text: A description performs work.
+    correct: false
+    explanation: Incorrect. A description does not do anything by itself. Only a system performs work.
+  - text: A system performs work.
+    correct: true
+    explanation: Correct. Work is an action that a specific system performs over a period of time by following a method.
+- id: lr-rody-ponyatiy-16
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - document
+  - description
+  - system
+  prompt: Select the correct statements about documents and descriptions.
+  options:
+  - text: A document carries a description.
+    correct: true
+    explanation: Correct. A document is an object that holds a written description.
+  - text: A description describes a system.
+    correct: true
+    explanation: Correct. A description consists of statements about an object, such as a device.
+  - text: An instruction checks the result.
+    correct: false
+    explanation: Incorrect. An instruction is a description. It does not check anything by itself. A system, such as a person, does the checking.
+  - text: A document and a description are the same thing.
+    correct: false
+    explanation: Incorrect. A description consists of statements. A document is the object that holds those statements.
+- id: lr-rody-ponyatiy-17
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - state
+  - characteristic
+  prompt: Select the correct statements about states and characteristics.
+  options:
+  - text: A system is in a state.
+    correct: true
+    explanation: Correct. A state refers to the system at a given moment, so it makes sense to say that the system is in a state.
+  - text: A system has a characteristic.
+    correct: true
+    explanation: Correct. A characteristic is a measurable aspect of a system, such as weight.
+  - text: A characteristic is part of a system.
+    correct: false
+    explanation: Incorrect. Only a system can be part of another system. A characteristic is a measurable aspect.
+  - text: A state and a characteristic are the same thing.
+    correct: false
+    explanation: Incorrect. A characteristic is what you measure. A state is the system at a given moment, with its values at that moment.
+  - text: A state is the system at a given moment.
+    correct: true
+    explanation: Correct. A state refers to the system itself at a point in time, with a set of values.
+- id: lr-rody-ponyatiy-18
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - method
+  - work
+  - system
+  prompt: Select the correct statements about methods and work.
+  options:
+  - text: A method is a reusable way of doing something.
+    correct: true
+    explanation: Correct. You can apply a method many times.
+  - text: Work is an action that a specific system performs over a period of time by following a method.
+    correct: true
+    explanation: Correct. Work has a performer, a method, and a time period.
+  - text: A method runs itself.
+    correct: false
+    explanation: Incorrect. A method does not do anything by itself. A system applies it.
+  - text: Work and a method are the same thing.
+    correct: false
+    explanation: Incorrect. A method is reusable. Work is a specific instance of action with a performer and a time period.
+- id: lr-rody-ponyatiy-19
+  edition: 1
+  status: draft
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role in the work
+  - system
+  - description
+  prompt: Select the correct statements about kinds and roles in the work.
+  options:
+  - text: A resource is a role in the work, not a kind.
+    correct: true
+    explanation: Correct. A role tells you how a thing participates in a particular instance of work, not what the thing is.
+  - text: The same laptop can be a resource in one instance of work and the object of the work in another.
+    correct: true
+    explanation: Correct. The laptop is still a system. Only its role changes from one instance of work to another.
+  - text: Resource is another kind, alongside system and method.
+    correct: false
+    explanation: Incorrect. A resource names a role in the work, not a kind, so it does not belong in the list of kinds.
+  - text: If a thing becomes an input to the work, it is no longer a system.
+    correct: false
+    explanation: Incorrect. The kind of thing it is does not depend on the work. Only its role changes.
+  - text: A description of how to do something can serve as a prescription in a particular instance of work.
+    correct: true
+    explanation: Correct. A prescription is a role. A description takes on that role when the performer follows it.
+- id: lr-rody-ponyatiy-20
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - system
+  - method
+  prompt: A system ___.
+  options:
+  - text: follows a method
+    correct: true
+    explanation: Correct. A system follows a way of doing something, that is, a method.
+  - text: is part of a method
+    correct: false
+    explanation: Incorrect. A system can only be part of another system. A method is a way of doing something.
+  - text: consists of a method
+    correct: false
+    explanation: Incorrect. A system consists of other systems. A method is not part of a system.
+- id: lr-rody-ponyatiy-21
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - description
+  - system
+  prompt: A description ___ a system.
+  options:
+  - text: describes
+    correct: true
+    explanation: Correct. A description contains statements about an object.
+  - text: starts
+    correct: false
+    explanation: Incorrect. A description does not do anything by itself. Only a system can start another system.
+  - text: checks
+    correct: false
+    explanation: Incorrect. A system does the checking. A description only contains statements.
+- id: lr-rody-ponyatiy-22
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  - description
+  prompt: A document ___.
+  options:
+  - text: carries a description
+    correct: true
+    explanation: Correct. A document is an object that holds a written description.
+  - text: carries out a description
+    correct: false
+    explanation: Incorrect. Only a system can carry out an action. A document only stores written content.
+  - text: consists of a description
+    correct: false
+    explanation: Incorrect. A system consists of other systems. A document only carries a description.
+- id: lr-rody-ponyatiy-23
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - system
+  prompt: The power supply ___.
+  options:
+  - text: is part of the laptop
+    correct: true
+    explanation: Correct. The power supply is a system that is part of another system, the laptop.
+  - text: describes the laptop
+    correct: false
+    explanation: Incorrect. The power supply is a physical part, not a set of statements.
+  - text: follows the laptop as a method
+    correct: false
+    explanation: Incorrect. A system can follow a method, but the laptop is not a method.
+- id: lr-rody-ponyatiy-24
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - work
+  - system
+  prompt: The work is performed by ___.
+  options:
+  - text: a system
+    correct: true
+    explanation: Correct. Only a system can act. Work is its action over a period of time.
+  - text: a description
+    correct: false
+    explanation: Incorrect. A description does not do anything by itself.
+  - text: a document
+    correct: false
+    explanation: Incorrect. A document only stores a description. It does not act.
+  - text: a method
+    correct: false
+    explanation: Incorrect. A method is a way of doing something. The system follows it.
+- id: lr-rody-ponyatiy-01
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - document
+  prompt: 'Which kind does each object belong to: system, description, or document?'
+  categories:
+  - system
+  - description
+  - document
+  options:
+  - text: vacuum cleaner
+    category: system
+    explanation: The motor and fan create airflow, and the filter traps dust. Together, they allow the vacuum cleaner to clean. This is a system.
+  - text: vacation packing checklist
+    category: description
+    explanation: The checklist only lists what to pack. It does not do anything by itself. It is a description.
+  - text: file containing a rental agreement
+    category: document
+    explanation: The file stores the text of the agreement, so it carries a description. It is a document.
+  - text: coffee machine
+    category: system
+    explanation: The pump sends water through the heater to the brewing unit. These parts work together to make coffee. This is a system.
+  - text: rules of chess
+    category: description
+    explanation: The rules contain statements about the game and do not do anything by themselves. They are a description.
+- id: lr-rody-ponyatiy-02
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - work
+  prompt: 'Which kind does each object belong to: system, method, or work?'
+  categories:
+  - system
+  - method
+  - work
+  options:
+  - text: bicycle
+    category: system
+    explanation: The chain transfers force from the pedals to the wheel. The parts of the bicycle work together as it moves. This is a system.
+  - text: spaced repetition method
+    category: method
+    explanation: This is a way of doing something that you can use repeatedly. It is a method.
+  - text: the faucet washer replacement that Petrov, the plumber, performed yesterday using a tried-and-tested procedure
+    category: work
+    explanation: The example names who did it, the procedure they followed, and when they did it. It is one instance of work.
+  - text: memorization technique based on associations
+    category: method
+    explanation: This is a way of doing something that you can repeat many times. It is a method.
+  - text: radio receiver
+    category: system
+    explanation: The antenna receives a signal, and the electronic components convert it into a signal for the speaker. This is a system.
+- id: lr-rody-ponyatiy-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - state
+  - characteristic
+  prompt: 'Which kind does each object belong to: system, state, or characteristic?'
+  categories:
+  - system
+  - state
+  - characteristic
+  options:
+  - text: tank capacity
+    category: characteristic
+    explanation: Capacity is an aspect of the tank that you can measure. It is a characteristic.
+  - text: 'refrigerator right now: door open, 9 °C inside'
+    category: state
+    explanation: The example refers to the refrigerator with its current door position and temperature, not just to the refrigerator itself. It is a state.
+  - text: laptop
+    category: system
+    explanation: The processor, memory, and screen work together to process and display data. This is a system.
+  - text: suitcase weight
+    category: characteristic
+    explanation: Weight is an aspect of the suitcase that you can measure. It is a characteristic.
+  - text: 'kettle right now: water boiling at 100 °C'
+    category: state
+    explanation: 'The example refers to the kettle with its current values: the water is boiling and its temperature is 100 °C. It is a state, not just the kettle itself.'
+- id: lr-rody-ponyatiy-07
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - system
+  - work
+  - method
+  prompt: 'Which kind does each object belong to: document, system, work, or method?'
+  categories:
+  - document
+  - system
+  - work
+  - method
+  options:
+  - text: attendance register
+    category: document
+    explanation: The register holds records. It is a document, not work or a method.
+  - text: toaster
+    category: system
+    explanation: The heating elements and the controller work together to toast bread. This is a system.
+  - text: the yard cleanup that Ahmed, the groundskeeper, performed last Saturday from 10 a.m. to noon, working section by section
+    category: work
+    explanation: The example names who did it, how they did it, and when they did it. It is one instance of work.
+  - text: Five Whys method
+    category: method
+    explanation: This is a reusable way of doing something. It is a method.
+  - text: encyclopedia volume
+    category: document
+    explanation: The volume is a physical object that holds text. It is a document.
+- id: lr-rody-ponyatiy-09
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: Which item does not belong?
+  options:
+  - text: laptop
+    correct: false
+    explanation: The processor, memory, and screen work together to process and display data. This is a system.
+  - text: coffee machine
+    correct: false
+    explanation: The pump sends water through the heater to the brewing unit. These parts work together to make coffee. This is a system.
+  - text: bicycle
+    correct: false
+    explanation: The chain transfers force from the pedals to the wheel. The parts of the bicycle work together as it moves. This is a system.
+  - text: rules of chess
+    correct: true
+    explanation: Yes. The rules are a description. They consist of statements that do not do anything by themselves, while the other three objects work.
+- id: lr-rody-ponyatiy-10
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - document
+  prompt: Which item does not belong?
+  options:
+  - text: vacation packing checklist
+    correct: false
+    explanation: 'No. The checklist is a description: a list of statements that does not do anything by itself.'
+  - text: rules of chess
+    correct: false
+    explanation: No. Like the other sets of statements in the list, the rules are a description.
+  - text: theory of evolution
+    correct: false
+    explanation: 'No. The theory is a description: a set of statements about the living world.'
+  - text: file containing a rental agreement
+    correct: true
+    explanation: Yes. The file is a document. It holds a description but is not itself a description.
+- id: lr-rody-ponyatiy-11
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - work
+  prompt: Which item does not belong?
+  options:
+  - text: Eisenhower method
+    correct: false
+    explanation: No. This is a reusable way of doing something. It is a method.
+  - text: technique for quick mental arithmetic
+    correct: false
+    explanation: No. This is a way of doing something that you can use repeatedly. It is a method.
+  - text: memorization technique based on associations
+    correct: false
+    explanation: 'No, this is also a method: a repeatable way of doing something.'
+  - text: Mom making borscht today from 5 to 6 p.m. using Grandma's recipe
+    correct: true
+    explanation: 'Yes, this is work: it specifies who does it, how, and when, for a single instance. The other options are methods that can be used repeatedly.'
+- id: lr-rody-ponyatiy-12
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which one does not belong?
+  options:
+  - text: suitcase weight
+    correct: false
+    explanation: No, weight is a measurable aspect of the suitcase. It is a characteristic.
+  - text: tank volume
+    correct: false
+    explanation: No, volume is a measurable aspect of the tank. It is a characteristic.
+  - text: route length
+    correct: false
+    explanation: No, length is a measurable aspect of the route. It is a characteristic.
+  - text: vacuum cleaner
+    correct: true
+    explanation: The motor and fan create airflow, and the filter traps dust. Together, they make cleaning possible. This is a system.
+- id: lr-rody-ponyatiy-13
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - role in the work
+  prompt: Which one does not belong?
+  options:
+  - text: vacuum cleaner
+    correct: false
+    explanation: The motor and fan create airflow, and the filter traps dust. Together, they make cleaning possible. This is a system.
+  - text: laptop
+    correct: false
+    explanation: The processor, memory, and screen work together to process and display data. This is a system.
+  - text: toaster
+    correct: false
+    explanation: The heating elements and controller work together to toast bread. This is a system.
+  - text: resource
+    correct: true
+    explanation: 'Yes, a resource is a role in the work: it tells you how a thing takes part in that work. The words “vacuum cleaner,” “laptop,” and “toaster” tell you what the thing is.'
+- id: lr-rody-ponyatiy-14
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - role in the work
+  prompt: Which one does not belong?
+  options:
+  - text: file containing a lease agreement
+    correct: false
+    explanation: No, the file carries the text. It is a document.
+  - text: encyclopedia volume
+    correct: false
+    explanation: No, the volume carries information. It is a document.
+  - text: attendance register
+    correct: false
+    explanation: No, the register holds records. It is a document.
+  - text: object of the work
+    correct: true
+    explanation: 'Yes, the object of the work is a role in the work, not a kind. The other options are things that carry information: they are documents.'
+- id: lr-rody-ponyatiy-23
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  prompt: An engineer drew the laptop's boundary at its casing. The power board sits inside and distributes voltage to the components. The power adapter sits outside and connects by cable. What counts as part of the laptop within that boundary?
+  options:
+  - text: Power board
+    correct: true
+    explanation: The board sits inside the casing and helps the laptop operate.
+  - text: Power adapter
+    correct: false
+    explanation: The adapter connects from outside. Supplying power through a cable does not put the adapter inside the chosen boundary.
+  - text: Power circuit diagram in the manual
+    correct: false
+    explanation: The diagram describes how the device is built.

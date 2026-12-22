@@ -1,0 +1,430 @@
+collection: '250318'
+block: t14
+title: Practice Session 14
+domain: general
+tasks:
+- id: lr-250318-t14-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: developing a company strategy
+    correct: false
+    explanation: No. This is work that involves planning the organization's future actions.
+  - text: managing projects
+    correct: false
+    explanation: 'No. This is work: organizing and coordinating the team''s work.'
+  - text: testing software
+    correct: false
+    explanation: 'No. This is work: checking that the system functions.'
+  - text: engineer
+    correct: true
+    explanation: Yes. An engineer is a role, not work. The role involves designing and developing technologies.
+  - text: conducting market research
+    correct: false
+    explanation: 'No. This is work: studying consumer preferences.'
+- id: lr-250318-t14-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: analyst
+    correct: false
+    explanation: No. This is a role that involves processing information.
+  - text: marketer
+    correct: false
+    explanation: No. This is a role that involves researching markets and promoting products.
+  - text: department head
+    correct: true
+    explanation: Yes. This is a job position with managerial authority, not a role.
+  - text: instructor
+    correct: false
+    explanation: No. This is a role that involves sharing knowledge.
+  - text: programmer
+    correct: false
+    explanation: No. This is a role that involves writing code.
+- id: lr-250318-t14-03
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: chief financial officer, chief engineer, department head.'
+  options:
+  - text: Director of development
+    correct: true
+    explanation: Yes. The director of development oversees strategic initiatives. This list contains job positions.
+  - text: Architect
+    correct: false
+    explanation: No. Architect is a role, but this list contains job positions.
+  - text: Chief operating officer
+    correct: true
+    explanation: Yes. The chief operating officer oversees internal processes. This list contains job positions.
+- id: lr-250318-t14-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  - AI agent
+  - agent
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: person, AI agent, collective intelligence.'
+  options:
+  - text: Robot
+    correct: true
+    explanation: Yes. A robot is an agent that follows algorithms to carry out tasks. This list contains role performers.
+  - text: Chart
+    correct: false
+    explanation: No. A chart is a description. The paper or file that holds it is a document. This list contains role performers.
+  - text: Animal
+    correct: true
+    explanation: Yes. An animal performs specific roles in ecosystems. This list contains role performers.
+- id: lr-250318-t14-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  - technology
+  prompt: 'Classify each of the following as a document, description, system, or technology:'
+  categories:
+  - document
+  - description
+  - system
+  - technology
+  options:
+  - text: Customer database export file
+    category: document
+    explanation: This is a document.
+  - text: Customer records in a database
+    category: description
+    explanation: This is a description.
+  - text: Server hardware
+    category: system
+    explanation: This is a system.
+  - text: Blockchain
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t14-05
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  - technology
+  prompt: 'Classify each of the following as a document, description, system, or technology:'
+  categories:
+  - document
+  - description
+  - system
+  - technology
+  options:
+  - text: Customer database export file
+    category: document
+    explanation: The export file is a document because it stores the data. The description is the content, not the file itself.
+  - text: Customer records in a database
+    category: description
+    explanation: The customer records are a description because they contain the information about the customers. The document is the medium that holds that information.
+  - text: Server hardware
+    category: system
+    explanation: Server hardware is a system because it is a physical object that operates. It is not a document because it does not serve as the medium for a description.
+  - text: Blockchain
+    category: technology
+    explanation: Blockchain is a technology because it combines several methods. It is not an operating system in its own right, but a way to build one.
+- id: lr-250318-t14-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role performer
+  - tool
+  - method
+  - system
+  prompt: 'Classify each of the following as a role performer, tool, method, or system:'
+  categories:
+  - role performer
+  - tool
+  - method
+  - system
+  options:
+  - text: Food delivery robot
+    category: role performer
+    explanation: This is a role performer.
+  - text: Graphics tablet for a designer
+    category: tool
+    explanation: This is a tool.
+  - text: A/B testing
+    category: method
+    explanation: This is a method.
+  - text: Apple ecosystem
+    category: system
+    explanation: This is a system.
+- id: lr-250318-t14-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role performer
+  - tool
+  - method
+  - system
+  prompt: 'Classify each of the following as a role performer, tool, method, or system:'
+  categories:
+  - role performer
+  - tool
+  - method
+  - system
+  options:
+  - text: Food delivery robot
+    category: role performer
+    explanation: The delivery robot is a role performer because it is a system that performs the role of a courier. It is not a tool in this example because it acts on its own.
+  - text: Graphics tablet for a designer
+    category: tool
+    explanation: A graphics tablet is a tool because it helps the designer do their work. It is not a role performer because it does not make decisions on its own.
+  - text: A/B testing
+    category: method
+    explanation: A/B testing is a method because it helps you test which approach to take. It is not a tool because it is a sequence of actions, not an object.
+  - text: Apple ecosystem
+    category: system
+    explanation: The Apple ecosystem is a system because it exists and operates as a whole. It is not a method because it is not a way of doing something.
+- id: lr-250318-t14-07
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - self-development
+  prompt: How do the concepts of "self-fulfillment", "society", "value", and "recognition" relate to one another?
+  options:
+  - text: Self-fulfillment is possible only through recognition from society, and a person's value comes from outside.
+    correct: false
+    explanation: Incorrect. Recognition can follow from self-fulfillment, but it is not the only factor. People create their own value.
+  - text: People determine their own value, but recognition from society can deepen their sense of self-fulfillment.
+    correct: true
+    explanation: Correct. Self-fulfillment is an internal process, but recognition helps people feel that they matter.
+- id: lr-250318-t14-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - mastery
+  prompt: How do the concepts of "learning", "professionalism", "change", and "adaptation" relate to one another?
+  options:
+  - text: Professionalism is the final level of mastery. Once you reach it, there is no point in learning more.
+    correct: false
+    explanation: Incorrect. The world keeps changing, and professionals keep learning and adapting.
+  - text: Learning helps you develop professionalism, which lets you adapt quickly to change.
+    correct: true
+    explanation: Correct. Lifelong learning gives people a competitive advantage and helps them succeed.
+- id: lr-250318-t14-09
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - cognitive flexibility
+  prompt: 'Give examples of cognitive flexibility and routine thinking in your work and life:'
+  reference: Cognitive flexibility is the ability to find unconventional solutions. For example, you rearrange your work schedule when new high-priority tasks come up. Routine thinking means following established procedures and using standard solutions. For example, you use proven time management techniques to improve productivity.
+  rubric: []
+- id: lr-250318-t14-10
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - motivation
+  prompt: 'Give examples of self-motivation and external motivation that help you reach your goals:'
+  reference: Self-motivation is the internal motivation to move forward. For example, you learn a foreign language because it broadens your horizons. External motivation comes from incentives outside yourself. For example, you work on a project to earn a bonus or receive praise from your manager.
+  rubric: []
+- id: lr-250318-t14-11
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - time investment
+  - time accounting
+  prompt: Explain how time investment, time accounting, and work-life balance relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: Time investment means deliberately allocating time to priority tasks. Time accounting helps you see how effectively you use your time, which directly affects your work-life balance. For example, a specialist tracks their time and reviews their activities. They notice that routine tasks take too much time, so they delegate those tasks to free up time for family and personal projects.'
+  rubric: []
+- id: lr-250318-t14-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - strategizing
+  - practice
+  prompt: Explain how the practice of strategizing, decision-making, and career development relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: The practice of strategizing helps you clarify your long-term goals and adjust your course. You make more deliberate decisions, which shape your career development. For example, a specialist regularly reviews their career options and plans their next steps. They choose the most promising projects and advance faster within the company.'
+  rubric: []
+- id: lr-250318-t14-13
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - system
+  - characteristic
+  prompt: Explain the difference between a "system" and a "system characteristic".
+  parts:
+  - question: System.
+    reference: A system is a physical whole that operates, such as a car or a business. It consists of subsystems and is itself part of a supersystem.
+  - question: System characteristic.
+    reference: A system characteristic is a measurable aspect of a system, such as a car's speed. A description records the value of the characteristic, such as 90 km/h.
+  rubric: []
+- id: lr-250318-t14-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - description
+  - document
+  prompt: Explain the difference between a "description" and a "document".
+  parts:
+  - question: Description.
+    reference: 'A description is information that records an object''s properties or state, independently of the medium that holds it. For example, "Car price: 2 million rubles" is a description. The price itself is a characteristic.'
+  - question: Document.
+    reference: A document is the physical medium that holds a description, such as a report or contract. It lets you preserve and share the information.
+  rubric: []
+- id: lr-250318-t14-01
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  - role
+  prompt: An engineer acted as an expert today. Which item identifies completed work?
+  options:
+  - text: The drawing review the engineer finished this morning
+    correct: true
+    explanation: This identifies who did the work, what they did, and when.
+  - text: The role of expert
+    correct: false
+    explanation: The role defines the contribution the engineer is assigned to make.
+  - text: The plan for tomorrow's reviews
+    correct: false
+    explanation: The plan describes an intention.
+- id: lr-250318-t14-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  - job position
+  prompt: The staffing plan lists Maksim as a programmer. On Tuesday, he helps a newcomer as a mentor. On Wednesday, he will check the build as a tester. Which term in the scenario identifies his job position?
+  options:
+  - text: Programmer
+    correct: true
+    explanation: This is the job position the staffing plan lists for Maksim.
+  - text: Mentor
+    correct: false
+    explanation: This is his responsibility on Tuesday.
+  - text: Tester
+    correct: false
+    explanation: This is his responsibility on Wednesday.
+- id: lr-250318-t14-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  - job position
+  prompt: The meeting secretary records decisions. Mikhail holds the job position of director of operations. At the meeting, he took on the secretary's responsibility and wrote down the decisions. Who performed the role of secretary?
+  options:
+  - text: Mikhail
+    correct: true
+    explanation: A specific employee took on the responsibility and carried it out.
+  - text: The job position of director of operations
+    correct: false
+    explanation: The job position identifies a place in the staffing structure.
+  - text: The meeting minutes
+    correct: false
+    explanation: The minutes record the decisions.
+- id: lr-250318-t14-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  prompt: On Tuesday, Ivan led the discussion. On Wednesday, he will record the decisions, and Anna will take over the discussion. What happens to the meeting facilitator role on Wednesday?
+  options:
+  - text: The role stays the same, but the role performer changes
+    correct: true
+    explanation: The discussion still needs a meeting facilitator. The responsibility passes from Ivan to Anna.
+  - text: The role changes, but the same person continues to lead the discussion
+    correct: false
+    explanation: Anna now leads the discussion.
+  - text: The responsibility for leading the discussion ends
+    correct: false
+    explanation: Someone still has that responsibility.
+- id: lr-250318-t14-05
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  prompt: An archivist transferred the text of a contract from paper to a file without changing its meaning. What stayed the same when the medium changed?
+  options:
+  - text: The content of the contract
+    correct: true
+    explanation: The contract states the same obligations for both parties.
+  - text: The signed sheet of paper
+    correct: false
+    explanation: The file now takes the place of the sheet of paper.
+  - text: The archive scanner
+    correct: false
+    explanation: The archivist used the scanner to transfer the text.
+- id: lr-250318-t14-06
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - tool
+  prompt: A courier uses a robot for deliveries. An engineer studies how the robot's sensors and drive system work. Which question examines how the robot is built as a system?
+  options:
+  - text: Which components work together to let the robot steer around an obstacle?
+    correct: true
+    explanation: Signals from the sensors affect how the drive system operates. The question looks at how the parts work together as a whole.
+  - text: Which parcels does the courier deliver with the robot?
+    correct: false
+    explanation: The courier uses the robot as a tool for delivery.
+  - text: What kind of energy did they track the robot using during the trip?
+    correct: false
+    explanation: The question concerns a resource the robot used during the trip.

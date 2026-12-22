@@ -1,0 +1,535 @@
+collection: '250318'
+block: t12
+title: Practice Session 12
+domain: general
+tasks:
+- id: lr-250318-t12-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: power plant
+    correct: false
+    explanation: No, this is a physical object that occupies space and generates electricity.
+  - text: bridge
+    correct: false
+    explanation: No, this is a physical object that provides a transport link.
+  - text: satellite
+    correct: false
+    explanation: No, this is a physical object used for communication and navigation.
+  - text: market value of a building
+    correct: true
+    explanation: Yes, this is a characteristic of the building (a measurable aspect), not a system. The description records its value, such as 10 million rubles.
+  - text: oil rig
+    correct: false
+    explanation: No, this is a physical object used to extract resources.
+- id: lr-250318-t12-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: mass of a car
+    correct: false
+    explanation: No, this is a characteristic of a physical object.
+  - text: battery charge level
+    correct: false
+    explanation: No, this is a numerical characteristic of the power supply system.
+  - text: engine temperature
+    correct: false
+    explanation: No, this is a characteristic of the engine.
+  - text: operating manual
+    correct: true
+    explanation: 'Yes, this is a document, not a characteristic. The document carries the description: the operating instructions.'
+  - text: range of a radar station
+    correct: false
+    explanation: No, this characteristic describes what the system can do.
+- id: lr-250318-t12-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: developing a company strategy
+    correct: false
+    explanation: No, this is work that involves planning the organization's future actions.
+  - text: managing projects
+    correct: false
+    explanation: 'No, this is work: organizing and coordinating the team''s work.'
+  - text: testing software
+    correct: false
+    explanation: 'No, this is work: checking that the system functions.'
+  - text: engineer
+    correct: true
+    explanation: Yes, this is a role, not work. The role involves designing and developing technology.
+  - text: conducting market research
+    correct: false
+    explanation: 'No, this is work: studying consumer preferences.'
+- id: lr-250318-t12-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  - intelligence
+  - characteristic
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: a car, a personality, an enterprise.'
+  options:
+  - text: Intelligence
+    correct: true
+    explanation: Yes, intelligence is a functional subsystem of a personality, so it is also a system. This list contains only systems.
+  - text: Characteristic
+    correct: false
+    explanation: No, a characteristic is a property of a system. This list contains only systems.
+  - text: Ecosystem
+    correct: true
+    explanation: Yes, an ecosystem brings together different elements and processes. It belongs on this list of systems.
+- id: lr-250318-t12-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: the value of a car, a person''s age, the temperature of water.'
+  options:
+  - text: Mass of an object
+    correct: true
+    explanation: Yes, mass is a characteristic of an object. The other items on the list are also characteristics.
+  - text: File
+    correct: false
+    explanation: No, a file is a document, not a characteristic.
+  - text: Density of a substance
+    correct: true
+    explanation: Yes, density is a characteristic of a substance. The other items on the list are also characteristics.
+- id: lr-250318-t12-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - project
+  - method
+  - work product
+  - agent
+  prompt: 'Classify each of the following as a project, a method, a work product, or an agent:'
+  categories:
+  - project
+  - method
+  - work product
+  - agent
+  options:
+  - text: Developing a new mobile app
+    category: project
+    explanation: This is a project.
+  - text: Kanban
+    category: method
+    explanation: This is a method.
+  - text: Prototype of a new product
+    category: work product
+    explanation: This is a work product.
+  - text: AI support agent (chatbot)
+    category: agent
+    explanation: This is an agent.
+- id: lr-250318-t12-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - project
+  - method
+  - work product
+  - agent
+  prompt: 'Classify each of the following as a project, a method, a work product, or an agent:'
+  categories:
+  - project
+  - method
+  - work product
+  - agent
+  options:
+  - text: Developing a new mobile app
+    category: project
+    explanation: Developing the app is a project because it is a temporary activity with a unique result. It is the work itself, not a method for doing it.
+  - text: Kanban
+    category: method
+    explanation: Kanban is a method because it is a way to organize work. It is not a project because it has no single result or deadline.
+  - text: Prototype of a new product
+    category: work product
+    explanation: 'A prototype is a work product because it is an observable result of work. It is not a method: you can show the prototype itself, but you cannot show a way of working as an object.'
+  - text: AI support agent (chatbot)
+    category: agent
+    explanation: An AI support agent is an agent because it is a running program that replies to people on its own. It is a system that acts, not a method for acting.
+- id: lr-250318-t12-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: 'Classify each of the following as a system characteristic, a system, work, or a role:'
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Website loading speed
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: AWS virtual infrastructure
+    category: system
+    explanation: This is a system.
+  - text: Running a marketing campaign
+    category: work
+    explanation: This is work.
+  - text: Product manager
+    category: role
+    explanation: This is a role.
+- id: lr-250318-t12-07
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: 'Classify each of the following as a system characteristic, a system, work, or a role:'
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Website loading speed
+    category: system characteristic
+    explanation: Loading speed is a system characteristic because you can measure it for the website. It is not a system because it does not do anything on its own.
+  - text: AWS virtual infrastructure
+    category: system
+    explanation: AWS virtual infrastructure is a system because it exists and operates. It is an operating object, not a characteristic.
+  - text: Running a marketing campaign
+    category: work
+    explanation: 'Running a campaign is work because it is an action that takes place over a period of time. It is not a role: a role is a functional position, not an action.'
+  - text: Product manager
+    category: role
+    explanation: Product manager is a role because it is a functional position with its own tasks. It is not work because it is not an action that takes place over a period of time.
+- id: lr-250318-t12-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - culture
+  prompt: How do the concepts "company," "corporate culture," "values," and "effectiveness" relate to one another?
+  options:
+  - text: Effectiveness depends only on finances, and company values are just a marketing tactic.
+    correct: false
+    explanation: Incorrect. Corporate culture and values influence employee engagement, which affects business effectiveness.
+  - text: A company's values shape its corporate culture, and that culture affects its effectiveness.
+    correct: true
+    explanation: Correct. Clearly stated values help build a cohesive team that works more productively.
+- id: lr-250318-t12-09
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  prompt: How do the concepts "leadership," "management," "influence," and "authority" relate to one another?
+  options:
+  - text: Management is the same as leadership, and authority is only a matter of formal status.
+    correct: false
+    explanation: Incorrect. Leadership is the ability to influence without coercion. Management uses both formal and informal tools.
+  - text: Leadership relies on influence and authority. Management relies on tools for coordination.
+    correct: true
+    explanation: Correct. An effective leader does more than manage processes. They influence others by building trust and earning authority.
+- id: lr-250318-t12-10
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - second brain
+  - creative pipeline
+  prompt: 'Give examples of a second brain and a personal creative pipeline that you use in your life:'
+  reference: A second brain is a system that extends your ability to remember and think. For example, you can use Notion or Google Keep to store ideas, notes, and plans. A personal creative pipeline is an organized process for working with information, turning it into knowledge, and developing new insights. First, you take in information by reading books, listening to lectures, or watching educational videos. Then you capture important ideas in notes. Later, you analyze these notes and develop them into drafts that help you organize your thoughts and form hypotheses. You turn some drafts into seeds for later use. You develop the best seeds into public articles, blog posts, or other creative work. For example, you can take notes on what you learn, work through them by thinking systematically in writing, and share your conclusions on a personal blog or in a professional community.
+  rubric: []
+- id: lr-250318-t12-11
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - agency
+  - autonomy
+  prompt: 'Give examples of agency and autonomy in your life:'
+  reference: Agency is the ability of a system, such as a person, to set its own goals and act to achieve them. Career planning is an everyday example. You deliberately choose what to study, whether to change jobs, or which skills to develop based on your goals. Autonomy is the ability of a system to function without outside intervention. For example, a smartwatch can track health data and send reminders to exercise without anyone prompting it.
+  rubric: []
+- id: lr-250318-t12-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - strategizing
+  prompt: Explain how leadership, systemic development, and a company's long-term effectiveness relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Leadership sets the direction for an organization''s development. When a company takes a systemic approach to employee development, it improves its long-term effectiveness. For example, a leader who builds a learning culture and introduces strategizing practices creates conditions for both the company and its employees to grow.'
+  rubric: []
+- id: lr-250318-t12-13
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - method
+  - mastery
+  prompt: Explain how managing methods, professional mastery, and career advancement relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Managing methods helps people work effectively. Using methods deliberately builds professional mastery, which helps people advance in their careers. For example, an engineer who masters advanced design methods and applies them at work advances faster and becomes a lead specialist.'
+  rubric: []
+- id: lr-250318-t12-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - document
+  - work
+  prompt: Explain the difference between a "document" and "work."
+  parts:
+  - question: Document.
+    reference: A document, such as a report or a contract, is a physical carrier of information. It contains descriptions or data and records knowledge.
+  - question: Work.
+    reference: Work is a sequence of actions that unfolds over time to achieve a specific goal, such as developing a product.
+  rubric: []
+- id: lr-250318-t12-15
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - description
+  - theory
+  prompt: Explain the difference between a "description" and a "theory."
+  parts:
+  - question: Description.
+    reference: 'A description records observed data about the properties or states of objects. For example, "Car value: 2 million rubles" is a description. The value itself is a characteristic.'
+  - question: Theory.
+    reference: A theory provides scientific explanations for phenomena in the physical world. It also provides rules for describing parts of that world, carrying out a method, or both.
+  rubric: []
+- id: lr-250318-t12-01
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: A test measured the allowable load on a bridge. Which characteristic can you compare across two bridges?
+  options:
+  - text: Load capacity of the bridge
+    correct: true
+    explanation: You can express this characteristic in tonnes.
+  - text: Bridge over a river
+    correct: false
+    explanation: This is the whole structure that underwent the test.
+  - text: Bridge support
+    correct: false
+    explanation: This is a part of the structure.
+- id: lr-250318-t12-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: What can you show as the carrier of the battery charge record?
+  options:
+  - text: Charging log file
+    correct: true
+    explanation: The file holds the record.
+  - text: Charge level
+    correct: false
+    explanation: This is the characteristic that the record measures.
+  - text: Conclusion about whether the battery works properly
+    correct: false
+    explanation: This is what the conclusion says, not what carries it.
+- id: lr-250318-t12-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: During testing, an engineer checked a sensor against a reference standard from 9 to 10 a.m. Identify the action that took place during that hour.
+  options:
+  - text: Checking the sensor from 9 to 10 a.m.
+    correct: true
+    explanation: This names the action that the engineer performed during a specific period.
+  - text: Engineer
+    correct: false
+    explanation: This names the person who performed the action.
+  - text: Reference standard for comparison
+    correct: false
+    explanation: The engineer used the reference standard to check the sensor.
+- id: lr-250318-t12-04
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  - intelligence
+  - characteristic
+  prompt: 'Choose which concepts you can add to this list: a car, a personality, an enterprise.'
+  options:
+  - text: Intelligence
+    correct: true
+    explanation: Yes, intelligence is a functional subsystem of a personality, so it is also a system. This list contains only systems.
+  - text: Characteristic
+    correct: false
+    explanation: No, a characteristic is a property of a system. This list contains only systems.
+  - text: Ecosystem
+    correct: true
+    explanation: Yes, an ecosystem brings together different elements and processes. It belongs on this list of systems.
+- id: lr-250318-t12-05
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  prompt: 'Choose which concepts you can add to this list: the value of a car, a person''s age, the temperature of water.'
+  options:
+  - text: Mass of an object
+    correct: true
+    explanation: Yes, mass is a characteristic of an object. The other items on the list are also characteristics.
+  - text: File
+    correct: false
+    explanation: No, a file is a document, not a characteristic.
+  - text: Density of a substance
+    correct: true
+    explanation: Yes, density is a characteristic of a substance. The other items on the list are also characteristics.
+- id: lr-250318-t12-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A technician received a model of a part and used a printer to make a prototype for the testers. The testers later prepared a report. Focus on the technician's work. Identify the input the technician received for processing, the tool they used, and the work product they handed over.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Model of the part
+    category: input
+    explanation: The technician received this input for processing and used its contents to produce the result.
+  - text: Workshop printer
+    category: tool
+    explanation: The technician used this tool to produce the result.
+  - text: Prototype for testing
+    category: output
+    explanation: The technician made this and handed it over. It can serve a different purpose in the next piece of work.
+- id: lr-250318-t12-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: 'Classify each of the following as a system characteristic, a system, work, or a role:'
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Website loading speed
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: AWS virtual machine infrastructure
+    category: system
+    explanation: This is a system.
+  - text: Checking the website against a list of requirements, which the engineer did in the morning
+    category: work
+    explanation: This specifies the action, who performed it, and when.
+  - text: Release coordinator appointed by the team
+    category: role
+    explanation: The team assigned this person to coordinate the release.
+- id: lr-250318-t12-04
+  edition: 3
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Build a list of systems. Start with a car, a power plant, and an enterprise, and add every option that fits.
+  options:
+  - text: Machine tool with a drive and a feed mechanism
+    correct: true
+    explanation: The drive and feed mechanism work together to move the tool and the workpiece.
+  - text: Machining accuracy of the machine tool
+    correct: false
+    explanation: Accuracy is a measurable characteristic of the machine tool.
+  - text: Factory with operating production lines and a warehouse
+    correct: true
+    explanation: The lines produce goods. The warehouse receives the goods and prepares them for shipment.
+- id: lr-250318-t12-07
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - work
+  - role
+  prompt: Sort the examples into the categories "system characteristic," "system," "work," and "role."
+  categories:
+  - system characteristic
+  - system
+  - work
+  - role
+  options:
+  - text: Web page load time
+    category: system characteristic
+    explanation: Load time lets you compare how quickly pages become available to the user.
+  - text: Website infrastructure with an application server and a database
+    category: system
+    explanation: The application server uses the database to respond to requests to the website.
+  - text: Checking the website against a list of requirements, which the engineer did in the morning
+    category: work
+    explanation: This specifies the action, who performed it, and when.
+  - text: Release coordinator
+    category: role
+    explanation: This is the role of the person who coordinates the release with everyone doing the work.

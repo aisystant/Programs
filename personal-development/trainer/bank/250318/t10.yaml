@@ -1,0 +1,638 @@
+collection: '250318'
+block: t10
+title: Practice Session 10
+domain: general
+tasks:
+- id: lr-250318-t10-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  - AI agent
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: repair technician
+    correct: true
+    explanation: Yes. This is a role a person performs. The other items are technical systems.
+  - text: AI agent
+    correct: false
+    explanation: No. This is an agent that can perform specific tasks.
+  - text: robotic manipulator
+    correct: false
+    explanation: No. This is a mechanical agent that performs specified operations.
+  - text: voice assistant
+    correct: false
+    explanation: No. This is a software agent that interacts with the user.
+  - text: automated industrial machine
+    correct: false
+    explanation: No. This is a device that performs automated actions.
+- id: lr-250318-t10-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: statistical analysis method
+    correct: false
+    explanation: No. This is a method for processing data.
+  - text: algorithmic optimization
+    correct: false
+    explanation: No. This is a method for finding the best solutions.
+  - text: numerical analysis
+    correct: false
+    explanation: No. This is a method for mathematical modelling.
+  - text: machine learning method
+    correct: false
+    explanation: No. This is a way to analyze large datasets.
+  - text: data analyst
+    correct: true
+    explanation: Yes. This is a role a person performs, not a method.
+- id: lr-250318-t10-03
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts fit in this list and explain your choice in writing: speed, accuracy, reliability.'
+  options:
+  - text: Flexibility
+    correct: true
+    explanation: Yes. Flexibility is a system characteristic that describes how well a system can adapt. This list contains only system characteristics.
+  - text: Device
+    correct: false
+    explanation: No. A device is a physical object. This list contains only system characteristics.
+  - text: Scalability
+    correct: true
+    explanation: Yes. Scalability is a characteristic that indicates how much a system can change in size. This list contains only system characteristics.
+- id: lr-250318-t10-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - work
+  prompt: 'Choose which concepts fit in this list and explain your choice in writing: experimentation, testing, data analysis.'
+  options:
+  - text: Verification
+    correct: true
+    explanation: Yes. Verification is the work of checking whether something meets requirements. This list contains only types of work.
+  - text: Technology
+    correct: false
+    explanation: No. A technology is a set of methods. This list contains only types of work.
+  - text: Validation
+    correct: true
+    explanation: Yes. Validation is the work of confirming that solutions are correct. This list contains only types of work.
+- id: lr-250318-t10-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: 'Classify each item as a financial instrument, a system characteristic, a system, or a role:'
+  categories:
+  - financial instrument
+  - system characteristic
+  - system
+  - role
+  options:
+  - text: Company shares traded on a stock exchange
+    category: financial instrument
+    explanation: This is a financial instrument.
+  - text: Business liquidity
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Bank
+    category: system
+    explanation: This is a system.
+  - text: Investment analyst
+    category: role
+    explanation: This is a role.
+- id: lr-250318-t10-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: 'Classify each item as a financial instrument, a system characteristic, a system, or a role:'
+  categories:
+  - financial instrument
+  - system characteristic
+  - system
+  - role
+  options:
+  - text: Company shares traded on a stock exchange
+    category: financial instrument
+    explanation: Shares are a financial instrument because investors trade them as securities on a stock exchange. Shares are an investment, not a system that does work.
+  - text: Business liquidity
+    category: system characteristic
+    explanation: Liquidity is a system characteristic because you can measure it for a business. It is not a system because it does not do anything on its own.
+  - text: Bank
+    category: system
+    explanation: A bank is a system because it exists and operates. It is the entity that does the work, not a characteristic of that entity.
+  - text: Investment analyst
+    category: role
+    explanation: 'Investment analyst is a role because it names a functional position in the work. The position is not a system: it does not do the work on its own. A person fills it.'
+- id: lr-250318-t10-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - method
+  - agent
+  - document
+  prompt: 'Classify each item as a resource, a description, a method, or an agent:'
+  categories:
+  - resource
+  - description
+  - method
+  - agent
+  options:
+  - text: Company capital
+    category: resource
+    explanation: 'This is a resource: the company uses it in its work.'
+  - text: Profit and loss statement
+    category: description
+    explanation: This is a description. On paper or in a file, it is a document.
+  - text: Lean Startup
+    category: method
+    explanation: This is a method.
+  - text: Chatbot that analyzes customer data
+    category: agent
+    explanation: This is an agent.
+- id: lr-250318-t10-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - method
+  - agent
+  - document
+  prompt: 'Classify each item as a resource, a description, a method, or an agent:'
+  categories:
+  - resource
+  - description
+  - method
+  - agent
+  options:
+  - text: Company capital
+    category: resource
+    explanation: 'This is a resource: the company uses it in its work.'
+  - text: Profit and loss statement
+    category: description
+    explanation: This is a description. On paper or in a file, it is a document.
+  - text: Lean Startup
+    category: method
+    explanation: Lean Startup is a method because it gives you a way to launch a venture. It is not the work itself; it is a way to do the work.
+  - text: Chatbot that analyzes customer data
+    category: agent
+    explanation: A chatbot is an agent because it is a running program that acts on its own and analyzes data. It takes action rather than just providing a description.
+- id: lr-250318-t10-07
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - technology
+  - work
+  prompt: How do technology, automation, organizational processes, and savings relate to one another?
+  options:
+  - text: Organizational processes create technologies, and automation makes those processes less efficient.
+    correct: false
+    explanation: Incorrect. Technology helps optimize processes, and automation usually makes them more efficient, not less.
+  - text: Using technology to automate organizational processes improves those processes and saves resources.
+    correct: true
+    explanation: Correct. Automation reduces the cost of routine work, speeds up processes, and makes them more predictable.
+- id: lr-250318-t10-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work
+  prompt: How do learning, skills, experience, and results relate to one another?
+  options:
+  - text: Experience is a skill, and learning does not affect results.
+    correct: false
+    explanation: Incorrect. People develop skills through learning and achieve results by drawing on experience and applying knowledge.
+  - text: Learning develops skills. A person applies those skills at work, the work produces results, and the experience strengthens the skills.
+    correct: true
+    explanation: Correct. Without learning, skills develop slowly. Experience helps people use their skills more effectively.
+- id: lr-250318-t10-09
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - self-development
+  - practice
+  - culture
+  - method
+  prompt: The set of methods and tools that help a person organize their own learning and development effectively is called ___.
+  options:
+  - text: self-development culture
+    correct: true
+    explanation: Yes, this fits.
+  - text: self-development practices
+    correct: true
+    explanation: Yes, this fits.
+  - text: rest
+    correct: false
+    explanation: No. Rest is an important part of life, but it is not a learning method.
+- id: lr-250318-t10-10
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - creative pipeline
+  prompt: The process of finding new solutions, ideas, and concepts is called ___.
+  options:
+  - text: idea generation
+    correct: true
+    explanation: Yes, this fits. You can generate ideas as part of the creative pipeline.
+  - text: intuitive thinking
+    correct: false
+    explanation: No. Intuitive thinking relies more on existing experience and is not enough on its own to find something new.
+  - text: role performer
+    correct: false
+    explanation: No. A role performer is an agent, not a thinking process.
+  - text: memory
+    correct: false
+    explanation: No. Memory is a system for storing information, not a process for generating ideas.
+- id: lr-250318-t10-11
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - modelling
+  - systems thinking
+  - model
+  prompt: 'Give examples of modelling and systems thinking that help you in your life:'
+  reference: Modelling means creating simplified descriptions of reality to understand it and make predictions. For example, a spreadsheet that calculates a family's income and expenses under different assumptions is a financial model. Systems thinking uses systems concepts. It helps you analyze and solve problems by understanding how different factors relate to and affect one another. For example, you can assess how new professional skills affect your career growth and use that assessment to plan your self-development.
+  rubric: []
+- id: lr-250318-t10-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - awareness
+  - attention
+  - fast thinking
+  - slow thinking
+  prompt: 'Give examples from your life where you notice yourself paying attention in the moment (taking a deliberate pause), using fast thinking, or using slow thinking:'
+  reference: Paying attention in the moment means taking a deliberate pause to assess the situation before making a decision. For example, you might pause before replying to an important email to think through your wording. Fast thinking means making decisions intuitively. A driver reacting instantly to an obstacle in the road is an example. Slow thinking means deliberately analyzing information. Studying a complex topic in detail before making an important decision is an example.
+  rubric: []
+- id: lr-250318-t10-13
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - tool
+  prompt: Explain how a musical instrument, sheet music, and a musical performance relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: A musician uses a musical instrument to perform music. The sheet music provides instructions. For example, a pianist reads the sheet music and plays the piece on a piano.'
+  rubric: []
+- id: lr-250318-t10-14
+  edition: 1
+  status: retired
+  format: relate_concepts
+  level: explain
+  concepts:
+  - tool
+  prompt: Explain how a photograph, a camera, and a photo album relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: You use a camera to take a photograph, which you can then keep in an album. For example, a tourist takes pictures of landmarks, prints them, and puts them in a photo album.'
+  rubric: []
+- id: lr-250318-t10-15
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - method
+  - discipline
+  prompt: Explain the difference between a method and a discipline.
+  parts:
+  - question: Method.
+    reference: A method is a way or technique that specifies how to carry out work and produce a result (a work product). A structured interview is one example. A theory provides the principles behind the method.
+  - question: Discipline.
+    reference: A discipline is an area of scientific knowledge, such as biology. It provides the theoretical basis for methods that describe or explain part of the physical world. It also provides a framework for studying different phenomena.
+  rubric: []
+- id: lr-250318-t10-16
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - characteristic
+  - description
+  prompt: Explain the difference between a system characteristic and a description.
+  parts:
+  - question: System characteristic.
+    reference: 'A characteristic is a measurable aspect of a system: what you measure, such as a car''s speed. It is not a description or a record. You use its value to assess the system''s performance or state.'
+  - question: Description.
+    reference: A description makes statements about a subject. It records characteristic values, such as “the car's speed is 90 km/h” or “the product costs 500 rubles.”
+  rubric: []
+- id: lr-250318-t10-17
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - systems thinking
+  - self-development
+  prompt: Task. Which of the following approaches to self-development best reflects the principles of systems thinking? Choose the best statement and explain why the others fit less well.
+  options:
+  - text: Self-development must follow a strict structure, with rigid goals and a fixed plan.
+    correct: false
+    explanation: Rigid goals and a fixed plan conflict with the adaptability and flexibility that complex, rapidly changing systems require. A systems approach calls for adjusting your development plans as you get new information.
+  - text: Self-development is a dynamic process that requires you to review goals regularly and adapt your strategies.
+    correct: true
+    explanation: This option best reflects the principles of systems thinking. It calls for ongoing analysis and adaptation, using feedback, and adjusting your strategy in response to external and internal factors.
+  - text: The more information a person consumes, the faster they develop, even if they do not analyze or organize their knowledge.
+    correct: false
+    explanation: Incorrect. If you do not analyze or organize information and put it into practice, the knowledge remains unused and does not lead to real development. More information does not guarantee better self-development.
+  - text: For effective self-development, you need to build knowledge and put it into practice by applying it to real tasks.
+    correct: false
+    explanation: This statement is correct on its own, but it describes learning through action rather than systems thinking. It does not answer the question as directly.
+- id: lr-250318-t10-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  - AI agent
+  prompt: Which item does not belong in this list?
+  options:
+  - text: repair technician
+    correct: true
+    explanation: Yes. This is a role a person performs. The other items are technical systems.
+  - text: AI agent
+    correct: false
+    explanation: No. This is an agent that can perform specific tasks.
+  - text: robot manipulator
+    correct: false
+    explanation: No. This is a mechanical agent that performs specified operations.
+  - text: voice-controlled assistant
+    correct: false
+    explanation: No. This is a software agent that interacts with the user.
+  - text: automated machine on the production floor
+    correct: false
+    explanation: No. This is a device that performs automated actions.
+- id: lr-250318-t10-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: Which item does not belong in this list?
+  options:
+  - text: statistical analysis method
+    correct: false
+    explanation: No. This is a method for processing data.
+  - text: optimization using an algorithm
+    correct: false
+    explanation: No. This is a method for finding the best solutions.
+  - text: analysis using numerical methods
+    correct: false
+    explanation: No. This is a method for mathematical modelling.
+  - text: machine learning method
+    correct: false
+    explanation: No. This is a way to analyze large datasets.
+  - text: data analyst
+    correct: true
+    explanation: Yes. This is a role a person performs, not a method.
+- id: lr-250318-t10-03
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts fit in this list: speed, accuracy, reliability.'
+  options:
+  - text: Flexibility
+    correct: true
+    explanation: Yes. Flexibility is a system characteristic that describes how well a system can adapt. This list contains only system characteristics.
+  - text: Device
+    correct: false
+    explanation: No. A device is a physical object. This list contains only system characteristics.
+  - text: Scalability
+    correct: true
+    explanation: Yes. Scalability is a characteristic that indicates how much a system can change in size. This list contains only system characteristics.
+- id: lr-250318-t10-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: On Monday, a group of researchers compared new and earlier data using a pairwise comparison method. Which option names the work they completed?
+  options:
+  - text: The group's comparison of the data on Monday
+    correct: true
+    explanation: This names who performed the action, what they did, and when.
+  - text: Pairwise comparison method
+    correct: false
+    explanation: You can use the method again.
+  - text: Plan for next week
+    correct: false
+    explanation: A plan states an intention. It does not confirm that anyone did the work.
+- id: lr-250318-t10-05
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: A bank accepts applications. An employee took on an assignment to assess investments as an analyst. What can you measure, which organization are you examining, and what assignment did the employee take on?
+  categories:
+  - role
+  - system
+  - characteristic
+  options:
+  - text: Bank liquidity
+    category: characteristic
+    explanation: You can define a liquidity metric and measure its value.
+  - text: The bank as it processes applications
+    category: system
+    explanation: The bank's departments work together to process applications.
+  - text: Investment assessment analyst
+    category: role
+    explanation: This names the responsibility for assessing investments.
+- id: lr-250318-t10-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - resource
+  prompt: An auditor followed instructions to examine transactions involving company capital. The auditor spent three hours on the review and submitted a conclusion. For each item, identify whether it guided the work, was the subject of the work, was used up, or was the output.
+  categories:
+  - output
+  - subject of the work
+  - prescription
+  - resource
+  options:
+  - text: Instructions for the auditor
+    category: prescription
+    explanation: The instructions specify how to conduct the review.
+  - text: Transactions involving company capital
+    category: subject of the work
+    explanation: These are what the auditor examined. Examining them does not mean that the auditor used up any capital.
+  - text: Auditor's time
+    category: resource
+    explanation: The case specifies how much time the auditor spent on this review. You can account for it separately.
+  - text: Auditor's conclusion
+    category: output
+    explanation: The auditor prepared this based on the review.
+- id: lr-250318-t10-10
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - self-development
+  prompt: To get better at coming up with options, Alexey decided to write down three new solutions every day. Which option matches the practice he chose?
+  options:
+  - text: Writing down three new possible solutions today
+    correct: true
+    explanation: Alexey completed the exercise he chose.
+  - text: Rereading one of yesterday's solutions
+    correct: false
+    explanation: This produced no new options.
+  - text: Finding time for the exercise
+    correct: false
+    explanation: This is preparation for the exercise.
+- id: lr-250318-t10-17
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - systems thinking
+  - self-development
+  prompt: Anna is changing her daily routine. Which option takes into account how study, sleep, and work performance affect one another?
+  options:
+  - text: Comparing time spent studying with hours of sleep and next-day work results
+    correct: true
+    explanation: Anna checks how all three measures relate to one another.
+  - text: Counting only the lessons watched
+    correct: false
+    explanation: This does not compare study with sleep or work results.
+  - text: Recording only the time she wakes up
+    correct: false
+    explanation: This record does not let Anna compare all three measures.
+- id: lr-250318-t10-01
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  - AI agent
+  prompt: A production team described three operating systems and one role for a new shift. Which line names the role by its expected contribution?
+  options:
+  - text: A manipulator that moves parts according to a set program
+    correct: false
+    explanation: This names a working mechanism. Repeating programmed movements does not show that the mechanism sets its own goals.
+  - text: The production area's computer that runs the assistant
+    correct: false
+    explanation: This names a specific system in the production area.
+  - text: The assistant on the shift's server that is currently comparing sensor readings
+    correct: false
+    explanation: This names a running instance of a program. To tell whether it acts independently, you need to know what choices it makes.
+  - text: An assembly quality inspector, with no one yet selected for the role
+    correct: true
+    explanation: This states what contribution the shift needs. The team has not yet decided who will take on the role.
+- id: lr-250318-t10-02
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: An editorial team is preparing a reference guide for publication. Which option describes a way of working rather than a role?
+  options:
+  - text: Checking the manuscript against the source line by line
+    correct: true
+    explanation: The method specifies a repeatable procedure for checking each line of the manuscript against the source.
+  - text: Publication editor
+    correct: false
+    explanation: In this role, the editor coordinates and prepares the publication.
+  - text: Article author
+    correct: false
+    explanation: This names the role of the person who wrote the article.
+  - text: Proofreader
+    correct: false
+    explanation: In this role, the proofreader checks the text for spelling and formatting.
+- id: lr-250318-t10-05
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  - role
+  prompt: A bank accepts applications. To review an investment application, the bank assigned an employee to assess the proposed investment in the role of investment assessment analyst. The employee considers the bank's liquidity in the assessment. Identify the organization under examination, the measurable aspect of the bank, and the role named in the assignment.
+  categories:
+  - role
+  - system
+  - characteristic
+  options:
+  - text: Bank liquidity
+    category: characteristic
+    explanation: You can measure the bank's liquidity and compare the measured value with other values.
+  - text: The bank as it accepts and assesses applications
+    category: system
+    explanation: The bank's departments work together to accept and assess applications.
+  - text: Investment assessment analyst
+    category: role
+    explanation: This names the role in which the employee assesses investments.
+- id: lr-250318-t10-10
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - self-development
+  prompt: To get better at coming up with options, Alexey decided to write down three new possible solutions every day. Which action matches the practice he chose?
+  options:
+  - text: Writing down three new possible solutions today
+    correct: true
+    explanation: This action matches the practice Alexey chose. He intends to come up with and write down three possible solutions every day.
+  - text: Rereading one of yesterday's solutions
+    correct: false
+    explanation: This produced no new options.
+  - text: Finding time for the exercise
+    correct: false
+    explanation: This is preparation for the exercise.

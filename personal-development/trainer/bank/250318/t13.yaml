@@ -1,0 +1,534 @@
+collection: '250318'
+block: t13
+title: Practice Session 13
+domain: general
+tasks:
+- id: lr-250318-t13-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - discipline
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: certificate of conformity
+    correct: false
+    explanation: No, this document confirms that a product meets standards.
+  - text: vehicle technical data sheet
+    correct: false
+    explanation: No, this document records the vehicle's characteristics.
+  - text: systems engineering
+    correct: true
+    explanation: Yes, this is not a document. It is a discipline that studies methods for designing complex systems.
+  - text: operating manual
+    correct: false
+    explanation: No, this document contains rules for using the equipment.
+  - text: safety standard
+    correct: false
+    explanation: No, this document sets requirements for equipment.
+- id: lr-250318-t13-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - theory
+  - work
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: mathematics
+    correct: false
+    explanation: No, this is a fundamental science that studies numerical patterns.
+  - text: thermodynamics
+    correct: false
+    explanation: No, this is a theory in physics that studies the laws of heat and energy.
+  - text: data analysis in business
+    correct: true
+    explanation: Yes, this is not a theory. It is work that involves processing information.
+  - text: mechanics
+    correct: false
+    explanation: No, this is a branch of physics that studies the laws of motion.
+  - text: probability theory
+    correct: false
+    explanation: No, this is a mathematical discipline that deals with the analysis of random processes.
+- id: lr-250318-t13-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - discipline
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: certificate of conformity
+    correct: false
+    explanation: No, this document confirms that a product meets standards.
+  - text: vehicle technical data sheet
+    correct: false
+    explanation: No, this document records the vehicle's characteristics.
+  - text: systems engineering
+    correct: true
+    explanation: Yes, this is not a document. It is a discipline that studies methods for designing complex systems.
+  - text: operating manual
+    correct: false
+    explanation: No, this document contains rules for using the equipment.
+  - text: safety standard
+    correct: false
+    explanation: No, this document sets requirements for equipment.
+- id: lr-250318-t13-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - method
+  prompt: 'Choose which concepts fit this list and explain your choice in writing: machine learning, data analysis, forecasting.'
+  options:
+  - text: Clustering
+    correct: true
+    explanation: Yes, clustering is a method for grouping data. The list contains methods for doing work.
+  - text: Report
+    correct: false
+    explanation: No, a report is a document. The list contains methods for doing work.
+  - text: Modelling
+    correct: true
+    explanation: Yes, modelling helps you analyze complex processes. The list contains methods for doing work.
+- id: lr-250318-t13-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts fit this list and explain your choice in writing: speed, reliability, scalability.'
+  options:
+  - text: Flexibility
+    correct: true
+    explanation: Yes, flexibility describes how well a system can adapt. The list contains system characteristics.
+  - text: Brand
+    correct: false
+    explanation: No, a brand is a concept. The list contains system characteristics.
+  - text: Performance
+    correct: true
+    explanation: Yes, performance describes how efficiently a system operates. The list contains system characteristics.
+- id: lr-250318-t13-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - characteristic
+  - agent
+  - document
+  prompt: 'Classify each of the following as a job position, a system characteristic, an agent, or a document:'
+  categories:
+  - job position
+  - system characteristic
+  - agent
+  - document
+  options:
+  - text: The company's head of marketing
+    category: job position
+    explanation: This is a job position.
+  - text: Customer satisfaction level
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: AI bot that automatically answers queries
+    category: agent
+    explanation: This is an agent.
+  - text: Website privacy policy
+    category: document
+    explanation: This is a document.
+- id: lr-250318-t13-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - characteristic
+  - agent
+  - document
+  prompt: 'Classify each of the following as a job position, a system characteristic, an agent, or a document:'
+  categories:
+  - job position
+  - system characteristic
+  - agent
+  - document
+  options:
+  - text: The company's head of marketing
+    category: job position
+    explanation: Head of marketing is a job position in the company with specific authority and responsibilities. It names the position, not the person who holds it, so it is not an agent.
+  - text: Customer satisfaction level
+    category: system characteristic
+    explanation: The satisfaction level is a system characteristic because it is measurable. It is not a system because it does not do anything on its own.
+  - text: AI bot that automatically answers queries
+    category: agent
+    explanation: The AI bot is an agent because it is a running program that answers queries on its own. It is not a document because it acts.
+  - text: Website privacy policy
+    category: document
+    explanation: The privacy policy is a document because it records rules in text. It is not an agent because it does not act on its own.
+- id: lr-250318-t13-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - method
+  - agent
+  - document
+  prompt: 'Classify each of the following as a resource, a description, a method, or an agent:'
+  categories:
+  - resource
+  - description
+  - method
+  - agent
+  options:
+  - text: Company capital
+    category: resource
+    explanation: This is a resource because the company uses it in its work.
+  - text: Profit and loss statement
+    category: description
+    explanation: This is a description (on paper or in a file, it is a document).
+  - text: Lean Startup
+    category: method
+    explanation: This is a method.
+  - text: Chatbot that analyzes customer data
+    category: agent
+    explanation: This is an agent.
+- id: lr-250318-t13-07
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - method
+  - agent
+  - document
+  prompt: 'Classify each of the following as a resource, a description, a method, or an agent:'
+  categories:
+  - resource
+  - description
+  - method
+  - agent
+  options:
+  - text: Company capital
+    category: resource
+    explanation: This is a resource because the company uses it in its work.
+  - text: Profit and loss statement
+    category: description
+    explanation: This is a description (on paper or in a file, it is a document).
+  - text: Lean Startup
+    category: method
+    explanation: Lean Startup is a method because it describes how to start a venture. It is not the work itself, but a way to do the work.
+  - text: Chatbot that analyzes customer data
+    category: agent
+    explanation: The chatbot is an agent because it is a running program that analyzes data on its own. It is not a description because it acts.
+- id: lr-250318-t13-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - time investment
+  prompt: How do the concepts of "personal productivity", "time", "priorities", and "balance" relate to one another?
+  options:
+  - text: The more time you spend on work, the more productive you are. Balance does not matter.
+    correct: false
+    explanation: Incorrect. Productivity depends on priorities and time management, not on the number of hours you work.
+  - text: Setting priorities helps you allocate your time effectively and balance work and personal life.
+    correct: true
+    explanation: Correct. Productivity increases when you focus on the most important tasks rather than on how many tasks you complete.
+- id: lr-250318-t13-09
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - state
+  prompt: How do the concepts of "health", "lifestyle", "stress", and "energy" relate to one another?
+  options:
+  - text: Health depends only on genetics, and stress does not affect energy levels.
+    correct: false
+    explanation: Incorrect. Lifestyle, diet, daily routines, and stress affect overall health and energy levels.
+  - text: A healthy lifestyle reduces stress and raises energy levels, which helps maintain good health.
+    correct: true
+    explanation: Correct. Regular exercise, a balanced diet, and stress management help maintain high energy levels.
+- id: lr-250318-t13-10
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - attention
+  - work
+  prompt: 'Give examples of multitasking and focused work that help you in everyday life:'
+  reference: Multitasking means doing several things at once without lowering the quality of your work. For example, listen to an educational podcast while exercising or cleaning. Focused work means doing one task without distractions to work as effectively as possible. For example, turn off all notifications and focus on writing a complex report.
+  rubric: []
+- id: lr-250318-t13-11
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - method
+  - practice
+  prompt: 'Give examples of learning through experimentation and learning through repetition that help you master new skills:'
+  reference: Learning through experimentation uses trial and error to find solutions that work more quickly. For example, learn to use new software on your own by trying different features. Learning through repetition is the practice of doing tasks repeatedly to reinforce what you learn. For example, practice a musical instrument every day to improve your skills.
+  rubric: []
+- id: lr-250318-t13-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - environment
+  - agency
+  - method
+  prompt: Explain how environment, agency, and personal productivity relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A person''s environment affects their level of agency, worldview, and abilities. Personal productivity depends on the methods a person masters, and their environment often shapes which methods they master. For example, a specialist who surrounds themselves with motivated colleagues, uses a second brain (an exocortex), and applies methods for managing attention achieves better results at work and in life.'
+  rubric: []
+- id: lr-250318-t13-13
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - planning
+  - work product
+  - systems thinking
+  prompt: Explain how deliberate planning, work products, and systems thinking relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Deliberate planning helps you account for long-term goals and structure your work. You produce work products by applying systems thinking, which helps you see how tasks relate to one another and what effects they have. For example, a manager who plans systematically does more than set tasks for the day. They arrange a sequence of actions that leads to a meaningful business result.'
+  rubric: []
+- id: lr-250318-t13-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - work
+  - method
+  prompt: Explain the difference between "work" and "method".
+  parts:
+  - question: Work.
+    reference: Work is a sequence of actions or events that unfolds over time and aims to achieve a specific result. Conducting an interview is an example.
+  - question: Method.
+    reference: A method is a way or technique for carrying out work to produce a result (a work product). It defines the steps to follow, as in a structured interview. A theory establishes the principles that the method relies on.
+  rubric: []
+- id: lr-250318-t13-15
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - physical object
+  - theory
+  prompt: Explain the difference between a "physical object" and a "theory".
+  parts:
+  - question: Physical object.
+    reference: A physical object is a material entity that exists in space and time, such as a car or a rock.
+  - question: Theory.
+    reference: A theory provides scientific explanations for phenomena in the physical world. It also provides rules for describing parts of the physical world, applying a method, or both.
+  rubric: []
+- id: lr-250318-t13-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - discipline
+  prompt: Which item does not belong in this list?
+  options:
+  - text: certificate of conformity
+    correct: false
+    explanation: No, this document confirms that a product meets standards.
+  - text: vehicle document with technical data
+    correct: false
+    explanation: No, this document records the vehicle's characteristics.
+  - text: the discipline of systems engineering
+    correct: true
+    explanation: Yes, this is not a document. It is a discipline that studies methods for designing complex systems.
+  - text: operating manual
+    correct: false
+    explanation: No, this document contains rules for using the equipment.
+  - text: safety standard
+    correct: false
+    explanation: No, this document sets requirements for equipment.
+- id: lr-250318-t13-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - theory
+  - work
+  prompt: Which option describes work the physicist completed?
+  options:
+  - text: The calculation the physicist performed in the morning using experimental data
+    correct: true
+    explanation: The option identifies the action, who performed it, and when.
+  - text: Heat transfer theory
+    correct: false
+    explanation: The theory explains heat transfer.
+  - text: A formula from a textbook
+    correct: false
+    explanation: The formula expresses a relationship.
+- id: lr-250318-t13-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - document
+  - discipline
+  prompt: In a workshop, people study mechanics and keep test records. Which option identifies what holds a specific record?
+  options:
+  - text: Machine test log
+    correct: true
+    explanation: The log contains the recorded measurements.
+  - text: Mechanics
+    correct: false
+    explanation: This names the discipline people study.
+  - text: A conclusion about the machine's accuracy
+    correct: false
+    explanation: The conclusion conveys the content of the record.
+- id: lr-250318-t13-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - method
+  prompt: Yesterday, an analyst sorted data into groups. What can you reuse as a method of analysis?
+  options:
+  - text: Grouping observations by similarities in their characteristics
+    correct: true
+    explanation: This describes how to work with different sets of observations.
+  - text: Yesterday's table of groups
+    correct: false
+    explanation: This records information about that specific case.
+  - text: Analyst
+    correct: false
+    explanation: This names the person who performs the work.
+- id: lr-250318-t13-05
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts fit this list: speed, reliability, scalability.'
+  options:
+  - text: Flexibility
+    correct: true
+    explanation: Yes, flexibility describes how well a system can adapt. The list contains system characteristics.
+  - text: Brand
+    correct: false
+    explanation: No, a brand is a concept. The list contains system characteristics.
+  - text: Performance
+    correct: true
+    explanation: Yes, performance describes how efficiently a system operates. The list contains system characteristics.
+- id: lr-250318-t13-06
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - job position
+  - agent
+  - document
+  prompt: Maria holds the job position of editor. Yesterday, she asked a bot to compile a list of typos. Who searched for the typos?
+  options:
+  - text: The bot that checked the text
+    correct: true
+    explanation: The bot performed the assigned check.
+  - text: Editor as a job position
+    correct: false
+    explanation: A job position does not perform a search.
+  - text: The file containing the list of typos
+    correct: false
+    explanation: The file records the result.
+- id: lr-250318-t13-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - resource
+  prompt: An auditor followed the audit procedure to check a cost of capital calculation. The auditor spent 500 rubles on service requests and prepared a brief for the client. Match each item to what guided the work, what the auditor checked, what the auditor spent, or what the auditor produced.
+  categories:
+  - output
+  - subject of the work
+  - prescription
+  - resource
+  options:
+  - text: Audit procedure
+    category: prescription
+    explanation: This specifies how to perform the check.
+  - text: Cost of capital calculation
+    category: subject of the work
+    explanation: This is what the auditor checked. Checking it does not mean the auditor used it up.
+  - text: Money used to pay for requests
+    category: resource
+    explanation: The case states how much the auditor spent on this check. You can track this expense separately.
+  - text: Brief for the client
+    category: output
+    explanation: The auditor prepared this after the check.
+- id: lr-250318-t13-13
+  edition: 2
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - planning
+  - work product
+  - systems thinking
+  prompt: A planner took into account how deliveries depended on transport and submitted a shipping schedule. What is the work product, who created it, and how does it relate to the other concepts in the task? Explain with an example.
+  reference: The planner took into account the link between deliveries and transport. The schedule records the agreed dates and is the output of planning.
+  rubric: []
+- id: lr-250318-t13-06
+  edition: 4
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - job position
+  - agent
+  - document
+  prompt: Maria holds the job position of editor. Yesterday, she asked a bot to find typos in a text. The bot found the typos and created a file listing them. Who searched for the typos?
+  options:
+  - text: The bot
+    correct: true
+    explanation: The bot processed the text and compiled the list of typos.
+  - text: Maria
+    correct: false
+    explanation: Maria assigned the task. The bot performed the search.
+  - text: Editor as a job position
+    correct: false
+    explanation: Editor is Maria's job position. She assigned the search to the bot.
+  - text: The file containing the list of typos
+    correct: false
+    explanation: The file stores the list that the search produced.
+- id: lr-250318-t13-13
+  edition: 3
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - planning
+  - work product
+  - systems thinking
+  prompt: A planner compared the scheduled arrival times of goods with transport availability. The planner then drew up a shipping schedule and sent it to the logistics department. Identify the work product, who did the planning, and who received the result. Use the example to explain what the planner linked together.
+  reference: The planner drew up a shipping schedule and sent it to the logistics department. The schedule was the work product of planning and sets the order of future shipments. The planner accounted for how shipping times depended on when goods arrived and when transport was available.
+  rubric:
+  - The answer identifies the shipping schedule as the work product of planning and names the logistics department as the recipient.
+  - The answer identifies the planner as the person who performed the work.
+  - The answer identifies goods arrival and transport availability and explains how they affect shipping times.

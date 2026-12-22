@@ -1,0 +1,682 @@
+id: LR.ADD.03
+name: Participant Action Registry — awareness, first results, proficiency, regular use, and mastery of IWE
+status: hypothesis
+actions:
+- id: LR.ACT.020
+  name: 'The person sees and tries the Progress Dashboard: where to look and what the tiles mean'
+  evidence: Record of the service demonstration and first use. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O1
+  status: hypothesis
+- id: LR.ACT.021
+  name: 'The person sees and tries the AI Mentor: what they can ask at any time and how it prompts them to engage'
+  evidence: Record of the service demonstration and first use. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O2
+  status: hypothesis
+- id: LR.ACT.022
+  name: The person sees the bot's command map and tries a command
+  evidence: Record of the service demonstration and first use. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O3
+  status: hypothesis
+- id: LR.ACT.023
+  name: 'The person sees and tries what the connected Community of Engineer-Managers server can do: what they can ask in chat'
+  evidence: Record of the service demonstration and first use. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O4
+  status: hypothesis
+- id: LR.ACT.024
+  name: 'The person sees how the club works: what happens there and why'
+  evidence: Record of the service demonstration. First use is not required. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O5
+  status: hypothesis
+- id: LR.ACT.025
+  name: 'The person sees and tries the daily learning-material loop: how the material arrives and how to wrap up the lesson'
+  evidence: Record of the service demonstration and first use. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O6
+  status: hypothesis
+- id: LR.ACT.026
+  name: 'The person sees and tries the points and rewards feature: what earns them and where to view them'
+  evidence: Record of the service demonstration and first use. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O7
+  status: hypothesis
+- id: LR.ACT.027
+  name: The person sees where to contact support if a problem arises
+  evidence: Record of the service demonstration. First use is not required. Guests without an account self-report in conversation (the program author decided this on 27 October 2026).
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O8
+  status: hypothesis
+- id: LR.ACT.028
+  name: 'The person sees and tries the browser dashboard: what it offers and when to use it'
+  evidence: Record of trajectory confirmation in the action data.
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-O9
+  status: hypothesis
+- id: LR.ACT.029
+  name: The person confirms the trajectory (step X3)
+  evidence: Record of trajectory confirmation in the action data.
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.007
+  fact_codes:
+  - CL-S1
+  status: hypothesis
+- id: LR.ACT.030
+  name: The ecosystem pipeline delivers the first personal guide or learning material in the person's current chat
+  evidence: Record of delivery of the guide or learning material.
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.005
+  fact_codes:
+  - CL-S2
+  status: hypothesis
+- id: LR.ACT.031
+  name: The person conducts the first lesson
+  evidence: Record of the pipeline closing the first lesson.
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-S3
+  status: hypothesis
+- id: LR.ACT.032
+  name: The person completes the second step and records the rhythm
+  evidence: Records of the second step and the lesson rhythm during the observation window.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.031
+  fact_codes:
+  - CL-S4
+  status: hypothesis
+- id: LR.ACT.033
+  name: The person selects a personal project (project card from the short strategizing session)
+  evidence: Record of project selection without free text.
+  level_ref: LR.L2
+  recorded_by:
+  - mentor
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-S6
+  status: hypothesis
+- id: LR.ACT.034
+  name: The person records a weekly work product for their personal project at least once
+  evidence: Record of the project's weekly work product. Course study hours do not count.
+  level_ref: LR.L2
+  recorded_by:
+  - mentor
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.033
+  fact_codes:
+  - CL-S7
+  status: hypothesis
+- id: LR.ACT.035
+  name: The person submits the S0 entry essay
+  evidence: Record of essay submission.
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.037
+  fact_codes:
+  - CL-S8
+  status: hypothesis
+- id: LR.ACT.036
+  name: The person completes the S0 stage defense checklist
+  evidence: Completed S0 stage defense form (link to the practicum form; do not copy the form contents into the registry).
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.037
+  fact_codes:
+  - CL-S9
+  status: hypothesis
+- id: LR.ACT.037
+  name: The person passes the S0 stage defense
+  evidence: 'Defense result: self-checked, confirmed by a mentor, or insufficient data.'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-S10
+  status: hypothesis
+- id: LR.ACT.038
+  name: The person submits the S1 entry essay
+  evidence: Record of essay submission.
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.040
+  fact_codes:
+  - CL-S11
+  status: hypothesis
+- id: LR.ACT.039
+  name: The person completes the S1 stage defense checklist
+  evidence: Completed S1 stage defense form (link to the practicum form; do not copy the form contents into the registry).
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.040
+  fact_codes:
+  - CL-S12
+  status: hypothesis
+- id: LR.ACT.040
+  name: The person passes the S1 stage defense
+  evidence: 'Defense result: self-checked, confirmed by a mentor, or insufficient data.'
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-S13
+  status: hypothesis
+- id: LR.ACT.041
+  name: The person submits the S2 entry essay
+  evidence: Record of essay submission.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.043
+  fact_codes:
+  - CL-S14
+  status: hypothesis
+- id: LR.ACT.042
+  name: The person completes the S2 stage defense checklist
+  evidence: Completed S2 stage defense form (link to the practicum form; do not copy the form contents into the registry).
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.043
+  fact_codes:
+  - CL-S15
+  status: hypothesis
+- id: LR.ACT.043
+  name: The person passes the S2 stage defense
+  evidence: 'Defense result: self-checked, confirmed by a mentor, or insufficient data.'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-S16
+  status: hypothesis
+- id: LR.ACT.044
+  name: The person submits the S3 entry essay
+  evidence: Record of essay submission.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.046
+  fact_codes:
+  - CL-S17
+  status: hypothesis
+- id: LR.ACT.045
+  name: The person completes the S3 stage defense checklist
+  evidence: Completed S3 stage defense form (link to the practicum form; do not copy the form contents into the registry).
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  parent_ref: LR.ACT.046
+  fact_codes:
+  - CL-S18
+  status: hypothesis
+- id: LR.ACT.046
+  name: The person passes the S3 stage defense
+  evidence: 'Defense result: self-checked, confirmed by a mentor, or insufficient data.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-S19
+  status: hypothesis
+- id: LR.ACT.047
+  name: The GitHub app is connected to the person's selected repositories
+  evidence: Record of the app installation on the person's repositories.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.030
+  fact_codes:
+  - CL-V1
+  status: hypothesis
+- id: LR.ACT.048
+  name: The guide goes to the person's own repository or to the guide website
+  evidence: Record of guide delivery to the person.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.047
+  fact_codes:
+  - CL-V2
+  status: hypothesis
+- id: LR.ACT.049
+  name: The club account is linked to the Community of Engineer-Managers account
+  evidence: Record of club account linking.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.004
+  - LR.ACT.024
+  fact_codes:
+  - CL-V3
+  status: hypothesis
+- id: LR.ACT.050
+  name: The person maintains a personal knowledge base deliberately
+  evidence: 'Record of personal knowledge base maintenance: self-report and action data.'
+  level_ref: LR.L3
+  recorded_by:
+  - activity data
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-V4
+  status: hypothesis
+- id: LR.ACT.051
+  name: Lessons run on a regular cycle
+  evidence: Number of lessons completed through the daily learning-material loop during the period.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-R1
+  status: hypothesis
+- id: LR.ACT.052
+  name: The person uses the Progress Dashboard
+  evidence: The person opens the Progress Dashboard on their own in at least two different weeks.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.020
+  fact_codes:
+  - CL-R2
+  status: hypothesis
+- id: LR.ACT.053
+  name: 'Club participation: posts and questions'
+  evidence: Record of the person's posts and questions in the club.
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.049
+  fact_codes:
+  - CL-R3
+  status: hypothesis
+- id: LR.ACT.054
+  name: The Strategist role is active and makes day and week plans without human input
+  evidence: Record of the Strategist role's activity.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M1
+  status: hypothesis
+- id: LR.ACT.055
+  name: The Extractor role is active and collects and reviews findings from sessions, git, and notes
+  evidence: Record of the Extractor role's activity.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M2
+  status: hypothesis
+- id: LR.ACT.056
+  name: The Synchronizer role is active and handles notifications and scheduling
+  evidence: Record of the Synchronizer role's activity.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M3
+  status: hypothesis
+- id: LR.ACT.057
+  name: The person uses the Closing ritual for the work session rather than ending it without a word (ORZ)
+  evidence: Record of the work session's Closing.
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M4
+  status: hypothesis
+- id: LR.ACT.058
+  name: Day and week plans follow from the strategy (planning cascade)
+  evidence: Record of the day or week plan with a reference to the strategy.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M5
+  status: hypothesis
+- id: LR.ACT.059
+  name: The person names the work product, role, and method before starting work (time accounting ritual)
+  evidence: Record of the work product, role, and method named before work begins.
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M6
+  status: hypothesis
+- id: LR.ACT.060
+  name: The person sets up or demonstrates the separation between principles, the Pack, and derived material
+  evidence: Record of an example that shows how the knowledge structure is separated.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M7
+  status: hypothesis
+- id: LR.ACT.061
+  name: The person describes or checks the process in terms of processes, data, and visibility (IAO)
+  evidence: Record of the description or check of one process.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M8
+  status: hypothesis
+- id: LR.ACT.062
+  name: A finding goes from a note to an explicit decision to include it in or leave it out of the knowledge base (knowledge capture)
+  evidence: Record of the decision on a finding.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M9
+  status: hypothesis
+- id: LR.ACT.063
+  name: The architecture decision passed through assessment against seven characteristics
+  evidence: Record of the architecture decision assessment.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M10
+  status: hypothesis
+- id: LR.ACT.064
+  name: The stop mechanism makes the person pause before acting, and they do not bypass it
+  evidence: Record of the pause before acting.
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M11
+  status: hypothesis
+- id: LR.ACT.065
+  name: No more than two to four focus work products per day (cautious multitasking)
+  evidence: Record of the number of focus work products for the day.
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M12
+  status: hypothesis
+- id: LR.ACT.066
+  name: One agent independently checks another agent's work
+  evidence: Record of one agent checking another agent's work.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M13
+  status: hypothesis
+- id: LR.ACT.067
+  name: The person reviews their own solution to distinguish what the AI did from what they did themselves (exoskeleton mode)
+  evidence: Record of the review of how the AI and the person divided the work.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M14
+  status: hypothesis
+- id: LR.ACT.068
+  name: The person records an incident or error pattern in the log rather than relying on memory alone (maintenance)
+  evidence: Log entry for an incident or error pattern.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M15
+  status: hypothesis
+- id: LR.ACT.069
+  name: The person deliberately stops work on a work product based on a stop-list criterion
+  evidence: Record of stopping work on a work product based on a stop-list criterion.
+  level_ref: LR.L2
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M16
+  status: hypothesis
+- id: LR.ACT.070
+  name: The retrospective identifies a rule that got in the way or was missing (system evolution)
+  evidence: Record of the rule identified in the retrospective.
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-M17
+  status: hypothesis

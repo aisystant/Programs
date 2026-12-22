@@ -1,0 +1,517 @@
+collection: '250318'
+block: t11
+title: Practice Session 11
+domain: general
+tasks:
+- id: lr-250318-t11-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: crane lifting capacity
+    correct: false
+    explanation: No, this is a characteristic of construction equipment.
+  - text: electronics manufacturing plant
+    correct: true
+    explanation: Yes, this is a system that organizes production, not a characteristic.
+  - text: car engine power
+    correct: false
+    explanation: No, this is a characteristic of how the vehicle works.
+  - text: battery capacity
+    correct: false
+    explanation: No, this is a characteristic of an energy storage system.
+  - text: computing power of a supercomputer
+    correct: false
+    explanation: No, this is a characteristic of a computing system.
+- id: lr-250318-t11-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: banking system
+    correct: false
+    explanation: No, this is a system that supports financial operations.
+  - text: transport infrastructure
+    correct: false
+    explanation: No, this is a system that organizes the movement of freight and passengers.
+  - text: production management system
+    correct: false
+    explanation: No, this is a system that coordinates production processes.
+  - text: equipment supply contract
+    correct: true
+    explanation: Yes, this is a document that records the terms of cooperation, not a system.
+  - text: educational platform
+    correct: false
+    explanation: No, this is a system for sharing knowledge.
+- id: lr-250318-t11-03
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - description
+  - model
+  prompt: 'Choose which concepts fit this list and explain your choices in writing: worldview, concept, scientific paradigm.'
+  options:
+  - text: Mental model
+    correct: true
+    explanation: Yes, a mental model describes how a person perceives reality. The list contains descriptions, which are ways to represent knowledge.
+  - text: Operation
+    correct: false
+    explanation: No, an operation is work. The list contains descriptions, which are ways to represent knowledge.
+  - text: Framework
+    correct: true
+    explanation: Yes, a framework is a set of concepts that makes complex systems easier to analyze. The list contains descriptions, which are ways to represent knowledge.
+- id: lr-250318-t11-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - discipline
+  - systems thinking
+  prompt: 'Choose which concepts fit this list and explain your choices in writing: project management, organizational development, strategic management.'
+  options:
+  - text: Systems thinking
+    correct: true
+    explanation: Yes, systems thinking fits. It means thinking in terms of system concepts. People learn it just as they learn the other disciplines on the list. They apply it in project management, organizational development, and strategic management.
+  - text: Hiring process
+    correct: false
+    explanation: No, the hiring process is an operation. The list contains disciplines.
+  - text: Business analysis
+    correct: true
+    explanation: Yes, business analysis is a discipline that helps structure data and processes. The list contains disciplines.
+- id: lr-250318-t11-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  - method
+  - system
+  prompt: 'Classify each of the following items as work, a job position, a method, or a system:'
+  categories:
+  - work
+  - job position
+  - method
+  - system
+  options:
+  - text: Recruiting employees for a company
+    category: work
+    explanation: This is work.
+  - text: Chief financial officer
+    category: job position
+    explanation: This is a job position.
+  - text: Agile
+    category: method
+    explanation: This is a method.
+  - text: Google as a corporation
+    category: system
+    explanation: This is a system.
+- id: lr-250318-t11-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  - method
+  - system
+  prompt: 'Classify each of the following items as work, a job position, a method, or a system:'
+  categories:
+  - work
+  - job position
+  - method
+  - system
+  options:
+  - text: Recruiting employees for a company
+    category: work
+    explanation: 'Recruiting employees is work because it is an action that takes place over a period of time. It is not a method: a method is only a way to carry out the action.'
+  - text: Chief financial officer
+    category: job position
+    explanation: Chief financial officer is a job position because it is a place in the company structure with authority and responsibilities. It refers to that position, not to a role.
+  - text: Agile
+    category: method
+    explanation: 'Agile is a method because it is a way to act. It is not work: work is the action itself over a period of time, while a method describes how to carry it out.'
+  - text: Google as a corporation
+    category: system
+    explanation: 'Google as a corporation is a system because it exists and operates. It is not a method: it is an entity that acts, not a way to act.'
+- id: lr-250318-t11-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - tool
+  prompt: 'Classify each of the following items as a resource, a document, a description, or a tool:'
+  categories:
+  - resource
+  - document
+  - description
+  - tool
+  options:
+  - text: Human capital
+    category: resource
+    explanation: 'This is a resource: the company uses it as such in its work.'
+  - text: Company server
+    category: document
+    explanation: This is a document.
+  - text: Financial report
+    category: description
+    explanation: This is a description. On paper or in a file, it is a document.
+  - text: CRM system
+    category: tool
+    explanation: This is a tool.
+- id: lr-250318-t11-06
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - tool
+  prompt: 'Classify each of the following items as a resource, a document, a description, or a tool:'
+  categories:
+  - resource
+  - document
+  - description
+  - tool
+  options:
+  - text: Human capital
+    category: resource
+    explanation: 'This is a resource: the company uses it as such in its work.'
+  - text: Company server
+    category: document
+    explanation: This is a document.
+  - text: Financial report
+    category: description
+    explanation: This is a description. On paper or in a file, it is a document.
+  - text: CRM system
+    category: tool
+    explanation: A CRM system is a tool because it is software that helps a person do their work. It is not a document because it is not a medium that carries a description.
+- id: lr-250318-t11-07
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - strategy
+  prompt: How do strategy, tactics, resources, and goals relate to each other?
+  options:
+  - text: Tactics are a long-term plan, while strategy determines short-term decisions.
+    correct: false
+    explanation: Incorrect. Tactics are a set of short-term actions, while strategy sets the long-term direction for development.
+  - text: Strategy sets the direction toward the goal. Tactics define the specific steps, and resources support those steps.
+    correct: true
+    explanation: Correct. Strategy is not a plan. It is a choice about which direction to take and how to reach the goal, including what to do and what to leave out. Tactics are the specific steps. Carrying them out consumes resources.
+- id: lr-250318-t11-08
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - characteristic
+  prompt: How do financial independence, investments, income, and expenses relate to each other?
+  options:
+  - text: Financial independence depends only on income, and investments are a form of spending.
+    correct: false
+    explanation: Incorrect. People achieve financial independence by balancing income and investments, not just by earning a high salary.
+  - text: Investments can generate passive income, which reduces dependence on active income and expenses.
+    correct: true
+    explanation: Correct. Financial independence relies on controlling expenses and building sources of passive income through investments.
+- id: lr-250318-t11-09
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - time investment
+  - attention
+  prompt: 'Give examples of time investment and attention management that affect your productivity:'
+  reference: Time investment means deliberately allocating resources to achieve long-term goals. For example, set aside 10 hours a week to learn new skills for career growth. Attention management is the ability to focus on key tasks and cut out distractions. For example, turn off notifications and use Do Not Disturb while you work to stay as productive as possible.
+  rubric: []
+- id: lr-250318-t11-10
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - mastery
+  - strategy
+  prompt: 'Give examples of life mastery and personal strategy that help you with self-development:'
+  reference: Life mastery is the ability to apply knowledge and skills effectively in everyday life. Examples include adapting quickly to new conditions at work or handling household tasks effectively. A personal strategy sets a direction and a way to address your dissatisfactions. It is a hypothesis that you test regularly, not a long-term plan. For example, choose a career path that involves training, working in a particular industry, and gradually developing professional competencies.
+  rubric: []
+- id: lr-250318-t11-11
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - planning
+  - strategizing
+  prompt: 'Give examples of planning and strategizing that help you reach your goals:'
+  reference: Planning means allocating resources and setting tasks to reach a goal. For example, create a weekly schedule that includes work, exercise, and rest. Strategizing means developing a long-term strategy that accounts for risks and possible changes. For example, assess your career prospects and choose courses to develop key skills over the next five years.
+  rubric: []
+- id: lr-250318-t11-12
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - attention
+  prompt: Explain how attention, information flows, and decision-making relate to each other. Give an example.
+  reference: 'Compare your answer with the reference answer: Attention is a key resource for processing information. Managing information flows helps you identify what matters, which shapes your decisions. For example, a professional who filters incoming information with RSS feeds, news roundups, and topic-specific chats makes decisions faster and more effectively than someone overwhelmed by information noise.'
+  rubric: []
+- id: lr-250318-t11-13
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - creative pipeline
+  - exocortex
+  prompt: Explain how a personal creative pipeline, idea generation, and professional development relate to each other. Give an example.
+  reference: 'Compare your answer with the reference answer: A personal creative pipeline helps you generate ideas systematically and use them for professional development. For example, a professional who takes notes while learning and records ideas in an exocortex finds solutions to work tasks faster and proposes innovations. This makes them a valuable employee.'
+  rubric: []
+- id: lr-250318-t11-14
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - agent
+  - role performer
+  - role
+  prompt: Explain the difference between an agent and a role performer.
+  parts:
+  - question: Agent.
+    reference: An agent is a system that sets or accepts goals and plans and carries out actions. A person, an AI agent, or a team can be an agent. A rock is not an agent.
+  - question: Role performer.
+    reference: A role performer is an agent who takes on an assigned role and performs a specified function in a process. For example, Ivan takes on the role of a marketer and carries out the tasks of that role.
+  rubric: []
+- id: lr-250318-t11-15
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - work
+  - project
+  prompt: Explain the difference between work and a project.
+  parts:
+  - question: Work.
+    reference: Work is a recurring sequence of actions that maintain or develop a system. Regular equipment maintenance is one example.
+  - question: Project.
+    reference: A project is a temporary, unique activity with specific goals and deadlines. Developing a new software product is one example. The project ends when it achieves the intended result.
+  rubric: []
+- id: lr-250318-t11-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list?
+  options:
+  - text: crane lifting capacity
+    correct: false
+    explanation: No, this is a characteristic of construction equipment.
+  - text: electronics manufacturing plant
+    correct: true
+    explanation: Yes, this is a system that organizes production, not a characteristic.
+  - text: car engine power
+    correct: false
+    explanation: No, this is a characteristic of how the vehicle works.
+  - text: battery capacity
+    correct: false
+    explanation: No, this is a characteristic of an energy storage system.
+  - text: computing power of a supercomputer
+    correct: false
+    explanation: No, this is a characteristic of a computing system.
+- id: lr-250318-t11-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: Which item does not belong in this list?
+  options:
+  - text: system of banks
+    correct: false
+    explanation: No, this is a system that supports financial operations.
+  - text: transport infrastructure
+    correct: false
+    explanation: No, this is a system that organizes the movement of freight and passengers.
+  - text: production management system
+    correct: false
+    explanation: No, this is a system that coordinates production processes.
+  - text: equipment supply contract
+    correct: true
+    explanation: Yes, this is a document that records the terms of cooperation, not a system.
+  - text: learning platform
+    correct: false
+    explanation: No, this is a system for sharing knowledge.
+- id: lr-250318-t11-03
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - description
+  - model
+  prompt: 'Choose which concepts fit this list: worldview, concept, scientific paradigm.'
+  options:
+  - text: A model in a person's mind
+    correct: true
+    explanation: Yes, a mental model describes how a person perceives reality. The list contains descriptions, which are ways to represent knowledge.
+  - text: Operation
+    correct: false
+    explanation: No, an operation is work. The list contains descriptions, which are ways to represent knowledge.
+  - text: Framework
+    correct: true
+    explanation: Yes, a framework is a set of concepts that makes complex systems easier to analyze. The list contains descriptions, which are ways to represent knowledge.
+- id: lr-250318-t11-04
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - discipline
+  - systems thinking
+  prompt: 'Choose which concepts fit this list: project management, organizational development, strategy management.'
+  options:
+  - text: The concept of systems thinking
+    correct: true
+    explanation: Yes, systems thinking fits. It means thinking in terms of system concepts. People learn it just as they learn the other disciplines on the list. They apply it in project management, organizational development, and strategic management.
+  - text: Hiring process
+    correct: false
+    explanation: No, the hiring process is an operation. The list contains disciplines.
+  - text: Business analysis
+    correct: true
+    explanation: Yes, business analysis is a discipline that helps structure data and processes. The list contains disciplines.
+- id: lr-250318-t11-05
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  - method
+  prompt: An employee holds the job position of accountant in the staffing plan. Yesterday, they reconciled two invoices line by line. Which option identifies the method?
+  options:
+  - text: Matching line items by number and amount
+    correct: true
+    explanation: You can use this method again.
+  - text: Yesterday's reconciliation of two invoices
+    correct: false
+    explanation: This is an action the employee already completed.
+  - text: Accountant
+    correct: false
+    explanation: This is the title of the job position in the staffing plan.
+- id: lr-250318-t11-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - resource
+  prompt: An administrator followed a test plan to test the company server, used 4 kWh of energy, and submitted the test report. Match each item to what guided the test, what the administrator tested, what they consumed, or what they produced.
+  categories:
+  - output
+  - subject of the work
+  - prescription
+  - resource
+  options:
+  - text: Test plan with instructions
+    category: prescription
+    explanation: This tells the administrator how to run the test.
+  - text: Company server
+    category: subject of the work
+    explanation: This is what the administrator tested. Testing it does not mean they used it up.
+  - text: Energy used during the test
+    category: resource
+    explanation: The scenario gives the energy used for this test. You can track it separately.
+  - text: Test report
+    category: output
+    explanation: The administrator prepared this after the test.
+- id: lr-250318-t11-14
+  edition: 2
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - agent
+  - role performer
+  - role
+  prompt: Compare how a person makes decisions with how a smartphone works when used as a phone. Why might a person and a smartphone miss a call for different reasons?
+  parts:
+  - question: Agent.
+    reference: A person decides whether to take on the on-call role, even when a manager assigns it. Their response can show whether they accept or decline. A missed call alone does not tell you enough.
+  - question: Role performer.
+    reference: The expected contribution defines the role performer. The owner uses the smartphone in the role of a phone. If a call goes unanswered because of a blocking rule, that shows the device applied a setting. In this mode, the device does not decide whether to take on the role of a phone.
+  rubric: []
+- id: lr-250318-t11-01
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: A library describes how it lends books. Which option names a measurable aspect of the service rather than a system that supports lending?
+  options:
+  - text: Time it takes to issue a book to a reader
+    correct: true
+    explanation: Measure it from the time the library logs the request until it hands over the book.
+  - text: Book checkout terminal
+    correct: false
+    explanation: The terminal's scanner, display, and software work together to record the checkout.
+  - text: Library serving its readers
+    correct: false
+    explanation: The library departments work together to take requests, find books, and lend them out.
+  - text: Sorting line for returned books
+    correct: false
+    explanation: The scanner and the sorting mechanisms work together to route books to the appropriate departments.
+- id: lr-250318-t11-02
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  prompt: While digitizing a collection, an archivist checks the equipment and documents. Which option names a piece of digitization equipment rather than a medium that holds a record?
+  options:
+  - text: Scanner with a sheet feeder
+    correct: true
+    explanation: The feeder moves the sheet, and the optical unit captures the image.
+  - text: File listing scanned case files
+    correct: false
+    explanation: The file records which case files the archivist has already scanned.
+  - text: Page from the document checkout log
+    correct: false
+    explanation: The page records checkout details.
+  - text: Copy of the instructions for processing copies
+    correct: false
+    explanation: This copy records the procedure for processing copies.

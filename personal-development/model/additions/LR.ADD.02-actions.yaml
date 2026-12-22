@@ -1,0 +1,243 @@
+id: LR.ADD.02
+name: Participant Action Registry — “Contact” and “Setup” sections and stage card checklist items
+status: hypothesis
+actions:
+- id: LR.ACT.001
+  name: 'Sign-in through any surface: bot, AI chat, VS Code, or browser dashboard'
+  evidence: Sign-in record on the selected surface
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  fact_codes:
+  - CL-K1
+  status: active
+- id: LR.ACT.002
+  name: The system identifies the person as new or returning
+  evidence: Flag the platform sets at sign-in
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.001
+  fact_codes:
+  - CL-K2
+  status: in preparation
+- id: LR.ACT.003
+  name: The person consents to activity tracking
+  evidence: Participant consent record
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.001
+  fact_codes:
+  - CL-G1
+  status: active
+- id: LR.ACT.004
+  name: Telegram is linked to the Aisystant account
+  evidence: Account link established through a bot command
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.001
+  fact_codes:
+  - CL-G2
+  status: active
+- id: LR.ACT.005
+  name: The subscription is active
+  evidence: Subscription record for the period
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.001
+  fact_codes:
+  - CL-G3
+  status: active
+- id: LR.ACT.006
+  name: The person obtains access keys and makes their first call to the Community of Engineer-Managers server with an active subscription
+  evidence: First call through the Community of Engineer-Managers connection from an AI chat or VS Code
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.005
+  fact_codes:
+  - CL-G4
+  status: in preparation
+- id: LR.ACT.007
+  name: The person completes the stage diagnostic and saves the date and result
+  evidence: Dated diagnostic result
+  level_ref: LR.L1
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.003
+  fact_codes:
+  - CL-G5
+  status: active
+- id: LR.ACT.008
+  item_ref: LR.L2.REQ.02
+  level_ref: LR.L2
+  recorded_by:
+  - activity data
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.009
+  item_ref: LR.L3.REQ.01
+  level_ref: LR.L3
+  recorded_by:
+  - activity data
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.008
+  status: hypothesis
+- id: LR.ACT.010
+  item_ref: LR.L3.REQ.02
+  level_ref: LR.L3
+  recorded_by:
+  - activity data
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.034
+  fact_codes:
+  - CL-R5
+  status: hypothesis
+- id: LR.ACT.011
+  item_ref: LR.L3.REQ.04
+  level_ref: LR.L3
+  recorded_by:
+  - activity data
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.010
+  status: hypothesis
+- id: LR.ACT.012
+  item_ref: LR.L3.REQ.05
+  level_ref: LR.L3
+  recorded_by:
+  - activity data
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.013
+  item_ref: LR.L4.REQ.02
+  level_ref: LR.L4
+  recorded_by:
+  - activity data
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.014
+  item_ref: LR.L4.REQ.01
+  level_ref: LR.L4
+  recorded_by:
+  - activity data
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.015
+  item_ref: LR.L4.REQ.05
+  level_ref: LR.L4
+  recorded_by:
+  - activity data
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  after_refs:
+  - LR.ACT.011
+  status: hypothesis
+- id: LR.ACT.016
+  item_ref: LR.L5.REQ.01
+  level_ref: LR.L5
+  recorded_by:
+  - activity data
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.017
+  item_ref: LR.L5.REQ.02
+  level_ref: LR.L5
+  recorded_by:
+  - activity data
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.018
+  item_ref: LR.L5.REQ.03
+  level_ref: LR.L5
+  recorded_by:
+  - activity data
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.107
+  item_ref: LR.L5.REQ.06
+  level_ref: LR.L5
+  recorded_by:
+  - activity data
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.SELF
+  - LR.PATH.MENTOR
+  status: hypothesis
+- id: LR.ACT.019
+  item_ref: LR.L5.REQ.04
+  level_ref: LR.L5
+  recorded_by:
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  status: hypothesis

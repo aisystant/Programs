@@ -1,0 +1,652 @@
+collection: '250318'
+block: t04
+title: Practice Session 4
+domain: general
+tasks:
+- id: lr-250318-t04-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - technology
+  - AI agent
+  prompt: Which item does not belong, and why?
+  options:
+  - text: artificial intelligence
+    correct: true
+    explanation: Yes. This is a technology, not a role. An AI agent (a system) built with this technology can perform roles.
+  - text: project manager
+    correct: false
+    explanation: No. This is a role a person performs when managing projects.
+  - text: systems architect
+    correct: false
+    explanation: No. This is also a role. It involves designing complex systems.
+  - text: businessperson
+    correct: false
+    explanation: No. This is a role that involves developing a company.
+- id: lr-250318-t04-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - job position
+  - method
+  prompt: Which item does not belong, and why?
+  options:
+  - text: professor
+    correct: false
+    explanation: No. This is a job position in which a person typically performs the role of teacher.
+  - text: associate professor
+    correct: false
+    explanation: No. This is a job position in which a person typically performs the roles of teacher and researcher.
+  - text: recommendation algorithm
+    correct: true
+    explanation: Yes. This is a defined procedure for carrying out automated actions, not a job position.
+  - text: dean
+    correct: false
+    explanation: No. This is a job position in which a person typically performs the role of faculty head.
+- id: lr-250318-t04-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  prompt: Which item does not belong, and why?
+  options:
+  - text: voice assistant
+    correct: false
+    explanation: No. This is a software agent that interacts with the user.
+  - text: robotic manipulator
+    correct: false
+    explanation: No. This is a physical object that performs mechanical tasks.
+  - text: machine learning specialist
+    correct: true
+    explanation: 'Yes. This is a role that a person performs. The other items are technical systems: devices and software.'
+  - text: automated checkout
+    correct: false
+    explanation: No. This is a device that processes payments.
+  - text: automated industrial machine
+    correct: false
+    explanation: No. This is a system that performs predefined functions.
+- id: lr-250318-t04-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - discipline
+  - theory
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: physics, cybernetics, economics.'
+  options:
+  - text: Systems engineering
+    correct: true
+    explanation: Yes. Systems engineering is a discipline for designing complex systems. The list contains theories and disciplines.
+  - text: Analysis
+    correct: false
+    explanation: No. Analysis is a work method. The list contains theories and disciplines.
+  - text: Sociology
+    correct: true
+    explanation: Yes. Sociology studies social systems and the patterns they follow. The list contains theories and disciplines.
+- id: lr-250318-t04-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - method
+  - thinking through writing
+  - strategizing
+  - planning
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: thinking through writing, strategizing, planning.'
+  options:
+  - text: Formulating hypotheses
+    correct: true
+    explanation: Yes. Formulating hypotheses is a work method that helps you test and refine knowledge. The list contains work methods.
+  - text: Job position
+    correct: false
+    explanation: No. A job position is a status within an organization. The list contains work methods.
+  - text: Modelling
+    correct: true
+    explanation: Yes. Modelling is a work method that helps you analyze complex systems. The list contains work methods.
+- id: lr-250318-t04-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - agent
+  - job position
+  - tool
+  - work product
+  prompt: 'Classify each item as an agent, a job position, a tool, or a work product:'
+  categories:
+  - agent
+  - job position
+  - tool
+  - work product
+  options:
+  - text: AI agent (a running chatbot)
+    category: agent
+    explanation: This is an agent.
+  - text: Company director
+    category: job position
+    explanation: This is a job position.
+  - text: Photoshop
+    category: tool
+    explanation: This is a tool.
+  - text: Company logo
+    category: work product
+    explanation: 'This is the designer''s work product: the result of their work.'
+- id: lr-250318-t04-06
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - agent
+  - job position
+  - tool
+  - work product
+  prompt: 'Classify each item as an agent, a job position, a tool, or a work product:'
+  categories:
+  - agent
+  - job position
+  - tool
+  - work product
+  options:
+  - text: AI agent (a running chatbot)
+    category: agent
+    explanation: An AI agent is an agent because it is a running program that acts on its own. It is not a tool because it does more than serve as a means for someone else to act.
+  - text: Company director
+    category: job position
+    explanation: A director is a job position because it is a defined place in an organization with duties and rights. The job position is not an agent because it is not a system that acts.
+  - text: Photoshop
+    category: tool
+    explanation: Photoshop is a tool because it is software a designer uses to perform work. It is not a work product because it is not the result of that work.
+  - text: Company logo
+    category: work product
+    explanation: 'This is the designer''s work product: the result of their work.'
+- id: lr-250318-t04-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  - document
+  prompt: 'Classify each item as a system characteristic, a system, a method, or a document:'
+  categories:
+  - system characteristic
+  - system
+  - method
+  - document
+  options:
+  - text: University
+    category: system
+    explanation: This is a system.
+  - text: Student's average grade
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Method of learning through practice
+    category: method
+    explanation: This is a method.
+  - text: Higher education diploma
+    category: document
+    explanation: This is a document.
+- id: lr-250318-t04-07
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  - document
+  prompt: 'Classify each item as a system characteristic, a system, a method, or a document:'
+  categories:
+  - system characteristic
+  - system
+  - method
+  - document
+  options:
+  - text: University
+    category: system
+    explanation: A university is a system because it is an organized whole that functions. It is not a document because it is not a medium that carries a description.
+  - text: Student's average grade
+    category: system characteristic
+    explanation: An average grade is a system characteristic because it measures an aspect of the student. It is not a method because it is not a way to act.
+  - text: Method of learning through practice
+    category: method
+    explanation: Learning through practice is a method because it is a reusable way to act. It is not a system because it is not a physical object.
+  - text: Higher education diploma
+    category: document
+    explanation: A diploma is a document because it is an object that carries a written description. It is not a system because it does not do anything on its own.
+- id: lr-250318-t04-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - method
+  - tool
+  prompt: How do the concepts "sport", "training method", "equipment", and "result" relate to one another?
+  options:
+  - text: Equipment is a training method, and sport is the result.
+    correct: false
+    explanation: Incorrect. Equipment is a tool, and a training method is a way of working, not a result.
+  - text: A training method determines how an athlete uses equipment to achieve a result.
+    correct: true
+    explanation: Correct. Equipment helps with training, but the result depends on the method the athlete chooses.
+- id: lr-250318-t04-09
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - document
+  - description
+  prompt: How do the concepts "book", "information", "author", and "reader" relate to one another?
+  options:
+  - text: The book is information, and the reader is the author who creates it.
+    correct: false
+    explanation: Incorrect. A book is a document. The author and the reader are different agents with different functions.
+  - text: The author creates information that the book records and conveys to the reader.
+    correct: true
+    explanation: Correct. The book is the medium. The author creates the content, and the reader takes it in.
+- id: lr-250318-t04-10
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - self-development
+  prompt: The process of deliberately changing your habits, skills, and worldview to develop yourself is called ___.
+  options:
+  - text: self-development
+    correct: true
+    explanation: Yes, this fits.
+  - text: intuition
+    correct: false
+    explanation: No. Intuition is a way of thinking based on the experience you have so far, not a process of development.
+  - text: role performance
+    correct: false
+    explanation: No. Role performance is too broad a concept to capture the specific idea here.
+- id: lr-250318-t04-11
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - systems thinking
+  - system
+  prompt: To manage complex systems, you need to account for how their elements interact and how the external environment affects them. This approach is called ___.
+  options:
+  - text: role mastery
+    correct: false
+    explanation: No. Role mastery involves performing a range of roles.
+  - text: systems thinking
+    correct: true
+    explanation: Yes, this fits.
+- id: lr-250318-t04-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - agent
+  - role performer
+  - role
+  prompt: 'Give examples of an agent and a role performer you encounter in everyday life:'
+  reference: An agent is a person or system that acts in an environment and makes decisions. Ivan Petrov and an AI agent are both examples of agents. A role performer is an agent that performs a specific function in a particular situation. Examples include Ivan Petrov in the role of football coach and Masha in the role of student during a lesson.
+  rubric: []
+- id: lr-250318-t04-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - awareness
+  - reflection
+  prompt: 'Give examples of how awareness in the moment (a deliberate pause) and reflective thinking help you make decisions:'
+  reference: Awareness in the moment means you can pause and notice what is happening before you make a decision. For example, you pause before sending an important message to check for errors. Reflective thinking means you can analyze your experience, draw conclusions, and improve your actions. For example, after giving a talk at a school conference, you consider what went well and what you can improve.
+  rubric: []
+- id: lr-250318-t04-14
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - document
+  - description
+  prompt: Explain how a school planner, a class schedule, and a student relate to one another. Give an example.
+  reference: 'Compare your answer with the model answer: A school planner is a document that contains the class schedule. A student uses the planner to plan their schoolwork. For example, the planner shows that there is a math class tomorrow, so the student gets their textbook and does their homework.'
+  rubric: []
+- id: lr-250318-t04-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - work
+  - document
+  prompt: Explain how lab work, a chemical reaction, and a report relate to one another. Give an example.
+  reference: 'Compare your answer with the model answer: During lab work, a student observes a chemical reaction. The work produces a report that records observations and conclusions. For example, when studying the reaction of iron with acid, a student observes that the reaction releases gas and records this in the report.'
+  rubric: []
+- id: lr-250318-t04-16
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - work
+  - method
+  prompt: Explain how programming, an algorithm, and working code relate to one another. Give an example.
+  reference: 'Compare your answer with the model answer: Programming is the work of creating code based on an algorithm. The algorithm describes a sequence of actions, and the working code implements it. For example, the bubble sort algorithm describes the order in which to compare elements, and the code uses a loop to implement it.'
+  rubric: []
+- id: lr-250318-t04-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - system
+  - description
+  - document
+  prompt: Explain the difference between a "system", a "description", and a "document".
+  parts:
+  - question: System.
+    reference: A system is a whole that physically exists and functions, such as a car or a business. It consists of subsystems and is itself part of a supersystem.
+  - question: Description.
+    reference: A description is information about an object's properties or states. It helps you assess the object's characteristics. For example, "The car is travelling at 90 km/h" is a description. The speed itself is a characteristic.
+  - question: Document.
+    reference: A document is a physical medium that carries a recorded description, such as a car's technical data sheet. It preserves information and allows people to share it.
+  rubric: []
+- id: lr-250318-t04-18
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - discipline
+  - theory
+  - method
+  prompt: Explain the difference between a "discipline", a "theory", and a "method".
+  parts:
+  - question: Discipline.
+    reference: A discipline is a field of scientific knowledge, such as biology. It provides the theoretical basis for a method that describes or explains part of the physical world. It also provides a framework for studying different phenomena.
+  - question: Theory.
+    reference: A theory offers scientific explanations of phenomena in the physical world. It also provides rules for describing parts of that world, applying a method, or both.
+  - question: Method.
+    reference: A method is a way of conducting research or carrying out practical work. For example, a method of experimental analysis aims to achieve specific results in line with a theory.
+  rubric: []
+- id: lr-250318-t04-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - technology
+  - AI agent
+  prompt: Which item does not belong?
+  options:
+  - text: a set of artificial intelligence technologies
+    correct: true
+    explanation: Yes. This is technology, not a role. An AI agent (a system) built with this technology can perform roles.
+  - text: project manager
+    correct: false
+    explanation: No. This is a role a person performs when managing projects.
+  - text: systems architect
+    correct: false
+    explanation: No. This is also a role. It involves designing complex systems.
+  - text: businessperson
+    correct: false
+    explanation: No. This is a role that involves developing a company.
+- id: lr-250318-t04-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - job position
+  - method
+  prompt: Which item does not belong?
+  options:
+  - text: professor
+    correct: false
+    explanation: No. This is a job position in which a person typically performs the role of teacher.
+  - text: associate professor
+    correct: false
+    explanation: No. This is a job position in which a person typically performs the roles of teacher and researcher.
+  - text: recommendation algorithm
+    correct: true
+    explanation: Yes. This is a defined procedure for carrying out automated actions, not a job position.
+  - text: dean
+    correct: false
+    explanation: No. This is a job position in which a person typically performs the role of faculty head.
+- id: lr-250318-t04-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  prompt: Which item does not belong?
+  options:
+  - text: voice-controlled assistant
+    correct: false
+    explanation: No. This is a software agent that interacts with the user.
+  - text: robot manipulator
+    correct: false
+    explanation: No. This is a physical object that performs mechanical tasks.
+  - text: machine learning specialist
+    correct: true
+    explanation: 'Yes. This is a role that a person performs. The other items are technical systems: devices and software.'
+  - text: self-service checkout
+    correct: false
+    explanation: No. This is a device that processes payments.
+  - text: automated machine in a factory
+    correct: false
+    explanation: No. This is a system that performs predefined functions.
+- id: lr-250318-t04-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - discipline
+  prompt: Physics and chemistry textbooks sit on the same library shelf. Which option names another discipline?
+  options:
+  - text: Cybernetics
+    correct: true
+    explanation: This is a field of study with its own subject matter and methods.
+  - text: Yesterday's analysis of one device
+    correct: false
+    explanation: This names work that someone completed.
+  - text: Lecture notes
+    correct: false
+    explanation: The notes record the content of one lecture.
+- id: lr-250318-t04-05
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - method
+  - planning
+  prompt: Which item can you reuse as a planning method?
+  options:
+  - text: A way to sort tasks by importance and urgency
+    correct: true
+    explanation: You can use this method to create different plans.
+  - text: The team's plan for Tuesday
+    correct: false
+    explanation: This names the result of one instance of planning.
+  - text: Yesterday's team meeting from 9 to 10
+    correct: false
+    explanation: This names a specific event in the past.
+- id: lr-250318-t04-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A designer received a sketch from a client, redrew it in an editor, and delivered a logo file. Identify what the client gave the designer to work on, what tool the designer used, and what they delivered as the work product.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Client's sketch
+    category: input
+    explanation: The designer received this material to work on and used its content to produce the result.
+  - text: Image editor
+    category: tool
+    explanation: The designer used this tool to create the result.
+  - text: Logo file
+    category: output
+    explanation: This is what the designer created and delivered. It may serve a different purpose in the next work.
+- id: lr-250318-t04-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  - document
+  prompt: 'Classify each item as a system characteristic, a system, a method, or a document:'
+  categories:
+  - system characteristic
+  - system
+  - method
+  - document
+  options:
+  - text: University
+    category: system
+    explanation: A university is a system because it is an organized whole that functions. It is not a document because it is not a medium that carries a description.
+  - text: Student's average grade for the semester
+    category: system characteristic
+    explanation: An average grade is a system characteristic because it measures an aspect of the student. It is not a method because it is not a way to act.
+  - text: Learning through case review
+    category: method
+    explanation: You can use case review with different groups.
+  - text: Higher education diploma
+    category: document
+    explanation: A diploma is a document because it is an object that carries a written description. It is not a system because it does not do anything on its own.
+- id: lr-250318-t04-11
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - systems thinking
+  - system
+  prompt: 'Choose the terms that match this description: To manage complex systems, you need to account for how their elements interact and how the external environment affects them.'
+  options:
+  - text: The concept of "role mastery"
+    correct: false
+    explanation: No. Role mastery involves performing a range of roles.
+  - text: The concept of "systems thinking"
+    correct: true
+    explanation: Yes, this fits.
+- id: lr-250318-t04-03
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  prompt: The list names several devices and one role that still needs a role performer. Identify the role.
+  options:
+  - text: Ticket dispenser at the entrance
+    correct: false
+    explanation: This names a device that dispenses tickets.
+  - text: Robot manipulator on the assembly line
+    correct: false
+    explanation: This names a mechanism. Following programmed movements does not by itself show that it chose a role.
+  - text: Model verification specialist yet to be selected for the project
+    correct: true
+    explanation: This names an expected contribution to the project. No one has selected a role performer yet.
+  - text: Self-service checkout at the exit
+    correct: false
+    explanation: This names a device that processes payments at the exit.
+  - text: Automatic filling machine in the packaging area
+    correct: false
+    explanation: This names a piece of equipment in the packaging area.
+- id: lr-250318-t04-09
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - document
+  - description
+  prompt: Nina wrote a story and read it in a printed book the next day. Select all correct statements.
+  options:
+  - text: Nina acted as both author and reader.
+    correct: true
+    explanation: One person can perform different roles at different times.
+  - text: The roles of author and reader always require two different people.
+    correct: false
+    explanation: In this case, Nina performed both roles.
+  - text: The book serves as the medium that carries the text of the story.
+    correct: true
+    explanation: The printed copy carried the text Nina read.
+  - text: The book chose to take on the role of reader.
+    correct: false
+    explanation: Nina did the reading. The presence of text in the book does not show that the book made a decision.
+- id: lr-250318-t04-12
+  edition: 2
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - agent
+  - role performer
+  - role
+  prompt: Give an example of someone who volunteered to take on a role. What distinguished the offer from actually performing the role?
+  reference: Olya noticed that no one was available to check the expenses, so she volunteered. She then checked the invoices and handed over the result. The offer showed Olya's initiative. Checking the invoices and handing over the result confirmed that she performed the work of checking the expenses.
+  rubric: []
+- id: lr-250318-t04-07
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  - document
+  prompt: Identify which item names a measurable aspect, a whole whose parts interact, a way of learning, and a medium that carries a record.
+  categories:
+  - system characteristic
+  - system
+  - method
+  - document
+  options:
+  - text: A university that runs academic programs
+    category: system
+    explanation: Departments and academic units work together to organize and run the university's programs.
+  - text: Proportion of the university's students who passed their exams on time
+    category: system characteristic
+    explanation: This characteristic applies to the university. It measures what proportion of its students completed their exams by the deadlines.
+  - text: Learning through case review
+    category: method
+    explanation: You can use case review with different groups.
+  - text: A copy of a higher education diploma
+    category: document
+    explanation: The copy of the diploma carries a record of the qualification awarded.

@@ -1,0 +1,638 @@
+collection: '250318'
+block: t06
+title: Practice Session 6
+domain: general
+tasks:
+- id: lr-250318-t06-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: business enterprise
+    correct: false
+    explanation: No. It is a system that organizes the production of goods or services.
+  - text: person
+    correct: false
+    explanation: No. It is a system that has agency and takes purposeful action.
+  - text: law of gravity
+    correct: true
+    explanation: Yes. It is not a system. It is a scientific law that describes how physical objects behave.
+  - text: state
+    correct: false
+    explanation: No. It is a social system that brings together many agents.
+- id: lr-250318-t06-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Document with calculations
+    correct: false
+    explanation: No. It is a document that records a description in the form of calculations.
+  - text: Agreement between companies
+    correct: false
+    explanation: No. It is a document that records the terms of cooperation.
+  - text: Technical manual
+    correct: false
+    explanation: No. It is a document that contains instructions for working with a system.
+  - text: Law of universal gravitation
+    correct: true
+    explanation: Yes. It is a description in the form of a scientific law, not a document.
+  - text: School graduation certificate
+    correct: false
+    explanation: No. It is a physical document that confirms a qualification.
+- id: lr-250318-t06-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: numerical analysis
+    correct: false
+    explanation: No. It is a method of mathematical modelling.
+  - text: machine learning
+    correct: false
+    explanation: No. It is a method that uses algorithms to process data.
+  - text: statistical data processing
+    correct: false
+    explanation: No. It is a method for analysing information.
+  - text: algorithmic optimization
+    correct: false
+    explanation: No. It is a method for finding the best solutions.
+  - text: data processing specialist
+    correct: true
+    explanation: Yes. It is not a method. It is a role that a person performs.
+- id: lr-250318-t06-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: teacher, marketer, engineer.'
+  options:
+  - text: Analyst
+    correct: true
+    explanation: Yes. An analyst performs the role of analysing data. Like "marketer" and "engineer", "analyst" can also name a job position. Here it names a role. This list contains only roles.
+  - text: Performer
+    correct: false
+    explanation: No. A performer is a category of agents, not a role. This list contains only roles.
+  - text: Facilitator
+    correct: true
+    explanation: Yes. A facilitator performs the role of organizing productive group work. This list contains only roles.
+- id: lr-250318-t06-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  - AI agent
+  - description
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: exocortex, AI agent, human.'
+  options:
+  - text: Team
+    correct: true
+    explanation: Yes. A team brings together multiple agents that process information. This list contains only role performers.
+  - text: Process description
+    correct: false
+    explanation: No. A process description is a description, not a role performer. This list contains only role performers.
+  - text: Robot
+    correct: true
+    explanation: Yes. A robot is an autonomous performer that can take on a role. This list contains only role performers.
+- id: lr-250318-t06-06
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - theory
+  - discipline
+  - model
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: hypothesis, theory, discipline.'
+  options:
+  - text: Model
+    correct: true
+    explanation: Yes. A model is a theoretical construct that explains phenomena. This list contains only theories and disciplines.
+  - text: Task
+    correct: false
+    explanation: No. A task is part of an activity. This list contains only theories and disciplines.
+  - text: Methodology
+    correct: true
+    explanation: Yes. A methodology is a theory that describes ways to obtain knowledge. This list contains only theories and disciplines.
+- id: lr-250318-t06-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  - method
+  - system
+  prompt: 'Classify each item as work, a job position, a method, or a system:'
+  categories:
+  - work
+  - job position
+  - method
+  - system
+  options:
+  - text: Recruiting employees for a company
+    category: work
+    explanation: This is work.
+  - text: Chief financial officer
+    category: job position
+    explanation: This is a job position.
+  - text: Agile
+    category: method
+    explanation: This is a method.
+  - text: Google corporation
+    category: system
+    explanation: This is a system.
+- id: lr-250318-t06-07
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  - method
+  - system
+  prompt: 'Classify each item as work, a job position, a method, or a system:'
+  categories:
+  - work
+  - job position
+  - method
+  - system
+  options:
+  - text: Recruiting employees for a company
+    category: work
+    explanation: 'Recruiting employees is work because it is an action that takes place over time. It is not a method: a method is a way of acting, not the action itself.'
+  - text: Chief financial officer
+    category: job position
+    explanation: Chief financial officer is a job position because it is an established place in the organization with duties and rights. It is not a role because it does not refer to a function.
+  - text: Agile
+    category: method
+    explanation: Agile is a method because it is a reusable way of acting. It is not a system because it is not a physical object.
+  - text: Google corporation
+    category: system
+    explanation: Google is a system because it operates as an organized whole. It is not a job position because it is not a place within an organization.
+- id: lr-250318-t06-08
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - tool
+  prompt: 'Classify each item as a resource, a document, a description, or a tool:'
+  categories:
+  - resource
+  - document
+  - description
+  - tool
+  options:
+  - text: Human capital
+    category: resource
+    explanation: It is a resource because the company uses it in its work.
+  - text: Company server
+    category: document
+    explanation: This is a document.
+  - text: Financial report
+    category: description
+    explanation: This is a description. The paper or file that holds it is a document.
+  - text: CRM system
+    category: tool
+    explanation: This is a tool.
+- id: lr-250318-t06-08
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - tool
+  prompt: 'Classify each item as a resource, a document, a description, or a tool:'
+  categories:
+  - resource
+  - document
+  - description
+  - tool
+  options:
+  - text: Human capital
+    category: resource
+    explanation: It is a resource because the company uses it in its work.
+  - text: Company server
+    category: document
+    explanation: This is a document.
+  - text: Financial report
+    category: description
+    explanation: This is a description. The paper or file that holds it is a document.
+  - text: CRM system
+    category: tool
+    explanation: A CRM system is a tool because it is software that people use to do work. It is not a document because it does not serve as the medium for a description.
+- id: lr-250318-t06-09
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  prompt: How do the concepts "career", "job position", "competency", and "development" relate to one another?
+  options:
+  - text: A job position is the endpoint of a career, and competencies do not affect development.
+    correct: false
+    explanation: Incorrect. A career is a process, not an endpoint. Competencies directly determine opportunities for development.
+  - text: Developing competencies allows a person to take on job positions that offer more opportunities. This is how a career takes shape.
+    correct: true
+    explanation: Correct. Competencies are key to growth. A job position is temporary and changes as a person's career develops.
+- id: lr-250318-t06-10
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  prompt: How do the concepts "startup", "product", "market", and "profit" relate to one another?
+  options:
+  - text: Profit indicates market growth, and a startup creates a market.
+    correct: false
+    explanation: Incorrect. Profit depends on demand for the product. The market exists independently of any particular startup.
+  - text: A startup develops a product that needs to find its place in the market and turn a profit.
+    correct: true
+    explanation: Correct. The product is the startup's main asset. The market is where the startup distributes the product, and profit indicates success.
+- id: lr-250318-t06-11
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - model
+  - description
+  - system
+  - subsystem
+  prompt: To describe the structure of a complex system and identify its subsystems and the links between them, use a ___.
+  options:
+  - text: system model
+    correct: true
+    explanation: Yes, this fits.
+  - text: perception
+    correct: false
+    explanation: No. Perception is a cognitive process, not a tool for describing systems.
+  - text: functional description
+    correct: false
+    explanation: No. A functional description shows what the system does. A structural (modular) description shows the subsystems and how they connect.
+  - text: structural (modular) description
+    correct: true
+    explanation: Yes. It identifies the subsystems and the links between them.
+  - text: pleasure
+    correct: false
+    explanation: No. Pleasure is an emotional response, not a modelling method.
+  - text: culture
+    correct: false
+    explanation: No. Culture is a set of methods. This answer could be correct, though, if the company has an established culture of describing systems in functional terms.
+- id: lr-250318-t06-12
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - time investment
+  - planning
+  - strategizing
+  prompt: The deliberate allocation of resources to learning and development is called ___.
+  options:
+  - text: strategizing
+    correct: false
+    explanation: No. Strategizing determines which projects to pursue. It does not allocate resources.
+  - text: planning
+    correct: true
+    explanation: Yes. Planning allocates resources to tasks, although time investment is the most precise answer here.
+  - text: time investment
+    correct: true
+    explanation: Yes. You put time and other resources into activities that help you grow.
+  - text: joy
+    correct: false
+    explanation: No. Joy is an emotional state, not a method for managing resources.
+- id: lr-250318-t06-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - fast thinking
+  - slow thinking
+  prompt: 'Give examples of how you use fast thinking and slow thinking in your own life:'
+  reference: Fast thinking means making decisions intuitively. For example, you can tell at a glance from someone's expression that they are angry. Slow thinking means analysing information deliberately. For example, when you solve a difficult math problem, you may need to consider several possible answers.
+  rubric: []
+- id: lr-250318-t06-14
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - strategizing
+  - planning
+  - project
+  - hypothesis
+  prompt: 'Give examples of personal strategizing and planning that help you reach your goals:'
+  reference: Personal strategizing means continually choosing which projects to pursue and how to test hypotheses about your dissatisfactions. It does not mean making a long-term plan. For example, you might choose to invest in mastering systems engineering instead of changing jobs and review that choice once a week. Planning means organizing your next actions to complete the tasks you have set. For example, you might make a weekly schedule so you have time to prepare for exams, see friends, and exercise.
+  rubric: []
+- id: lr-250318-t06-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - strategy
+  prompt: Explain how corporate strategy, investment, and business results relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: Corporate strategy sets the direction for a company''s long-term development. The company invests to carry out the strategy and uses business results to measure how well those investments pay off. For example, a company invests in developing a new product as part of its strategy to expand its market. This increases profit.'
+  rubric: []
+- id: lr-250318-t06-16
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - AI agent
+  - technology
+  prompt: Explain how artificial intelligence, data, and process automation relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: An AI agent is a program that uses artificial intelligence technology to analyse data and automate processes. For example, an AI assistant processes user requests and answers questions automatically, reducing the workload for call centre operators.'
+  rubric: []
+- id: lr-250318-t06-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - discipline
+  - transdiscipline
+  prompt: Explain the difference between a "transdiscipline" and a "discipline".
+  parts:
+  - question: Discipline.
+    reference: A discipline is a field of scientific knowledge, such as biology. It provides the theoretical basis for a method that describes or explains part of the physical world. It also provides a framework for studying different phenomena.
+  - question: Transdiscipline.
+    reference: 'A transdiscipline is also a discipline. The prefix "trans-" means "across" or "beyond": transdisciplines provide concepts and principles for other disciplines. For example, mathematics provides mathematical concepts that other disciplines use.'
+  rubric: []
+- id: lr-250318-t06-18
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - physical object
+  - agent
+  - system
+  prompt: Explain the difference between a "physical object" and an "agent".
+  parts:
+  - question: Physical object.
+    reference: A physical object is a material entity that occupies space and time and has specific physical properties. A car and a rock are examples.
+  - question: Agent.
+    reference: An agent is a system that sets or accepts goals, plans actions, and carries them out, affecting its environment. A person, an AI agent, and a team are examples.
+  rubric: []
+- id: lr-250318-t06-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: business enterprise
+    correct: false
+    explanation: No. It is a system that organizes the production of goods or services.
+  - text: person
+    correct: false
+    explanation: No. It is a system that has agency and takes purposeful action.
+  - text: law of gravity
+    correct: true
+    explanation: Yes. It is not a system. It is a scientific law that describes how physical objects behave.
+  - text: state
+    correct: false
+    explanation: No. It is a social system that brings together many agents.
+- id: lr-250318-t06-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Document with calculations
+    correct: false
+    explanation: No. It is a document that records a description in the form of calculations.
+  - text: Agreement between companies
+    correct: false
+    explanation: No. It is a document that records the terms of cooperation.
+  - text: Equipment manual
+    correct: false
+    explanation: No. It is a document that contains instructions for working with a system.
+  - text: Law of universal gravitation
+    correct: true
+    explanation: Yes. It is a description in the form of a scientific law, not a document.
+  - text: School graduation certificate
+    correct: false
+    explanation: No. It is a physical document that confirms a qualification.
+- id: lr-250318-t06-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  prompt: Which item does not belong in this list?
+  options:
+  - text: analysis using numerical methods
+    correct: false
+    explanation: No. It is a method of mathematical modelling.
+  - text: training models on data
+    correct: false
+    explanation: No. It is a method that uses algorithms to process data.
+  - text: processing data using statistical methods
+    correct: false
+    explanation: No. It is a method for analysing information.
+  - text: optimization using an algorithm
+    correct: false
+    explanation: No. It is a method for finding the best solutions.
+  - text: data processing specialist
+    correct: true
+    explanation: Yes. It is not a method. It is a role that a person performs.
+- id: lr-250318-t06-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  - role performer
+  prompt: At a meeting, Olga, the department head, was asked to lead the discussion as facilitator. Who is responsible for giving everyone a chance to speak? Name the role.
+  options:
+  - text: Facilitator
+    correct: true
+    explanation: This is the role responsible for leading the discussion.
+  - text: Olga
+    correct: false
+    explanation: This is the name of the person assigned the work.
+  - text: Department head
+    correct: false
+    explanation: In this case, it names the formal job position.
+- id: lr-250318-t06-05
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  prompt: Anton checked the reports in the morning. Vera took over after lunch. Which part of the assignment changed?
+  options:
+  - text: Person performing the check
+    correct: true
+    explanation: A different person took over the check.
+  - text: Duty to check the reports
+    correct: false
+    explanation: Both people were assigned to check the reports.
+  - text: Type of material being checked
+    correct: false
+    explanation: Both employees checked reports.
+- id: lr-250318-t06-06
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - discipline
+  prompt: The department needs a course on the motion of bodies in its schedule. Which title names a discipline?
+  options:
+  - text: Mechanics
+    correct: true
+    explanation: This is a field of study with its own subject matter and methods.
+  - text: Model of pendulum motion
+    correct: false
+    explanation: The model describes a specific case of motion.
+  - text: Lecture notes
+    correct: false
+    explanation: The notes record the content of a single lecture.
+- id: lr-250318-t06-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  - method
+  - system
+  prompt: 'Classify each item as work, a job position, a method, or a system:'
+  categories:
+  - work
+  - job position
+  - method
+  - system
+  options:
+  - text: The candidate screening that the recruiter carried out on Friday using a questionnaire
+    category: work
+    explanation: This identifies a specific action, who performed it, and when.
+  - text: Finance director as listed in the staffing plan
+    category: job position
+    explanation: This refers to a job position in the staffing plan.
+  - text: Comparing questionnaires against a common set of criteria
+    category: method
+    explanation: Different departments can use this screening method.
+  - text: Google corporation
+    category: system
+    explanation: Google is a system because it operates as an organized whole. It is not a job position because it is not a place within an organization.
+- id: lr-250318-t06-08
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - resource
+  - tool
+  prompt: An analyst followed a procedure to check a supplier's invoices on the company server and submitted a report. The meter showed that the check used 2 kWh. For each item, identify what guided the work, what the analyst checked, what device the analyst used, what the work consumed, and what it produced.
+  categories:
+  - output
+  - tool
+  - subject of the work
+  - prescription
+  - resource
+  options:
+  - text: Procedure for checking invoices
+    category: prescription
+    explanation: The procedure specifies how to carry out the check.
+  - text: Supplier invoices
+    category: subject of the work
+    explanation: These are what the analyst checked. Checking them does not mean consuming them.
+  - text: Energy the server used
+    category: resource
+    explanation: The meter shows how much energy this check used. You can account for it separately.
+  - text: Report on the check
+    category: output
+    explanation: The analyst prepared this report after completing the check.
+  - text: Company server
+    category: tool
+    explanation: The analyst used the server to check the invoices. The energy the server used during the check appears separately.
+- id: lr-250318-t06-09
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - job position
+  - role
+  prompt: Svetlana holds the analyst position listed in the staffing plan. Today she is checking data as a reviewer. What is her job position?
+  options:
+  - text: Analyst
+    correct: true
+    explanation: This is the job position listed in the staffing plan.
+  - text: Reviewer
+    correct: false
+    explanation: This refers to today's assignment.
+  - text: Svetlana
+    correct: false
+    explanation: This is the employee's name.
+- id: lr-250318-t06-11
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - model
+  - description
+  prompt: An engineer needs to show what components a pump contains and how they connect. Which type of model should the engineer choose?
+  options:
+  - text: Diagram showing the pump components and their connections
+    correct: true
+    explanation: The diagram shows the components and how they connect.
+  - text: List of pump functions without naming the components
+    correct: false
+    explanation: Functions do not show how components connect.
+  - text: Graph of outlet pressure
+    correct: false
+    explanation: The graph shows how the pressure varies.

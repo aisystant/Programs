@@ -1,0 +1,465 @@
+id: LR.L3.CARD
+level_ref: LR.L3
+status: in preparation
+portrait:
+  id: LR.L3.PORTRAIT
+  status: active
+  who: They set aside a daily development slot and see themselves as a system. They bring the week's undertakings to a result. Whatever their position, they can take on a project for a client, a manager, their family, or their community.
+  hard:
+  - They wait for an assignment before starting an undertaking
+  - The project sprawls, and the way forward is unclear
+  - By delivery time, they have no energy left, and one person still does all the work
+  typical_situations:
+  - They have long wanted to start a project of their own but do not know where to begin
+  - Work is already underway when the client changes the requirements
+  - AI helps with small tasks but not with the project
+  within_reach: A project for a specific person, beyond their own weekly undertakings
+state:
+  id: LR.L3.NORM
+  status: active
+  now:
+    source_ref: PD.FORM.089
+    note: The two-path rule assigns stage 3 based on activity or diagnostic assessment, whichever yields the higher result. See PD.FORM.089 §13.3–§13.3b and §5.1 for the thresholds. The model does not repeat them.
+  future:
+    note: The scale runs from 0 to 5 and has three markers. Stage-specific values are set separately.
+ai_environment:
+  id: LR.L3.AI
+  status: active
+  relation: I build my own AI environment and bring my activities together in it
+  environment: Their own AI environment based on the IWE template, with memory, a description of themselves and their methods, and an assistant agent
+mastery_focus:
+  note: The attention split follows the allocation set for the S2 practicum in the 13 December decision. For those working independently at stage 3, it is a tentative guide.
+  shares_from_ref: LR.PR.S2
+impacts:
+- id: LR.L3.ACT.01
+  performer: Cohort Mentor
+  does: 'Works through the intent with the participant: dissatisfaction → goal → project, and who needs the project'
+  offers_method: PD.METHOD.008
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: S2 practicum meeting, week 1
+  status: active
+- id: LR.L3.ACT.02
+  performer: Cohort Mentor
+  does: Helps the participant put all commitments in one list and set a time budget
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S2 practicum meeting, week 2
+  status: active
+- id: LR.L3.ACT.03
+  performer: Cohort Mentor
+  does: Shows how to view a person as a system with characteristics and a state
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: S2 practicum meeting, week 3; concept trainer
+  status: active
+- id: LR.L3.ACT.04
+  performer: Assistant in the Mentor role
+  does: Selects a method from the Method Library that addresses the participant's difficulty and helps them check whether it makes a difference
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: Bot and the participant's AI environment; S2 meeting, week 4
+  status: active
+- id: LR.L3.ACT.05
+  performer: Cohort Mentor
+  does: Reviews workload and recovery, as well as the participant's partner and surroundings
+  mastery_ref: LR.MK.SELF_MANAGE
+  via: S2 practicum meeting, week 5
+  status: active
+- id: LR.L3.ACT.06
+  performer: Personal Guide Generator
+  does: Prepares a personal guide for stage 3 that explains what to study and what to do in the participant's own undertakings
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: Personal guide
+  status: in preparation
+- id: LR.L3.ACT.07
+  performer: Onboarder (AI agent)
+  does: Guides the participant in setting up their own AI environment from the IWE template, with memory and a description of themselves and their methods
+  mastery_ref: LR.MK.ENV_DEVELOP
+  via: Participant's AI environment, IWE template
+  status: active
+- id: LR.L3.ACT.08
+  performer: Assistant in the Visionary role
+  does: Suggests what to do differently today and what to study
+  mastery_ref: LR.MK.ENV_MANAGE
+  via: Morning message
+  status: in preparation
+stuck:
+- id: LR.L3.STUCK.01
+  sign: They spend four weeks waiting for assignments and do not start any new work products on their own initiative
+  hint: Choose a recipient and a project that addresses one of your dissatisfactions. Set one work product for the week and define its completion criterion.
+  status: in preparation
+- id: LR.L3.STUCK.02
+  sign: 'The project sprawls: work products remain unfinished, and the way forward is unclear'
+  hint: Define a work product and its completion criterion, and set a budget for work slots. Agree on the result with the recipient.
+  status: in preparation
+- id: LR.L3.STUCK.03
+  sign: One person still does all the work. By delivery time, they have no energy left, and their breaks from self-development get longer.
+  hint: Review workload and recovery. Revisit agreements and delegate routine tasks to the AI environment.
+  status: in preparation
+- id: LR.L3.STUCK.04
+  sign: AI helps with small tasks but not with the project
+  hint: Build your own AI environment from the template and give it a description of your project and methods
+  status: in preparation
+transition:
+  id: LR.TR.L3-L4
+  to_ref: LR.L4
+  status: active
+  rule_now:
+    source_ref: PD.FORM.089
+    note: The same two-path rule applies to the transition to stage 4. The assigned stage does not go down.
+  shows_with_practicum:
+    note: Evidence from the S2 defense is not a condition for advancing. The data determine the stage.
+    from_ref: LR.PR.S2
+practicum_ref: LR.PR.S2
+roles:
+- id: LR.L3.ROLE.01
+  name: Lead for their own project for a specific recipient
+  status: in preparation
+- id: LR.L3.ROLE.02
+  name: Operator of their own template-based AI environment
+  status: in preparation
+key_work_products:
+- id: LR.L3.WP.01
+  name: Strategy
+  self_name: I have a strategy
+  self_evidence: I have recorded hypotheses about projects and methods that address my dissatisfactions. I reviewed my strategy in the latest strategizing cycle.
+  wp_ref: PD.WP.006
+  mastery_refs:
+  - LR.MS.PLANNING
+  done_when:
+  - The participant records hypotheses about projects and methods that address their dissatisfactions
+  - The latest strategizing cycle includes a review of the strategy
+  verification:
+    mode: mentor
+    evidence: Review at an S2 practicum meeting
+    affects_level: false
+  status: hypothesis
+- id: LR.L3.WP.02
+  name: Priority projects with a recipient
+  self_name: My priority projects have a recipient
+  self_evidence: I name a specific recipient for the project and agree on the result with them. The project's work products are in my weekly list.
+  wp_ref: PD.WP.007
+  mastery_refs:
+  - LR.MS.AGENCY
+  done_when:
+  - The participant names a specific recipient for the project and agrees on the result with them
+  - The project's work products are in the weekly list
+  verification:
+    mode: assessor_data
+    evidence: New project work products in the activity data
+    affects_level: true
+  status: hypothesis
+- id: LR.L3.WP.03
+  name: Stakeholder Map
+  self_name: I have a stakeholder map
+  self_evidence: I have made an initial map of one of my projects, covering roles, expectations, collaboration, and handoffs. I have tried using the map in the project. I recorded whom I checked an expectation or agreed on a handoff with, and what I learned.
+  wp_ref: PD.WP.026
+  mastery_refs:
+  - LR.MS.AGENCY
+  done_when:
+  - In S2, the participant makes an initial map of one project, covering roles, expectations, collaboration, and handoffs
+  - The participant tries using the map in the project. They record whom they checked an expectation or agreed on a handoff with, and what they learned.
+  verification:
+    mode: practicum_defense
+    evidence: The initial project map and evidence of using it, presented at the S2 defense. In S3, the participant continues to develop the map.
+    affects_level: false
+  status: in preparation
+- id: LR.L3.WP.04
+  name: Description of your own AI environment
+  self_name: I have described my AI environment
+  self_evidence: I have deployed an environment based on the IWE template. It contains a description of me and my methods. AI uses that description to work on my project.
+  wp_ref: PD.WP.027
+  mastery_refs:
+  - LR.MS.ENV_OPERATING
+  done_when:
+  - The participant deploys an environment based on the IWE template and adds a description of themselves and their methods
+  - AI uses that description to work on the project
+  verification:
+    mode: assessor_data
+    evidence: Activity in the participant's own AI environment
+    affects_level: false
+  status: hypothesis
+- id: LR.L3.WP.05
+  name: Weekly work product plan for all undertakings
+  self_name: I have a weekly work product plan for all my undertakings
+  self_evidence: 'My weekly plan expresses every undertaking across all my projects and roles as a work product with a completion criterion. The plan is current: I reviewed it within the past seven days, marked completed items, and renewed agreements on items I carried over.'
+  wp_ref: PD.WP.021
+  mastery_refs:
+  - LR.MS.PLANNING
+  grows_from_ref: LR.L2.WP.01
+  done_when:
+  - The weekly plan expresses every undertaking across all projects and roles as a work product with a completion criterion
+  - 'The plan is current: the participant has reviewed it within the past seven days, marked completed items, and renewed agreements on items they carried over'
+  verification:
+    mode: assessor_data
+    evidence: Work products from all projects in the activity data
+    affects_level: true
+  status: hypothesis
+- id: LR.L3.WP.06
+  name: Lifework repository with a personal charter
+  self_name: I have a Lifework repository with a personal charter
+  self_evidence: I have set up a private repository to describe myself, with a Lifework folder. I have written a personal charter and reviewed it in the latest strategizing cycle.
+  wp_ref: PD.WP.035
+  mastery_refs:
+  - LR.MS.AGENCY
+  no_blocking_meme: true
+  done_when:
+  - The participant sets up a private repository to describe themselves, with a Lifework folder
+  - The participant has written a personal charter and reviewed it in the latest strategizing cycle
+  verification:
+    mode: practicum_defense
+    evidence: S2 practicum, week 8
+    affects_level: false
+  status: hypothesis
+- id: LR.L3.WP.07
+  name: IWE is deployed in the terminal
+  self_name: My IWE is deployed in the terminal
+  self_evidence: My IWE runs in the terminal (in VS Code or a similar tool), not just in the browser. I have worked in it every day for at least two weeks.
+  wp_ref: PD.WP.036
+  mastery_refs:
+  - LR.MS.ENV_OPERATING
+  grows_from_ref: LR.L2.WP.05
+  no_blocking_meme: true
+  done_when:
+  - IWE runs in the terminal (in VS Code or a similar tool), not just in the browser
+  - The participant has worked in it every day for at least two weeks
+  verification:
+    mode: assessor_data
+    evidence: Activity in the participant's own AI environment
+    affects_level: false
+  status: hypothesis
+worldview:
+  id: LR.L3.WORLDVIEW
+  source_ref: SA.CAT.001
+  blocked_transition_refs:
+  - 3→4
+  memes:
+  - id: LR.L3.MEME.01
+    unproductive_ref: M-009
+    productive_ref: P-002
+    blocks_work_product_refs:
+    - LR.L3.WP.01
+    status: hypothesis
+  - id: LR.L3.MEME.02
+    unproductive_ref: M-570
+    productive_ref: P-232
+    blocks_work_product_refs:
+    - LR.L3.WP.02
+    status: hypothesis
+  - id: LR.L3.MEME.03
+    unproductive_ref: M-565
+    blocks_work_product_refs:
+    - LR.L3.WP.05
+    status: hypothesis
+  - id: LR.L3.MEME.04
+    unproductive_ref: M-077
+    blocks_work_product_refs:
+    - LR.L3.WP.04
+    status: hypothesis
+  - id: LR.L3.MEME.05
+    unproductive_ref: M-098
+    blocks_work_product_refs:
+    - LR.L3.WP.04
+    status: hypothesis
+  - id: LR.L3.MEME.06
+    unproductive_ref: M-107
+    blocks_work_product_refs:
+    - LR.L3.WP.04
+    status: hypothesis
+  - id: LR.L3.MEME.07
+    unproductive_ref: M-120
+    blocks_work_product_refs:
+    - LR.L3.WP.03
+    status: hypothesis
+  status: hypothesis
+offered:
+- id: LR.L3.OFFER.01
+  kind: concept
+  name: System
+  status: hypothesis
+- id: LR.L3.OFFER.02
+  kind: concept
+  name: Role
+  tier: required
+  work_product_refs:
+  - LR.L3.WP.03
+  status: hypothesis
+- id: LR.L3.OFFER.03
+  kind: concept
+  name: Characteristic and state
+  status: hypothesis
+- id: LR.L3.OFFER.04
+  kind: concept
+  name: Stakeholder
+  tier: required
+  work_product_refs:
+  - LR.L3.WP.03
+  status: hypothesis
+- id: LR.L3.OFFER.05
+  kind: method
+  ref: LMS.M.026
+  name: Working with dissatisfactions
+  status: hypothesis
+- id: LR.L3.OFFER.06
+  kind: method
+  ref: LMS.M.024
+  name: Thinking through writing
+  status: hypothesis
+- id: LR.L3.OFFER.07
+  kind: method
+  ref: LMS.M.043
+  name: Style Change, to master before stage 4 is assigned
+  status: hypothesis
+- id: LR.L3.OFFER.08
+  kind: concept
+  name: Rhythmicity
+  status: in preparation
+- id: LR.L3.OFFER.09
+  kind: concept
+  name: Intent
+  status: in preparation
+- id: LR.L3.OFFER.10
+  kind: concept
+  name: Hypothesis
+  tier: required
+  work_product_refs:
+  - LR.L3.WP.01
+  status: in preparation
+- id: LR.L3.OFFER.11
+  kind: concept
+  name: Way to implement an intent
+  status: in preparation
+- id: LR.L3.OFFER.12
+  kind: concept
+  name: Intervention
+  status: in preparation
+- id: LR.L3.OFFER.13
+  kind: concept
+  name: Consequences
+  status: in preparation
+- id: LR.L3.OFFER.14
+  kind: concept
+  name: Delay before an effect becomes visible
+  status: in preparation
+- id: LR.L3.OFFER.15
+  kind: concept
+  name: System inertia
+  status: in preparation
+- id: LR.L3.OFFER.16
+  kind: concept
+  name: Feedback
+  status: in preparation
+- id: LR.L3.OFFER.17
+  kind: concept
+  name: Strategizing horizon
+  status: in preparation
+- id: LR.L3.OFFER.18
+  kind: concept
+  name: Planning horizon
+  status: in preparation
+- id: LR.L3.OFFER.19
+  kind: concept
+  name: Role choice
+  status: in preparation
+- id: LR.L3.OFFER.20
+  kind: concept
+  name: Role assignment
+  status: in preparation
+- id: LR.L3.OFFER.21
+  kind: concept
+  name: Accepting a role
+  status: in preparation
+- id: LR.L3.OFFER.22
+  kind: concept
+  name: Declining a role
+  status: in preparation
+- id: LR.L3.OFFER.23
+  kind: concept
+  name: Decision in role
+  status: in preparation
+- id: LR.L3.OFFER.24
+  kind: method
+  name: Verifying the effect with evidence of the handoff, the recipient's trial, and a change in their work
+  status: in preparation
+- id: LR.L3.OFFER.25
+  kind: meme
+  name: “No quick response means it does not work” → “How soon could I first see a result?”
+  status: hypothesis
+- id: LR.L3.OFFER.26
+  kind: meme
+  name: “If it did not help, I need to push harder” → “First I will find out what happened after I acted”
+  status: hypothesis
+- id: LR.L3.OFFER.27
+  kind: meme
+  name: “I handed over the result, so the task is done” → “I will check how the recipient used the result”
+  status: hypothesis
+- id: LR.L3.OFFER.28
+  kind: meme
+  name: “I see a better way, so it is time to redo everything” → “I will check what actually needs to change”
+  status: hypothesis
+- id: LR.L3.OFFER.29
+  kind: concept
+  name: Method
+  tier: required
+  work_product_refs:
+  - LR.L3.WP.04
+  status: hypothesis
+- id: LR.L3.OFFER.30
+  kind: concept
+  name: Recipient
+  tier: required
+  work_product_refs:
+  - LR.L3.WP.02
+  status: hypothesis
+required:
+- id: LR.L3.REQ.03
+  kind: work_product
+  ref: LR.L2.WP.01
+  name: You have a result from at least one main undertaking in your week plan. You have reviewed the plan itself in the past seven days
+  checked_by:
+  - assessor_data
+  - mentor_defense
+  evidence: Records from IWE, the learning system, the club, or the bot qualify if they identify the participant, author, timestamp, and original source. The evidence must identify the week and version of the revised plan and confirm the result of an undertaking marked as a main undertaking in that plan. A carry-over record confirms only that the undertaking was carried over. If the evidence does not link the result to the plan, the Assessor shows “no data.”
+  status: in preparation
+checklist:
+- id: LR.L3.REQ.01
+  kind: method
+  ref: LMS.M.011
+  name: You use the Daily Self-Development Slots method on your own
+  self_name: I use the Daily Self-Development Slots method on my own
+  self_evidence: At least three consecutive successful attempts without consulting the description
+  checked_by:
+  - assessor_data
+  - mentor_defense
+  evidence: At least three consecutive successful attempts without consulting the description
+  status: hypothesis
+- id: LR.L3.REQ.02
+  kind: method
+  ref: LMS.M.037
+  name: You make a work product list, describe each result, and mark its completion status
+  self_name: I make a work product list, describe each result, and mark its completion status
+  self_evidence: I complete work products with explicit completion criteria week after week
+  checked_by:
+  - assessor_data
+  - mentor_defense
+  evidence: The participant completes work products with explicit completion criteria week after week
+  status: hypothesis
+- id: LR.L3.REQ.04
+  kind: mastery
+  ref: LR.MS.PLANNING
+  name: Mastery of strategizing and planning is confirmed by work products
+  self_name: When circumstances change, I revise the plan myself
+  self_evidence: I show my revised weekly plan and explain what I carried over or canceled and why
+  checked_by:
+  - assessor_data
+  - mentor_defense
+  evidence: Stage 2 work products that demonstrate mastery of Strategizing
+  status: hypothesis
+- id: LR.L3.REQ.05
+  kind: concept
+  name: Explains “work product,” “method,” and “role” in their own words
+  self_name: I explain “work product,” “method,” and “role” in my own words
+  self_evidence: I use “work product,” “method,” and “role” without confusing them in my writing or answers
+  checked_by:
+  - assessor_texts
+  - diagnost
+  - mentor_defense
+  evidence: The participant uses the concepts without confusing them in their own writing or answers
+  status: hypothesis
