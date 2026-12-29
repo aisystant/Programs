@@ -1,0 +1,26 @@
+id: LR.ADD.01
+name: Role choice and decision in role
+status: in preparation
+cases:
+- id: LR.REF.L3.D01
+  level_ref: LR.L3
+  channel: text
+  signal: “My manager asked me to select a contractor, so that is my initiative.”
+  stuck_ref: LR.L3.STUCK.01
+  checklist_ref: LR.L4.REQ.05
+  hint: Distinguish who chose the role from what was decided while performing it. Name a role you took on without being asked.
+  status: hypothesis
+- id: LR.REF.L3.D02
+  level_ref: LR.L3
+  channel: text
+  signal: '“My agent took the initiative: it replied ‘I refuse’ on its own when it did not have enough data.”'
+  checklist_ref: LR.L4.REQ.05
+  hint: Check whether the agent's instructions prescribe that reply. Look for alternatives and evidence of a choice before anyone gave the agent a hint.
+  status: hypothesis
+- id: LR.REF.L3.D03
+  level_ref: LR.L3
+  channel: text
+  signal: '“My colleague refused the reviewer role: they sent the estimate back for corrections.”'
+  checklist_ref: LR.L4.REQ.05
+  hint: Distinguish refusing the role from refusing to accept the result. Check who assigned the role and what happens if you refuse it.
+  status: hypothesis

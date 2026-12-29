@@ -1,0 +1,563 @@
+collection: '250318'
+block: t09
+title: Practice Session 9
+domain: general
+tasks:
+- id: lr-250318-t09-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: data analyst
+    correct: true
+    explanation: Yes, this is not work. It is a role that involves analyzing information.
+  - text: running an advertising campaign
+    correct: false
+    explanation: 'No, this is work: organizing a marketing activity.'
+  - text: developing software
+    correct: false
+    explanation: 'No, this is work: creating a digital product.'
+  - text: testing hypotheses
+    correct: false
+    explanation: 'No, this is work: conducting scientific research.'
+  - text: managing a construction project
+    correct: false
+    explanation: 'No, this is work: coordinating construction.'
+- id: lr-250318-t09-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: marketing specialist
+    correct: false
+    explanation: No, this is a role that involves researching markets and promoting products.
+  - text: department head
+    correct: true
+    explanation: Yes, this is not a role. It is a job position with the authority to manage staff.
+  - text: engineer
+    correct: false
+    explanation: No, this is a role that involves designing technical systems.
+  - text: administrator
+    correct: false
+    explanation: No, this is a role that involves keeping a system running.
+  - text: instructor
+    correct: false
+    explanation: No, this is a role that involves passing on knowledge.
+- id: lr-250318-t09-03
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - function
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: accounting, marketing, logistics.'
+  options:
+  - text: Personnel management
+    correct: true
+    explanation: Yes, personnel management is a functional area of an organization. The list contains only functional areas.
+  - text: Optimization
+    correct: false
+    explanation: No, optimization is a method. The list contains only functional areas.
+  - text: Sales
+    correct: true
+    explanation: Yes, sales is a key business function. The list contains only functional areas.
+- id: lr-250318-t09-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - physical object
+  - system
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: processor, server, hard drive.'
+  options:
+  - text: Graphics card
+    correct: true
+    explanation: Yes, a graphics card is a hardware component of a computing system. The list contains only physical objects.
+  - text: Software
+    correct: false
+    explanation: No, software is not a physical object. The list contains only physical objects.
+  - text: Random-access memory (RAM)
+    correct: true
+    explanation: Yes, RAM is a key physical component of a computing system. The list contains only physical objects.
+- id: lr-250318-t09-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - characteristic
+  - agent
+  - document
+  prompt: 'Classify each item as a job position, system characteristic, agent, or document:'
+  categories:
+  - job position
+  - system characteristic
+  - agent
+  - document
+  options:
+  - text: Head of marketing at a company
+    category: job position
+    explanation: This is a job position.
+  - text: Customer satisfaction level
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: AI bot that automatically responds to requests
+    category: agent
+    explanation: This is an agent.
+  - text: Website privacy policy
+    category: document
+    explanation: This is a document.
+- id: lr-250318-t09-05
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - characteristic
+  - agent
+  - document
+  prompt: 'Classify each item as a job position, system characteristic, agent, or document:'
+  categories:
+  - job position
+  - system characteristic
+  - agent
+  - document
+  options:
+  - text: Head of marketing at a company
+    category: job position
+    explanation: The head of marketing is a job position because it is an established place in the organization with defined duties and rights. It is not an agent because it is not a system that acts.
+  - text: Customer satisfaction level
+    category: system characteristic
+    explanation: The satisfaction level is a system characteristic because it measures an aspect of the customer. It is not a document because it does not carry a description.
+  - text: AI bot that automatically responds to requests
+    category: agent
+    explanation: The AI bot is an agent because it is a running program that acts on its own. It is not a job position because it is not a place in the organization.
+  - text: Website privacy policy
+    category: document
+    explanation: This is a document.
+- id: lr-250318-t09-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - method
+  - work product
+  - technology
+  prompt: 'Classify each item as work, a method, a work product, or a technology:'
+  categories:
+  - work
+  - method
+  - work product
+  - technology
+  options:
+  - text: Training new employees at a company
+    category: work
+    explanation: This is work.
+  - text: Design thinking
+    category: method
+    explanation: This is a method.
+  - text: Company brand style guide
+    category: work product
+    explanation: This is a work product.
+  - text: Machine learning
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t09-06
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - method
+  - work product
+  - technology
+  prompt: 'Classify each item as work, a method, a work product, or a technology:'
+  categories:
+  - work
+  - method
+  - work product
+  - technology
+  options:
+  - text: Training new employees at a company
+    category: work
+    explanation: 'Training employees is work because it is an action carried out over a period of time. It is not a method: a method is a way of acting, not the action itself.'
+  - text: Design thinking
+    category: method
+    explanation: Design thinking is a method because it is a reusable way of acting. It is not work because it does not refer to a specific action carried out over a period of time.
+  - text: Company brand style guide
+    category: work product
+    explanation: A brand style guide is a work product because it results from completed work. It is not a method because it is not a way of acting.
+  - text: Machine learning
+    category: technology
+    explanation: This is a technology.
+- id: lr-250318-t09-07
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work product
+  prompt: How do the concepts "social media", "personal brand", "content", and "monetization" relate to one another?
+  options:
+  - text: Monetization creates content, and the personal brand develops automatically.
+    correct: false
+    explanation: Incorrect. Content creates value, and building a personal brand takes deliberate effort. It does not happen automatically.
+  - text: Content shapes a personal brand, which you can monetize through social media.
+    correct: true
+    explanation: Correct. High-quality content strengthens the brand, and successful promotion on social media makes it possible to monetize it.
+- id: lr-250318-t09-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - characteristic
+  - work
+  prompt: How do the concepts "remote work", "flexibility", "discipline", and "productivity" relate to one another?
+  options:
+  - text: Flexibility removes the need for discipline, and remote work reduces productivity.
+    correct: false
+    explanation: Incorrect. Without discipline, productivity drops. Schedule flexibility is a characteristic of the working conditions, not a tool.
+  - text: Remote work requires discipline to keep flexibility from reducing productivity.
+    correct: true
+    explanation: Correct. A flexible schedule is useful, but without discipline, work becomes chaotic and unproductive.
+- id: lr-250318-t09-09
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - self-development
+  prompt: Continually updating your knowledge, developing your skills, and improving yourself is called ___.
+  options:
+  - text: ongoing development
+    correct: true
+    explanation: Yes, this fits.
+  - text: continuous development
+    correct: true
+    explanation: Yes, this fits.
+  - text: rest
+    correct: false
+    explanation: No, rest is an important process, but it is not a synonym for development.
+  - text: intuition
+    correct: false
+    explanation: No, intuition is a way of processing information, not a learning process.
+- id: lr-250318-t09-10
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - role performer
+  prompt: A person who develops and implements new solutions with the future in mind is called ___.
+  options:
+  - text: an innovator
+    correct: true
+    explanation: Yes, this fits.
+  - text: a visionary
+    correct: true
+    explanation: Yes, this fits.
+  - text: a role performer
+    correct: false
+    explanation: No, a role performer is an agent, but not necessarily an innovator.
+  - text: a system
+    correct: false
+    explanation: No, a system does not fit here.
+- id: lr-250318-t09-11
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - culture
+  - self-development
+  - practice
+  prompt: 'Give examples of how you practice a culture of self-development and use learning notes in your life:'
+  reference: A culture of self-development is the deliberate practice of continuous learning and improvement. Examples include regularly reading professional literature, taking courses, or attending masterclasses. Learning notes help you organize and remember knowledge. Examples include taking lecture notes, recording key ideas from books, and organizing information in a personal knowledge base.
+  rubric: []
+- id: lr-250318-t09-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - reflection
+  - fast thinking
+  prompt: 'Give examples of intuitive and reflective thinking that help you make decisions:'
+  reference: Intuitive thinking means making quick decisions based on experience. For example, you might choose the best route when stuck in traffic without studying maps in detail. Reflective thinking means deliberately examining your own experience, mistakes, and conclusions. For example, you might keep a reflection journal to record key ideas and insights from the day.
+  rubric: []
+- id: lr-250318-t09-13
+  edition: 1
+  status: retired
+  format: relate_concepts
+  level: explain
+  concepts:
+  - system
+  prompt: Explain how the concepts computer, software, and user relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: A computer is a device that runs software. A user interacts with the computer through programs. For example, a student uses a word processor on a computer to write a school report.'
+  rubric: []
+- id: lr-250318-t09-14
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - document
+  - description
+  prompt: Explain how the concepts map, geographic information, and navigation relate to one another. Give an example.
+  reference: 'Compare your answer with this reference answer: A map contains geographic information that helps with navigation. For example, a driver uses a map to plan a route based on where roads and towns are located.'
+  rubric: []
+- id: lr-250318-t09-15
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - physical object
+  - description
+  prompt: Explain the difference between a "physical object" and a "description of the physical world".
+  parts:
+  - question: Physical object.
+    reference: A physical object is a material entity that occupies space, exists in time, and has a specific form. A building or a car is a physical object.
+  - question: Description of the physical world.
+    reference: 'A description of the physical world conveys knowledge about the properties and states of objects. It does not physically embody what it describes. For example, the record "Air temperature: +25 °C" is a description. Temperature and speed themselves are characteristics.'
+  rubric: []
+- id: lr-250318-t09-16
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - system
+  - work
+  prompt: Explain the difference between a "system" and "work".
+  parts:
+  - question: System.
+    reference: A system is a functioning whole that exists physically, such as a car or a business. It consists of subsystems and is itself part of a supersystem.
+  - question: Work.
+    reference: Work is a sequence of actions or events through which a system changes or operates. For example, production at a business is work. The focus is on what happens and what changes.
+  rubric: []
+- id: lr-250318-t09-01
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: Today, an analyst received an assignment to group responses. Yesterday, the analyst processed questionnaires from another department. What should the analyst include in the report on yesterday's completed work?
+  options:
+  - text: Grouping another department's questionnaires yesterday
+    correct: true
+    explanation: The analyst completed the grouping during the period covered by the report.
+  - text: Analyst
+    correct: false
+    explanation: This identifies who does the work.
+  - text: Today's assignment to group responses
+    correct: false
+    explanation: An assignment does not show that anyone completed the work.
+- id: lr-250318-t09-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  prompt: Olga heads a department. On Monday, she reviewed a report. On Tuesday, the review was assigned to Ilya. What stayed the same when the reviewer changed?
+  options:
+  - text: The duty to check the report's conclusions
+    correct: true
+    explanation: The reviewer still had the same task.
+  - text: The person who reviewed the report
+    correct: false
+    explanation: Olga reviewed the report first, then Ilya did.
+  - text: The name of the employee assigned to review the report
+    correct: false
+    explanation: The assignment passed from Olga to Ilya.
+- id: lr-250318-t09-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - function
+  prompt: A pump moves water from a tank to a filter. What does the pump do for the water treatment system?
+  options:
+  - text: Supplies water to the filter
+    correct: true
+    explanation: This states the pump's purpose in the system.
+  - text: Removes impurities from the water
+    correct: false
+    explanation: The filter does this.
+  - text: Stores water before pumping
+    correct: false
+    explanation: The tank holds the water before the pump moves it.
+- id: lr-250318-t09-04
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - physical object
+  - system
+  prompt: 'Choose which concepts you can add to this list: processor, server, server drive.'
+  options:
+  - text: Graphics card
+    correct: true
+    explanation: Yes, a graphics card is a hardware component of a computing system. The list contains only physical objects.
+  - text: The concept of "software"
+    correct: false
+    explanation: No, software is not a physical object. The list contains only physical objects.
+  - text: Computer memory for running programs (RAM)
+    correct: true
+    explanation: Yes, RAM is a key physical component of a computing system. The list contains only physical objects.
+- id: lr-250318-t09-05
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - characteristic
+  - agent
+  - document
+  prompt: 'Classify each item as a job position, system characteristic, agent, or document:'
+  categories:
+  - job position
+  - system characteristic
+  - agent
+  - document
+  options:
+  - text: Marketing specialist listed in the staffing plan
+    category: job position
+    explanation: The staffing plan identifies a place in the organization.
+  - text: Customer satisfaction level
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Bot assigned to handle inquiries
+    category: agent
+    explanation: The bot handles the inquiries assigned to it.
+  - text: File containing the website privacy policy
+    category: document
+    explanation: The file records information.
+- id: lr-250318-t09-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A studio received packaging samples. It used page layout software to prepare a brand style guide and delivered it to the client. Identify what the studio received to process, what tool it used, and what it delivered as a work product.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Packaging samples
+    category: input
+    explanation: The studio received the material to process and used its content to prepare the result.
+  - text: Page layout software
+    category: tool
+    explanation: The studio used this tool to create the result.
+  - text: Brand style guide
+    category: output
+    explanation: This is what the studio created and delivered. Someone may use it differently in later work.
+- id: lr-250318-t09-09
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - self-development
+  prompt: Which action shows that Svetlana is deliberately developing her own negotiation skills?
+  options:
+  - text: Practicing negotiation and reviewing her own mistakes
+    correct: true
+    explanation: Svetlana practices and adjusts what she does.
+  - text: Buying a guide as a gift for a colleague
+    correct: false
+    explanation: Svetlana does not practice the skill herself.
+  - text: Counting meeting rooms
+    correct: false
+    explanation: The number of rooms tells you nothing about whether she is developing the skill.
+- id: lr-250318-t09-10
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - role performer
+  prompt: Tamara proposed a new assembly method and implemented it in her production area. Which role name best captures both developing and implementing the innovation? Tamara acted as ___.
+  options:
+  - text: an innovator
+    correct: true
+    explanation: Tamara proposed and implemented a change.
+  - text: a visionary
+    correct: false
+    explanation: Having a vision for the future does not by itself show that someone implemented anything.
+  - text: a role performer
+    correct: false
+    explanation: This label can apply to a participant in many roles. It does not tell you what decisions the participant made or what they contributed.
+  - text: an observer
+    correct: false
+    explanation: Observing does not capture Tamara's contribution to development and implementation.
+- id: lr-250318-t09-01
+  edition: 3
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: Today, an analyst received an assignment to group responses. Yesterday, the analyst processed questionnaires from another department. What should the analyst include in the report on yesterday's completed work?
+  options:
+  - text: Processing another department's questionnaires
+    correct: true
+    explanation: The analyst processed another department's questionnaires yesterday. The analyst received the assignment to group responses today.
+  - text: Analyst
+    correct: false
+    explanation: This identifies who does the work.
+  - text: Today's assignment to group responses
+    correct: false
+    explanation: An assignment does not show that anyone completed the work.
+- id: lr-250318-t09-06
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A studio received photos of packaging samples from a client. The studio processed the photos in page layout software and included them in a brand style guide, which it then delivered to the client. Identify the input, the tool the studio used, and the output of its work on the guide.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Photos of packaging samples
+    category: input
+    explanation: The studio received the photos, processed them, and included them in the guide.
+  - text: Page layout software
+    category: tool
+    explanation: The studio used page layout software to prepare the guide.
+  - text: Brand style guide
+    category: output
+    explanation: The brand style guide was the output of the studio's work. The studio prepared it and delivered it to the client as a work product.

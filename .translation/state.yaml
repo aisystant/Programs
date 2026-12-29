@@ -1,0 +1,1400 @@
+engine_commit: d73a2243ed74ec99ed621e95f26d9e8c8c8c4c35
+generated_at: '2026-12-29T08:31:44Z'
+files:
+  personal-development/model/additions/LR.ADD.01-role-choice.yaml: 0964e095c8bdc5f63ee051e45d471e18e9834f74edf9392774d36f5803a8d622
+  personal-development/model/additions/LR.ADD.02-actions.yaml: 03fe5afd25d3011a580df8af0d2c091bcc2628c8e4170c085e63039b8876983e
+  personal-development/model/additions/LR.ADD.03-actions-facts.yaml: 7b5e330a4a0d5d3908f403034361359f573bb824a338c6ab4fce2ad2796de571
+  personal-development/model/additions/LR.ADD.04-actions-practicums-iwe.yaml: e634549fb9a652e683d69ce7c708f3d22d98b7ee2fecea47b19bac0add5681bc
+  personal-development/model/additions/LR.ADD.05-actions-defense-blanks.yaml: 95a77db6c3d4862f5f53f03e8d2ab6ff4a594720e47f48d7844ce3a2ba0ebf3e
+  personal-development/model/catalogs/sa-cat-001.yaml: 074f1347d5fcb46c0e5c674d07aa8977ea2f305332af7b22fda8f294fc8cb55c
+  personal-development/model/catalogs/sources.yaml: 2e9f959f1e8e54f36a192ad41dc16b17699056233007614b1dae13d69404e004
+  personal-development/model/core.yaml: 79a2ccfaa9541ee721cf5c52fe4e421f62e516aa61920410dc68f445361b3481
+  personal-development/model/iwe-capabilities.yaml: e12b5882c6950e6d9e45f48e1cb34dc08387568f628dfe330bf9e6a1ddd70942
+  personal-development/model/levels/L1.yaml: c296b9d03ba60f7268a64dd0cd2eacdb1dfd1fbf42dad979e0ab460518ffc65a
+  personal-development/model/levels/L2.yaml: acf97c8e1d153718de1504bc5d6704433507809334a54c7397c63cbdb828c6dc
+  personal-development/model/levels/L3.yaml: ff7238cbc516fda08f83ef0c63f7a14944963b48537c77dcdee4f2c244bb5ed0
+  personal-development/model/levels/L4.yaml: 8f707d91e03fd72b6d67da9925d6a8b884dd9b12a2d805107507f62276ccef48
+  personal-development/model/levels/L5.yaml: c240d6c97a429fd9574bc5bfa2e5c8fcb1633ca5267c9f7faa09288e4e974326
+  personal-development/model/practicums.yaml: de6fec3bece6e4867102cc8d07a821de8a6c71b785e36e02f7168c88703373df
+  personal-development/model/program.yaml: c549581c66cc79eecd40b1828a5baad815720faca10d8765dedec43fbf11421a
+  personal-development/model/reference-cases.yaml: 0487856b59d89bd2ae811423231c38c06cffdfb925bfbb5090b0d5d8cdeb9226
+  personal-development/trainer/bank/250318/no-training.yaml: b507c79f03778e34d1603e0d770d7d16e1cce880a2f345ffff19f7e541abf88f
+  personal-development/trainer/bank/250318/oil.yaml: 10dfe6f8403f95ef8fc10e59111437fe8faa6cd829aebea40fc120b3a7845871
+  personal-development/trainer/bank/250318/t01.yaml: 59cdbb440749eabf9b23e78179f0a17e8bb3ddc07f2d3c9c19ea1602bedac537
+  personal-development/trainer/bank/250318/t02.yaml: 79dc363b7843fb5d2a0b8cff0b22b61923e92ca6ec5d9226a7f20479b374cdb0
+  personal-development/trainer/bank/250318/t03.yaml: fc44768614175e3ac98b9609411dc579197c8555b7b1c9b2ed155820ce718fcf
+  personal-development/trainer/bank/250318/t04.yaml: 5b5f6a3810a65c1831d83500008994620b2d759196b653d838c4848c4cad0942
+  personal-development/trainer/bank/250318/t05.yaml: 14bd7d1dbb8e324afd4a896e6d511687a8485e6c1daa09ada348fda9540df69a
+  personal-development/trainer/bank/250318/t06.yaml: fa9165e53938a8c3c14b77b04e58670de81087f09a02513b00bb32f75eef961a
+  personal-development/trainer/bank/250318/t07.yaml: 304c13c697a75d847322a20b141a9607c3421c515339f31a18f976905c7dd2fc
+  personal-development/trainer/bank/250318/t08.yaml: d565eb4be36d0b3718ed1f97d5078d371d8cdf2a5ea2ef6648c579b5f52e1b9d
+  personal-development/trainer/bank/250318/t09.yaml: c9cc1908dbe5dc2a5066908b4706f22347ba3c2e3cfb44e082daa6fa7e26a6a7
+  personal-development/trainer/bank/250318/t10.yaml: 95b293bbc1a871ad68892e230f066241cc0baf6de17df4a46e957831e13591a3
+  personal-development/trainer/bank/250318/t11.yaml: 4681f4254d0ff29a525b06e823b9df187046fe57389f70ba9fa18588cf4935af
+  personal-development/trainer/bank/250318/t12.yaml: e81280df83c074fda2700e0f4a844cc57bf46a0da27a40e9da096ec5b0a61019
+  personal-development/trainer/bank/250318/t13.yaml: 06823f30f7b4a763e9e91a315ca5f3846d07a65024ad36d93083a62f77ae1f73
+  personal-development/trainer/bank/250318/t14.yaml: c669287be1e2e7db10f65e1c67add39fe1d388e7410c4b39c1f160e6b8295e66
+  personal-development/trainer/bank/250318/t15.yaml: 8994b860b20c575c2b652ce7170353c3c5aa94c346f8a7264bedd89f2adcaf1c
+  personal-development/trainer/bank/250318/t16.yaml: fd800a804381653658a98001f0b7d67962ddb9acd07414ae73dde07244306718
+  personal-development/trainer/bank/250318/t17.yaml: 616c53a89b8cc33bf6524f9f1a6e0bfb11409eb4e0f3f52ffa56da434d6cf6b4
+  personal-development/trainer/bank/oshibki-ponyatiy/oshibki-ponyatiy.yaml: dfd9c55d2fffe5038e5bfda5662572915e2a3e8599be18fe5e6644fb02d6d2c5
+  personal-development/trainer/bank/rody-ponyatiy/rody-ponyatiy.yaml: a20f07aff648289696a43b99fabf6894b159d608deb0c29f59bd9fafa62664dd
+  personal-development/trainer/bank/vybor-roli/vybor-roli.yaml: 3d9689c2c580b61ffd6a807535de1cd0f27296bcac12c7c62358e2d4f4d602f5
+terms:
+  004f7341a597cc86f493e86c215dbbb5a847d1919ff3d020726892dc187b3d41: Practice Session
+    2
+  00fc2cf63dbae59bffe74a8ebbb352fd8e0fcc7e46951e08f715a34ce336b23b: 'All four core
+    methods come with evidence of use: the work product umbrella, note-taking, working
+    with dissatisfactions, and Style Change (replacing one method by a trigger)'
+  01c2552608ddf0d2cc86d4e88a7869086b56e54e20853638eb15b3b0262d0450: The person completes
+    a new trial without a hint
+  01db73e7aed63dfe4dd84db99d0e8f831469ccef9ccfd40c49f9562914252f89: The participant
+    separates the roles and accounts for the partner and the environment
+  01ea1c69daf6ad6424a70422e96f2205e3c649b7760430c4c12f4d54fed82b8e: Feedback
+  022693ca39849c1926e8bf217444761b503ee5c1f1dfb5944b569870a49e5d21: Intervention frequency
+  022ef09553948fcf07c2c16f21675affbf405a65a23fea62a21a52b05a2aaaa0: Rhythm and development
+    slot
+  02d1a0c9ae273ead1334ee9e2fb66ea93848cfb6ff3e7cbf2d2480d24ecea08f: The participant
+    completes a full strategizing cycle
+  0302fb91e85bea40d415bd59390e57cd5b41a76de8b8a52e31e9f510081cd48b: Role in the work
+    in place of a kind
+  0403f1eb922ded1d88a7297e1f296cada9d67787cbfb0ba43c65803d0d8fa1a0: declared role
+    ≠ recognized role ≠ assigned role
+  04356662f679ddeafe8ed1d8e6df5a709e81973563216072b5bf9a68e83c1fe3: learnability of
+    systems thinking
+  0444c5aa066a4bd6c39a12c728c0f1097842bf454150736e08d031cb99c1f5eb: Verifier
+  044d051e6559e54c5081645f3cac67079733a4f1049406f2cf76a05eca3a221a: I have a weekly
+    work product plan for my main undertakings
+  04abe7bf00b842bb593c646b7485f43084596191febbe4e4866b39fb41790427: Reviewing the
+    week plan at a scheduled time or when a significant event occurs
+  04becdc72de6c0339637b49d1d87774db20d5d926c4694020f64777ba8f7ba07: When circumstances
+    change, I revise the plan myself
+  04df1cf87b081b0924195fceef3ac06efbecd66c6d08050bf9136297cf2c0ea3: Who the result
+    is for
+  055659e746b85b26e9c180ddc9e96e46e1fed749c6f366da83249fde09d065b8: Oil industry tasks
+  058d829725111eaa93bfb904ad339c2ea4538f5f4d07cf7b58310d1beaeda087: Cumulative effect
+  06069ddd34d63c3268b66e0be8ff0988a111d58b3e52f32b20338ebbd22848b2: I use the Daily
+    Self-Development Slots method on my own
+  0622083270082e9ca02b946105c4ffca93fad8c8b5a562cf60d9ba65d1b4c7e6: The participant
+    names a work product for each of their work items
+  06533de983c8c58fd3ba1c4e229353c55c454bae0db7abdb408cbd3896180c93: Human roles
+  06a8be0d7e7aaa5bd25fee847ef02e611c42962e9b7a8f0225cc970f11c41d37: The participant
+    logs an incident or error pattern rather than relying on memory alone
+  06e21aed4dd2ae07eebf9313106866833d421648a560ad72733034527ef8fdca: Completion
+  07556056251eb10d9306a2b68ebb4f8104f4cdd245c5ae44dd0782b5d8b97e5e: Installation Inspector
+  075ca4792eefc0ab845afca31bb0e6740ad718ceefc929a1c62f0234871080e0: The participant
+    derives the week's and day's plans from the strategy (Learner Planning Cascade)
+  07772e55d7ef0896813678cf539c82fdd7a4ae4be16ae83e40e3ec69da2a05cf: The participant
+    names the creation system
+  079917cc4b8f2ff7f43a00f5e8692b5492e58daf41710cbce9b2e6685273551c: Method
+  07d6677afe07e815be54879d77c4621ed73a9a1fddf24f19523746419e264108: The participant
+    completes the first scheduled maintenance of the environment
+  07f01434e4acafb1116c47965714c0a3a9453923e82d68668077cf70965318b8: The person compares
+    the IWE structure at entry and at the defense
+  09110e99ce2705cb590081b1c5adf3390ddd449b1d19b1dc4cd26b5e20f28b6b: maker
+  0921157f63ed8f581546f26d5d5681f8b270b27a3837ccf112dd59b835144716: practice under
+    load
+  094c38a7a214548a31e02ad705e0c8aa6f6871c3d7ad0ef8aa6ebe93b1712056: knowledge
+  09728608063a4bd3167f03a441c8dc90e198bd1796c86de6409aa15bc351357c: The participant
+    runs the first dialogue between agents
+  09ae41ec9bd6c516581afe7a70f7abff3988a20f4f6848a5cf57b5b28c4b2ede: strategy
+  0a44e7bdce4c1576fe01e950421c27a064d70c2a709dd2391f1d94e7391a6889: description
+  0ac566fb12362cab9b0d39e2b61f0dc13d072666dde05d3c530cf19098a5f1a2: The participant
+    runs a recovery experiment and records what they change and what they measure
+  0b0e95d0e9deabdb57059e50f6681f51f8783c3226e78ff3f82340bef0da2aa7: Common errors
+  0bf1598cbc171a18892425fc442552cf074d1589c936d77c8c20aa5c7b7af652: agent intent ≠
+    role preference
+  0c29f72e87c1e2baf347076c581ee2c4a585177b133382bfbfc2a7b7d24f2645: The participant
+    names the overarching goal
+  0d5cf3cde328ecb3ca8aa1d367614322923e5f293f7f2004e095a4e842957057: The participant
+    agrees on the goal with the recipient and writes it down as an agreement, not
+    a slogan
+  0d5f328ce35930bf01c9640e94fcae14802a5ddcfdbda0b792c7b7d6afcf2cf1: When I review
+    my methods, I ask what changes, what gets selected, and what stays
+  0d666644550fc049c7e5e3241985d6cb7b7998c044946c8f6223d3c9418935da: Regularity
+  0da1983d12678dfffe719aa8849ac44d96a47e5a9b19de353644b6fcd201c000: Mistaking an action
+    or effect for a system
+  0dc1a7565e99001d4b9de222d39cfd301e12039bf84c32cf1330a93997e792fb: strategizing
+  0dd2da09c52278528e203cc3bb5b879e4ed35da37a44be2468ab25bc8bf03a67: description medium
+  0e6573c106ff263296faa6b793f5968c8102de4c57b82ccecfa35321b6b0c468: How the person
+    manages their productive state
+  0e90dbffed47cd652e7084ee048b1369667a1d32fa3a27c250c77cc0a3a64e46: Practice Session
+    7
+  0ea03e85ec4be5a09c192c6c4515be0b0bc378587a3394c41de6ac52d72c8442: subsystem
+  0ea9d79a0b5761777c4d22c4c410bcda25d6ce2ffe5db89c0739a79bb5343bf3: style
+  0ed3b77d0a9bbf94f674f86ea7b9f7c780b80af014d98c7ab9576a08d4d94e11: resources
+  0f0157a23ca5bb6fbd2fa49b73e00d1024685762fafb0be7eaf080360c084231: creator
+  0f4df38a2dbb32032b6387668cdd6bb11c508513a2ddbdce8b0d7a33b0673ebb: work breakdown
+  0f559cc79074984cd42bc37af0bfb21c4e1cf0b3c13026c712bbd8e64f78efae: The person saves
+    the record and opens it again in a new session
+  0f91bd118f99dc8a841b9378446fd62ac34e972771edd4d3490e5989028739ec: manufactured item
+  0fb0e2e0c537eaac8a07dcb7eacffcb0473d95a013822d54461f9669f9dde51b: A state is confused
+    with a set of values
+  0feebf6c2f2f743c78ca24534bdee13b2c1971afafa08a7d67b36dc160d0af84: Mentored path
+  118989510304ff780b2928730dc86394f4711ea3ccbb4cae56bd0265f0e611d4: Lifework Repository
+    with a Personal Charter
+  11c1b02416cab4c1ec21bef77c626dcdc2710968299aeca2e751e11283c5b399: Loss of options
+  11c4c6a99ca10550884221e7d141113d9fc1ef5783b08e9a80223762991e7aac: 'The person sees
+    and tries what the connected Community of Engineer-Managers server can do: what
+    they can ask in chat'
+  11ef45edaaad71aa880788531e9c1fa377b0c23d3a9974d48a03f98fd23e6f3f: ORZ (Opening–Work–Closing)
+  1230c3fa88b8209cda5e8936e0d39f21fc0d9e8da967e1035fe20bc99634dc1a: “I need more motivation”
+    → “I can make it easier for myself to get started”
+  124e7ee785126beafa60d4a50c26469083935c8ccbb4fcc2c60f423cbf94954f: I have a daily
+    schedule with a development slot
+  1271851925988fa6d70a7d561cc7aed24df3615d89a09b6eb219be332fa72eae: The person records
+    a weekly work product for their personal project at least once
+  12ab13891c0a1cd32299046f28ab105d6e8cb7abe9ba224490c65c5c793e1f60: 'The participant
+    describes an anchor episode in which a new request changed the plan: the plan
+    before and after, what prompted the change, and whom they told'
+  134902aa74013a3d2db0d2eb5425c241ed0cf7bfe1fcdbab48c69e4e13c51b96: Priority Projects
+    List with recipients
+  14680b9db2633b5572c620fe74973d079b593ca88cef419882abbbcc59e9ea7a: system characteristic
+  149b203977c2c609a3ee0a5648ad081c7916317d72d5540fa4c6793af7599e67: working under
+    load
+  14ec187a4717c0cce5ca0fe80dda3c107f4664d45375356eb18afa9f94356e8a: Knowledge Loader
+  154e1690b6548695a7a8ff38f480c5959a15398c54919b34ee4c3b06e0e67e51: Role choice and
+    decision in role
+  155c2c8b4de84cd2be257933005633260fa0173add4988db45d37e543844d646: Mission
+  159c3a533e5eba276a64629e43a7aff362e35b8e84a4c88f7c19c67acf256524: Community of Creators
+    — method transfer and reciprocal verification
+  15aaa83302851189fe6928acdc67f698358fef494a6561dc591bfa7c00386ce5: Work items and
+    projects
+  15f0b4c808dff5364f02d7380dbd8fcd96310cc17bfa3860b4badf2a5da31add: systemic thinking
+  1671edd7f9009bcbf731006d7546a33b6e30435e54bb9fa8d61eebe8b6b0d839: Development follows
+    an evolutionary rhythm, not a project sprint
+  16eb0a47c66d8acfe724753abc7bfedfd1b96456c184f89dc0be24eeb8781741: Mission and professional
+    position documents
+  16eb97f4bfc022472695c55cdc700c976badf6c89cf3267e718437b9ee5d2625: The person names
+    the work product, role, and method before starting work (time accounting ritual)
+  172b8f69b6134a0ffdd20942c2007a0f6a10019cd50bca54a254b93de9e7b014: stock and flow
+  1747a99be6050fe6551c6acfacb0899f70f176027a972d7915f444c11316f402: stress resilience
+  1782dda841e965c0448d57b0c90bdc20751a0d54906879e011cb3d6932d018d4: The participant
+    distinguishes the system's implementation, description, and documentation in their
+    own project
+  179590d4ab42a00c940000dac1a5f34bf34b26c62baec54cd39f3e74f6c8c692: Manage your AI
+    environment
+  17b7c802b60f2a00bf319349411fb758f4c55f1106f72b4dd3daedc2b7691ff8: awareness
+  17b89282039385ba09fd5d85da2fb585f4140e22d9fab4a8194b4220853624c0: Practitioner
+  183cd043044d21a0355578480ea69f5b05a24c65c81ad45ad78c9b379258b150: The participant
+    reviews at least one failure
+  1864ace87d32bd51d717d80a4de552e7a4b76fdfa1cf06b9bc69d6769a64b570: I keep my development
+    slot
+  18e7f7a4551bc1388439a08022dd7751e68bae1b5b4f752fe4987a832ac13c1d: I enjoy what I
+    do
+  18f437ecdd1859e4d29dc233e0a374e51bf98b230aa1d1daf1a0c1fc7dafbedc: Cost of changing
+    a decision
+  18fa430eca298318b2966f8483d08186dec255bf95a99602b5ab3b7938fba4f2: 'The person runs
+    the full cycle on their own: opens the day, does the work, and closes the day'
+  1914b8211d7ff205f3603c968611180e986f79599b6ee9b70905888ad56d52fc: Promise (description)
+  191d58908fac0d6fa18f45f3fbc454b71f1865baa4d9037e4260a17ca68b6af4: The person consents
+    to activity tracking
+  19494ad554c85ed066888d7de105bc22ec28da3a16daad6c111e3bd6795a22d0: Style Change,
+    to master before stage 4 is assigned
+  19a69f651e101e46114779a290e669041db167ec1f1b30cfa29cf86d3df21ce6: The person records
+    the recipient's response to the result
+  1a3065d2ea920f4066b74253457171fb77c82bea46976e85ea00353e5d08e9ec: agency
+  1a913ca3640c45150b8981018ca63905da9db079d9a50ef54476217627012dd7: The person creates
+    a stakeholder map for one project and tries using it
+  1acd15d6f68c6f9f846cc14c07287dbcebffb786d3b792476098a0752176db52: A way of doing
+    something is confused with a specific undertaking
+  1b26147b1fbc230a067092effb254ec114e4a9b106140cf1926af0e1590ce4de: Daily schedule
+    with a development slot
+  1bbbce2df1418614fbce55902577c6ccdb37083b6542539406c4929bded6aeac: 'Club participation:
+    posts and questions'
+  1bdb7c505896514583b368dbc0b20b261721048121d80e04a33a4afecbc0b139: “I will start
+    when the time is right” → “I can gradually create the right conditions”
+  1be37f0393f82dab5c748eeba880827b37243cb4de5003be6d277f6563b2b76d: One agent independently
+    checks another agent's work
+  1c0673a4245e000c1c16fac071d5b2ae62b3d8eaead305aad9ddb5021b9fe578: Opportunity space
+  1c7a9f10c987dda0320f09c10b51513f6fe3580bc4f95a7ae290a5b3cfed6388: Whole-task practice
+    with fading support (4C/ID), Taking the load off a learner's mind
+  1ca75237d33809985f569b1c425569d60f1f7d082d44fd209dd6e8dd905a1faa: Wrong type after
+    "is"
+  1cc1e7c4028f2fcd2af5456ad8e9fea95f6389465e44917aab603e906397569b: Vendor-hosted
+    AI
+  1cea09b3a96732be21843ff9eed6e1499d93a77e67059c6afb09ad444e32361d: “I just need a
+    distraction” → “There are different ways to enjoy myself, and I can choose one”
+  1d2ce9d9e6131a63e0d0de295054351420dfdffe64646831278a97fe140b8e7f: Context Loader
+  1d360ddc1e95b2fca97251baf2913269da901685f4cf65baa1813945f76e352a: deployment
+  1e5b6711028558c7e8a8bbb24ee9a62a7dbe814b2a840ab855ab6b8893f53569: The person asks
+    about their own work and gets an answer from IWE
+  1ee82d8d966c211d4a17f62b6be61370f7c6f23a701cc9276db2e3c771626789: “Waiting productively
+    is a skill too”
+  1f05069b5c0eaf5f21c54868fe68d15bcd5b3d9df37c2376469b81abed2d7b94: Practicum history
+    in the person's own storage
+  1f15e2c7d19d5afa35fc9a8916a61ddcdd72143304b3bb55864fb86e6227df24: Daily schedule
+    with a development slot — the person keeps the slot
+  1f20041010a10571531b4ef933e2fb0ca142b41a2669981203cb31b7a72182d7: The participant
+    passes the S3 practicum defense
+  1f240966acd7fbee682fe67f641680b5c658f7c76419c94abb8cbeb3dcf0c38e: Accepting a role
+  1f9c595a630696e0cb2bafba1b559ce99aaca03cec5bac8c5516ec0e500cd199: Identifying constraints
+    in your own activities
+  1fcb32567e09fe02b91cc1fc825e2505620c986950861baa68515a397064a437: I explain “work
+    product,” “method,” and “role” in my own words
+  1fd8b1f65dc014fc8c9e7e1c26721b3e21077b85825a25a6a1f3af350cd07cbe: system of interest
+  20223912616ed58bba00d6466846ddf06e55f9fad0b6615d30ba1ad05cc68dbe: CDIO Standards
+    3.0 (Conceive, Design, Implement, Operate)
+  202f5d8a79b2308f4458ab5c06fac77dadf6c7922e2bfa5697352d4e3acd8e18: The person closes
+    the week with a summary and a next step
+  204c68c5042ee84baed5ea0b96e8b092a928b07d54c7132ee66ec639e4cb2cb5: “When am I supposed
+    to live?” — treating development and getting things done as separate from living
+  205a031c74f6cdd46839aa1556674c2e6f07fd67465bef05c48658c2bb32d99d: The person lists
+    the records and sorts them into four types
+  20d663afb5ca7edbd2e3ccb1fd151b51f29140da11c446ec4c9bfd0977afaee3: thing
+  2181ff26a464dc6ce9c8fa7c65eaf5e9b10327c127978db308eded2639b6df42: Meaning Canvas
+  21b7cb44720847b18c4a6eac16bdaa82725a988c12b9bc12c9234418cee6bdf5: checklist
+  2254fc4a0fedb387e391ed8058ee161bb113471c9e65ba223ff908ae2ad2d89c: subject of the
+    work
+  2324b43f8e8eb7ec83fbeb271db8639c8f758ac27e59f0a2cb3d2c213579384b: transdiscipline
+  235ad009e131a3fd0538e997c4e3582e155d91eefd3cbed42a94fbe8d67e410d: The participant
+    describes or checks the process through its input, action, and output
+  23f0a583d6cd880f292ead463ab65c80cab1ea6f277348569a9c4a881bbc3c2e: How AI guides
+    the person
+  242c2eaa9863b2616d7f813e4ff17c669fab70bd71106a37c5a9343a91649700: leisure
+  245cbc0606dd2ab6425435e27407ec38294f3c111e9ceb1567f686e22fc38531: Main undertaking
+  24d0d9cc07e7660b9705d5b7f42a40f320ece95fccc076cde3029bb6537f2d82: The participant
+    identifies the interests of people around the system of interest
+  24eee9c878829c67dcf325b7309294520a868cdf60eacee99afd1b7d5dea20f5: Practice Session
+    14
+  2532cb8d10efdada053266d830d7f98ea60efae86be4cbe8a965812bc1be1923: “If it is clear
+    to me, it should be clear to everyone else” → “Other people have their own way
+    of learning”
+  2571f5f6d89d73814090ee7c89f6a73cbf0ede408512b0fc30b3772ac127d54f: Attention Leaks
+    List
+  26414547356417f679ed027c2e10a5555a2cc190880122ff489c6e1e7950af67: Leisure Practices
+    List
+  266e78c4c7ef93311620c0e705c9f24a3577d395a365a73227bf06ca8cc4b9c2: Stakeholder maps
+    for your own work projects
+  26af76b439f6834c23ff3780e5c03949d8f227121e62cc4c67f1aae5e6a55aa6: The participant
+    finds a recipient for S2
+  270f4e23b26013af6f7b70cd93125f5511f8c5ac12ff32a787d0c9c05735c069: description view
+  272f558ebac07f57d4f09f749a4769c829faee77cabf3bae73f0cda02a45cc30: 'Attention Control:
+    returning to the chosen task after a distraction'
+  2763957aec6a559569c7f78c829470f555ad88b858a57dd0abf64f7d575a3a5f: I make a work
+    product list, describe each result, and mark its completion status
+  284ddfbab8a1fa208d7ae43acca5b5963c1be8e5d2bb865611a5130edd02cdd1: control
+  287c948cd0f4c8778d80a8a9eb00ae66f143cc672c27ad048c5e103cec7caa8b: The participant
+    passes the S2 practicum defense
+  28ab9c86fc2f40f2dcd2535461eaf061ac4a6638b2e2d028a912c66c9fb81072: The participant
+    connects their own IWE, saves the result there, and opens it in a new chat
+  290dcbaa068dd5c62fbff29ca8cf7c89d840a3c2ab106c22fd079f2b215b946d: Methodologist
+    for Your Own Work
+  29543e8ba3f4279cfa2c2e5b0608715abcbbc08b7517adfcd0f0cb45272e41d2: The participant
+    maintains the environment on schedule
+  2975901aac6a2b90330a74320d105f9bd25ca0642b1860e8a9e9f5761cde10ce: Each record type
+    has a place in the person's own environment
+  29dfaa1d78e6e71a7e564c680d9e609b5e6729380c7e5c36c7bfb8531c22d5de: Composure
+  29e95481ec8c117a050340a7f3942483e8369783fa9a314ca6667c159a340d2d: Where the program
+    fits in education
+  29ea7f37968d4fbef92ae0efc05ac6bbdf15b60b32c2466fc946c0c92003c056: viewpoint
+  2a491b87ae4417521653a281bacf727cc14a0a725a9705a5120c73e69331ce0a: Agent intent
+  2aa3a5580dc5fdbc0bda19a4364dba230383058765196d3b0b8e9e033d02618f: The Extractor
+    role is active and collects and reviews findings from sessions, git, and notes
+  2b27cc363f9645f24dbc35e65c1f6ef19f94f50565ce43b12a97cec2d6111440: learned helplessness
+  2b93e642d6e02230223b45452f374aabc76407e67a9f673867e4f45c2b358274: Interface
+  2bb832c41dfaed49361273c39ae30bbc8a1c3f3e5d69790199f78116c766a741: The first lesson
+    has been completed
+  2c279cbf9cef855f72fc1d4eb1bfc82b16942186d53f61a815ed06e4f93a4a2e: 'The participant
+    describes handoffs between instances of work: who hands what to whom and where
+    work stalls'
+  2d196e3552c1cc3ad6a80044402d4944413a23c7fa290007d6bf313e2740f4e4: The person sets
+    up or demonstrates the separation between principles, the Pack, and derived material
+  2d1d044dfcb280edf7e623954ae10aca0ad8b0ab0e960dbf27c9a9de1662d1a3: hypothesis
+  2d258f0b94aecb9014cd68189c69b56dec7c30ed9cafc0ad31f7076ba081b3f4: Kinds of mastery
+  2e591cde0c449fbaa009bb02054b3061d7192055170992781a5445e8f068ab9f: “Keeping an option
+    open sometimes takes work today”
+  2eac42f4776c2c3ef35bdd623b508f6d0b3b9305e41771e9c9a7bb3a5b7723ee: System
+  2ef7d3a0f578cdf9970d6dbc56f98c86888dfa57ff9773cbfd06f6aef8e35631: The stop mechanism
+    makes the person pause before acting, and they do not bypass it
+  2f71dd0ef476b1f53c890e7dd35fc39a46cdc7c3152b7aea5c230e43cf55c7a1: Cost of switching
+    to a new way of working
+  2fabf7786c0d53c3aa5eca764cc535a0948c86e129aad1eb06f7cba4be3cab42: intent
+  2fd48bce7a5df1f4628eff371c774a484f56a36348b75ff11a1998126e71050f: Rhythm
+  2febc1884ea4ab54bffc664ad1df9035e9118fc48c2333468894db676456431b: I have a Project
+    Closing Document
+  2fee816490dd725e84d27dee8f45decb54b1415455b4f50b30a5920a9332b6dd: Secrets Guard
+  3066c6a184214de93f166ce9eba6f2a7d6b0d6c0d4dea84b5d0673904e1df351: Record Routing
+    Map
+  31cab5ac71eec93e91570a721137451507c523c566bc1e92a942e5cdf2aa7aab: “No quick response
+    means it does not work” → “How soon could I first see a result?”
+  31d6eac81c649e627774fcb95901826a1ec236307f87d9e783fd8aa1df064da9: system description
+  31f19a2e4085191f4eb78820f55c537a20d9daef2205e73865cf0e8ced404c38: The agent receives
+    feedback, records the lesson, and applies it in a new session without another
+    explanation
+  32290cfdf7d3216e148ab182859a8f0739a4ab6619c988478e3854931c5f89c5: The agent completed
+    a bounded assignment on a copy of the material and found a solution after restarting
+  328352b9384588a610b6d70e73256fb668fb081cc3c7a0ae3cd188fa299b3fe3: The person connects
+    their VS Code environment to the Community of Engineer-Managers server and makes
+    the first request
+  329e0a3e5d51a240dc4cb4db228afff386e36d851e1c6b826d8050af38ead352: Paths and practicums
+  32e69dcc7e42a763ffd2327e3ec95d7ef2e194a267bc50dcfbc1e1f820d09705: Open-access server
+    for methods (Open MCP)
+  32ea33f73c9a361056f747e4d07c6bdc4029e3da5273a58751ecae3b22de901a: “When am I supposed
+    to live?” → “I set aside time for recovery and things I enjoy in advance”
+  32edeb553e7d2753a65b651957d6348d94adeba9ae85efc68ac112bdb04dfb65: My IWE is deployed
+    in the terminal
+  3337c616bf9d88d39345c10a8beb3372f239e5ddf6ee9ba5b11694681db0899d: Frequency
+  33391dcffe8564c89f92943167707efcc99045e52210e621d54e8ea638904fb1: Person who assigns
+    tasks to AI agents and checks their work
+  3361ac25bebbdba4712c650eeee0c804da78fdf8edfb83861fa8144c3c3b3e80: Digital exocortex
+  336d3450406bd8789a38903883a1b8c08557c0036c21426bc0f6d7b995df1f79: Transition to
+    Work Development (RR)
+  336f7ce729f2f9516adad62d7178c93d98ce17d4fa53d1ece268662232f145db: Planning horizon
+  3370d9b804279b197c4ff31f8b70aa788ce41133c3bd9a6b169a07b7c1e2a040: working under
+    pressure
+  3393f92253269250cdb12ecdb014f6373fab4db652d7302f7bdcadc8d603fe2c: Personal AI Environment
+    Profile
+  33990c909e118ab7837b705026857fd0a61fe0d8849bc9f116f3afa91261ee0f: Supersystem
+  33b73f7d77da7dba442caf12866bcc7849851eff232cf300e744e36cb94289aa: modelling
+  33df92ca4de9ba6dc0794b2c92e7f507a30a7635bab312604ca982f89e866c3f: Review cadence
+  34631dbd70686c329b6dc3e28d14d124f2ba7aff51989398822cb9fbf55150a9: “I have a better
+    idea, so I need to switch right away” → “I can save the idea until it is time
+    to decide”
+  34a476ee1607983fbe061a13a6d3b64d2405008c96693b1bb942857a9c71779d: The person chooses
+    a next step and a date for each gap
+  3503512e197e9092d95efacb5ef0ecfe7ec46613b6d901d0b7c91e114967d67e: Work Product Formulation
+  3506f28d2f85b7064fd9581f5f9ad5e046f7f33976f052c69d841819b5eb8dea: I have a team
+    of my own AI agents that I built using systems thinking
+  359b62a1483a8814adc920a3454c4181676cbab4607cfea5421d11129b52ecec: Long-term intent
+  359cda79ab17bf9c732a96903013322e70a417d1d9410a965eb95083c9180044: Community of Creators
+  35c4a3683aecc0aefced103635488532f508ca3879878fc7e6b3ca85978beadc: Architecture Diagram
+    of Personal Systems
+  361c08ba2b676e12fd40eacebff7e17377e49a3f101cdc29321c9ce697cbe3f0: Acknowledges what
+    they release and gives themselves credit
+  36232740c4e0696eafed2a23396d0f0e4a7c9f1747dff9fae5bffa872359c3bf: Personal AI agent
+    team
+  3625de7bb3fc2157c77a462149f018a2d465e41c881d65e0212d7e548c6a35c4: Each week the
+    participant shows an increment to the recipient or mentor and records what they
+    showed, to whom, and what changed
+  36c0d698c514aae5f74ed181ab720648f93d84bbad043c68684f31d2b6f9aa61: Evolution
+  36c51d603eb599fc57e54361fab6c2fe4be3d0bfb796e7cca7971f66c5b7c025: Strategizing
+  36db4661d26798881a8d9bd831163b61fb51f0b1415ede497e3fe90b5ef41e05: I have a draft
+    post about my method
+  36fb2a065327fe512a5fb1286c70dac91408a8d2e392cebb233014687ea78a5e: Strategy
+  3709a6f66e4787262248620667807a5454ef949edb52d146460183c8386ceb36: Attention
+  3770b4f66bc1af38d53d4c4144d09f8faf0249b023a9f05dde1d64c6bbb2cc26: The participant
+    has a method card
+  37851edee60ff8822bc69aeb49dbf9658594de413bf061d5ba27409848cb0531: The participant
+    submits the S0 practicum entry essay
+  378e03cd851ee8d2f097daa6f43c5c6981ce061f795b8df39ca96f7409f2330f: intelligence
+  378f71e807d7cafe5e6f9e6c3fc83a2be4e08b2b02b217a4856ee6badd39362f: “The more I start,
+    the more I will get done” → “Each new undertaking competes for my time”
+  37cf7fea73822d2fc5478b4cfa296f4b6357e65c64bb2da14e28d2173743c5e9: The participant
+    keeps notes
+  38aa2b3a5945e9ebb18e7ba3fcf45fd92e4a4df73e7c9e7ffdd51323cf8363ba: Break
+  38fca7e95675ffa757dd08835ff34ec66c0e1176d37db0a05206f135369cf7e5: I have a Project
+    Systems Map
+  39ba9fe7977d0f2474405644c3c925f64f9d05b22a885d796c40a6adc6b1101e: Work spans several
+    sessions
+  39c7af11549f543fc6078b525c068f0200e5aeb3d3c18a27cb460d31c0750fc1: Program result
+  3a434a4724c76a3ef1aaa9c9a74ab659495c06ffbdde050cfd1a330ba6c37e91: object under construction
+  3acfdb15bd75ac6be775547ddbb95b5fd5de1abc307ce537a83ecf1a9b993ddb: Aligning release
+    and adoption rhythms with the constraints of projects, people, and agents
+  3af384865611de5a3a45181bb09632b9094d19832e468904e8c4f319371160a4: Guide 1. Systemic
+    Self-Development
+  3b0cdba004e040cb4aa842c7053a4dedfefb7c9aa14223330a5174e5a95dfac1: A role is confused
+    with a job position
+  3bccfb88b9958fe28b713d5f9e98d0012dce5bd9cd9ac5d50c260c56bb131afb: Person who carries
+    out their week plan and completes their work products
+  3bd0ef2effed42c394d4a7320dc8d1cf96f7f5ee33587c926a7504559d764592: practice example
+  3bed58fbf9ebcdcb79e02ad9a7dddf34d0bedfea42e2965a46b42ee296817e7b: I have stakeholder
+    maps for all my work projects
+  3ca1427c245d4f08d3f28b2d7efb04974968ed65fdd85ec2f5e6695e9438b642: Work Product per
+    Task
+  3cd7f3443633efdfb1efa185e0932a55177f435b384c899af7cf69779ae20067: You have a result
+    from at least one main undertaking in your week plan. You have reviewed the plan
+    itself in the past seven days
+  3d22299a438a78dfde7564391b59987c8cc70c94cb9394d27013aa8779c1ab36: autonomy
+  3dcb36818cc27a187f8bad78e075d20cdeb3905b488ad1ddbc796b89c306b53d: role choice
+  3e1958cc70834b8da922274839dac8402dad249f2c53cfe422c9e5f38e35803a: The participant
+    names the methods and distinguishes them from the result
+  3e344c2f630209ec32bfad5f3ad4c0f303421e7bb70217279e79ad8865856efd: cognitive flexibility
+  3e6b132b165518cba434ca111605a9a00e0e778f282589466cc2a3ea57b6d1cd: formal adoption
+  3eeef0b6efe7ebb1368dfd719aed38ac50eb834c2a655bfede97959ebcbf4c9a: The participant
+    completes the S3 practicum defense checklist
+  3f1a6d05d7c41cb98945398f15e1a476dbe963b09b6c477ca2fe159247b673e6: Attention Control
+  3f847997fb1ce1d9374797003936457f895c428601d8e525fbfbc30a9bb26e5a: Work slot
+  3fffc0f72f138be23610c7e2beb21b1dbe8d9bdbbc75882b5d25c400113503c7: state
+  40d05e2f7bdb311f23bed91eb8297f21b6f8a46b714aeda1a609c9d7bf9aa5dd: The participant
+    closes the work session with a closing ritual rather than leaving without a word
+  410384068337ddb4479ca5cde7bdd803bf9b3c306f42005d5a3b90e8e1bc6b2a: The participant
+    presents “starting point → facts → result → where it broke down → next move”
+  4135f7dbc27b57066d7913cc9df2feb49d660325ec6a832d53a3ab6d7b2c7921: Lack of information
+  4182e1da7cf47728779ef4fd2787d5c272fce121ffe181ee5367996f59d62fe7: Rhythmicity improves
+    from S0 to the end of S3
+  4215c4e22224a17a4fb190e3aaa2cb1fcaa3bfa578503a3918348032ac2c5289: Guide R5. Systems
+    Thinking (Work Development (RR) program)
+  42def7408f1f358aa7304d08714c64deb8aa14bcc61f2db8cbc99024cf548dfb: The participant
+    has personal emergency stops
+  42e5ecadee0bda1ac11cbcbbb54112551b0db2c8546b2af16744edff7b59d72a: Mixed list
+  437ba6072e113b06fea15b02d3df6c8ef91d5a94b1a02733d3779c9e8cbe82c4: AI checks the
+    result. The participant checks the AI conclusion and records what they correct
+  438c7e8e7634b52f21663d840b3dbf5c282538a1978866de6de67bfb04c4caef: role separation
+  43e4638f76b20feb21f80f69e58f6d34e51f123f22ae19af0a2926870b3a73eb: second brain
+  43e4cf52eff266cd0212b4e36f2eb317f71b79f292d889c84bc31c113c0680f0: tool
+  444d2f6934cd77b50b20dd4be37b988fb4c2c3dd566f3502f0e875689bf69c5a: Cost of keeping
+    an option open
+  4472ab14d8fb0b99290e58e262687dbe94e4fd64423eb75fe50c292b0677a094: Dissatisfaction
+  4491a78eeeb53fe3af5d73d0eac8bc3e77ac6520ae35c77eb3cfe9deed984aab: The participant
+    names the human and AI roles in their work
+  44c521fbee5a6b2175408a8ed122a861da48afb5133cb46f1fce9f510a98c8e6: The person checks
+    the IWE structure against the stage profile
+  452fffba01220ea0779bef429fdf9034ab7dea421601281ca53c1d2e198e78c6: Engineer-manager
+    at the start of the path — organizes the work of people and agents in their own
+    projects
+  4568205428e696806aade650a1e034889480796b3468872935ce90c5ea6e5cb6: I have a strategy
+  456b63da391b553102e24da2b581852c980b2bb8f52b362559530819f14f7da0: Disruption
+  458b712c29ed4ba01820cb88e204f05230b7c2973abfac95c8207a29ef10792e: rules
+  460e70651890dcf6b79d1433f32df0d4200626fcc1173f24a69db4a83a54d332: second literacy
+  46595992d8c0d3f7e9a41caf4709797c3c436fd98ad44e40973d8b5bab9853fb: Exit ability and
+    defense
+  46a18b5ddf09d479c9d1af95b0fd8aa700c0d33ab9419574a2298fb687fe05ef: Onboarder (AI
+    agent)
+  46e0037e08cc07855ad88d617320d4dfaf06eae3fa215139e7ed58983e95c451: First Principles
+    Framework (FPF), sections A.1, A.2, A.7, A.13, A.14, A.15, E.17.2
+  482431328c30d146df7c2b1113cc8054e8e1d8c9705c4f933b1784cbfe472bee: physical object
+  49a0dabf694cef055b7537036f3fcdd41c9230922a54867cfd9ee3e7200ef754: recovery
+  4a32052753d3d9fdde6454d2f6fb24aed9bca9d9a68b115dfe6b846991ddeb3d: self-efficacy
+  4b795223f422a37cff7ef3ab8c60733033a30678491b5126062eafc2fa4488ed: Draft post about
+    a personal method
+  4b858af1432e1f753662be0625ea8572600f191b427ed2bb23876066a05958ce: The person uses
+    the Daily Development Slots method on their own
+  4bdaa333e1618bd2f59af37b761b7ccf8c7b5d3fd0fe3a8ab3f0a856224625ab: The participant
+    creates a project list and WeekPlan and checks them against the time actually
+    spent
+  4c7a347980e8760935da4cc1d46d5b085aca0c5af775f5207c5f76db78216f24: The participant
+    changes a style at least once using “notice → record → replace”
+  4c8eaaebf970067ab5d33cada925d3b3717d796c714119d79a2c810248584679: Practice Session
+    12
+  4d1c1c42cb18c1ae56c052ab2684d505a5cc1c4b28c77c8ec2c786135f11746f: attention
+  4eb541f333b1540c18aa4a936340c7251d6a5acdc410e654260e9f9cefab55d3: The participant
+    defines the results of their work items as work products with completion criteria
+  4ecd1b20dec32e110ec65b4d8d479b464e12b742b96dd7a20a9b65222a69e29e: function
+  4f0ce79e25b3bb8d63b4b54fbac86cd11fb146a0904c5686d48f70c963351d22: Intervention
+  4f14797c41d213505cbdf19c176ac1e76016cb07820beb3531e03cbe3a9bc4d2: The second step
+    has been completed, and the rhythm has been recorded
+  4f423c0665a7ee18c6aeaf85a9df1dfbfb967721707fbe48bfb8bf445f15c9af: thinking by speaking
+  50aaa3ae3d7be1a0293657b608296913f68524da0ad9c49bf503294cc4f50b17: The participant
+    describes the project as a set of work activities
+  50cfc08a5f98a2eab1aeee870b0dee42375c71bca3d4cb16f66116ee3282eb44: part
+  50ebfa4cb822c1550c466f9ca7a5fa16b79a35c606547a17eeab20fd188722c0: The participant
+    completes at least one review using Thinking in Writing
+  51c275163bfd610a9259cdb3c197d7886428933c811285ddb72912c97e3aedc9: The person uses
+    the Progress Dashboard
+  51ff5cd498237fe6bd76c0bff9cf4d85de831a570446526910a98741d10aa32a: Load
+  5255596e91c86aae87519739a313da327b298464a837e665ba63bac250b3d7d5: Stage assignment
+    rule
+  52e23620db432d5d4eee6437d0128688cfa9412cc4d0f21be8649a140bc6528e: The participant
+    reviews their methods and records what they keep, change, or drop
+  52f11aa9490fdd4362179f4f2e8a1ed3958ddd02d8131f9e1d49b7002302d585: Practice Session
+    3
+  53d72eb1cd8a7c3dddfac116b1dd7c88cc74b6d42ddefbb4dda018663f81d825: The participant
+    submits the S2 practicum entry essay
+  53dbe603f7075e3dd69fffc241f522eabb898ae115586e74936539a8d1ff5572: stages of systems
+    thinking
+  53f7182a9d9a18dcc888733059c54e08a1f576dd4aefe20ec7b7bf74c93282e2: The participant
+    budgets time for the week's slots
+  543f54ffb14547b024e3b41046c44a914f6753bbd6bf1afe780f467e6e35dde0: Systematic
+  54631da9f8c65de21706b3f51fbce45cbd6b60f3d7acb36f39287ddeac01c179: Initiative in
+    role choice
+  54b5716066f341b1f2315e2192abe408892c3034a3a13eaa48cb2ea8a6e653ca: thinking in writing
+  54ec254e9ffa0a66667887d0ac1762f8b178988a780d82d5e33d91064084a581: The participant
+    reviews the AI agent's work at scheduled times against acceptance criteria, including
+    assumptions, edge cases, and a second reviewer. They record what they accept and
+    what they return
+  5534cb4fe476ed2af145933d801e118f0e3c39fd1d9116971d3e1d480cfa9bda: Version Keeper
+  5593c6cfbd9de1cc4b7498cea703b62293b8e9e7f65189f48c33db4d35dda17e: The participant
+    keeps a methods log (date · situation · method · what I did myself · what AI did
+    · what happened)
+  55ad850718f75a1f1ff4788b1bac31ece6ded72cc6e452656eea2a4cbd213010: rhythmicity
+  55f26ec87287769b6106df716a0e480a27d1dbe289a704fc79a2611fbbc45f90: Participant Action
+    Registry — candidate actions for S0–S3 practicums and steps for mastering IWE
+  567fc701ecf5cdd2938bd43e9ace0c1e6745fb818f0879111107d315484cc8e4: Iron Human
+  56c3c970cf1643b05a161b8248ed514b7028e8979ae59f5eab9938794731e730: The participant
+    lists channels that steal attention and disables or limits unnecessary ones
+  572a4799170a8486cdbfcb2d25403b2946bf408de1d0fae284085156412ef04a: The person demonstrates
+    that the agent works after a model change
+  574bb328595a2b89e34f6b5af0cdc353826c811f943219a2e6500fcfb9809ec5: Continuity
+  5831f1455715db117968386cd59e020c53e2149051885414d5737323e72441d2: The participant
+    completes the S2 practicum defense checklist
+  586bf169a41d4b3a27f7841e9ba65ebff50ae4e61267bd4032146f547d7767aa: Task Router
+  5887b5b51a43123942d69cc5e7de21bbc9d3c0d422986bec8e73ffc8aee35337: The participant
+    takes at least one dissatisfaction through “emotion → note → state review → priority
+    → choice of work”
+  58c381bfb961c6e430c5b58e6332de7652125503136fef5ec238bd7ba6c64ce0: creative pipeline
+  58ffe3cfbf13115d49bf0cab5cad5bc5e42b0c13ee3f605dbb747faff397e7b1: purpose
+  591bdce201635274e065c85ff09eaea2dea7d9c93fdfdc202452a8209b6763a2: Agency
+  592b64f09d1eebe252ad5642f4735d6f784a176e3f32feac0483a8064b699fa0: Difficulties and
+    hints
+  5a39836d804165e2f1db37161bc3f8ef55d2f02495530f2f82a96d5dc1bdc2c9: Weekly work product
+    plan for the main undertakings
+  5a9e69a89fdfffdae0464b783b8ae8b4a69b6a2af7add0cbc0f0b0ba3157ff0a: Guide 2. Self-Development
+    Methods
+  5ace2187a29882daf8a68e8dc5da9a1ebe4a7ecd260f4065f3b397c2093f53b9: Architecture
+  5ae1d769061a552595ddeac12d7def260ef2d5dc25f253763df73c6c47d3015d: The participant
+    delegates one service to their agent. The agent follows the person's method, and
+    the person checks the result and records where oversight is still needed and why
+  5b16ddd906be79fcb5486c1c0cbcce543fc457c35835ad6c9f73aa7c6f0edcbc: The Synchronizer
+    role is active and handles notifications and scheduling
+  5b1d7b4114ae19d573257d2558dd6f7e0b191badd2b7de4d40df2ab7c5d44e71: Time Recorder
+  5b28a3816e426aad3ecbd11f08f045489d10ad0bcc9a7be39946b5e3d3608898: Operator of their
+    own template-based AI environment
+  5b2954422b1dbe1eb65a392ca34a1502c839a07ab6d97af0ee8375f6e6d9555b: An action is attributed
+    to something other than a system
+  5b373902689677226d4519c80966a6241d8d2cf16dbade4b9b0603f00f9f8202: Hypothesis
+  5baf11c696ea33ca4a8362287afa25b5c04c9823ff9a8dcbc78f574071013a53: IAO (Input–Action–Output)
+  5bd15af93e0adeab0e09d01b3fe2be5e5aa2989e90eca7c233dc721377c133e7: A colleague demonstrates
+    a result they achieved independently
+  5bed5d365712266e80e166be0f325733e44466097e405d5b5f79a7730ea2a6e6: Third-generation
+    systems thinking
+  5bfbd5ff7b27368b8fd69b78f6f9c3c6ddb7e16139f11e6d6b9172491246de37: The participant
+    publishes a card for their own method in the Method Library
+  5c6bbb487d447a5b901f0b6e70873fe141b21f6c20a7fde590722416c623424e: Outcome Verification
+    Plan
+  5c78935d581a1c0825d762dd5f480ec87ca2d9ad66e3dd03572e8c81805bc3b5: Notice how I get
+    pleasure and what state I am in when I seek it. Do not judge or ban it. Keep time
+    for rest
+  5c9a836315ca1b4216f5e1d2dc2b66b822c2b0707f15e138d477e203430d3bb7: The person names
+    the week's work product in the weekly session at the start of the week
+  5c9fb6c8847f580adaf9c3d93bad2335622111f41073a4b40f56ff25afcc22d4: Development slot
+  5db867c4a64509e29f66ccef05146e10e85d14d0b6c2a0e7dbf5c5c69565a47a: In S3, the participant
+    develops systemic thinking by practicing distinctions in their own projects and
+    AI environment
+  5e5be590cdbefe515c6824a0dd6b02d68010722ea7bc8e92d1280c32e844a4df: The person completes
+    the stage diagnostic and saves the date and result
+  5e9921c41d448c4bb1a65e687e70f0a34c9e946c4834953712cb3e6a6dd7b0bf: A “part” of something
+    that is not a system
+  5efa6e08edea7cb3075ff7c7e4779f97a996761f188555ae95d493cb5154c604: The participant
+    connects Open MCP to their own AI client and verifies the connection by getting
+    a response
+  5f10f7487c6bed0aa80c85d9adc661ce799bec5e64e5089c22cc1b5764b7fed8: model
+  5f1e13ae9e86d4b9be2ea77fb1dae4d938025a132a999e810ca60d5654392354: The project for
+    a specific recipient achieves the agreed result
+  5fe03fa1d77b1cc0b8adb7e354b4d029461e216a19ff0e04300a7a6c8c2dff01: The participant
+    opens and closes the day in IWE
+  610e3585899f0ff345347d1005c8a3eb649aabec7c5e3d50a4b37b7e80c74f95: 'The person sees
+    and tries the AI Mentor: what they can ask at any time and how it prompts them
+    to engage'
+  6154d5c6e1f4a990c46ebe8c166fcfb249f4962b9b94b8ea9e55f46a854032b7: Delay before an
+    effect becomes visible
+  616346b5ebfb99072c9088d536e65f5748ae1dc90f285068a2fbfb5dbf0c50b5: architecture description
+  617f368bf59c4b0498b896e92a531aa58610aa53453cda6c689262aefaf06de4: List that mixes
+    kinds
+  61ee25fd19c572acf7ada7ad725a70655968334be6f447a38f4949b056eac9af: Your own vision
+    (Lifework)
+  622fb8ef165bd0078d2cfbce8a2d04d62143164be86f9a267e2746b0ef835446: feedback
+  623b6829fb2835e03490a5ae2549ef09a129521f23c39ba15683e206cb47253e: Self-guided path
+  63193b836361164ca7f628b921f1f0107de34ac99ea4647c36644e0d044f8b2c: Strategic bet
+  63b67e75b66b4d2eefccb1d702bf7acf33876af98d598bf20a3b6ff25a930d02: 'The Logic of
+    Failure: Recognizing and Avoiding Error in Complex Situations (1996)'
+  64167a375254114025bf71cb43a67285af572edb146f44289086192479e0080b: Practice Session
+    6
+  6421877252ba7d29b7818f0a05398a9ea8ccd78a3762767b0f9463f31109ad4c: Method Library
+    program on the platform
+  642d36cc514c8681e409dc3b838d6d52bd9e1aef0acadcb7c14d7f98345fa960: Fleeting Notes
+    list connected to AI
+  643dc5148e76d5b9620bf84233f89df294498dfab616110cca12ee2e149b2711: 'The participant
+    describes the creation system: who and what does the work (people, agents, and
+    tools)'
+  647829101a13e592a2261313c8b999845d8117aafd5541def4ba2be94731800b: Methodologist
+    for their own work with an AI environment
+  64983ec495ef50c543b894f135d217bf7765de73a28319033b79d16348f9c8e0: Distinguishes
+    the physical world from mental space
+  64cf5d5c0c7e0b6eb036f528845ac1c2e91dbc93089b0d07055f460c052a3f71: Stakeholder Map
+  64da9ca77382b8414863b387e38fce31a5982f0f4c13d42bee0e0212b6ce4ba4: Proportions of
+    each kind of mastery
+  64f27a82fea2fb46366a7ab4d9df1f3c83d7ef6ef9f985cb5f074051a2db0063: stress mindset
+  65fac712735d43657cbfa79815f63570fe73b8a1505876989e76e2546cffcd70: Driver
+  665e783112b56e2833e8e09e0b33f80e0a21d52b53b9114d045d192868e7bb4f: The Strategist
+    role is active and makes day and week plans without human input
+  6680a46a84bbc728e563b8489fdd7961be7dea14f93f729da7990943cd551d3d: self-development
+  668aac495d728027eb008ddf22a8e845bedd726bdaa66f8e989fb61bf12fd747: main constraint
+  66978da139e7a137a753c1539751a0d0ed822d2ae8783da7e8090787cc5a7db5: Dissatisfaction
+    List
+  66db27d0f758462876438d5832b009ad8cff274c5c071a18b5a8ca3c93a5ce14: Cohort Mentor
+  67dc5a73318648dcf467b9bc25e7e9ad9706546dc830218cc5f6e95dac67350d: System inertia
+  685feaa73ea7c94d3f1c825ff7b0c76c7f4613fe165109704a7573e7ae213578: People can understand
+    my AI environment from its description without me explaining it aloud
+  687aabbaf61780753748a7fa5c2cb73f05b4ee6c75b9754f232ddd3f46d57086: resilience training
+  68925d75e94408c86332f0c2c7a433719c647587a2b969515359aacd7343e005: psychological
+    detachment
+  68e9d6d1b02bd28b759ad8ac14d2f551efca9fd91ca13f211acb41338d82bd3a: coping
+  68ebe198235804a90443b62f12ba71c3b5738a946bc31d1a6489aceb28928732: When I reach for
+    a quick pleasure, I try another option from my list that is available now. I replace
+    it rather than banning it
+  6967268df908a8b5e3606faac581f744b8f4238fa5ce50f2cb1c2d9efce31ad9: Verifying the
+    effect with evidence of the handoff, the recipient's trial, and a change in their
+    work
+  6a0431cea5e37ceca134cfeefdc103533be7dc5209c3230f35e0f6ef266f13b0: Decision that
+    is hard to reverse
+  6a80cd0215ad292bb7e1a0a20361bad5dc1fc41c8a182f99121da10931b3b65d: I have a Personal
+    AI Environment Architecture Diagram
+  6a88c9c78d5d27779d69b3390a9ec1a4f0c8900af92affe66e20d510040cacb6: project
+  6b526a150e49467f1c861f334a3a0d413eb73f351669ac4ee00fc7b940fdac25: view
+  6bc0177449b84a2e2ead4389cf4ad30006b9fa86f58fa0b54787972f044ee4ea: Project Closing
+    Document
+  6bea2fd6d158c2416356648ad0933e0754471adda9284bed5cf5e5b993eb57d5: The person distinguishes
+    the persona from the other digital twin data
+  6c3fcd0cd088281cccf5e7e5a250b96c13562cc79fadc0079d9080df62369cae: Role preference
+  6cc5fb409446269cc6881903072aecb943aa548c63d25cf3fa6801bb098a0d5a: The participant
+    tests a project hypothesis and records “hypothesis → test → conclusion”
+  6d0cc5ce8f6fa6e5e4f65daacc44f2f3520e87750ae2752be9bc0d94d94c3fd4: 'Applies the evolution
+    meme to their own set of methods: “In evolution, ask what changes, what gets selected,
+    and what stays”'
+  6d3143fb0c03b98abbef3b6d20e1f86e022226d9e67ebeeb404057b53a6f7fe1: environment
+  6d4f7fafbbf8f72b5e88b55cc796fb57f777ff482860924a297e73ccf5fd1318: Resource shortage
+  6daf65bdbbc5d54650fdbd509188e56f1c2fae279f16882932269bbe61cc8791: The participant
+    independently chooses the week's focus in a strategizing session and records the
+    outcome
+  6dc11117eda09619a059a8c351d03591c7c8d87293cba63dd4f6ccd0b6f22118: Assistant in the
+    Secretary role
+  6e31fadfa8045cc2e66c54aea3b5b32e89093fbe7455bcdd7ea8299470b85578: time accounting
+  6e3da88aeeadaa443c7a9a5afe3f3b8f11faa3131c9122695dc24911749656cc: Working with a
+    method
+  6ec15b0d7b8fbf5abee1ff3cc35464b73482830a7811b5a83e2aca88abaafe0e: The conclusion
+    withstands critical review
+  6ed19bceed643e515bef8a75cb2c1d7b17b20c626cb9bb300a503f020cad7fe5: What the person
+    works with
+  6ed30ae3b3453e7a34970d20efb31527f7d1f93bcd19cacc91c0e4c2f2a1ea75: The guide goes
+    to the person's own repository, the guide website, or the person's account with
+    the Community of Engineer-Managers
+  6ed3821beeb2cb14d59e5e7ab4b91c22360ef9d79a9342c00362ca24e0b64fd5: Practice Session
+    8
+  6ee77774236054902e66e339b7f2c288610b04ec5ac301ce0b7bd2e4f5e9c254: “I do not know
+    enough yet to do an excellent project” — present it with the catalog's counterstatement
+    as a self-assessment prompt
+  6f33463404eca33e78bc8e36c89b4601d5cbf71e14f4045047ef14b961323f89: Method transfer
+  6f37b1676289b2ec0be9c0fb40ccd6a8004dca29df899e159d37f32c5ae8185b: Recipient
+  6f8cea49139775dd55aa999bec8e0cb07260abd6fb8069546c5ef9ba16d07bd2: A carrier is confused
+    with its content
+  6f92ac38686b927cbbb1efc5d0c6dd084f67bc55e14d10858f9b06422ce17542: action
+  6faff5b9715661a6e0e37ccaa189d7e315ec5302a4815025699800721d853bbd: The person enjoys
+    what they do
+  6fb034aad83a789e09e9153e4fc11d7e92a7aa5666275c968c41121755285070: Consistent sleep
+  6fe0c86649ee071dc593c0e131ce935eb963134f59099f1686129284e62e0e3c: The participant
+    addresses a personal weak spot during the reinforcement week
+  702a1d2f03856465d3347bee40412f3334f46140ce1a21f454a9f47406c81b7a: The participant
+    opens and closes sessions with AI
+  71438d70db0bb720fa79cc1bbf9e8fbf7752d492db9a7f170780f0098160ec93: Skin in the Game
+    (2018)
+  715c418d9f8ffa091ceabfc2b67923e5a6bf018ba9b977e5ca231730f34f85f9: The participant
+    gets back into rhythm after a break at least once
+  71ddb5aee73d0e503783f012c4110d21552f143873aadf4a2888b0ac9a658ff8: A carrier is called
+    a method
+  71e2c17e6e7eb316e430d82f8650ff921975777118e261826fa746af9917bb97: agent
+  71fe0ccec42d27ed749adad4ef925ec814d560f5e2697b8825e5b4d8cb54f170: fast thinking
+  728e799cca438d4753eae0f5ae6d0d3db751369ebf51f0e6e846456d168d1a41: Platform
+  72b191de285c53a44f89eae7ceba4a3fcd2df5c016ac99f6b4dd5b74cf6e0929: The participant
+    passes the S1 practicum defense
+  7374621e0d0b58863212c2d26683af4cfec6a92643b120b6bea931202103703e: Ownership of your
+    own AI environment
+  7402fa3515c2484792befa357e9ce4def2ca73740ceca9ea3ee0f8916ad8dc5e: The participant
+    names a completion criterion for the product
+  741eab307a4bf8c2170ad81fad2af23e657fdbe104ff40abc6e18b7ec97705ce: Failure
+  746505ca480d8f50062b28f4a29b123136dc048207bd3b766c14699c1bd2608c: 'The person sees
+    and tries the browser dashboard: what it offers and when to use it'
+  74791e6f537f984b76adf66fa42a14dc65ffc48afd9a9e2c4dcb4b2dca00eac8: The participant
+    describes the intervention and what changes from before to after
+  74b76ea621aaced562f76ecf36eaddab438fde0ffa430998659182d098a1dd2b: Marathon facilitator
+  75fdc14aac08c17296b3287a35cc0f7b12b105ce0d2454fda666923929bbd15b: “I missed a day,
+    so I ruined everything” → “I can pick up at the next slot”
+  76270f0647875cd377804b67621a51921e364bc3a61673269ccd4c84e2a99ade: The participant
+    models who produces each work product in which role and who uses it in which role.
+    They mark where the chain breaks and separate facts from guesses
+  762cb554aa7f40a8bcb732974b52a9ae6a2823e69e86aca45ec3ff7b254f688c: Leisure
+  7825312ec94c446a878a309bea4ae6d3d7515a25ce65e829fecb77bce63ab7f6: The person demonstrates
+    how they resume work after a missed session
+  7828993ff67a59b27be28fd92097cc100c1d85da28b952883c8890be58e4fcb1: Manage yourself
+  7889e604fbf16b7cdf00f5bd51e76e471ae749015348a1ca3d19bf7e157ab732: Workplace Checklist
+  7904fb26a054a853d5d31a4066e9c3ae00c5169a47552e893859f798e88b7113: The participant
+    records new project ideas as work products instead of acting on them immediately.
+    Each record names the user, their role, and the criterion for fitness for use
+  7916d1d23c74a965a40430da9acd39316e14598ccb498bf72d38953d9b40d798: reflection
+  7928b75aea859452189f30a670227f8fabd87c3fca9218652f7ad6e589e756bb: Main work products
+  797a6e873d6872e41a0471f04a2ac5f7e8ce952044007814d19b85f87ef6ced9: Declining a role
+  79a748a8a1cb3562e38c2991fb7fb957f8f4d81e9709fe41caa5c0e680f2a9b2: Work Executor
+  79a79938bafc6bd7d32d9d31611dcc2f495814995c3e4b12740826c28f3afd90: Participant Action
+    Registry — awareness, first results, proficiency, regular use, and mastery of
+    IWE
+  7a24d7b9206499c278797b3dc8b2815ad401404a443f56e18330c08c62a056e5: second memory
+  7a26a70ce87d2adf8367efc209228a7c5f50c17020a80699737080686e7503aa: work
+  7a464630d2c3a3ae3e6966d18a882798c6f548df62ba81d858d1823012468a54: The participant
+    checks AI conclusions against the original record and logs corrections
+  7a4aa1944ececdfc84f2cc7398f189d61f133829779faa5bc600c7a312785be2: delay
+  7a6f1eee2cef2ed89df96234cad3e1849e9ab890b0ed84052eb6827ffd4ef0ba: Role choice
+  7ae6b7fd5d5522a16cf3cdb04dede0de57affb4385e8dc059bab7905da6f4452: A characteristic
+    is called a system
+  7b80b2b8d67655131a9d1b7888bdf0e5107da2901fb26ee614c63d0675870d73: The person files
+    the next new record in the right place
+  7c1c2803657933872e381a4c8d198bdd07cd073df8705f02d3048ad066469cde: Mistaking an action,
+    state, or effect for a system
+  7ceec8ce5c05cda3f986089b9eb557e274a479e423bc6c4f679b0856ff349781: A finding goes
+    from a note to an explicit decision to include it in or leave it out of the knowledge
+    base (knowledge capture)
+  7d0105631dd278b39099bb02d47fead82f6bdae0a5a05eff14342a59614b478b: modular decomposition
+  7d3f183e6c20cff5c7572c8a097715d9c9c3809d203707b6d78c22c8bbfc3f2b: The participant
+    gets feedback on their result and records what they change
+  7d4755a0698a543fb3a417b52a846d0d9283bab6666199ee121dcfb35bd5ef6e: The person creates
+    a work product list, describes each result, and marks whether it is ready
+  7f39757c33ce9dc8ccbd6c3ab906c0e9a955f177981aead3fda22bba4032575b: architecture
+  7f6b72e5eed779854c36d897afdaa1c59feabd26af77b01985379b48a252203e: Develop strong
+    leaders with on-the-job learning (developmental assignments)
+  7fb18b81f483b9df10cb713bfbc7a4735953c60466485e4f3e02cc461028e9ab: The person saves
+    the original version and the first trial
+  804dcc7b58a621d5bf68930054295402cf13da42f3e3c9e4c559d86f88c70ce7: Architecture Decision
+    Record
+  8067d6a10ed30f6a648826dc71382c8c593786b9aa63f5be5d24b81923daa8a6: mastery
+  80e46ba70bebd015c46abc30aa0a3b688c9694cc6a126cf7ac6943c0222e3c67: One specific instance
+    of service delivery (an instance of work)
+  8132be4a88ecfc34541942113b12c55c2bf5ce992beb29f85e4fba0412ca49df: Proactive
+  81b52c20be9e595174aef05539845740714fd66a5efa17a09762dda98f51753c: Work products
+    demonstrate agency mastery
+  81de30ba961927d961ecdb81acde17ba605d1568f997a49cba6986117cb3aaa5: Sessions go through
+    Opening, Work, and Closing
+  824ed135c2cadab55b57eb6a4fd9454cf8bbb2ed0acae81a251d5c209641b63b: Personal storage
+  826a2e30f9517a45cd3be41ee05b05b465f5973095d5e85a502b4734227d2ddf: Result recipient
+  827719700d1c05910920c1a66725d0b9afc2738b0005f15298ada1dac9b71e06: Practice Session
+    11
+  82a8d1932fdd1080a09f14202faaa17d480d213b78341bfe94cd7e9d0d9b361d: The participant
+    keeps the DayPlan in IWE and tracks work products
+  82ed1d766186a453036343ed06d5b310df7fa5f86cc668ddf788c3c077a561e7: RoleAssignment
+  833fcdb92695013154dbca117c80d8a13b2a3491895baa25343126b96cc1c07c: Lead for their
+    own project for a specific recipient
+  833ffaf1c4de699220ef622f118e901f3460117d354abde06ccad8cd7f3d5f16: The participant
+    describes their personal IWE architecture using Platform and IWE Architecture
+    as a model. They cover functional subsystems, modules, and deployment, and distinguish
+    their own architecture from the template architecture
+  83d76b11487b0a598e69dd43fb39ff578755ef07043d0cc56cbc253f52843c52: The participant
+    records assumptions and reasons
+  846079b04d5b63cc04e7e62132e78de1c7d6d27549320366b5da607648fa3a21: Completion criterion
+  8538d7bce6c42510c6102e7bac9830faa862f2e105c66e9a329a79d331ecdd39: Decision in role
+  85f0f22e6ac93b9170dad1453e1abcc774f0a61dee1d378e4dd58fc848fae88b: Revision of One's
+    Set of Methods
+  86350a93e298c96c6ea5022b96e148a0f5f1e30e41b9ab0cd711b858c732200d: Thinking in Writing
+  863b6cbed1906eb12e177809de4c4dbadca31fdfc35f8975e21b36c0764880ae: Help and test
+    drive
+  86cbf8969caf5c9ad79ee0d664c2a1655c8ab42ab066470a4549ae77f966be7c: 'The participant
+    chooses and justifies an agent mode for each task: exoskeleton or autopilot'
+  86f6c2435737d15dfa1f1902e925e4e9aba9cf059815570fc70488e477f05a93: property
+  872c9f043d5eb2344d98872bef1cbda617c58e647ca68d7572fe339b98117969: Program core and
+    skeleton
+  873df66ffe3ffb2964b620c73acbe348acf72d2010518721e390beb0fb9afb1e: An action, stage,
+    or effect is called a system
+  87cbce7425408549dc0b566a71d006b95790e8a06720def78bf5f89a932f8548: The participant
+    uses memory and the exocortex in their work
+  88a3c500963d092c3ec7af4641793a43d5fd1180ee089b002b1caa5b47c22f9a: The person makes
+    a catch-up plan for setting up IWE
+  88bcee7c0f5b5829bc8e0ef39fa8bfe240f33f936ba92e9d2c3b502504814791: Each week of the
+    practicum, the participant keeps a Work Product List for all major work items
+    and marks each product as “mine” or “from others”
+  88ea6ded96cc6a8eed91cfe3dd32336a6f4acc2cb34d0901b7918c387fc86e1f: Applying a rule
+  892be0c5df9757677926101410a1a5d91c299e648d1de9fa1b87c734741c0d85: Work Product List
+    Keeping
+  89692659831c3c8fb9b982735ce7627c4d42021f733efe1dc9af65abf1594cce: The person reviews
+    the week plan
+  897d556e736ae1acad3d46df1f64db51472efd8d008f570de4a9a06634678749: skeleton
+  8a14c525a5f81941dbb79af5f3f6b474e45a8db6f13d54d8679b32130b5386ea: The participant
+    identifies their state as Chaos, Ceiling, or Pivot
+  8b14e4a76f03d3235312d186f10fc48b00058308e42a2e5a5fd08e58509b899c: Knowledge Router
+  8b55efb9dccc44e41ceb394247c2d4149ffad75965ba4099f21d028daa22f545: document
+  8b7eebe25b86bb0799ebdbbaa6fa7eba0607e25df5f7f988ef8b9b902edfe4b8: Work Recorder
+  8c26eb70071e5fd76aa9369640c12bcb398011d073a5ab5111bf7649b548b4bf: personal caliber
+  8c552e127309ad6dccc49f3df79c8dcf97dd7cfd600c687e048221acc9833959: The participant
+    has version 1 of their self-description (Lifework) and shows which of its points
+    the strategy draws on
+  8cac50c793bcc48dda1dc7e416c3f5b2736c0cadc7d201eea5a707c2bbe5d33b: The person maintains
+    a personal knowledge base deliberately
+  8cc925d7e72244936644efeffa4ffc0245db2b36e9472fc05949070e62dd31e8: Guide 3. IWE —
+    Work and Development
+  8ce1f9a8c0d0b1c73aa86afa680896580b31f7fdcfe655cc87e947ca029d1aa6: functional decomposition
+  8d7d288587a4f5b234a18855dbf3faa2c5420c58640c21748b1f67de99d60f07: SFIA 9 — levels
+    of responsibility
+  8d80dcc2765d394a1c9d817c02580579184cba9adb68af81508ce1556e3f4728: Participant Action
+    Registry — items from the S0–S3 defense forms
+  8d9cb6f2f7c4a55942f94600643a6c76bc0dab91a5952f79f1d7202e0a127dee: technology
+  8dc4043353fc854e389ddc820ec18841016ad86676ff8d29b8c48c7d4b365de7: theory
+  8e0688f77846288734b883108d5ec92a66dea13f6ad4ab9597d60ff407710e34: The participant
+    moves from “purpose → functions → components and structure” and shows how the
+    parts connect
+  8e8bb0cea8af5ff9e98cae6e7c2a9b520ab15b6bf9281ec30e4d2ce6b52e2067: “I will get to
+    it when the time is right” — waiting for an ideal time that rarely comes
+  8ee369adae130ef6a5eb16222cff36606d0bc2e25cace35d7c40403f392de46f: “I handed over
+    the result, so the task is done” → “I will check how the recipient used the result”
+  8f0354c8253775d9036a67b1e29f80c71813a33299ae4abdf88f8e3b0ca55e4b: prescription
+  8f4d6294840d11f6ad321a183c06360cb8d72f5044f3ffc90cedba0b3ee18c1d: The participant
+    draws the boundary between the system of interest, its environment, and its supersystem
+  9032893037615ca8e8430bf8a3c954f9f77aa7d3a1b22ccfb25a536f0d77dd5b: IWE Setup Specialist
+  903503e8d85b8bcc08ba9830754ad0374faf67437a4d583cfe53cf46ca676d28: getting back on
+    track after a break
+  90452a3d555406abe575883c601fde38831253c7543157d0d2d7700c61a941a8: The person sees
+    where to contact support if a problem arises
+  91f2b6d411ea3bc46c664c5b9a1baa4a5c04db3be8ecdee7e1fc92ff6bdf3181: personality
+  924577568c3e60d26f24b06ec1bb69a867f586516b880bad1b7bc085c8625aff: Background Attendant
+  924a6ee50018d629492035d2741d35146c05546e142519b0afc1a0d72cc8370d: Working with dissatisfactions
+  9261c60ef75f750c299a249d3f3aa57e194e0d53741fe135c1746990e322ec8b: The description
+    covers the working environment, the limits of the agent's permissions, and how
+    to recover
+  92879173370d58e249fc8bf5365b947661d052d90d54ef4518e92fdd727b43e3: “I can explore
+    quickly and implement slowly”
+  92abfdcd065f25ec104f884518bfac5966fef40198d07adb093d5f73f051c0a3: The participant
+    keeps a stop list
+  92c7a42450e76f0e4ed0a4394bd723f0f3c2f77ba86c01d1040302b03607ee41: AI environment
+  931945c456fe6c6fa7f3c37ea92a79064421534b0c571b1785505be82165825e: My priority projects
+    have a recipient
+  933188abb39697a766fdf48a9cecc3f673cdb1cb4cfd07deda4f8aa24e77c255: The participant
+    revisits decisions when the expected result changes
+  935eedcc9a875286a39af91c15ecc8082d641ffbe7060919d58be859811b0515: 'The participant
+    specifies a project work product for a colleague or AI agent: its goal, constraints,
+    and completion criterion. The colleague or agent produces it, and the participant
+    accepts it against that criterion'
+  9396cb9652f31b820dd84d21d9a72a34aacf351f97ee5a2a6d6e63d8a8e824c4: The person identifies
+    where information about them in the digital twin comes from
+  9462a8d952f5425626c5c06e4ce250bc0d3b57a7ffe53e25800712d4bba0964a: The person schedules
+    self-development slots to work on the chosen undertaking
+  948ec78f76b4d97fe5d40211c70dc6934faa7e2c44e5ddd0d0c32dadce309b91: After delivery,
+    notice the pleasure of seeing someone else use my result
+  9496f5bf8f38ac70130baacfb144dd04e87d198daa7b2c01257728ce4b69f4ef: system implementation
+  9544f04955701600c10129b65457f165ba2fd42f30573f51241cb1a2fbedde1b: Terminal-based
+    IWE in Operation
+  957c24820727093ef5754c63b790fb315ad0dcb4fbf7110fd1ffb4879bc9af05: Managing a productive
+    state
+  9580c38a74f5bd93beff3f64eaf0fe3aeddd5d95e57d8b058fbe3a766d105083: A state is called
+    a method
+  969f5233b1edfe25ac9d6db134ce79ebf20e58dad3393c22e9ec1d3c2950c720: Recovery time
+  978f323257c7320218d55b97d60d1b1f47ef07d78bd80adc5ec10b039c00b5e4: Intent
+  97c73814cc035e6f1f31ff5587e231067d4fa2b1c0c09caec59466f0d32e2d29: The platform delivers
+    the first personal guide or instructional material in the conversation the person
+    already uses
+  9841807fe5f0c29ae29a684a3c41a1f2d62c8363ebac23b7ec01df4e04b6bd94: 'The person sees
+    and tries the Progress Dashboard: where to look and what the tiles mean'
+  98449a46fce74ca5be778649b1a693aaf4c103c1d17385ba8cbe95395a275924: Resuming work
+    after a break using the daily schedule and a written first step
+  98b042008a35e44013649e05757dfd958d18e71527b1db3b4da720b20566de5f: Before starting
+    work, the participant checks their understanding with the recipient. They record
+    the question “Do I understand correctly?”, the recipient's answer, and the correction
+    to the model
+  99098e168afec57b2707d594febe620911a703b645be10ae3c5a31c049213693: Daily development
+    slots last 25–60 minutes, usually 25 minutes alone and 25 with IWE
+  993d5fbc5e3c94ff8845f9905014f02c755cf6df81468c0ab5e7b8739ac51a32: AI agent
+  99563d645266f595639391a86bedeca9624c20b0a64d1dff81a294f147ea6cc5: Agent Coordinator
+  99de90f62b637aa9aad3851ff59ae8d6a30b642e235c8fc5e05844c6554b2dd5: time to get back
+    on track
+  9a83cc99a0fff48d475d168741e6634f5338dff47237378c1f0dab6c81c954e3: Day and week plans
+    follow from the strategy (planning cascade)
+  9a9aa0f2513c653c746c80b395ea11a217d6af263ba9c19a9e4e1f1d2a0e9de0: arousal reappraisal
+  9b4bd33a11a10cf74ffdd828a2c584f6278c74b2af56af0704cf6c5f9d25caec: Learner stages
+  9b8debb860c91b54885dce2b1c56355642821678716fec5c4a29bdd68031b7d0: Assistant in the
+    Visionary role
+  9bd0dc51deb1cccf7815a630e4f9af58e468c89bd4d6cfd3710f8ef85ba566b4: plan
+  9c499bc7361bcde38ce2aa82b98c9d3a2994cfa573eccaf927aa6c7a91bf4169: I keep a Hypothesis
+    Log
+  9c9a9152cb8e0e04b2df4e08754c5a3b02c6baf008979d695570eb14097db6df: Rhythmicity
+  9cab5239cdfc35a819ea180c0eafbe8a194c0a81970c2599c989cbd693b330ba: The club account
+    is linked to the Community of Engineer-Managers account
+  9cd6e43b932edddfc622c0137e789674e74d212aa858b087af94c852c89106f1: Target Mastery
+    Card for Teaching Others
+  9ce33c8c6272f5f61083792b4edb17add9717a13426a268ce1a835e0ea3907b4: Iron Human Charter
+    and Community Manifesto
+  9d71a54a4b05a443f5c72636eeb6a4e11c7ba4dcac076deebec7b83ed2de469d: Attention and
+    composure
+  9dcfd51c604983635d0321c72bd703d6206f5c068b9eb390ea02912c422f26b5: I have a plan
+    for all my work products for the month
+  9e0b35e4a69fdee8fd5ec947aa50654b38984dd18581b964824670a7a27bacc3: Concept Trainer
+  9e45648d35f5f2cdb8f45d9b351c13e352eb3041ef66956cbdaa43090cb98d64: The participant
+    submits the S1 practicum entry essay
+  9e5bf2a565e99dad0848788e5f99076bec58337d1b095d60a0ee1ed159b603bb: The person shows
+    what survives the model change, what is lost, and where their oversight is needed
+  9f3519bf36f5205bf0a105bd99a0527095c12d27298e8e465109888168d70cab: research
+  9f3d463f4883d6ab04ebec25d918ff953f92272fe27f56630e348df0d120f7cb: Update Deliverer
+  a001500fe927094d7c907c9ce91a1f1634ba67d66ba634251bf5168b8b5f5cf5: Session Plan for
+    a Personal Method
+  a070f20a1ed087139e680242d589a155d4054eef5633ab94f7d385efefcd2366: Which work products
+    the person tracks
+  a09708ba77831affe368a0aff4223bcb4fa11f1e464a8ca757176589160e9671: Learner Diagnostic
+    Map
+  a10324ef864917d2d6311b18c4c10464dcdc294d5afa0addc91ffebf6b9d739a: connections
+  a18626a5228b2106abbfc36d73a34ac773a82067b1efeba932ce5e6e35cf51c9: Develop yourself
+  a19c6ab366d45090e0f90d45922d7f7493db5ea09a2df5164acc7d01ebc797c7: output
+  a1c9eb54897179d86ef92f9d87ee099ab35b5364c6a840cd932ac0236d76eb11: Work cadence
+  a1eb809c13870417a531eba7794f8e551068506ccbac5540ce34f9ea006ba1fc: Reversibility
+    of changes
+  a1f7ef70b7757c2a0d9eda4e0ffe7ce5db06a705b8ab78b1d8b99b4098c961d2: The participant
+    restores the environment after a failure
+  a24ff3b3fb168b05178d5dad275585027c8a203f34bbc3b16ba03f3256bec251: anticipation
+  a2a4b0e35daed17c9ee9a39d3465f848861dfff6dbf8a490172fb55247ef973c: The Goal (1984)
+    — Theory of Constraints
+  a2aeca70cc91d7c4b5ac4f0d0aa58ceb53c3cc04b9cdf76bff7473b05803b2a2: Personal IWE architecture
+  a2d007026fae4a532104554010c5d95111c41bb6e99497a592cb1e612e55a664: program hypothesis
+  a355e8ffdd974dd452a3eb7dcf2a2a20d65286fdd01b15966810f8cfa636860b: Keeping options
+    open
+  a3c87cabc8d58f659c660996c5394ef778e42bd5253a1403e2fee239d52bec9e: The person deliberately
+    stops work on a work product based on a stop-list criterion
+  a446559e061a4036f1f0d5fc1fa4c88ee5a45db797dd87eb2834eab7364c675a: Model, instruction,
+    and data
+  a44ec8ccf0f1b7f38fc87a081e87c375d5c714d2366d7634d6b099ab9fccd730: After a model
+    change, the agent continues working with its decisions and commitments intact
+  a469172d4838494bfbc01b771a66a8eb328d731406ffff52c793f74d31d35ddb: Time scale
+  a47fe4ad0400f7c1de13e834fb58e39fec71c68ab298bee41cbd1bbe354481f9: side effect
+  a4aca137475be4b62cd4a43f25690225e7809e45174e894af2a3612dfc56a4e9: The retrospective
+    identifies a rule that got in the way or was missing (system evolution)
+  a4d3a1a7011797b1ef9415b9178bdd58e9bbc0f5c266d507f4a6a1f89fe638ae: Speed
+  a5c059b01cfa0380507c41cce2e2cacea2bab46e2b6072302369230fb3320a45: slow thinking
+  a5cde2003b61af6649dfec8afd4ee4a67ccf6d039ee8241a10c4f5f753feadc7: Plan for all work
+    products for the month
+  a66587e74f38084c0a9b1b0fb226d44fef77ee9685a921358f4547848eb875e9: The participant
+    uses the pause cue
+  a6cb6e52e59fbb0a5e9fe539e1bd8d3f90ed39e8afa2e1a15179d2547e59801f: The participant
+    notices how workload and recovery relate, including sleep and nutrition
+  a723be1e41b743f9a220f77c2f4e6a8be82cf77a691786fae0bf0cc556345569: if–then plan
+  a758586fab03881b6f811d21e505f0370b1e2d81e1a586db9a66626914224a2b: The participant
+    reports what survives the model change, what is lost, and where their oversight
+    is needed
+  a7592a90027d82661bbb00fc04f9d948f5d3e4a0a6a80ca5bbc6e26867e4bd1e: Transition to
+    the Work Development (RR) program
+  a7b647be558efe348b8f15df240e2ed492c5789649970bfa6d5eb691782e9b94: Main promise
+  a813a35755e65c568b253ad0c369be93f7f49bb1432efd1d559ed89192fc07fe: financial instrument
+  a823d4003ca8bf8219d59285570e2861baadac1d7e6b8fb75f7396abd6e21d05: I have a weekly
+    work product plan for all my undertakings
+  a83a90ec9f853ef482c5810bd2e432a1deffcac93c1385892564dccc0e2953fb: Characteristic
+    and state
+  a840c33f260971712cf13b3f89c567b312e0a3888da15dcaa345778ec503bf7e: What the person
+    wants
+  a845c10b47b95956437d085a97ae301952e6194ff2908b66516654fcf7be4a4a: Practice Session
+    10
+  a86c101040beabc39c1abb4b990cd4416c2b8ba4090af156166011d784144599: The participant
+    develops their environment through its architecture. They first update the architecture
+    description with what changes, why, and which subsystems and modules it affects.
+    Then they update the environment
+  a86cebc2e8124a309fd27870ec938e3dbd12b12e124915f559455525eeb7f522: I apply the Style
+    Change method in my work
+  a8aade7fcb7e2e018a95f473a86ae4a6495930ab8e456025bb97333ef1297354: Project Systems
+    Map
+  a900803ded44200120c495ababb32aa1ca329ea8d38458658533db00d84996c6: The participant
+    finds a suitable state and place for work
+  a9753ef4a1bdf9658e6065d481d83907f46587449a4590b51a529452133a7909: skin in the game
+  a9a218050bbea7fe980cfe2d150dceb974592e8c042bfbb09f82630b119fdbec: The person sees
+    what they already have and what a subscription unlocks
+  aa671f472313e4e9da1091820a2c3016632b7460fa92b487e94ea2df1ff1abe3: I went deeper
+    into a part of my work that I enjoy, without anyone asking me to
+  ab588e162b6aab8ce4a6c1808a9d0b602040271b17cffd3b9e5998546edb2b2c: Aligning rhythms
+  ab89111771aa57565dc9031d16193f66d7b1a9afeeb0855fd62d7551b1b2c5d3: The person compares
+    the first and last comparable attempts
+  abd04fc389ae990b42984584159b3b8747a75bd2c8471eece2df76c8c303a3be: A description
+    is called a method
+  abea8f71ba694be8be4b1fc7b4da25d3165744f593ee8b015de97de14762c13a: Alignment across
+    work items
+  abef10af17d7c48bb9a89d89a4d8fa11ea7a67ba25bafab50c2d53d58de48010: Primary constraint
+  ac6e9c4776ff918024172c9d009f3086263c0251e2dddb4c37736e3211207971: work product
+  aca0892f289005bd2045c6aa49d38765e152d86a47c96cac4cc5f9ade5051239: self-regulation
+  ad0bcbedc1eae747e34e167743f0bf7d70308cf83f749c6f2aa1c88025c86a1e: 'Distinction:
+    state versus task'
+  ad224eca6e94b792def079516bd760012c5ae015cda8f38f98ffe48f172a4221: Guidance with
+    memory
+  ad39892506f8a572414e3b1f8bb52e3b418ca2ba5536aa66aef9c8e35e7a9d31: The person exports
+    and stores their own data
+  adfc8660af775cbe88fac4a917c68b7e50b307b1684da74b15c9f3c428cbcd30: I have an Attention
+    Leaks List
+  afa6fd2cfe94d073f3dfbef346c0737c6679eb00d1bbe9e25a4448432a2727e5: 'Functioning whole:
+    a department or a program'
+  b0164426e25078ff2ee9d585830f4add6adf7f3a403d70913f4c085f001f18e6: Wants and tries
+    to change something in the world through an initiative that produces a result
+    for others
+  b039bd1c9e09b768290c0ae8dc23dd796ce1f2e55efd0d1eec2ff2e09a322c0a: The participant
+    manages the project and its work products in a repository
+  b096100032b6284dd3612635ff9dd700a81c6a042b9b3406365048a5af8af26f: The participant
+    completes the S1 practicum defense checklist
+  b136e243128cb35dcbde75c2a92bb2e0687e9e0a6060ab3159282c5c24fe9f1c: I reject the meme
+    “Development is continuous and never-ending, and that is enough” (development
+    for its own sake, without changing the world)
+  b160d4f35b4fe6663f675f35ef0db4fc599d594c7542fd69ffab47b1b0328557: The GitHub app
+    is connected to the person's selected repositories
+  b1a6711420b03e690f3d44138a2e975f779c1e09df2460d2e25f4fccae3fe0b7: Practice Session
+    13
+  b1bdc9683afc6bc4c31f747cd917503798a011f11e67abc6b4544f09c4952784: Develop your AI
+    environment
+  b1c6c79fe5e32f493efc2c63f0999773b93db95e22cdbcc229e5ab542d7a6847: role entry
+  b2115f39fb769bfd28509a74d5bc2af6fbd9f051bff8520729e12989bde00edc: The person selects
+    a personal project (project card from the short strategizing session)
+  b2d825aaf6ffdd5a6159477acae5a7f8a44c9b3a2de31c56995207490aeb907c: What the person
+    does with the method
+  b363943262518d2b817481d25f4b9b6f0ef3263ffe549ce9c6b0182858d24252: The participant
+    submits the S3 practicum entry essay
+  b39b2a0e8742f407409fdd2ccec0486715f95919ae7fd711744e66846c121548: Practice Session
+    17
+  b3a91c14f4da560bcfa206cc5eca6ad9bcfebee65d082762e9ed9e965530609a: “I need to keep
+    improving how I work” → “It is worth testing my current way of working before
+    changing it”
+  b3aabd3215f805fa217a83a91e716b2d6d9c76793556ceb416f5a12816fa679b: Practice Session
+    9
+  b4070e6557069fc05dd22c7ba32b1895629abb25bd09f63c242e5129a065b695: Event
+  b46f6dee712d46325ae5d4f351d6c9f98ed408c46b076c05eef55831a7a4a516: Participant Action
+    Registry — “Contact” and “Setup” sections and stage card checklist items
+  b47b68acfd4e57473bd007262380376b3852a0f3d08ba77ee09fbf132e0b08a5: Tasks without
+    practice drills
+  b534c09fcb50d6cd7433b6267fd019b16d3c97f1af31e43852b735ab1f8ee404: Personal Guide
+    Generator
+  b6129c5a414d381d7e35264849842b2dd7c770bb5c05644175488478e9dcb149: Option selection
+  b66f37d865ffb76ee7cb26016d4a4c2c0f990beb5c9786cbf40d53906e4b7d86: Work product scope
+  b77d5caecb080b6dbfd6fc4a62e18159c28c378aab089c6501ae1495d7a9bb3c: The participant
+    completes the S0 practicum defense checklist
+  b7b651a81c877fe6363ea02bf5b6867b06da6ad325fa4cf338a138e629882432: Weekly work product
+    plan for all undertakings
+  b8166546054951f79731080d29a604bb89b902c7b6f71b3872181f270c3903f2: Observation frequency
+  b81e1f9d2172f07cf6c4dd2ccce7e228334fa8b9a412e2827307d0cb06135000: system
+  b86f4a0ef688c77c82fc2602ad91b4e706029fb42fbe228389a2635094117093: “If it did not
+    help, I need to push harder” → “First I will find out what happened after I acted”
+  bacbbf329dc97d643b419b1edc0416ef351d56d74e5346ed37165d72b7cda893: Completing a correction
+    cycle
+  bade677ae89f67efc66b59fe06bdc67a665be44802eefc9a6ef33026e6dc207e: Weekly review
+    of recurring failures (scheduled maintenance)
+  bafce9217ecb47cda02587d45bb1d4937701a0b8f43f6525825454bb1c1632b5: I have a stakeholder
+    map
+  bc0af85912b3309ae90a53eac40770513f4bfff068f8292c2910d1e3b942fd1b: limiting losses
+  bc5c64500de20ffef37b471ee74b8e606f1ccb235fc64239d08dd9b167147cc2: Program conception
+  bc7d4e2b8ea95ae15dabfd696c631a777dc12d3925890bc5a6a7c877bdb374ef: Kinds of system
+    decomposition
+  bca9315a03f70e03d05df4bc9d102d83c7da602efd1fa30aa1d82cbf380afaf0: The participant
+    measures how long it takes to get back on track after a setback
+  bcc40527029c4105e08cd86737e2bac769e61d15773c2a5f8695b970f3d859fd: Methods
+  bd85a0194080f0def70056a9359324f316131ca3733b68dabc3d102721f282f7: time investment
+  be3d7220903f21f80268d6dd4a77775b704ceb81838c70c443a06b973992c52e: The participant
+    identifies who needs the result and what changes for that recipient in the external
+    world
+  be5a4e285473a4f86de13bf53a7f5222b9496dcb30ae348750800cd3b13e5c70: job position
+  be8f7080c710d89c7176b1d52cb42e0065e61370f765d7d3572bf4337ac62411: “Knowing when
+    to drop one bet lets me keep pursuing others”
+  beb95c8df805477edd22c4d22968f567e79be7623f165e34ee549e5729fa65ac: Note-taking
+  bee6e30a6ef298ea05fcc88be6fd3502e391e8af9e62c369e662a182458453bb: The participant
+    states the qualifications and workload of the work performers
+  bf225e79217f5e07eda98fa05d53ca0f0e136c54ac94701576016ed7c4602139: The participant
+    extracts knowledge from their own notes and stores it in memory
+  bf5afbee1784e82d9f1d174afcd6609f3320a8f423a4d36c02c89372012fb19f: The person identifies
+    what they will apply from the answer and to which undertaking
+  bf6ad7294cd5d766c00f875403576cfefd4767713241a0fc5c9fe25273fcef30: The agent completed
+    the task on a safe copy using the person's method, and the fix and rerun passed
+    verification
+  bf84262891b123606e8f1f6dc373a4f80e2f6d85abfec575db730800dc710fbd: One word with
+    different meanings
+  bf922b33fa2fc9e52b14b70bd4b70ce6c7790d46c2617b4d838a5e9c03112e31: The participant
+    records what stays and why
+  c01ce6f075cdcab9213a6bd9a0d45eeb3cdcc78c6e7d47dd0998b351540678f4: Practice Session
+    16
+  c08e6e571417c628340d9000726015694e66714f0876ffc2a586c04805e387cf: 'Case: “constraint
+    → intervention → before and after.” Distinguish what I found myself from what
+    AI suggested'
+  c1095ea6a6a7a1bf91fb3d5f8f372b98dbf10bceb7277337c7b83a84804136b0: I have a Leisure
+    Practices List
+  c1111c2ed5d20208782d5057dc614139ddad986e1fdfe8d92b8d030bdbb28ad9: 'Sign-in through
+    any surface: bot, AI chat, VS Code, or browser dashboard'
+  c14976eef4d3368662e5aff879f9504ba002668450e316528fd0406018dbbe0f: elements
+  c17ee769e4a16855d7e844096e660a2997aa0a88dd023a6f785f448e663b8d5c: 'Personal AI Environment
+    Diagram: methods, data, tools, access, and human and agent roles'
+  c19e2cba8e151a8b94d6c0eaf122a8b7c7c30aee47e75aa8adfb0f46e48b584f: The participant
+    chooses how to enter the role
+  c1ed26ea89b6f3ddb830426ca889685d40f626ebf43cca4127e83c90e92ba1ae: I have a result
+    verification plan
+  c27760a6b6c8d7ef44534a26ddc4a43312bd073d29d4150f36aee2600dcdadba: The subscription
+    is active
+  c2c4390abb8432c48b15cafdaf1447450e92f0a0276dc516841a4f6f876fa47d: I have a Lifework
+    repository with a personal charter
+  c3a9cf64569b1ae7994fc1e5319255e65b7f65facd3bb761d713ce1d9cb93f45: “Doing a little
+    gets me nowhere” → “I can repeat a small action many times”
+  c4fbcd5b2bda67cdecae71f756eb7ce2945e65314295d6d4f679e489e4f57a59: “The more often
+    we update, the better” → “A change is worth making when its benefits cover the
+    cost of learning it”
+  c4fc93f2cc65638803dd8596a0632180542f4b6feb703f9a089c23ed62f8664f: Work Board
+  c51417d495cf9041dd6147c8e94bdf1c0ed2d2c0f15229443370f3ac8339e742: complex system
+  c6205f3992baab0de9aa1d27e020549690436a7ff28f95365fe3db1016d925fa: Assistant in the
+    Mentor role
+  c64cabc3aa6af9e2255df4982178b9fa3bddd5207d9f329c9399301ebea8bbfe: 'The person sees
+    how the club works: what happens there and why'
+  c6e61997cbdf444c527e0d9ce99b3150350375c9e848702d8ded03d5876335d2: intelligence stack
+  c723d59830838199218ce1f39c66b7efbaa6674dad1834a6685e9e351cf3cae2: 'The participant
+    chooses a method for a difficulty they face: reading, writing, or speaking'
+  c725cbf7085634a4988049325a854a07b57767246cbd71277808bb26b2bba90f: The participant
+    passes the S0 practicum defense
+  c7b1e1c54d3a6a7c2776b466c940c7a1f19dca46fc8ec6c1a89933c04302f358: Time Budget
+  c8202ca2e6c74124f09a2c1eae9edd01a54e5566a043118c4b5bc5768cc300ca: characteristic
+    value
+  c874833a89964ca375b5d62c455d4d2b2a40d87196c7879f9c0a2563562b77fe: slow reading
+  c8a2bfba7fe9d4bc8b5967de8daa1eace6d4bd68ab8bbb4a2fc3eeda33b3a275: performer
+  c8d8622ce7cdac85e19be7c613f6d84589661cc7e19d67607e8c249489f31f54: development slot
+  c8ef05e08a0727d6f8f04824a3c5d5a58aec176e0f511bbcb92c4258a30e79bc: deliberate practice
+  c9016cbb4f2cff13c6a3cee84b2109bc187cc3145f879c4f71187d62e1f9f19f: The participant
+    completes Digital Environment Cleanup
+  c9b7100d2bf22f5bdf414e1e30b0b25f86d15afa82cb0002bd3ee462d6092bfb: No more than two
+    to four focus work products per day (cautious multitasking)
+  ca0a4ba7a90a6b3d4e8c61f852a6d4ab221a5e154e77df4a46ee3bed76e0f00e: Guide R6. Systems
+    Modeling, chapter “How to Describe Systems” (Work Development (RR) program)
+  ca2ee0b11d28d403fbdaace7b43d04c8519c96bf897ebb5d52a8a72ce4aa5dfa: After stage 4,
+    your diagnostic results and profile confirm readiness for stage 5, and a recent
+    change you made affected at least one other person
+  caef55358a54ec6d2eb742b3c239f257d4b6bad40031b4056f5986f20f2980ce: The architecture
+    decision passed through assessment against seven characteristics
+  cb4cc39d281966e34acfdd7a1c39ec00a1190f5bd45fc3a04c5a190a07ddd248: Stability
+  cba2a23f04c5f79ed37ced1cfa66b806eadd6118e8712d692f9c16eb38ac1bf7: The participant
+    names the system of interest for their own project
+  cbf514c33f0e47f372b54db3258dabeb14f1cc0ceaa76168ca0d43d54006101e: I have an Architecture
+    Decision Record
+  cc1f200db14c1ad12962bc74f9107349de8c2a3504fbd76f29075a9aeb3d6a72: The person's AI
+    environment
+  cc2926f985ee055cac6e6878c0d5b73f135dbb50bba0150d39f1392b08cc97ee: Person who handles
+    their own undertakings at their own pace
+  cc94b10ce370ca37215edf6afd9c27c9c3bab179b04150df14e43152fd9ba0f6: input
+  ccde3857fe2d8e3df9307d9eb694f3ae1fe2d577917404c6e11f8f27e22abff5: A description
+    is mistaken for a system
+  ccf9df0ff2b1d1fa96f87d6877c15e24f0788ea9b7a6df53433c18e777db6a00: The persistent
+    agent has a name, a purpose, roles, and limits on its authority
+  cd4d124160ba4a2efc43af1221495112aa5ca25e9c411f06fdbea5cd40b56b97: Personal Constraints
+    Map
+  ce070595305f770bb129ac40829fe7ff8b85e0c687b7a7398056f30275c1ebb0: Logistics coordinator
+  ce10c59881d9da785712c568003b3ed7407237eaf42748d4f77911690b7790d4: The person sets
+    up their own VS Code environment with the IWE template and a GitHub repository
+  ce5efcb509add45df78e5b9f14948c867b3e780d5f4affc39abb54bbc98fcf97: Connect what I
+    enjoy and what draws me in to the week's main work items, without a direct question
+    or judgment
+  ce7b5006670f57a4b96dfa60eae79337277f246ad4190e6d5d48ae35a18d0e3b: Deviation
+  cea9d1ee4e39e9c16c00558aeffa605962c46d9d75aaae8c78ae00f5cea8b79a: “You can change
+    how you pursue a long-term intent many times”
+  ceab6ab4f65c41792f240a2d514251f60c1247e540187f12e9c031ab2350f64c: The person updates
+    stakeholder maps for their work projects based on what happens when they act
+  cf3f85d161310a83ea1e6181388d64494ab7aa0eaa3f7e54fc9e3e5ad45a2c77: 'All work projects
+    in one view: connections, shared resources, and priorities'
+  cf562334de4dd70b97560f671bcdb1b070e16289c25295c5b8573b487f8f531f: Disciplined
+  cf95d3ca54ec31f2c619d932bfe6a3ff28ce4d0dd7d2fc83b7d81d71c5892081: Telegram is linked
+    to the Aisystant account
+  d09c4c826b1018af30846f8f47f2e5e76d4e8ad2dfb550c55722fc61ebe3709b: The person records
+    an undertaking, a problem, or a dissatisfaction
+  d0d87ea4ab97889728c6ef972d2de9e170801facf56affc96e50ff8a25edd155: Productive state
+  d1618d705c6d5e7d46d64a8eaaab84d8a721242eae510df21ba70e132329d25d: resource
+  d16ef40683638148a852557eedcd90e79ec54fe3939ffb64ce7c0b1fa14e0811: systems thinking
+  d1b374cf92ce550fa71808368434b60e616d33136e96fd55f2c864e053f43333: The participant
+    reproduces the result for the recipient in the rebuilt environment
+  d22d9f158ba434a6dfc40c7e5331a43a2def2205007f3f9485bbe6d6a3b47459: Hypothesis Log
+  d29417810ccbb4f7497f536085aab78f081dc13629d7dcaf8f0da4e5153ccad7: The system identifies
+    the person as new or returning
+  d32e49f6b8c2a733d11b160d05a00d14cdbf532771cc881908851782ee2acb8f: method
+  d3369c46cd48fd13c7bf222cc9a724a242f08a21652291ae00abd965114d73a6: The person makes
+    a first attempt to apply at least one method from the catalog
+  d36939cc707e4bb2e26f9011027d8b434c43df423aa93c05b9b9a71a20d780f5: Systems Thinking
+    — Personal AI Environment Architecture
+  d3c6bf3dace987750f80673b53525f2ace5b099d1cd9651c8cf236e2f1c9ad2a: Concepts
+  d41cea4bc63519c9fba243b0c3ef6ccc52d3111502c1b5b11b01f06abccbeb91: characteristic
+  d426a7f6f6a1f8e02ece73df7afceec825377a07df86be4d7a1ffe2ba956ffd9: The participant
+    reviews project dependencies and the shared resource, then revises the project
+    program
+  d428fe76279c5c8027e79c03f132e2c87dcde4e2a45e790feb369ef5fb5d2f91: Roles of the system
+    and its subsystems
+  d4bc2bc89e54dd3ed361ac8fb7ac12a37592b3be1e454eabcbef8698d9f07647: The participant
+    keeps the WeekPlan in IWE
+  d556ebc2846f40a49687cb961e3dee244e091891d38f68f02d7f793136fcaa6d: Cost of switching
+    attention
+  d6da2f05ad532c570e8d735f70d3a64020babae3c4fe9876b3f05b15af71786f: Mastery of strategizing
+    and planning is confirmed by work products
+  d6decb57ee0fb6e77a3fba5f73982149214e4382af9274747cda6c5f5072d10e: Five characteristics
+    that run through the program
+  d704fdec1acec8930132a4efe2a1f7f15ef6f3841e9a4ce4e07200180848c084: Role
+  d73241e112aa065dc3cf8914d59c5875471cda5bbe32d9ce3a6c2cee4afc4651: personal initiative
+  d7439fa28728f75ab956ec3f443d4fc7a0dea5de4c57292177a1d89af1e18822: The person sees
+    the bot's command map and tries a command
+  d7515c1f7bafa7bb6d53d789d726bfb6f63d7757c85cc0facec6296bbabb690c: role performer
+  d757b7494e2d434b4debea96d1120d458551088d303e8e99871031c849220de5: distinction
+  d827c771055185c63b890be0492ab95c88b95136e8f530d4d8eaa3017e2063e4: Explains “work
+    product,” “method,” and “role” in their own words
+  d895752cc738f901d6499846493339b7e53b887276565ae7db5d5c3225cf5ff4: Reversible decision
+  d8966d05b5a266bc487c2f39676d2b1fac5c6ee95cff9ace3443ea33b5360e12: Diagnostic Bot
+  d8b30e6722634820ab7526b121e9ea11016efe23c761d3bf13848aad50bc28ad: Delegating work
+    to AI agents
+  d9035b1a3b071190aef5dcf8d1dc856178d65b0c818467673084832f4e025d46: IWE Secrets Keeper
+  d9aaaeeea9c74c61c81615db711bb868b8ff50f74ab40234792dd57559c385b5: Stakeholder
+  da10c345cecfd33981e99738bd11c2bb844b8be424e99e1a0f323ab6d2006bc3: The participant
+    moves the environment to another model
+  da2b73c5c94c44c023e97fd8e2d6a3014410b415483abb1cfccb23bc60e3edb8: The participant
+    audits the “human + AI” setup
+  dae00847f677a8b180a80c1beab848d58cc67fbc17eee7d03cda4a9474a2206e: situation assessment
+  db946e196789814cb6d7a5dd1e5f66d4c9b45de2745760730453bd40bd046693: Comparing long-term
+    bets by the cost of keeping them and the conditions for revisiting them
+  dbb9395a74c3fa412c44f2de1e4c4bc6dd4d6108db05ad7f6de12b54d611b61f: The participant
+    delivers the result to the recipient
+  dcc847abe5acd0ac6042e7ae0b5a4552c7cd2ac1844965ea056b0787324d8e9c: Mastery
+  dcf166930e663e886e488daf43df86be9fb9c5e1e2c8185d653e9abaad48ea83: creation system
+  dd134b314ff3f99c411234d6c9058348ef300cc57fd4a94f7deb11ba88b651d9: System description,
+    document, and implementation
+  dd9d8ccd52340324c0020bee8445db2d09ad8378b41e5b5b559708be35223857: instructions and
+    operating rules for an AI agent
+  de04c57843eb256c92ffdaa731bae88ceb86c3b9526a398a1a50a4a0b43c4282: The plan identifies
+    the main undertaking for the week
+  de67b82a2d7a1587eefff22767f9a91727b851f71d445d182dc3fbb8555ea087: You have reviewed
+    the week plan for all your projects in the past seven days
+  df33772aa9166ac8c8fc8f6a16bd31a2afa7b1bd9b3919204387309bab248b3a: The participant
+    moves from “dissatisfaction → problem → goal → project”
+  dfa64f0dce5f4e7ce5c1ecf03d63449c51a6a777aa27a082fd2a778fdf17646d: Throughput
+  dfe12e2a87132e9ebd3346d37ce4e65a58754204734aa610a76b36c357b60d58: Building agency
+    by creating and using work products
+  e00bdc147eaee2a3496a5bb3d37fa299e7b969d768e0ff7f5b5e3206a240de76: 'The participant
+    names AI''s role in their work and records one instance of help: “what I did myself
+    / what AI did”'
+  e01917a75769344136dbfe8c4506e5d41444afec61eba24a91f3aa5fee9884cf: If someone wants
+    help, draw on my own experience to help them notice how they get pleasure and
+    try the pleasure of creating something
+  e0c932c2025eb398e6eb238041a722f0fe35af3c0b165ddea44d96ac3d93aeb8: All commitments
+    in one list
+  e0f9bab11432731f95e66b9988074a6a866b26996d686f18c3380a05606818b5: “I can see my
+    mastery grow by looking at the tasks I can now take on”
+  e0faa2b6570f5ea28e6649da08acc93fd1c7a50819e16749d6322bcd7e089072: Practice Session
+    15
+  e1771f4d08e136de9849e6eacbd098fccd762ad9aafd02ad8156025b48c76f77: 'I have a Record
+    Routing Map: what gets recorded, where, and by whom'
+  e1f45a220c8ad62321fea7fb5720204203a0d4d156809ba49fa7496b79207bb5: The participant
+    examines the project from the perspectives of an entrepreneur, an engineer, and
+    a manager
+  e2431cba900150550b7bb6b39a282e41d0651c5b89225b9a30cef7e5e7112e6a: correlation heuristic
+  e2d44fc169ff599dffb07ce9018049184240a01a228f132fc84ed62374f38a1a: Practice Session
+    5
+  e2f9e5cd794b1ef422c3820ea6a7c09e281e5a36e1ed56c72b96358ead204337: An action or effect
+    is called a system
+  e32940104cb0ccaa0ba83213383d11cf409024732c6db011e5e4e8ad3eb1936b: Notice the pleasure
+    of finishing a work product and compare it with a quick pleasure
+  e47833e0e262ed7bda880899fc6dff1d2c1219209a6264a258361f7af0fdb0f0: Notice what I
+    enjoy while talking about the work, without a direct question or judgment
+  e4ef1b785f810c9005181dd7b06f3966e338e440feb6f1446bcadad414f934dd: Progress across
+    characteristics
+  e527fb0a9eec85eea853600749da27523c0d57f45233b4b10f34f9e5b2df136d: Way to implement
+    an intent
+  e6ea4e08e8b430ecaf63a46a4f3b5e0f8f8c7b408e463ec666b61d7d790042d8: One word for different
+    objects
+  e6f5dee5e6fe7b412cf93529b30b2c41b135f94732712c3b1d79156c7e9b6e03: System environment
+  e74853d2cb218aae62b101297d9a6f3eecb6e4880fbc231a27efb8361ebc27e8: resilience engineering
+  e748a8c4e24c1cccd6505805002e7071e0a753a1262bf22ea6267f48661ac521: My fleeting notes
+    are connected to AI
+  e74f0a67da707f86f6783a4f35135bd2bb976cbb8c5c4620905a25e7c9121b45: Sporadic
+  e779c220e2cc7b3cefb050f7bdead5ad30fe0aa72b30511bc2b839abed64d1c3: The participant
+    checks what works in operation
+  e79d04f90372f7f7549f0cabf1736609490afb6447b4949a360d8f9debb6892d: The person uses
+    Style Change (replacing one method by a trigger) in their work
+  e7af26edce6c28b76de4ef5d8fe7897a72be8ce9490a98183a463897c989c5a5: Stage requirements
+  e8114154395a9951d2334e518b49700e13536da1b92632ab481de63419e8c92d: Lead for several
+    of their own projects as one program
+  e828adc3ac27070ab0c16a89ce0a0215beb92a6114cccaa56d7b1fe3cd393875: The person sees
+    and tries daily study sessions with guide materials, from receiving the material
+    to closing the session
+  e84c067d756edfecbc80eba5fc2ae88b258ad996d82784097311ac2549dc5140: Consequences
+  e9695b550bb57b978ea5a20b170f06a815a124180321be738ca890d687028363: The participant
+    identifies the main constraint in the environment and project program
+  e96cfd059279f81ad940add3ceabac818e266e9bf4ec774be8a83f39d17f95bf: role in a work
+  e9e07846a012213b4e8a8f4a7252339c44e7d5ae5d629b9072ccc80e48a66e15: I move the project
+    forward on my own initiative while taking other people's interests into account
+  ea9a3a8f3aa31e8209a4817fffa48b83eba76811039c976bda3b58c70dd386de: stress inoculation
+  eb208160b77bd7f57dc7c1702f9c256ec616e4a1db21158840685d557bd90f7f: I keep a time
+    budget
+  eb4d7a8b772caff71be6b258286eea83782de4bd7bd17b881941b7f2f1fc62dc: How the person
+    coordinates their work items
+  ebc95316270526fef1336c958f001a6048f942b4332d2b49b0ad5361e1fdf1fe: flow
+  ecc1fb5be0ca91a77cf56b429ef2fc8848bf6b5e40ddab5ae3d3b967c60b1287: culture
+  ecdc70a2ecf58c75ad4dfdeb9669d4876af5218fcda567000087002237159376: Agency — stakeholders
+    and agreements
+  ed22fce175e951481b9b72ba0db89e35a1c359a62593590aab540312f4c34dc7: System promise
+  ed270036f8f283a83474a37f7eb9437a9bdcaa151d9cbd4b47e4b28b99ef2477: I have a Personal
+    AI Environment Profile
+  ee90d32f02445fd8ac558c0884bffe0d30709b1c49fb2042e55801e1facadf8c: The day goes through
+    Opening, Work, and Closing
+  efa68ad15da558cd1c02e22ae5530ffd8300e2f55714bec86ac4de72935b89c9: The person obtains
+    access keys and makes their first call to the Community of Engineer-Managers server
+    with an active subscription
+  efb869eaea07e60f95d58b7b283da49534dd556a509b14cf04868803dea01498: Concept of use
+  efd06191acb19768c3e2eb5a809980c06120cd6e8b5ec042f8a83309e91640fa: I have a map of
+    constraints on my activities
+  f04654f285201e093ebd1e2ca4dd388bef2137ab345a947705e35285453a75ef: role
+  f04d811d59b202ce153bed6f46e2b88e6ac0c0a15d42a42b45ea01cec2ed032a: Lessons run on
+    a regular cycle
+  f061a805ac08c341783fa471a3c9880a233fb29dcd4a3f3b1731baa6792aada2: 'The participant
+    reviews their own decision: “what AI did and what I did myself”'
+  f08f4d5b0b3c02a86b4d762f8a95833499f65759524474cc23358d4d6b3648d2: I apply systems
+    thinking to my work, my AI environment, myself, and my community
+  f22f50d8714a79b03d0115fe0a35cb6599fa4cd696c3b483c24c13b85d8404fe: Template-based
+    IWE runs in VS Code in a personal repository and passes a first-session check
+  f23e80b2bdf7df4ad2c232653d032db6731dbfa566e3a0ddeb91a6e16d88cb30: I have an environment
+    checklist
+  f3f267d4e02178ad645a061969f0f912e814224ef51293db01a56cfe5641ac98: planning
+  f420de667c47cd9a763f4390be836ff9f934e137b900c3741f977122d079f991: 'The person sees
+    and tries the points and rewards feature: what earns them and where to view them'
+  f44cf1ce809d863fab9ee16586a0d46da615aa3a1f7568c0f36ba7ea33a1e8e7: Systemic thinking
+  f4949420cff1eaff4adacc73e5ffc133b2a480e081d166e9832d026593d51c6b: “I see a better
+    way, so it is time to redo everything” → “I will check what actually needs to
+    change”
+  f54332691b9619d74e4889c01a72cbb83bda72b583f4ed738fa68037927b9b0f: Measure of the
+    result
+  f580492af1cf57eb35fbe57bfc2fc430670793b661547f48a240de45cce82831: I have written
+    down my mission and professional stance (Lifework)
+  f5d3d5982499bfcfa6ae9583e7723d8d188d5a0bd3e613b6d8d2884ceb28998e: Self-development
+    and learning
+  f5e36a11b70d980b6044a3d4eac1c26afccbfa8ee23b71fd623c260c172befbc: The participant
+    identifies who trains and equips the creators and provides their supplies and
+    environment
+  f6037feb33f14eb6356a3b435abf40692cf8269fe8f0a24ec3f610ca84fd336d: The participant
+    names an external recipient, and the recipient confirms their interest
+  f63ce61d2e8b8755e8a7596ac3787c4f87a00c63ef38b567416e357f581ccb6e: The participant
+    lists their pleasures, separates quick ones from rewarding ones, and plans time
+    for the rewarding ones
+  f6ab0299ed3182218b62a93a6848e58bf0fd8fb4037dcba141961afd0bd80326: Practice Session
+    1
+  f72bdf82b65afad063fd5290477fa234a109adeb29b7bb5590824ad2dee144a6: 'I want and try
+    to change something in the world: I have an initiative that produces a result
+    for others'
+  f77f486e80c5824aa84334fc6f224493937a76e9dae51f2dc144ffa55fde6384: Rejects the meme
+    “Systems thinking is only for work” and applies third-generation systems thinking
+    to any system
+  f7929562489d5868bc91b3036a6c95c93e1093d93021078ab5eb150328cd21db: Memes
+  f7bffbc29913995d746a3e35ba0dbc402cf7cffbf5314959637a1396666b5c70: Strategizing horizon
+  f81e6b061866ec068a8d73b6c23d02b070b7e572cb7159a0f2c73c364d530512: Quick pleasures
+    and the pleasure of creating
+  f88b816b7498caef31173b5fe3db6a8480c11aecb1a0fc1d48a5ea6e3e1a2b12: practice
+  f8ce99f0853e45e54b64d765adee47cb8f1c19fd1429e782108e0d2f9d334aab: Physical object,
+    system, agent, role
+  f95111b9ceb96952ec9fc5568adb75b3981979901cbd3ba2565d98b8e3a47b43: discipline
+  f968cf352cc12ebb553d9f6054b6bea7b3719902293fdaf37cb08ec5d2c72e2f: exocortex
+  f9800f78ec3e5dd85a83489649200f771ba2226da97de51f95a6e144a7062190: composure
+  f9f2897a0bfa43d158b2d154bf6531761c4ef922e374afb894d277f229367140: Program Foundations
+    Registry
+  fa5897116a9bc101e2a7e35bcec8e81f84331af5ada6044db131d968b12a7d96: Daily Self-Development
+    Slots
+  fa6d1b63acea82f86bcbdad8222b6174987e5e9b72d952f3da32278600e4dced: motivation
+  fae0f4d3a020bf8540987222db8b8cf7fd948145ec670a1cbbccebb02636fe1b: methodology
+  fb21b5295ee9125f8838512d22eb5892ca5b4964e77083c4471555605eef0ef9: Personal AI Environment
+    Architecture Diagram
+  fb407f78ecc7c0c321cb950216880442e8fe5d290cece68bc09408003e88b903: The participant
+    uses the pause cue before a slot and when distracted
+  fb8767c0629046fa27674af16a05d13b4c4fe80aa6f79f84c17c039ddeaf677a: Stress resilience
+    as the speed of recovery from an emotional setback, which an engineering approach
+    can improve
+  fc631c640698252fdc607f2b21459fb3e94cecb5d2fb875bc505faf5821470e7: Personal mentor
+  fc7684a71ccae6dfd3557b82ae274f6d1138f24b65011b6cc2456adb8ee993dc: “If something
+    can go faster, speed it up” → “Speeding up one piece of work can make another
+    wait longer”
+  fca2d0f210b79f60e1969a9236018c2cf92b613a37f8f452fd6bbc67e137c836: Personal Method
+    Card
+  fd19f03bc98969fb045f39a1f5e98558e526743059b4c17dd6fd611ffddfb098: I have a dissatisfaction
+    list
+  fdddca6af65b0f7f37a27de997a06eea562accbcc6d795e3e3bcb67eb261a889: Layered leisure
+  fe0b9e6b6f3354134fc6faee5548624dbf07a0789a6f00ca3b09f73e3cec9242: Rejects the meme
+    “Development is continuous and never-ending, and that is enough” (development
+    for its own sake, without changing the world)
+  fe0d101763c68303be0e6ef75a3e7d6428179553d118cb3d7357a3abc70c12fd: Kinds of concepts
+  fe323099c05dfd3f4c1e07e7d65d918285f5c9ef2883c2c03b702cd9857d0025: Work Product
+  fe32db6c7f1689210a9b2933d2bdbf8226377b97128a2fce4efe89487eb101f7: Practice Session
+    4
+  fea3de917b535ef209de0cccb932999f3280c3c74562e70888406530d2955674: Recovery
+  fecc07a3ea87f4a8e2527f57e5507e2faf366c93db845bcabad07978092c11dc: “Having agency
+    means I must keep prodding everyone” → “I am also responsible for choosing when
+    to intervene”
+  fed4b30e722ac2d9e2312abe06a97c92969cc8d4f202627f74b5a2d2570fc857: Personal Development
+    with AI
+  fede65d92146ae557ee3e1bab7be039f0109595eebf056759a2e3466d157f95c: Strategist
+  fedfccfc97e480c1bfa414cac77539fea156792166de7c6e6a67ffb445664b89: The participant
+    assembles the work product umbrella
+  ffaa3c15149099ed3e2e2ad65c668a5d448d09d47536354579cab21afc9be109: Incompleteness
+  ffe82037348b1acdcadce4222f6508b55e2d2cafd1d495a6775e1634786926e9: The participant
+    confirms the trajectory
+  fff7f31ad97464caea9083607f271b573c33ddd3e7a1899ec74beff8ff5fe482: Guide 4. Introduction
+    to Systems Thinking

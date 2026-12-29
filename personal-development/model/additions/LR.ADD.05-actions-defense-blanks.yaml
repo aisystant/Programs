@@ -1,0 +1,1269 @@
+id: LR.ADD.05
+name: Participant Action Registry — items from the S0–S3 defense forms
+status: hypothesis
+actions:
+- id: LR.ACT.111
+  name: The participant names a work product for each of their work items
+  evidence: 'Record for item D1a on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D1a
+  status: hypothesis
+- id: LR.ACT.112
+  name: The participant names a completion criterion for the product
+  evidence: 'Record for item D1b on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D1b
+  status: hypothesis
+- id: LR.ACT.113
+  name: The day goes through Opening, Work, and Closing
+  evidence: 'Record for item D2a on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D2a
+  status: hypothesis
+- id: LR.ACT.114
+  name: The participant uses the pause cue
+  evidence: 'Record for item D2b on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D2b
+  status: hypothesis
+- id: LR.ACT.115
+  name: The participant chooses how to enter the role
+  evidence: 'Record for item D3a on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D3a
+  status: hypothesis
+- id: LR.ACT.116
+  name: The participant finds a suitable state and place for work
+  evidence: 'Record for item D3b on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D3b
+  status: hypothesis
+- id: LR.ACT.117
+  name: The participant gets back into rhythm after a break at least once
+  evidence: 'Record for item D5 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D5
+  status: hypothesis
+- id: LR.ACT.118
+  name: The participant completes at least one review using Thinking in Writing
+  evidence: 'Record for item D6 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D6
+  status: hypothesis
+- id: LR.ACT.119
+  name: The participant notices how workload and recovery relate, including sleep and nutrition
+  evidence: 'Record for item D7 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D7
+  status: hypothesis
+- id: LR.ACT.120
+  name: The participant gets feedback on their result and records what they change
+  evidence: 'Record for item D8 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D8
+  status: hypothesis
+- id: LR.ACT.121
+  name: The participant addresses a personal weak spot during the reinforcement week
+  evidence: 'Record for item D9 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D9
+  status: hypothesis
+- id: LR.ACT.122
+  name: The participant presents “starting point → facts → result → where it broke down → next move”
+  evidence: 'Record for item D10 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D10
+  status: hypothesis
+- id: LR.ACT.123
+  name: 'The participant names AI''s role in their work and records one instance of help: “what I did myself / what AI did”'
+  evidence: 'Record for item E1 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.E1
+  status: hypothesis
+- id: LR.ACT.124
+  name: Distinguishes the physical world from mental space
+  evidence: 'Record for item D1a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D1a
+  status: hypothesis
+- id: LR.ACT.125
+  name: The participant defines the results of their work items as work products with completion criteria
+  evidence: 'Record for item D1b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D1b
+  status: hypothesis
+- id: LR.ACT.126
+  name: Daily development slots last 25–60 minutes, usually 25 minutes alone and 25 with IWE
+  evidence: 'Record for item D2 on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D2
+  status: hypothesis
+- id: LR.ACT.127
+  name: Each week of the practicum, the participant keeps a Work Product List for all major work items and marks each product as “mine” or “from others”
+  evidence: 'Record for item D3 on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D3
+  status: hypothesis
+- id: LR.ACT.128
+  name: The participant assembles the work product umbrella
+  evidence: 'Record for item D4a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D4a
+  status: hypothesis
+- id: LR.ACT.129
+  name: The participant keeps a stop list
+  evidence: 'Record for item D4b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D4b
+  status: hypothesis
+- id: LR.ACT.130
+  name: Acknowledges what they release and gives themselves credit
+  evidence: 'Record for item D4c on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D4c
+  status: hypothesis
+- id: LR.ACT.131
+  name: Sessions go through Opening, Work, and Closing
+  evidence: 'Record for item D5a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D5a
+  status: hypothesis
+- id: LR.ACT.132
+  name: The participant uses the pause cue before a slot and when distracted
+  evidence: 'Record for item D5b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D5b
+  status: hypothesis
+- id: LR.ACT.133
+  name: 'Attention Control: returning to the chosen task after a distraction'
+  evidence: 'Record for item D5c on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D5c
+  status: hypothesis
+- id: LR.ACT.134
+  name: The participant completes Digital Environment Cleanup
+  evidence: 'Record for item D5d on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D5d
+  status: hypothesis
+- id: LR.ACT.135
+  name: The participant has personal emergency stops
+  evidence: 'Record for item D5e on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D5e
+  status: hypothesis
+- id: LR.ACT.136
+  name: The participant keeps notes
+  evidence: 'Record for item D6a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D6a
+  status: hypothesis
+- id: LR.ACT.137
+  name: The participant takes at least one dissatisfaction through “emotion → note → state review → priority → choice of work”
+  evidence: 'Record for item D6b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D6b
+  status: hypothesis
+- id: LR.ACT.138
+  name: The participant identifies their state as Chaos, Ceiling, or Pivot
+  evidence: 'Record for item D7a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D7a
+  status: hypothesis
+- id: LR.ACT.139
+  name: The participant records assumptions and reasons
+  evidence: 'Record for item D7b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D7b
+  status: hypothesis
+- id: LR.ACT.140
+  name: The participant names the human and AI roles in their work
+  evidence: 'Record for item D8a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D8a
+  status: hypothesis
+- id: LR.ACT.141
+  name: The participant has a method card
+  evidence: 'Record for item D8b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D8b
+  status: hypothesis
+- id: LR.ACT.142
+  name: The participant keeps a methods log (date · situation · method · what I did myself · what AI did · what happened)
+  evidence: 'Record for item D8c on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D8c
+  status: hypothesis
+- id: LR.ACT.143
+  name: The participant changes a style at least once using “notice → record → replace”
+  evidence: 'Record for item D8d on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D8d
+  status: hypothesis
+- id: LR.ACT.144
+  name: The participant independently chooses the week's focus in a strategizing session and records the outcome
+  evidence: 'Record for item D9a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D9a
+  status: hypothesis
+- id: LR.ACT.145
+  name: The participant audits the “human + AI” setup
+  evidence: 'Record for item D9b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D9b
+  status: hypothesis
+- id: LR.ACT.146
+  name: The participant finds a recipient for S2
+  evidence: 'Record for item D10 on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D10
+  status: hypothesis
+- id: LR.ACT.147
+  name: 'The participant describes an anchor episode in which a new request changed the plan: the plan before and after, what prompted the change, and whom they told'
+  evidence: 'Record for item D12a on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D12a
+  status: hypothesis
+- id: LR.ACT.148
+  name: 'All four core methods come with evidence of use: the work product umbrella, note-taking, working with dissatisfactions, and Style Change (replacing one method by a trigger)'
+  evidence: 'Record for item D12b on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D12b
+  status: hypothesis
+- id: LR.ACT.149
+  name: The participant connects Open MCP to their own AI client and verifies the connection by getting a response
+  evidence: 'Record for item E1 on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.E1
+  status: hypothesis
+- id: LR.ACT.150
+  name: The participant opens and closes sessions with AI
+  evidence: 'Record for item E2 on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.E2
+  status: hypothesis
+- id: LR.ACT.151
+  name: AI checks the result. The participant checks the AI conclusion and records what they correct
+  evidence: 'Record for item E3 on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.E3
+  status: hypothesis
+- id: LR.ACT.152
+  name: The participant moves from “dissatisfaction → problem → goal → project”
+  evidence: 'Record for item P1a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P1a
+  status: hypothesis
+- id: LR.ACT.153
+  name: The participant names an external recipient, and the recipient confirms their interest
+  evidence: 'Record for item P1b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P1b
+  status: hypothesis
+- id: LR.ACT.154
+  name: The participant names the system of interest for their own project
+  evidence: 'Record for item P2a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P2a
+  status: hypothesis
+- id: LR.ACT.155
+  name: The participant names the creation system
+  evidence: 'Record for item P2b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P2b
+  status: hypothesis
+- id: LR.ACT.156
+  name: The participant describes the project as a set of work activities
+  evidence: 'Record for item P2c on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P2c
+  status: hypothesis
+- id: LR.ACT.157
+  name: All commitments in one list
+  evidence: 'Record for item P3a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P3a
+  status: hypothesis
+- id: LR.ACT.158
+  name: The participant budgets time for the week's slots
+  evidence: 'Record for item P3b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P3b
+  status: hypothesis
+- id: LR.ACT.159
+  name: The participant derives the week's and day's plans from the strategy (Learner Planning Cascade)
+  evidence: 'Record for item P3c on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P3c
+  status: hypothesis
+- id: LR.ACT.160
+  name: The participant identifies the interests of people around the system of interest
+  evidence: 'Record for item P4a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P4a
+  status: hypothesis
+- id: LR.ACT.161
+  name: The participant examines the project from the perspectives of an entrepreneur, an engineer, and a manager
+  evidence: 'Record for item P4b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P4b
+  status: hypothesis
+- id: LR.ACT.162
+  name: The participant distinguishes the system's implementation, description, and documentation in their own project
+  evidence: 'Record for item P5 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P5
+  status: hypothesis
+- id: LR.ACT.163
+  name: 'The participant chooses a method for a difficulty they face: reading, writing, or speaking'
+  evidence: 'Record for item P6a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P6a
+  status: hypothesis
+- id: LR.ACT.164
+  name: The participant tests a project hypothesis and records “hypothesis → test → conclusion”
+  evidence: 'Record for item P6b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P6b
+  status: hypothesis
+- id: LR.ACT.165
+  name: The conclusion withstands critical review
+  evidence: 'Record for item P6c on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P6c
+  status: hypothesis
+- id: LR.ACT.166
+  name: The participant runs a recovery experiment and records what they change and what they measure
+  evidence: 'Record for item P7a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P7a
+  status: hypothesis
+- id: LR.ACT.167
+  name: The participant measures how long it takes to get back on track after a setback
+  evidence: 'Record for item P7b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P7b
+  status: hypothesis
+- id: LR.ACT.168
+  name: The participant separates the roles and accounts for the partner and the environment
+  evidence: 'Record for item P7c on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P7c
+  status: hypothesis
+- id: LR.ACT.169
+  name: The participant delivers the result to the recipient
+  evidence: 'Record for item P8 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P8
+  status: hypothesis
+- id: LR.ACT.170
+  name: The participant completes a full strategizing cycle
+  evidence: 'Record for item P9a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P9a
+  status: hypothesis
+- id: LR.ACT.171
+  name: The participant names the overarching goal
+  evidence: 'Record for item P9b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P9b
+  status: hypothesis
+- id: LR.ACT.172
+  name: 'Case: “constraint → intervention → before and after.” Distinguish what I found myself from what AI suggested'
+  evidence: 'Record for item P10 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P10
+  status: hypothesis
+- id: LR.ACT.173
+  name: The participant models who produces each work product in which role and who uses it in which role. They mark where the chain breaks and separate facts from guesses
+  evidence: 'Record for item P11a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P11a
+  status: hypothesis
+- id: LR.ACT.174
+  name: Before starting work, the participant checks their understanding with the recipient. They record the question “Do I understand correctly?”, the recipient's answer, and the correction to the model
+  evidence: 'Record for item P11b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P11b
+  status: hypothesis
+- id: LR.ACT.175
+  name: Each week the participant shows an increment to the recipient or mentor and records what they showed, to whom, and what changed
+  evidence: 'Record for item P12 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P12
+  status: hypothesis
+- id: LR.ACT.176
+  name: 'The participant specifies a project work product for a colleague or AI agent: its goal, constraints, and completion criterion. The colleague or agent produces it, and the participant accepts it against that criterion'
+  evidence: 'Record for item P13 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P13
+  status: hypothesis
+- id: LR.ACT.177
+  name: The participant records new project ideas as work products instead of acting on them immediately. Each record names the user, their role, and the criterion for fitness for use
+  evidence: 'Record for item P14 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.P14
+  status: hypothesis
+- id: LR.ACT.178
+  name: Template-based IWE runs in VS Code in a personal repository and passes a first-session check
+  evidence: 'Record for item E1a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E1a
+  status: hypothesis
+- id: LR.ACT.179
+  name: The participant manages the project and its work products in a repository
+  evidence: 'Record for item E1b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E1b
+  status: hypothesis
+- id: LR.ACT.180
+  name: The participant opens and closes the day in IWE
+  evidence: 'Record for item E1c on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E1c
+  status: hypothesis
+- id: LR.ACT.181
+  name: The participant keeps the WeekPlan in IWE
+  evidence: 'Record for item E2a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E2a
+  status: hypothesis
+- id: LR.ACT.182
+  name: The participant keeps the DayPlan in IWE and tracks work products
+  evidence: 'Record for item E2b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E2b
+  status: hypothesis
+- id: LR.ACT.183
+  name: The participant extracts knowledge from their own notes and stores it in memory
+  evidence: 'Record for item E3a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E3a
+  status: hypothesis
+- id: LR.ACT.184
+  name: The participant uses memory and the exocortex in their work
+  evidence: 'Record for item E3b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E3b
+  status: hypothesis
+- id: LR.ACT.185
+  name: The participant checks AI conclusions against the original record and logs corrections
+  evidence: 'Record for item E4a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E4a
+  status: hypothesis
+- id: LR.ACT.186
+  name: Work spans several sessions
+  evidence: 'Record for item E4b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E4b
+  status: hypothesis
+- id: LR.ACT.187
+  name: The participant runs the first dialogue between agents
+  evidence: 'Record for item E4c on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E4c
+  status: hypothesis
+- id: LR.ACT.188
+  name: The participant reviews their methods and records what they keep, change, or drop
+  evidence: 'Record for item E5a on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E5a
+  status: hypothesis
+- id: LR.ACT.189
+  name: The participant completes the first scheduled maintenance of the environment
+  evidence: 'Record for item E5b on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E5b
+  status: hypothesis
+- id: LR.ACT.190
+  name: The participant has version 1 of their self-description (Lifework) and shows which of its points the strategy draws on
+  evidence: 'Record for item E6 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E6
+  status: hypothesis
+- id: LR.ACT.191
+  name: The participant reviews the AI agent's work at scheduled times against acceptance criteria, including assumptions, edge cases, and a second reviewer. They record what they accept and what they return
+  evidence: 'Record for item E7 on the participant''s own S2 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L3
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S2.E7
+  status: hypothesis
+- id: LR.ACT.192
+  name: The participant identifies who needs the result and what changes for that recipient in the external world
+  evidence: 'Record for item P1 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Include a description of the current and future states, a scenario for using the system of interest, and feedback from the recipient.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P1
+  status: hypothesis
+- id: LR.ACT.193
+  name: The participant draws the boundary between the system of interest, its environment, and its supersystem
+  evidence: 'Record for item P2 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. List all project systems and provide a map that shows the boundary of the system of interest, its environment, its supersystem, and our systems. State who “we” refers to and what the team is responsible for.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P2
+  status: hypothesis
+- id: LR.ACT.194
+  name: The participant agrees on the goal with the recipient and writes it down as an agreement, not a slogan
+  evidence: 'Record for item P3 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P3
+  status: hypothesis
+- id: LR.ACT.195
+  name: The participant moves from “purpose → functions → components and structure” and shows how the parts connect
+  evidence: 'Record for item P4 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Use the mantra''s seven questions to explain the rationale. Show which decisions need review when a condition changes.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P4
+  status: hypothesis
+- id: LR.ACT.196
+  name: 'The participant describes the creation system: who and what does the work (people, agents, and tools)'
+  evidence: 'Record for item P5a on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P5a
+  status: hypothesis
+- id: LR.ACT.197
+  name: The participant states the qualifications and workload of the work performers
+  evidence: 'Record for item P5b on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P5b
+  status: hypothesis
+- id: LR.ACT.198
+  name: The participant names the methods and distinguishes them from the result
+  evidence: 'Record for item P6 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P6
+  status: hypothesis
+- id: LR.ACT.199
+  name: 'The participant describes handoffs between instances of work: who hands what to whom and where work stalls'
+  evidence: 'Record for item P7 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Show two consecutive handoffs. Identify who supplied the input, who used the team''s work product, and what that use makes possible for the system of interest.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P7
+  status: hypothesis
+- id: LR.ACT.200
+  name: The participant identifies who trains and equips the creators and provides their supplies and environment
+  evidence: 'Record for item P8 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Identify who trains the creators, provides their supplies, and maintains their environment.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P8
+  status: hypothesis
+- id: LR.ACT.201
+  name: The participant checks what works in operation
+  evidence: 'Record for item P9a on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Present evidence of use for the system of interest separately from evidence of use for the team''s work product. Include observations from three different weeks or two projects. If there is only a forecast, mark it “unknown” and state who will check it and when.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P9a
+  status: hypothesis
+- id: LR.ACT.202
+  name: The participant reviews at least one failure
+  evidence: 'Record for item P9b on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Review a real failure in the chosen project, not a practice scenario or an IWE failure.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P9b
+  status: hypothesis
+- id: LR.ACT.203
+  name: The participant revisits decisions when the expected result changes
+  evidence: 'Record for item P10a on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Compare the system of interest and the creation system separately. For each, state the alternative, conditions, threshold, advantage, and how to check it. Show a decision that the team actually revisited. Changing a condition in an exercise does not count.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P10a
+  status: hypothesis
+- id: LR.ACT.204
+  name: The participant records what stays and why
+  evidence: 'Record for item P10b on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.P10b
+  status: hypothesis
+- id: LR.ACT.205
+  name: 'All work projects in one view: connections, shared resources, and priorities'
+  evidence: 'Record for item R1 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R1
+  status: hypothesis
+- id: LR.ACT.206
+  name: The participant identifies the main constraint in the environment and project program
+  evidence: 'Record for item R2a on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R2a
+  status: hypothesis
+- id: LR.ACT.207
+  name: The participant describes the intervention and what changes from before to after
+  evidence: 'Record for item R2b on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Include the forecast from week four and the check from week seven. State what stayed, what changed, or what was canceled.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R2b
+  status: hypothesis
+- id: LR.ACT.208
+  name: 'Personal AI Environment Diagram: methods, data, tools, access, and human and agent roles'
+  evidence: 'Record for item R3 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R3
+  status: hypothesis
+- id: LR.ACT.209
+  name: 'The participant chooses and justifies an agent mode for each task: exoskeleton or autopilot'
+  evidence: 'Record for item R4 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R4
+  status: hypothesis
+- id: LR.ACT.210
+  name: The participant maintains the environment on schedule
+  evidence: 'Record for item R5a on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R5a
+  status: hypothesis
+- id: LR.ACT.211
+  name: The participant restores the environment after a failure
+  evidence: 'Record for item R5b on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R5b
+  status: hypothesis
+- id: LR.ACT.212
+  name: The participant moves the environment to another model
+  evidence: 'Record for item R5c on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R5c
+  status: hypothesis
+- id: LR.ACT.213
+  name: The person exports and stores their own data
+  evidence: 'Record for item R5d on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R5d
+  status: hypothesis
+- id: LR.ACT.214
+  name: The participant reproduces the result for the recipient in the rebuilt environment
+  evidence: 'Record for item R6 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R6
+  status: hypothesis
+- id: LR.ACT.215
+  name: The participant publishes a card for their own method in the Method Library
+  evidence: 'Record for item R7 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date. Link to the card published in the Method Library and confirm that it is accessible. Show the draft and the independent trial separately.'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R7
+  status: hypothesis
+- id: LR.ACT.216
+  name: The participant describes their personal IWE architecture using Platform and IWE Architecture as a model. They cover functional subsystems, modules, and deployment, and distinguish their own architecture from the template architecture
+  evidence: 'Record for item R8 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R8
+  status: hypothesis
+- id: LR.ACT.217
+  name: The participant develops their environment through its architecture. They first update the architecture description with what changes, why, and which subsystems and modules it affects. Then they update the environment
+  evidence: 'Record for item R9 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R9
+  status: hypothesis
+- id: LR.ACT.218
+  name: The participant delegates one service to their agent. The agent follows the person's method, and the person checks the result and records where oversight is still needed and why
+  evidence: 'Record for item R10 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R10
+  status: hypothesis
+- id: LR.ACT.219
+  name: The persistent agent has a name, a purpose, roles, and limits on its authority
+  evidence: 'Record for item R11 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R11
+  status: hypothesis
+- id: LR.ACT.220
+  name: The agent receives feedback, records the lesson, and applies it in a new session without another explanation
+  evidence: 'Record for item R12 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R12
+  status: hypothesis
+- id: LR.ACT.221
+  name: After a model change, the agent continues working with its decisions and commitments intact
+  evidence: 'Record for item R13 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R13
+  status: hypothesis
+- id: LR.ACT.222
+  name: The person shows what survives the model change, what is lost, and where their oversight is needed
+  evidence: 'Record for item R14 on the participant''s own S3 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L4
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S3.R14
+  status: hypothesis
+- id: LR.ACT.223
+  name: The participant lists channels that steal attention and disables or limits unnecessary ones
+  evidence: 'Record for item D2c on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.D2c
+  status: hypothesis
+- id: LR.ACT.224
+  name: The participant connects their own IWE, saves the result there, and opens it in a new chat
+  evidence: 'Record for item E2 on the participant''s own S0 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S0.E2
+  status: hypothesis
+- id: LR.ACT.225
+  name: The participant lists their pleasures, separates quick ones from rewarding ones, and plans time for the rewarding ones
+  evidence: 'Record for item D9c on the participant''s own S1 defense form: evidence (product, action, recipient), source, and date'
+  level_ref: LR.L1
+  recorded_by:
+  - participant
+  - mentor
+  path_refs:
+  - LR.PATH.MENTOR
+  defense_item: S1.D9c
+  status: hypothesis

@@ -1,0 +1,722 @@
+id: LR.SOURCES
+name: Program Foundations Registry
+status: in preparation
+sources:
+- id: LR.SRC.01
+  kind: research
+  author: Albert Bandura
+  title: Social cognitive theory — an agentic perspective (Annual Review of Psychology, 2001)
+  url: https://www.annualreviews.org/content/journals/10.1146/annurev.psych.52.1.1
+  thesis: Intent, anticipation, self-regulation, and reflection describe human agency
+  limits: A theoretical framework that does not measure how much a specific practice builds agency
+  concepts:
+  - agency
+  - intent
+  - anticipation
+  - self-regulation
+  - reflection
+  supports_refs:
+  - LR.PR.S2
+  - LR.L3
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.02
+  kind: research
+  author: Traci Sitzmann, Gillian Yeo
+  title: A meta-analytic investigation of the within-person self-efficacy domain (Personnel Psychology, 2013)
+  url: https://onlinelibrary.wiley.com/doi/10.1111/peps.12035
+  thesis: Past performance is associated with later confidence in one's ability to handle a task
+  limits: Self-efficacy describes only one aspect of agency. No direct evidence shows that creating work products builds agency
+  concepts:
+  - self-efficacy
+  indicators:
+  - confidence in one's ability to handle the task after seeing the result
+  supports_refs:
+  - LR.PR.S2
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.03
+  kind: research
+  author: Nina Keith, Michael Frese
+  title: Effectiveness of error management training — a meta-analysis (Journal of Applied Psychology, 2008)
+  url: https://pubmed.ncbi.nlm.nih.gov/18211135/
+  thesis: Practicing and reviewing errors improves transfer. Trying a new case after a failure helps
+  limits: The evidence concerns skills training, not growth in agency
+  methods:
+  - error review
+  - another attempt with a new case
+  supports_refs:
+  - LR.PR.S2
+  - LR.LINE.METHOD
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.04
+  kind: research
+  author: Francisco Campos and colleagues
+  title: Teaching personal initiative beats traditional training in boosting small business in West Africa (Science, 2017)
+  url: https://pubmed.ncbi.nlm.nih.gov/28935805/
+  thesis: In a study of 1,500 microenterprise owners in Togo (500 per group), personal initiative training increased profits by about 30%, compared with a statistically insignificant 11% increase after conventional business training
+  limits: The study measures profit in a specific setting. The percentages do not apply to program participants and do not measure agency
+  concepts:
+  - personal initiative
+  indicators:
+  - profit relative to the control group
+  supports_refs:
+  - LR.PR.S2
+  - LR.L3
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.05
+  kind: research
+  author: Francisco Campos, Michael Frese, and colleagues
+  title: Long-term and lasting impacts of personal initiative training on entrepreneurial success (2025)
+  url: https://reproducibility.worldbank.org/catalog/237
+  thesis: The effect of personal initiative training persisted after seven years and varied by group
+  limits: Same setting and measure as in LR.SRC.04
+  supports_refs:
+  - LR.PR.S2
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.06
+  kind: practice example
+  author: Center for Creative Leadership
+  title: Develop strong leaders with on-the-job learning (developmental assignments)
+  url: https://www.ccl.org/articles/leading-effectively-articles/develop-strong-leaders-with-on-the-job-learning/
+  thesis: Leaders develop primarily through on-the-job learning in challenging assignments
+  takes: Change one condition from the previous project. For example, get agreement to run a trial without formal authority for the first time
+  limits: A practice example from a corporate setting, not research
+  methods:
+  - developmental assignment
+  supports_refs:
+  - LR.PR.S2
+  - LR.LINE.SCOPE
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.07
+  kind: practice example
+  author: Jeroen van Merriënboer and colleagues
+  title: Whole-task practice with fading support (4C/ID), Taking the load off a learner's mind
+  url: https://classroom.eumetsat.int/pluginfile.php/8128/mod_resource/content/3/TakingtheLoadOffLearnersMind_JvanMerrienboer.pdf#page=7
+  thesis: Start with a whole task and a worked example. Then give a similar task with a guiding question, followed by a different task without a prompt. Restore support at each new level of difficulty
+  limits: An instructional design method. Transfer to participants' own work still needs testing
+  methods:
+  - whole task
+  - fading support
+  supports_refs:
+  - LR.PR.S2
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.08
+  kind: practice example
+  author: CDIO Initiative
+  title: CDIO Standards 3.0 (Conceive, Design, Implement, Operate)
+  url: https://www.cdio.org/content/cdio-standards-30
+  thesis: Engineering education takes learners from conceiving and designing a solution to implementing and operating it
+  limits: A standard for engineering programs, not for personal development
+  supports_refs:
+  - LR.PR.S2
+  - LR.PR.S3
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.09
+  kind: practice example
+  author: Lean Enterprise Institute
+  title: What are the Improvement Kata and Coaching Kata? An Introduction by Beth Carrington (2021)
+  url: https://info.lean.org/hubfs/What-is-kata-PDF.pdf#page=2
+  thesis: In each short experiment, identify the current condition, the next target condition, and an obstacle, then run one trial
+  limits: A manufacturing practice. Recording the expected and actual outcomes transfers to other settings. The rest needs testing
+  methods:
+  - Improvement Kata
+  supports_refs:
+  - LR.PR.S2
+  - LR.LINE.METHOD
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.10
+  kind: practice example
+  author: Olle ten Cate, Alan Schwartz, H. Carrie Chen
+  title: Assessing trainees and making entrustment decisions — on the nature and use of entrustment-supervision scales (Academic Medicine, 2020)
+  url: https://pubmed.ncbi.nlm.nih.gov/32324633/
+  thesis: Use a supervision scale to decide what work to entrust to a learner, from supervised work to independent work
+  takes: Agree on what the person will do by following an example, subject to a check, independently, or by passing the method on to a colleague
+  limits: The source concerns medical education. The program adds that using AI is compatible with working independently
+  supports_refs:
+  - LR.PR.S2
+  - LR.LINE.RECIPIENT
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.11
+  kind: practice example
+  author: SFIA Foundation
+  title: SFIA 9 — levels of responsibility
+  url: https://sfia-online.org/en/sfia-9/sfia-9-release-notes/sfia-9-launch-webinar/story-sfia-9-launch-slides-v1-1.pdf#page=17
+  thesis: Autonomy, influence, and complexity are distinct dimensions of a level of responsibility
+  limits: A framework for professional skills, not for personal development
+  indicators:
+  - autonomy
+  - influence
+  - complexity
+  supports_refs:
+  - LR.PR.S2
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.12
+  kind: practice example
+  author: Toastmasters International
+  title: 'Evaluation Form and Criteria: High Performance Leadership (Item 8503E, 2016)'
+  url: https://ccdn.toastmasters.org/medias/files/department-documents/education-documents/evaluation-resources/english/8503e-evaluation-resource-ffe.pdf#page=1
+  thesis: An evaluator gives feedback on a speech using set criteria
+  takes: Reach an agreement with the colleague whose cooperation is needed to use the work product, and record the result they achieve
+  limits: A public speaking club practice. The form covers two speeches for a leadership project
+  supports_refs:
+  - LR.PR.S2
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.13
+  kind: program hypothesis
+  author: program author
+  title: Building agency by creating and using work products
+  thesis: When a person proposes a change and sees it help someone else, they have a reason to take on the next change
+  limits: This needs a separate test. Someone else's idea, luck, or unnoticed help may explain the first success. Sources LR.SRC.01–12 offer no direct evidence
+  supports_refs:
+  - LR.PR.S2
+  - LR.L3
+  - LR.L4
+  weeks:
+  - S2.1
+  status: hypothesis
+- id: LR.SRC.14
+  kind: practice example
+  author: program author
+  title: Guide 1. Systemic Self-Development
+  url: https://github.com/aisystant/docs/tree/main/docs/ru/personal-design/1-1-systemic-self-development
+  thesis: 'Development starts with a daily development slot, composure, and attention. Treat time for learning as an investment: plan it and protect it'
+  limits: An example of the program's approach. Check the effect on each participant by observing their actions. No research confirms the effect
+  concepts:
+  - development slot
+  - composure
+  - attention
+  - role
+  - system
+  methods:
+  - PD.METHOD.015 First Development Slot
+  - PD.METHOD.099 Daily Time Investment Norm Calculation
+  - PD.METHOD.093 Identifying and Choosing Personal Roles
+  - PD.METHOD.035 Anchor Question "Description of What?"
+  supports_refs:
+  - LR.PR.S0
+  - LR.PR.S1
+  - LR.L1
+  - LR.L2
+  - LR.L3
+  status: hypothesis
+- id: LR.SRC.15
+  kind: practice example
+  author: program author
+  title: Guide 2. Self-Development Methods
+  url: https://github.com/aisystant/docs/tree/main/docs/ru/personal-design/1-2-self-development-methods
+  thesis: Participants master self-development practices in phases, from first exposure to automatic use. These practices include leisure, slow reading, Thinking in Writing, strategizing, and second memory
+  limits: An example of the program's approach. The phases reflect the program author's position, not empirical measurements
+  concepts:
+  - practice
+  - leisure
+  - strategizing
+  - second memory
+  methods:
+  - PD.METHOD.094 Mastering a Practice in Four Stages (Explanation → Ability → Skill → Mastery)
+  - PD.METHOD.103 Keeping Reading and Task Lists for Time Crumbs
+  - PD.METHOD.037 Building a Concept Network
+  supports_refs:
+  - LR.PR.S0
+  - LR.PR.S1
+  - LR.PR.S2
+  - LR.L1
+  - LR.L2
+  - LR.L3
+  status: hypothesis
+- id: LR.SRC.16
+  kind: practice example
+  author: program author
+  title: Guide 3. IWE — Work and Development
+  url: https://github.com/aisystant/docs/tree/main/docs/ru/personal-design/1-3-iwe-work-and-development
+  thesis: A person's AI environment grows with them. It starts by storing notes and grows to include agents that work according to the person's methods
+  limits: This describes the IWE environment. When applying it to other environments, match functions rather than names
+  concepts:
+  - AI environment
+  - agent
+  - method
+  supports_refs:
+  - LR.CORE.ENV
+  - LR.PR.S1
+  - LR.PR.S2
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.17
+  kind: practice example
+  author: program author
+  title: Guide 4. Introduction to Systems Thinking
+  url: https://github.com/aisystant/docs/tree/main/docs/ru/personal-design/1-4-systems-thinking-introduction
+  thesis: 'Systems thinking starts with concepts and grounding them in the real world: What does the description describe? What is the system? Who makes it?'
+  limits: An example of the program's approach
+  concepts:
+  - system
+  - system of interest
+  - description
+  - modelling
+  methods:
+  - PD.METHOD.034 Grounding a Concept
+  supports_refs:
+  - LR.PR.S2
+  - LR.PR.S3
+  - LR.L3
+  - LR.L4
+  weeks:
+  - S3.1
+  status: hypothesis
+- id: LR.SRC.18
+  kind: practice example
+  author: Eliyahu Goldratt
+  title: The Goal (1984) — Theory of Constraints
+  url: https://en.wikipedia.org/wiki/The_Goal_(novel)
+  thesis: A system's main constraint determines its result. Address the constraint rather than trying to improve everything at once
+  limits: The practice example comes from manufacturing. Applying it to personal activity and a program of one's own projects is a program hypothesis
+  concepts:
+  - main constraint
+  - flow
+  methods:
+  - PD.METHOD.023 Managing Three Creator Streams
+  - PD.METHOD.074 Self-Diagnostics by Map
+  supports_refs:
+  - LR.PR.S3
+  - LR.L4
+  - LR.LINE.SCOPE
+  weeks:
+  - S3.2
+  - S3.4
+  status: hypothesis
+- id: LR.SRC.19
+  kind: research
+  author: Anders Ericsson, Ralf Krampe, Clemens Tesch-Römer
+  title: The role of deliberate practice in the acquisition of expert performance (Psychological Review, 1993)
+  url: https://doi.org/10.1037/0033-295X.100.3.363
+  thesis: Mastery grows through deliberate practice with a clear goal, feedback, and work on a weakness, not through repetition alone
+  limits: The research covers domains with clear feedback, such as music and sports. The Style Change method handles feedback in a separate review
+  concepts:
+  - deliberate practice
+  - style
+  methods:
+  - PD.METHOD.069 Style Change (replacing one method by a trigger)
+  supports_refs:
+  - LR.L3
+  - LR.L4
+  - LR.LINE.METHOD
+  status: hypothesis
+- id: LR.SRC.20
+  kind: practice example
+  author: Nassim Taleb
+  title: Skin in the Game (2018)
+  url: https://en.wikipedia.org/wiki/Skin_in_the_Game_(book)
+  thesis: Decision makers must bear the consequences of their decisions. Limit potential losses in advance
+  limits: A book-length essay, not research. The three-stage method comes from the program author
+  concepts:
+  - skin in the game
+  - limiting losses
+  methods:
+  - PD.METHOD.107 Mastering Skin in the Game in Three Stages
+  supports_refs:
+  - LR.L4
+  status: hypothesis
+- id: LR.SRC.21
+  kind: program hypothesis
+  author: program author
+  title: Rhythmicity improves from S0 to the end of S3
+  thesis: From the S0 marathon to the end of S3, observe rhythmicity by tracking how regularly participants get back to their work and complete what they plan
+  limits: The scale for this characteristic is not ready. Use action data to track it once the Assessor update is complete
+  concepts:
+  - rhythmicity
+  - getting back on track after a break
+  supports_refs:
+  - LR.PR.S0
+  - LR.PR.S1
+  - LR.PR.S2
+  - LR.PR.S3
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.22
+  kind: program hypothesis
+  author: program author
+  title: Five characteristics that run through the program
+  thesis: Rhythmicity, composure, agency, systemic thinking, and stress resilience develop throughout the program. Each practicum focuses on one of them. S2 focuses on agency
+  limits: LR.SRC.23–33 provide the foundations for systemic thinking, and LR.SRC.34–45 provide the foundations for stress resilience
+  concepts:
+  - rhythmicity
+  - composure
+  - agency
+  - systemic thinking
+  - stress resilience
+  supports_refs:
+  - LR.PR.S0
+  - LR.PR.S1
+  - LR.PR.S2
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.23
+  kind: practice example
+  author: Anatoly Levenchuk
+  title: Guide R5. Systems Thinking (Work Development (RR) program)
+  url: https://github.com/aisystant/docs/tree/main/docs/ru/professional/systems-thinking
+  thesis: An operating system is distinct from its description and from the document that carries that description. Source code describes a program; the system is the program in operation. Someone assigns a role to a system; the system does not assign itself a role. For example, someone can assign a microscope the role of a hammer. Documentation serves as external memory, or an exocortex
+  limits: This guide is for the next program. S3 covers only the distinctions participants need for their own projects and AI environment. It does not cover designing human teams or organizations
+  concepts:
+  - system implementation
+  - system description
+  - document
+  - role
+  - maker
+  - exocortex
+  supports_refs:
+  - LR.PR.S3
+  - LR.L4
+  - LR.L5
+  - LR.CORE.NEXT
+  status: hypothesis
+- id: LR.SRC.24
+  kind: practice example
+  author: Anatoly Levenchuk
+  title: Guide R6. Systems Modeling, chapter “How to Describe Systems” (Work Development (RR) program)
+  url: https://github.com/aisystant/docs/tree/main/docs/ru/professional/systems-modeling
+  thesis: 'A system has several description views, each based on a different breakdown: functional decomposition (how it works), structural or modular decomposition (what it consists of), deployment (where it is located), cost breakdown, and the makers'' work breakdown. Always specify which breakdown defines a part'
+  limits: R6 lists cost breakdown as the fourth main view and work breakdown (the creation pipeline) as an emerging fifth view. In S3, participants practice functional, modular, deployment, and pipeline views
+  concepts:
+  - functional decomposition
+  - modular decomposition
+  - deployment
+  - work breakdown
+  supports_refs:
+  - LR.PR.S3
+  - LR.L4
+  - LR.L5
+  status: hypothesis
+- id: LR.SRC.25
+  kind: practice example
+  author: Anatoly Levenchuk
+  title: First Principles Framework (FPF), sections A.1, A.2, A.7, A.13, A.14, A.15, E.17.2
+  url: https://github.com/ailev/FPF
+  thesis: Distinguish a system from its description and description medium (A.7). The same system can perform different roles without becoming a different system (A.2). Agency means assigning an agent role to a system, not identifying a separate kind of system (A.13). A system is a part only in a part–whole relationship between systems (A.14). Align the role, method, and work separately (A.15). Engineering descriptions include functional, procedural, responsibility allocation, and modular views (E.17.2)
+  limits: A set of principles, not research. In S3, the mentor and the AI environment use it. Participants get the distinctions in plain language, without section codes
+  concepts:
+  - system
+  - description
+  - description medium
+  - role
+  - agent
+  - part
+  - description view
+  supports_refs:
+  - LR.PR.S3
+  - LR.L4
+  - LR.L5
+  status: hypothesis
+- id: LR.SRC.26
+  kind: practice example
+  author: ISO, IEC, IEEE
+  title: ISO/IEC/IEEE 42010:2022 Software, systems and enterprise — Architecture description
+  url: https://www.iso.org/standard/74393.html
+  thesis: Distinguish a system's architecture from its architecture description. Build the description from viewpoints and views that address stakeholder questions
+  limits: A normative standard, not research. Access to the text is paid. The standard supports the distinction between system, description, and document, and helps participants write an architecture description for their own IWE
+  concepts:
+  - architecture
+  - architecture description
+  - viewpoint
+  - view
+  supports_refs:
+  - LR.PR.S3
+  - LR.CORE.ENV
+  status: hypothesis
+- id: LR.SRC.27
+  kind: research
+  author: Linda Booth Sweeney, John Sterman
+  title: 'Bathtub dynamics: initial results of a systems thinking inventory (System Dynamics Review, 2000)'
+  url: https://doi.org/10.1002/sdr.198
+  thesis: Students at a leading business school perform poorly on simple tasks involving stocks, flows, feedback, and delays, regardless of education, age, or country
+  limits: One sample from one university, with no intervention. It shows a gap in systems thinking, not how to develop it
+  concepts:
+  - stock and flow
+  - feedback
+  - delay
+  supports_refs:
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.28
+  kind: research
+  author: Matthew Cronin, Cleotilde Gonzalez, John Sterman
+  title: Why don't well-educated adults understand accumulation? (Organizational Behavior and Human Decision Processes, 2009)
+  url: https://doi.org/10.1016/j.obhdp.2008.03.003
+  thesis: Educated adults consistently make mistakes on accumulation tasks because they assume a stock behaves like a flow. Difficulty reading graphs, context, and motivation do not explain the errors
+  limits: Simple prompts do little to correct the error. This supports explicitly practicing distinctions, but does not prove that practice will work
+  concepts:
+  - stock and flow
+  - correlation heuristic
+  supports_refs:
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.29
+  kind: research
+  author: Ross Arnold, Jon Wade
+  title: 'A definition of systems thinking: a systems approach (Procedia Computer Science, 2015)'
+  url: https://doi.org/10.1016/j.procs.2015.03.050
+  thesis: The authors define systems thinking as a set of skills for identifying a system's elements, connections, and purpose. They propose it as a basis for training and assessment
+  limits: Conceptual research without data. The authors describe their test as necessary but not sufficient
+  concepts:
+  - elements
+  - connections
+  - purpose
+  supports_refs:
+  - LR.PR.S3
+  - LR.CORE.CHARACTERISTICS
+  status: hypothesis
+- id: LR.SRC.30
+  kind: research
+  author: Orit Ben-Zvi Assaraf, Nir Orion
+  title: Development of system thinking skills in the context of earth system education (Journal of Research in Science Teaching, 2005)
+  url: https://doi.org/10.1002/tea.20061
+  thesis: Systems thinking develops in successive stages. About a third of the students reached the highest stage after the program
+  limits: School students, one subject, and no control group. Transfer to adults and their own projects remains a hypothesis
+  concepts:
+  - stages of systems thinking
+  supports_refs:
+  - LR.PR.S3
+  - LR.CORE.LEVELS
+  status: hypothesis
+- id: LR.SRC.31
+  kind: research
+  author: Tosun, Ormancı, İlkörücü
+  title: Meta-analysis of systems thinking studies in science education (Dokuz Eylül University Buca Faculty of Education Journal, 2025)
+  url: https://dergipark.org.tr/en/pub/deubefd/article/1631789
+  thesis: Across 12 studies, systems thinking instruction shows a moderate effect (about 0.47)
+  limits: The review covers few studies, all in science education, and appears in a little-known journal. Tell participants that the program found no robust meta-analysis on systems thinking instruction for adults or in management settings
+  concepts:
+  - learnability of systems thinking
+  indicators:
+  - effect size of about 0.47
+  supports_refs:
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.32
+  kind: practice example
+  author: Dietrich Dörner
+  title: 'The Logic of Failure: Recognizing and Avoiding Error in Complex Situations (1996)'
+  url: https://publishersweekly.com/9780805041606
+  thesis: 'People managing a complex system often make the same mistake: they solve the visible problem and overlook side effects and delays'
+  limits: A book based on simulation experiments, not peer-reviewed research
+  concepts:
+  - complex system
+  - side effect
+  - delay
+  supports_refs:
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.33
+  kind: program hypothesis
+  author: program author
+  title: In S3, the participant develops systemic thinking by practicing distinctions in their own projects and AI environment
+  thesis: If a person, in their own projects and AI environment, distinguishes system, description, and document, role and role performer, types of breakdown, and creation system, their projects start to run as a system, and their team of AI agents is built from the environment's description and architecture
+  limits: External research shows gaps in systems thinking among adults and moderate gains from teaching school students (LR.SRC.27–31). It offers no direct evidence of gains in adults
+  concepts:
+  - systemic thinking
+  - distinction
+  - role
+  - description view
+  - creation system
+  supports_refs:
+  - LR.PR.S3
+  - LR.CORE.CHARACTERISTICS
+  - LR.L4
+  - LR.L5
+  status: hypothesis
+- id: LR.SRC.34
+  kind: program hypothesis
+  author: program author (PD.CHR.002, PD.FORM.093 §8)
+  title: Stress resilience as the speed of recovery from an emotional setback, which an engineering approach can improve
+  thesis: 'Measure stress resilience by the time to get back on track after an emotional setback, from days down to minutes. Build resilience rather than simply enduring stress. As with a system, design for it: maintain composure, set points to pause, keep a routine, separate roles, plan responses in advance, and allow for recovery. Agency gives people a sense of control that reduces passivity when working under load'
+  limits: The scale and scoring method are not ready. GAD-7 anxiety scores are a related indicator, not a measure of stress resilience
+  concepts:
+  - stress resilience
+  - time to get back on track
+  - composure
+  - agency
+  - role separation
+  supports_refs:
+  - LR.PR.S0
+  - LR.PR.S1
+  - LR.PR.S2
+  - LR.PR.S3
+  - LR.CORE.CHARACTERISTICS
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.35
+  kind: research
+  author: Richard Lazarus, Susan Folkman
+  title: Stress, appraisal, and coping (Springer, 1984)
+  url: https://search.worldcat.org/title/609341596
+  thesis: Stress arises from how people assess demands against their resources. People can change their situation assessment and how they cope
+  limits: A theoretical book, not an intervention trial
+  concepts:
+  - situation assessment
+  - resources
+  - coping
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  - LR.CORE.CHARACTERISTICS
+  status: hypothesis
+- id: LR.SRC.36
+  kind: research
+  author: Steven Maier, Martin Seligman
+  title: 'Learned helplessness at fifty: insights from neuroscience (Psychological Review, 2016)'
+  url: https://doi.org/10.1037/rev0000033
+  thesis: Passivity is the default response to prolonged, uncontrollable stress. Discovering that control is possible suppresses this response. This supports a link between agency and stress resilience
+  limits: The evidence comes mainly from animal studies. Transfer to humans remains a hypothesis
+  concepts:
+  - learned helplessness
+  - control
+  - agency
+  supports_refs:
+  - LR.PR.S2
+  - LR.CORE.CHARACTERISTICS
+  status: hypothesis
+- id: LR.SRC.37
+  kind: research
+  author: T. Saunders, James Driskell, Joan Johnston, Eduardo Salas
+  title: The effect of stress inoculation training on anxiety and performance (Journal of Occupational Health Psychology, 1996)
+  url: https://doi.org/10.1037/1076-8998.1.2.170
+  thesis: The meta-analysis finds that practice in advance under controlled levels of load (stress inoculation) reduces anxiety and improves performance under stress
+  limits: The studies date from the 1970s through the 1990s. The exact effect sizes still need verification against the full text
+  concepts:
+  - stress inoculation
+  - practice under load
+  supports_refs:
+  - LR.PR.S3
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.38
+  kind: research
+  author: Jeremy Jamieson, Matthew Nock, Wendy Mendes
+  title: 'Mind over matter: reappraising arousal improves cardiovascular and cognitive responses to stress (Journal of Experimental Psychology: General, 2012)'
+  url: https://doi.org/10.1037/a0025719
+  thesis: In a randomized experiment, arousal reappraisal as helpful led to better cardiac performance and less attention to threats than in the two control groups
+  limits: The study uses a lab stressor. Transfer to setbacks at work remains a hypothesis
+  concepts:
+  - arousal reappraisal
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.39
+  kind: research
+  author: Alia Crum, Peter Salovey, Shawn Achor
+  title: 'Rethinking stress: the role of mindsets in determining the stress response (Journal of Personality and Social Psychology, 2013)'
+  url: https://doi.org/10.1037/a0031201
+  thesis: A brief intervention can shift people's stress mindset toward seeing stress as helpful. This mindset is associated with a moderate hormonal response and greater willingness to receive feedback
+  limits: Short follow-up and a small laboratory sample for the hormone measures
+  concepts:
+  - stress mindset
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.40
+  kind: research
+  author: Sadhbh Joyce, Fiona Shand, J. Tighe, S. Laurent, Richard Bryant, Samuel Harvey
+  title: 'Road to resilience: a systematic review and meta-analysis of resilience training programmes and interventions (BMJ Open, 2018)'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6009510/
+  thesis: Across 11 randomized studies, resilience training shows a moderate effect (g = 0.44). Approaches based on cognitive behavioral therapy, mindfulness, or a combination of the two are effective
+  limits: The studies have small samples, and a third lack usable data. Stop Cycle for Anxious Thoughts (PD.METHOD.042) draws on the same cognitive behavioral approach, but no study tests the method itself
+  concepts:
+  - resilience training
+  indicators:
+  - effect size g = 0.44
+  methods:
+  - PD.METHOD.042 Stop Cycle for Anxious Thoughts
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  - LR.CORE.CHARACTERISTICS
+  status: hypothesis
+- id: LR.SRC.41
+  kind: research
+  author: Peter Gollwitzer, Paschal Sheeran
+  title: 'Implementation intentions and goal achievement: a meta-analysis of effects and processes (Advances in Experimental Social Psychology, 2006)'
+  url: https://doi.org/10.1016/S0065-2601(06)38002-1
+  thesis: Preparing if–then plans in advance improves goal attainment (d = 0.65 across 94 studies with more than 8,000 participants)
+  limits: The analysis does not report a separate effect for stressful conditions. The program uses this evidence to support planning responses to setbacks in advance
+  concepts:
+  - if–then plan
+  indicators:
+  - effect size d = 0.65
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.42
+  kind: research
+  author: Sabine Sonnentag, Charlotte Fritz
+  title: 'The Recovery Experience Questionnaire: development and validation of a measure for assessing recuperation and unwinding from work (Journal of Occupational Health Psychology, 2007)'
+  url: https://doi.org/10.1037/1076-8998.12.3.204
+  thesis: 'Four experiences describe recovery: psychological detachment from work, relaxation, learning something new, and control over leisure. Psychological detachment is associated with less exhaustion'
+  limits: A questionnaire and correlations based on self-reports, not an intervention
+  concepts:
+  - recovery
+  - psychological detachment
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.43
+  kind: research
+  author: Alex Haynes, Thomas Weiser, William Berry, and colleagues
+  title: A surgical safety checklist to reduce morbidity and mortality in a global population (New England Journal of Medicine, 2009)
+  url: https://doi.org/10.1056/NEJMsa0810119
+  thesis: After eight hospitals introduced a 19-item checklist (7,688 operations), mortality fell from 1.5% to 0.8% and complications fell from 11% to 7%
+  limits: A before-and-after comparison without a control group. Cite it only alongside LR.SRC.44, which finds no effect without training
+  concepts:
+  - checklist
+  - working under pressure
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  - LR.PR.S3
+  status: hypothesis
+- id: LR.SRC.44
+  kind: research
+  author: David Urbach and colleagues
+  title: Introduction of surgical safety checklists in Ontario, Canada (New England Journal of Medicine, 2014)
+  url: https://doi.org/10.1056/NEJMsa1308261
+  thesis: Mandatory checklist adoption at 101 hospitals in Ontario did not significantly reduce mortality or complications
+  limits: 'A counterpoint to LR.SRC.43: a checklist helps when teams receive training and make it part of their practice instead of treating it as a formality'
+  concepts:
+  - checklist
+  - formal adoption
+  supports_refs:
+  - LR.LINE.PRODUCTIVE_STATE
+  status: hypothesis
+- id: LR.SRC.45
+  kind: practice example
+  author: Erik Hollnagel, David Woods, Nancy Leveson (eds.)
+  title: 'Resilience engineering: concepts and precepts (Ashgate, 2006)'
+  url: https://doi.org/10.1201/9781315605685
+  thesis: Resilience is a system's ability to adapt how it works under load and during disruptions, not the absence of errors. Design for resilience in advance
+  limits: A collection of conceptual chapters on organizations and technology. Applying these ideas to a person and their AI environment is a program hypothesis (LR.SRC.34)
+  concepts:
+  - resilience engineering
+  - working under load
+  supports_refs:
+  - LR.PR.S3
+  - LR.CORE.ENV
+  - LR.CORE.CHARACTERISTICS
+  status: hypothesis

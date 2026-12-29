@@ -1,0 +1,129 @@
+canon_ref: DP.ARCH.001
+canon_section: 4.2 “IWE” (functional description) and 11.1 (subsystem → module)
+note: The stage under which a function appears tells you when we recommend studying it. It shows the learning order. It does not grant access, set a requirement for moving along the Guest → Resident → Owner path, or determine which stage you earn. The program rules, not this registry, determine which stage you earn. Every row is a hypothesis.
+capabilities:
+- id: LR.IWE.001
+  subsystem: Knowledge Loader
+  level_first_ref: LR.L2
+  actor: joint
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L2.WP.05
+  method_stage_ref: DP.METHOD.268.2
+- id: LR.IWE.002
+  subsystem: Work Recorder
+  level_first_ref: LR.L3
+  actor: joint
+  skill_ref: LR.MS.PLANNING
+  evidence_ref: LR.L3.WP.05
+  method_stage_ref: DP.METHOD.268.3
+  requires_refs:
+  - LR.IWE.001
+- id: LR.IWE.003
+  subsystem: Knowledge Router
+  level_first_ref: LR.L3
+  actor: joint
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L3.WP.04
+  method_stage_ref: DP.METHOD.268.4
+  requires_refs:
+  - LR.IWE.001
+- id: LR.IWE.004
+  subsystem: Secrets Guard
+  level_first_ref: LR.L3
+  actor: assistant
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L3.WP.07
+- id: LR.IWE.005
+  subsystem: Time Recorder
+  level_first_ref: LR.L2
+  actor: human
+  skill_ref: LR.MS.PLANNING
+  evidence_ref: LR.L2.WP.02
+  links: {}
+- id: LR.IWE.006
+  subsystem: Agent Coordinator
+  level_first_ref: LR.L4
+  actor: joint
+  skill_ref: LR.MS.DELEGATION
+  evidence_ref: LR.L4.WP.07
+  requires_refs:
+  - LR.IWE.002
+- id: LR.IWE.007
+  subsystem: Verifier
+  level_first_ref: LR.L4
+  actor: assistant
+  skill_ref: LR.MS.DELEGATION
+  evidence_ref: LR.L4.WP.07
+  requires_refs:
+  - LR.IWE.002
+- id: LR.IWE.008
+  subsystem: IWE Setup Specialist
+  level_first_ref: LR.L4
+  actor: joint
+  skill_ref: LR.MS.SYSTEMS
+  evidence_ref: LR.L4.WP.01
+  requires_refs:
+  - LR.IWE.002
+- id: LR.IWE.009
+  subsystem: Work Executor
+  level_first_ref: LR.L2
+  actor: joint
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L2.WP.05
+  method_stage_ref: DP.METHOD.268.2
+- id: LR.IWE.010
+  subsystem: Context Loader
+  level_first_ref: LR.L3
+  actor: assistant
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L3.WP.04
+  method_stage_ref: DP.METHOD.268.4
+- id: LR.IWE.011
+  subsystem: Task Router
+  level_first_ref: LR.L4
+  actor: assistant
+  skill_ref: LR.MS.DELEGATION
+  evidence_ref: LR.L4.WP.07
+- id: LR.IWE.012
+  subsystem: IWE Secrets Keeper
+  level_first_ref: LR.L3
+  actor: joint
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L3.WP.07
+  requires_refs:
+  - LR.IWE.004
+- id: LR.IWE.013
+  subsystem: Background Attendant
+  level_first_ref: LR.L3
+  actor: assistant
+  skill_ref: LR.MS.PLANNING
+  evidence_ref: LR.L3.WP.05
+  method_stage_ref: DP.METHOD.268.5
+- id: LR.IWE.014
+  subsystem: Installation Inspector
+  level_first_ref: LR.L4
+  actor: joint
+  skill_ref: LR.MS.SYSTEMS
+  evidence_ref: LR.L4.WP.01
+  requires_refs:
+  - LR.IWE.002
+- id: LR.IWE.015
+  subsystem: Update Deliverer
+  level_first_ref: LR.L3
+  actor: assistant
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L3.WP.07
+- id: LR.IWE.016
+  subsystem: Work Board
+  level_first_ref: LR.L3
+  actor: human
+  skill_ref: LR.MS.PLANNING
+  evidence_ref: LR.L3.WP.05
+  requires_refs:
+  - LR.IWE.002
+- id: LR.IWE.017
+  subsystem: Version Keeper
+  level_first_ref: LR.L3
+  actor: human
+  skill_ref: LR.MS.ENV_OPERATING
+  evidence_ref: LR.L3.WP.07
