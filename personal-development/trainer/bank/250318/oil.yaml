@@ -1,0 +1,2046 @@
+collection: '250318'
+block: oil
+title: Oil industry tasks
+domain: oil
+tasks:
+- id: lr-250318-oil-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - physical object
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: field development plan
+    correct: false
+    explanation: No, this is a document that contains a system description.
+  - text: geological report
+    correct: false
+    explanation: No, this is a document that contains a system description.
+  - text: technical and economic feasibility study
+    correct: false
+    explanation: No, this is a document that contains a system description.
+  - text: field development license
+    correct: false
+    explanation: No, this is a document.
+  - text: oil
+    correct: true
+    explanation: Yes, this is a physical object. All the other items are documents that contain system descriptions.
+- id: lr-250318-oil-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: electric submersible pump (ESP)
+    correct: false
+    explanation: No, this is a system.
+  - text: drilling rig
+    correct: false
+    explanation: No, this is a system.
+  - text: oil refinery
+    correct: false
+    explanation: No, this is a system.
+  - text: gas pipeline
+    correct: false
+    explanation: No, this is a system.
+  - text: oil viscosity
+    correct: true
+    explanation: Yes, this is a system characteristic. All the other items are systems.
+- id: lr-250318-oil-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - physical object
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: well
+    correct: false
+    explanation: No, this is a physical object.
+  - text: oil field
+    correct: false
+    explanation: No, this is a physical object.
+  - text: staff training plan
+    correct: true
+    explanation: Yes, this is a document. All the other items are physical objects.
+  - text: reservoir
+    correct: false
+    explanation: No, this is a physical object.
+  - text: oil loading terminal
+    correct: false
+    explanation: No, this is a physical object.
+- id: lr-250318-oil-04
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: oil reserves report
+    correct: false
+    explanation: No, this is a document that contains a system description.
+  - text: geological map
+    correct: false
+    explanation: No, this is a document that contains a system description.
+  - text: oil production process
+    correct: true
+    explanation: Yes, this is work. All the other items are documents that contain system descriptions.
+  - text: well data sheet
+    correct: false
+    explanation: No, this is a document that contains a system description.
+  - text: work acceptance certificate
+    correct: false
+    explanation: No, this is a document that contains a system description.
+- id: lr-250318-oil-05
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - method
+  - role
+  - technology
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: hydraulic fracturing technology
+    correct: false
+    explanation: No, this is a method.
+  - text: reservoir water injection technology
+    correct: false
+    explanation: No, this is a method.
+  - text: directional drilling
+    correct: false
+    explanation: No, this is a method.
+  - text: drilling engineer
+    correct: true
+    explanation: Yes, this is a role that a person performs. All the other items are methods.
+  - text: enhanced oil recovery (EOR) method
+    correct: false
+    explanation: No, this is a method.
+- id: lr-250318-oil-06
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  - role
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: well flow rate, reservoir pressure.'
+  options:
+  - text: Reservoir permeability
+    correct: true
+    explanation: Yes, this is a reservoir characteristic. The list contains only characteristics.
+  - text: Geologist
+    correct: false
+    explanation: No, this is a role. The list contains characteristics.
+  - text: Oil viscosity
+    correct: true
+    explanation: Yes, this is a characteristic of oil. The list contains only characteristics of the well, the reservoir, or the oil.
+- id: lr-250318-oil-07
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - method
+  - document
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: hydraulic fracturing, near-wellbore acid treatment.'
+  options:
+  - text: Surfactant slug injection
+    correct: true
+    explanation: Yes, this is a reservoir treatment method, like the other items.
+  - text: Thermogas treatment
+    correct: true
+    explanation: Yes, this is a reservoir treatment method, like the other items.
+  - text: Development plan
+    correct: false
+    explanation: No, this is a document. The list contains reservoir treatment methods.
+- id: lr-250318-oil-08
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - tool
+  - technology
+  - role
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: computer, modeling software.'
+  options:
+  - text: Seismic survey station
+    correct: true
+    explanation: Yes, this is a tool or technology, like the other items.
+  - text: Geophysicist
+    correct: false
+    explanation: No, this is a role, not a tool.
+  - text: Mud pump
+    correct: true
+    explanation: Yes, this is a tool or technology, like the other items.
+- id: lr-250318-oil-09
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: professional development, safety briefing.'
+  options:
+  - text: Industrial safety audit
+    correct: true
+    explanation: Yes, this is work, like the other items.
+  - text: Head of the occupational safety department
+    correct: false
+    explanation: No, this is a job position. The list contains examples of work.
+- id: lr-250318-oil-10
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - tool
+  - technology
+  - job position
+  prompt: 'Choose which concepts you can add to this list and explain your choice in writing: Excel, Petrel.'
+  options:
+  - text: tNavigator
+    correct: true
+    explanation: Yes, this is a tool or technology, like the other items.
+  - text: Department head
+    correct: false
+    explanation: No, this is a job position. The list contains tools and technologies.
+  - text: Eclipse
+    correct: true
+    explanation: Yes, this is a tool or technology, like the other items.
+- id: lr-250318-oil-11
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - work product
+  - description
+  - method
+  prompt: 'Classify each item as a system, work product, or method:'
+  categories:
+  - system
+  - work product
+  - method
+  options:
+  - text: Oil treatment unit
+    category: system
+    explanation: This is a system.
+  - text: Geological model of the field
+    category: work product
+    explanation: 'This is a work product: a description.'
+  - text: Reservoir flow simulation
+    category: method
+    explanation: This is a method.
+  - text: Oil refinery
+    category: system
+    explanation: This is a system.
+  - text: Process flow diagram
+    category: work product
+    explanation: 'This is a work product: a description.'
+  - text: Directional drilling
+    category: method
+    explanation: This is a method.
+- id: lr-250318-oil-11
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - work product
+  - description
+  - method
+  prompt: 'Classify each item as a system, work product, or method:'
+  categories:
+  - system
+  - work product
+  - method
+  options:
+  - text: Oil treatment unit
+    category: system
+    explanation: 'An oil treatment unit is a system because it is a physical unit that operates. It is not a method: a method is a way of doing something, not a unit.'
+  - text: Geological model of the field
+    category: work product
+    explanation: 'A geological model is a work product because geologists produce it to describe the field. It is not a system: it describes the field rather than performing a function in it.'
+  - text: Reservoir flow simulation
+    category: method
+    explanation: 'Reservoir flow simulation is a method because it uses calculations to study the field. It is not a work product: it is the way to do the work, not the result.'
+  - text: Oil refinery
+    category: system
+    explanation: 'An oil refinery is a system because it is a physical plant that operates. In this context, it is not a work product: it is an operating object, not the result of the work.'
+  - text: Process flow diagram
+    category: work product
+    explanation: 'A process flow diagram is a work product because it is a result of work that describes the process. It is not a method: it is a result, not a way of doing something.'
+  - text: Directional drilling
+    category: method
+    explanation: 'Directional drilling is a method because it is a way to drill. It is not a system: it is a way of doing something, not a piece of equipment.'
+- id: lr-250318-oil-12
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  - role performer
+  prompt: 'Classify each item as a role, job position, or performer:'
+  categories:
+  - role
+  - job position
+  - performer
+  options:
+  - text: Process unit operator
+    category: role
+    explanation: This is a role.
+  - text: Shift supervisor
+    category: job position
+    explanation: This is a job position.
+  - text: Ivan
+    category: performer
+    explanation: This is a performer.
+  - text: Geologist
+    category: role
+    explanation: This is a role.
+  - text: Chief engineer
+    category: job position
+    explanation: This is a job position.
+  - text: Drilling rig
+    category: performer
+    explanation: This is a performer.
+- id: lr-250318-oil-12
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - job position
+  - role performer
+  prompt: 'Classify each item as a role, job position, or performer:'
+  categories:
+  - role
+  - job position
+  - performer
+  options:
+  - text: Process unit operator
+    category: role
+    explanation: 'Process unit operator is a role because it describes a function in the work of operating the unit. It is not a job position: a job position is a position in an organization.'
+  - text: Shift supervisor
+    category: job position
+    explanation: 'Shift supervisor is a job position because it is a position in an organization with defined authority. It is not a role: a role is a function in the work.'
+  - text: Ivan
+    category: performer
+    explanation: Ivan is a performer because he is the specific person who performs the role. A role is a function; Ivan is the person who carries it out.
+  - text: Geologist
+    category: role
+    explanation: 'Geologist is a role because it describes a function in the work of studying the subsurface. It is not a performer: a performer is a specific person or system.'
+  - text: Chief engineer
+    category: job position
+    explanation: 'Chief engineer is a job position because it is a position in an organization with defined authority. It is not a role: a role is a function in the work.'
+  - text: Drilling rig
+    category: performer
+    explanation: 'A drilling rig is a performer because it is an operating system that can perform a role in drilling. It is not a role: a role is a function.'
+- id: lr-250318-oil-13
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - tool
+  - role
+  prompt: 'Classify each item as work, a tool, or a role:'
+  categories:
+  - work
+  - tool
+  - role
+  options:
+  - text: Drilling a well
+    category: work
+    explanation: This is work.
+  - text: Mud pump
+    category: tool
+    explanation: This is a tool.
+  - text: Driller
+    category: role
+    explanation: This is a role.
+  - text: Drafting a development plan
+    category: work
+    explanation: This is work.
+  - text: Drilling derrick
+    category: tool
+    explanation: This is a tool.
+  - text: Geologist
+    category: role
+    explanation: This is a role.
+- id: lr-250318-oil-13
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - tool
+  - role
+  prompt: 'Classify each item as work, a tool, or a role:'
+  categories:
+  - work
+  - tool
+  - role
+  options:
+  - text: Drilling a well
+    category: work
+    explanation: 'Drilling a well is work because it is an action that takes place over a period of time. It is not a tool: a tool is something a performer uses, not an action.'
+  - text: Mud pump
+    category: tool
+    explanation: 'A mud pump is a tool because performers use it to do the work. It is not work: the pump itself is not an action.'
+  - text: Driller
+    category: role
+    explanation: 'Driller is a role because it describes a function in drilling work. It is not a tool: it describes what the performer does, not what the performer uses.'
+  - text: Drafting a development plan
+    category: work
+    explanation: 'Drafting a development plan is work because it is an action that takes place over a period of time. It is not a role: a role is a function, not an action.'
+  - text: Drilling derrick
+    category: tool
+    explanation: 'A drilling derrick is a tool because performers use it to drill. It is not work: it is equipment, not an action.'
+  - text: Geologist
+    category: role
+    explanation: 'Geologist is a role because it describes a function in the work of studying the subsurface. It is not a tool: it describes the performer''s function, not something the performer uses.'
+- id: lr-250318-oil-14
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  prompt: 'Classify each item as a system, system characteristic, or method:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  options:
+  - text: Gas transmission system
+    category: system
+    explanation: This is a system.
+  - text: Oil recovery factor
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Surfactant slug injection
+    category: method
+    explanation: This is a method.
+  - text: Oil refinery
+    category: system
+    explanation: This is a system.
+  - text: Water cut
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Tertiary oil recovery methods
+    category: method
+    explanation: These are methods.
+- id: lr-250318-oil-14
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  prompt: 'Classify each item as a system, system characteristic, or method:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  options:
+  - text: Gas transmission system
+    category: system
+    explanation: 'A gas transmission system is a system because it is a physical object that operates. It is not a characteristic: it is an object, not a measure.'
+  - text: Oil recovery factor
+    category: system characteristic
+    explanation: 'The oil recovery factor is a system characteristic because it can be measured. It is not a method: it gives a number, not a way of doing something.'
+  - text: Surfactant slug injection
+    category: method
+    explanation: 'Surfactant slug injection is a method because it is a way to treat a reservoir. It is not a system: it is a way of doing something, not an object.'
+  - text: Oil refinery
+    category: system
+    explanation: 'An oil refinery is a system because it is a physical object that operates. It is not a method: a method is a way of doing something, not an object.'
+  - text: Water cut
+    category: system characteristic
+    explanation: 'Water cut is a system characteristic because it measures the share of water in the produced fluid. It is not a method: it is a measure, not a way of doing something.'
+  - text: Tertiary oil recovery methods
+    category: method
+    explanation: 'Tertiary oil recovery methods are methods because they are ways to recover oil. They are not characteristics: they describe ways of doing something, not measures.'
+- id: lr-250318-oil-15
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - method
+  - characteristic
+  prompt: 'Classify each item as a role, method, or characteristic:'
+  categories:
+  - role
+  - method
+  - characteristic
+  options:
+  - text: Drilling supervisor
+    category: role
+    explanation: This is a role.
+  - text: Electrical geophysical surveying
+    category: method
+    explanation: This is a method.
+  - text: Porosity
+    category: characteristic
+    explanation: This is a characteristic.
+  - text: Geomechanics specialist
+    category: role
+    explanation: This is a role.
+  - text: Well logging
+    category: method
+    explanation: This is a method.
+  - text: Permeability
+    category: characteristic
+    explanation: This is a characteristic.
+- id: lr-250318-oil-15
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - method
+  - characteristic
+  prompt: 'Classify each item as a role, method, or characteristic:'
+  categories:
+  - role
+  - method
+  - characteristic
+  options:
+  - text: Drilling supervisor
+    category: role
+    explanation: 'Drilling supervisor is a role because it describes a function in drilling work. It is not a method: it describes the performer''s function, not a way of doing something.'
+  - text: Electrical geophysical surveying
+    category: method
+    explanation: 'Electrical geophysical surveying is a method because it is a way to investigate the subsurface. It is not a characteristic: it is a way of doing something, not a measure.'
+  - text: Porosity
+    category: characteristic
+    explanation: 'Porosity is a characteristic because it is a measurable property of rock. It is not a method: it is a measure, not a way of doing something.'
+  - text: Geomechanics specialist
+    category: role
+    explanation: 'Geomechanics specialist is a role because it describes a function in the work of studying rock. It is not a characteristic: it describes the performer''s function, not a measure.'
+  - text: Well logging
+    category: method
+    explanation: 'Well logging is a method because it is a way to investigate a well. It is not a role: it is a way of doing something, not a performer''s function.'
+  - text: Permeability
+    category: characteristic
+    explanation: 'Permeability is a characteristic because it is a measurable property of rock. It is not a role: it is a measure, not a performer''s function.'
+- id: lr-250318-oil-16
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work
+  - method
+  - work product
+  prompt: How do the concepts of "work", "method", and "work product" relate to each other in oil field development?
+  options:
+  - text: Field development is work that uses methods such as drilling and hydraulic fracturing. Applying these methods yields work products such as produced oil and geological reports.
+    correct: true
+    explanation: This correctly describes the relationship. Field development uses several methods, including drilling and hydraulic fracturing. The work that applies these methods yields work products such as oil and reports. The methods themselves do not produce anything.
+  - text: Work and a work product are the same thing.
+    correct: false
+    explanation: Incorrect. Work is the activity. A work product is the result of that activity.
+- id: lr-250318-oil-17
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - job position
+  prompt: How do the concepts of "role", "job position", and "competencies" relate to each other in a petroleum engineer's work?
+  options:
+  - text: Ivan holds the job position of production engineer and performs the role of oil production optimization specialist. This role requires specific competencies, including knowledge, skills, and experience.
+    correct: true
+    explanation: This correctly describes the relationship. Competencies determine whether someone can perform a role within a job position.
+  - text: Role, job position, and competencies are the same thing.
+    correct: false
+    explanation: Incorrect. These are distinct concepts that describe different aspects of work.
+  - text: A role consists only of what the job description lists.
+    correct: false
+    explanation: Incorrect. A role can include functions that the job description does not list.
+- id: lr-250318-oil-18
+  edition: 1
+  status: retired
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  prompt: How do ethics relate to the success of a system?
+  options:
+  - text: Ethics and the success of a system are unrelated.
+    correct: false
+    explanation: Incorrect. A system may succeed in the short term, but an organization that deceives its customers and employees inevitably loses their support.
+  - text: An organization that follows the law and upholds ethical standards attracts good employees and customers. This contributes to its success over time.
+    correct: true
+    explanation: Correct. Ethics affect reputation and trust.
+  - text: A system can succeed only by disregarding laws and ethical standards, because doing so saves resources and increases profits.
+    correct: false
+    explanation: Incorrect. This approach may bring short-term gains, but the long-term risks outweigh the benefits.
+- id: lr-250318-oil-19
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - state
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Pipeline throughput capacity
+    correct: false
+    explanation: No, this is a system characteristic that determines how much oil the pipeline can carry.
+  - text: Pump energy efficiency
+    correct: false
+    explanation: No, this is a system characteristic that shows how efficiently the pump uses energy.
+  - text: 'Oil pressure in the well: 250 atmospheres'
+    correct: true
+    explanation: Yes, this is the current value of a characteristic (pressure), not the system characteristic itself. The value helps assess the state of the well.
+  - text: Oil field production capacity
+    correct: false
+    explanation: No, this is a system characteristic that determines the field's overall oil production potential.
+  - text: Oil viscosity
+    correct: false
+    explanation: No, this is a system characteristic that affects how easily the oil moves through a pipeline.
+- id: lr-250318-oil-20
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: The pumping station is operating
+    correct: false
+    explanation: No, this is a system state that shows what the station is doing now.
+  - text: The storage tank is full
+    correct: false
+    explanation: No, this is a system state that reflects how full the tank is now.
+  - text: 'Oil recovery factor: 50%'
+    correct: true
+    explanation: Yes, this is the value of a characteristic, not a state. The oil recovery factor is the fraction of the oil reserves that the operation recovers.
+  - text: Pressure in the drill string is stable
+    correct: false
+    explanation: No, this is a system state that affects the production process.
+  - text: The oil pipeline is in an emergency state
+    correct: false
+    explanation: No, this is a system state that requires repairs and affects pipeline operation.
+- id: lr-250318-oil-21
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Oil temperature
+    correct: false
+    explanation: No, this is a system characteristic that affects the physical properties of the oil.
+  - text: Gas pressure in the well
+    correct: false
+    explanation: No, this is a system characteristic that affects the production process.
+  - text: 'Oil temperature in the pipeline: 50 °C'
+    correct: true
+    explanation: Yes, this is the current value of a characteristic (oil temperature), not the system characteristic itself.
+  - text: Sulfur content of the oil
+    correct: false
+    explanation: No, this is a system characteristic that affects how easily the oil can be refined.
+  - text: Oil density
+    correct: false
+    explanation: No, this is a characteristic of oil that depends on its composition.
+- id: lr-250318-oil-22
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Leak detection system
+    correct: false
+    explanation: No, this is a system that helps keep oil transport safe.
+  - text: Hydraulic fracturing equipment package
+    correct: false
+    explanation: No, this is a system that operators use to increase oil production.
+  - text: 'Oil flow velocity: 1.2 m/s'
+    correct: true
+    explanation: Yes, this is the value of a characteristic (flow velocity), not a system. It reflects current transport conditions.
+  - text: Pressure monitoring system
+    correct: false
+    explanation: No, this is a system that monitors equipment operation.
+  - text: Compressor station system
+    correct: false
+    explanation: No, this is a system that maintains pressure in main transmission pipelines.
+- id: lr-250318-oil-23
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - function
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Protecting pipes from corrosion
+    correct: false
+    explanation: No, this is a system function that prevents pipeline deterioration.
+  - text: Removing impurities from oil
+    correct: false
+    explanation: No, this is a system function that maintains product quality.
+  - text: 'Pumping station capacity: 5,000 m³/day'
+    correct: true
+    explanation: Yes, this is the value of a system characteristic that measures the station's operating capacity. It is not a system function.
+  - text: Regulating pipeline pressure
+    correct: false
+    explanation: No, this is a system function that keeps oil transport stable.
+  - text: Controlling storage tank temperature
+    correct: false
+    explanation: No, this is a system function that prevents oil losses and protects oil quality.
+- id: lr-250318-oil-24
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Oil refinery
+    correct: false
+    explanation: No, this is a system that produces petroleum products.
+  - text: Oil pipeline
+    correct: false
+    explanation: No, this is a system that transports oil between facilities.
+  - text: Water content of 3% in the oil
+    correct: true
+    explanation: Yes, this is not a system. It is the value of an oil characteristic that affects product quality.
+  - text: Offshore production platform
+    correct: false
+    explanation: No, this is a system that extracts oil from beneath the continental shelf.
+  - text: Tank storage facility
+    correct: false
+    explanation: No, this is a system for storing oil.
+- id: lr-250318-oil-25
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - subsystem
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Operator touchscreen
+    correct: false
+    explanation: No, this is a system interface that lets the operator view parameters and enter commands.
+  - text: Pumping station control panel
+    correct: false
+    explanation: No, this is a system interface that lets the operator monitor the oil pumping process.
+  - text: Temperature sensor
+    correct: true
+    explanation: Yes, this is not a system interface. It is a system component that measures a physical parameter.
+  - text: Drilling rig control console
+    correct: false
+    explanation: No, this is a system interface for controlling the drilling process.
+  - text: Emergency stop button
+    correct: false
+    explanation: No, this is a system interface that lets the operator stop the equipment immediately.
+- id: lr-250318-oil-26
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - state
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: The well currently produces 120 m³/day
+    correct: false
+    explanation: No, this gives the current value of a characteristic and helps assess the state of the well.
+  - text: The current batch of oil contains 1.8% sulfur
+    correct: false
+    explanation: No, this gives the current value of a characteristic and helps assess the state of the batch.
+  - text: Drilling rig power
+    correct: true
+    explanation: Yes, this names a system characteristic without specifying a value or a time. The other items give current values for characteristics.
+  - text: The main pipeline pressure is currently 60 atmospheres
+    correct: false
+    explanation: No, this gives the current value of a characteristic and helps assess the state of the pipeline.
+  - text: The gas–oil ratio at the well is currently 80 m³ per tonne
+    correct: false
+    explanation: No, this gives the current value of a characteristic and helps assess the state of the well.
+- id: lr-250318-oil-27
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: The well is operating normally
+    correct: false
+    explanation: No, this is a system state that shows the well is operational.
+  - text: The pumping station is in emergency mode
+    correct: false
+    explanation: No, this is a system state that affects how the pumping station operates.
+  - text: The oil viscosity is 40 mPa·s
+    correct: true
+    explanation: Yes, this is not a system state. It is the value of a characteristic (oil viscosity) that affects how the oil moves during transport.
+  - text: The treatment facilities are undergoing maintenance
+    correct: false
+    explanation: No, this is a system state that affects whether the facilities can operate.
+  - text: The storage facility is in filling mode
+    correct: false
+    explanation: No, this is a system state that determines how the storage facility currently operates.
+- id: lr-250318-oil-28
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Emissions control system
+    correct: false
+    explanation: No, this is a system that helps protect the environment.
+  - text: Petrochemical plant
+    correct: false
+    explanation: No, this is a system that processes oil into petrochemical products.
+  - text: The oil in the tank is at 60 °C
+    correct: true
+    explanation: Yes, this is not a system. It is the value of an oil characteristic that affects how well the oil holds up in storage.
+  - text: Drilling rig
+    correct: false
+    explanation: No, this is a system designed for oil extraction.
+  - text: Liquefied gas transport system
+    correct: false
+    explanation: No, this is a system that transports hydrocarbons.
+- id: lr-250318-oil-29
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Gasoline
+    correct: false
+    explanation: No, this is a petroleum product that an oil refinery produces.
+  - text: Heavy fuel oil
+    correct: false
+    explanation: No, this is a byproduct of oil refining.
+  - text: Gasoline production report
+    correct: true
+    explanation: Yes, this is a document that contains a description of the work, not a petroleum product.
+  - text: Diesel fuel
+    correct: false
+    explanation: No, this is a petroleum product.
+  - text: Lubricating oils
+    correct: false
+    explanation: No, these are petroleum products that reduce friction in machinery.
+- id: lr-250318-oil-30
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - document
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Engineer
+    correct: false
+    explanation: 'No, this is a role: developing industrial processes.'
+  - text: Oil refinery operator
+    correct: false
+    explanation: 'No, this is a role: controlling the refining process.'
+  - text: Automated report from the monitoring system
+    correct: true
+    explanation: Yes, this is a document (a report), not a role.
+  - text: Laboratory technician
+    correct: false
+    explanation: 'No, this is a role: analyzing oil samples.'
+  - text: Production worker
+    correct: false
+    explanation: 'No, this is a role: operating production equipment.'
+- id: lr-250318-oil-31
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - method
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Oil distillation
+    correct: false
+    explanation: No, this is an action that takes place during crude oil processing.
+  - text: Hydrotreating
+    correct: false
+    explanation: No, this is an action that removes impurities from petroleum products.
+  - text: Technical guide to the distillation process
+    correct: true
+    explanation: Yes, this is a document that contains a description of a method (how to carry out distillation), not an action.
+  - text: Isomerization
+    correct: false
+    explanation: No, this is an action that changes the structure of hydrocarbons to improve fuel characteristics.
+  - text: Catalytic cracking
+    correct: false
+    explanation: No, this is an action that breaks down long-chain hydrocarbon molecules to increase gasoline output.
+- id: lr-250318-oil-32
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Oil viscosity
+    correct: false
+    explanation: No, this is a property of a physical object that determines how easily the oil flows.
+  - text: Gasoline boiling point
+    correct: false
+    explanation: No, this is a property of a physical object that affects how easily the gasoline evaporates.
+  - text: Fuel quality certificate
+    correct: true
+    explanation: Yes, this is not a property of a physical object. It is a description of its parameters in a document.
+  - text: Oil density
+    correct: false
+    explanation: No, this is a property of a physical object that affects how easily the oil can be processed.
+  - text: Diesel fuel pour point
+    correct: false
+    explanation: No, this is a property of a physical object that affects its use in cold conditions.
+- id: lr-250318-oil-33
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Controlling the reactor temperature
+    correct: false
+    explanation: No, this is an action that operators and automated systems perform.
+  - text: Assessing finished product quality
+    correct: false
+    explanation: No, this is an action that involves analyzing fuel characteristics.
+  - text: Fuel quality test record
+    correct: true
+    explanation: Yes, this is not an action. It is a description of an action that records its results.
+  - text: Adjusting the unit's operating parameters
+    correct: false
+    explanation: No, this is an action necessary for optimal production of petroleum products.
+  - text: Maintaining pressure in the distillation column
+    correct: false
+    explanation: No, this is an action that affects how efficiently the column separates the components of the oil.
+- id: lr-250318-oil-34
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Catalytic cracking system
+    correct: false
+    explanation: 'No, this is a physical object: equipment for processing oil.'
+  - text: Oil storage tank
+    correct: false
+    explanation: No, this is a physical object for storing crude oil.
+  - text: Reactor operation report
+    correct: true
+    explanation: Yes, this is not a physical object. It is a description of the equipment's operation in a document.
+  - text: Gas fractionation unit
+    correct: false
+    explanation: No, this is a physical object for separating gas into fractions.
+  - text: Main pipeline
+    correct: false
+    explanation: No, this is a physical object for transporting petroleum products.
+- id: lr-250318-oil-35
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Dispatcher
+    correct: false
+    explanation: No, this is a role.
+  - text: Process engineer
+    correct: false
+    explanation: No, this is a role.
+  - text: Unit operator
+    correct: false
+    explanation: No, this is a role.
+  - text: Laboratory technician
+    correct: false
+    explanation: No, this is a role.
+  - text: Shift supervisor
+    correct: true
+    explanation: Yes, this is a job position. Dispatcher, process engineer, unit operator, and laboratory technician are roles.
+- id: lr-250318-oil-36
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - method
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Pumping oil through a pipeline
+    correct: false
+    explanation: No, this is an action that pumping stations perform.
+  - text: Analyzing a fuel sample
+    correct: false
+    explanation: No, this is an action that helps check product quality.
+  - text: Pumping station operating instructions
+    correct: true
+    explanation: Yes, this is a document that contains a description of a method (how to operate the equipment), not an action.
+  - text: Removing impurities from oil
+    correct: false
+    explanation: No, this is an action that affects oil quality.
+  - text: Monitoring the liquid level in a tank
+    correct: false
+    explanation: No, this is an action that operators and automation systems perform.
+- id: lr-250318-oil-37
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Diesel fuel flash point
+    correct: false
+    explanation: No, this is a property of a physical object that determines the fire hazard of the fuel.
+  - text: Sulfur content of heavy fuel oil
+    correct: false
+    explanation: No, this is a property of a physical object that determines the fuel's environmental characteristics.
+  - text: Environmental compliance certificate
+    correct: true
+    explanation: Yes, this is not a property of a physical object. It is a description of its parameters in a document.
+  - text: Kerosene density
+    correct: false
+    explanation: No, this is a property of a physical object that affects its use in aviation.
+  - text: Motor oil viscosity
+    correct: false
+    explanation: No, this is a property of a physical object that determines its performance characteristics.
+- id: lr-250318-oil-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - physical object
+  prompt: Which item does not belong in this list?
+  options:
+  - text: field development plan
+    correct: false
+    explanation: No, this is a document that contains a description of the system.
+  - text: geologist's report
+    correct: false
+    explanation: No, this is a document that contains a description of the system.
+  - text: technical and economic feasibility study for the project
+    correct: false
+    explanation: No, this is a document that contains a description of the system.
+  - text: development license
+    correct: false
+    explanation: No, this is a document.
+  - text: oil
+    correct: true
+    explanation: Yes, this is a physical object. The other items are documents that contain descriptions of the system.
+- id: lr-250318-oil-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: electric submersible pump (ESP)
+    correct: false
+    explanation: No, this is a system.
+  - text: drilling rig
+    correct: false
+    explanation: No, this is a system.
+  - text: oil refinery
+    correct: false
+    explanation: No, this is a system.
+  - text: gas pipeline
+    correct: false
+    explanation: No, this is a system.
+  - text: oil viscosity
+    correct: true
+    explanation: Yes, this is a system characteristic. The other items are systems.
+- id: lr-250318-oil-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - physical object
+  prompt: Which item does not belong in this list?
+  options:
+  - text: well
+    correct: false
+    explanation: No, this is a physical object.
+  - text: oil field
+    correct: false
+    explanation: No, this is a physical object.
+  - text: staff training plan
+    correct: true
+    explanation: Yes, this is a document. The other items are physical objects.
+  - text: reservoir formation
+    correct: false
+    explanation: No, this is a physical object.
+  - text: oil loading terminal
+    correct: false
+    explanation: No, this is a physical object.
+- id: lr-250318-oil-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  - document
+  prompt: During a shift, a crew produced oil by following an operating procedure and handed over a measurement log. Which item names the work the crew completed?
+  options:
+  - text: Oil production by the crew during the shift
+    correct: true
+    explanation: The performer, method, and period of work are known.
+  - text: Measurement log
+    correct: false
+    explanation: The log records the measurement results.
+  - text: Sheet listing the operating steps
+    correct: false
+    explanation: The sheet lists the instructions for the crew.
+- id: lr-250318-oil-05
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - method
+  prompt: An engineer chose a drilling method and handed the crew a diagram in the morning. Which item names a method that also works for other wells?
+  options:
+  - text: Drilling by steering the wellbore
+    correct: true
+    explanation: This describes a way to drill that applies to different wells.
+  - text: Sheet with the well diagram
+    correct: false
+    explanation: The sheet holds information specific to this case.
+  - text: Drilling engineer
+    correct: false
+    explanation: This names the person who performs the work.
+- id: lr-250318-oil-06
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  - role
+  prompt: 'Select the concepts that belong in this list: well production rate, reservoir pressure.'
+  options:
+  - text: Reservoir permeability
+    correct: true
+    explanation: Yes, this is a reservoir characteristic, and the list contains characteristics.
+  - text: Geologist
+    correct: false
+    explanation: No, this is a role, and the list contains characteristics.
+  - text: Oil viscosity
+    correct: true
+    explanation: Yes, this is an oil characteristic, and the list contains characteristics of the well, reservoir, or oil.
+- id: lr-250318-oil-07
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - method
+  - document
+  prompt: 'Select the concepts that belong in this list: hydraulic fracturing, acid treatment of the near-wellbore zone.'
+  options:
+  - text: Surfactant slug injection
+    correct: true
+    explanation: Yes, this is a method of treating the reservoir, like the other items in the list.
+  - text: Thermal gas treatment of the reservoir
+    correct: true
+    explanation: Yes, this is a method of treating the reservoir, like the other items in the list.
+  - text: Development plan
+    correct: false
+    explanation: No, this is a document, and the list contains methods of treating the reservoir.
+- id: lr-250318-oil-08
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - tool
+  - technology
+  - role
+  prompt: 'Select the concepts that belong in this list: computer, simulation software.'
+  options:
+  - text: Seismic station
+    correct: true
+    explanation: Yes, this belongs in the list of tools and technologies.
+  - text: Geophysicist
+    correct: false
+    explanation: No, this is a role, not a tool.
+  - text: Drilling fluid pump
+    correct: true
+    explanation: Yes, this belongs in the list of tools and technologies.
+- id: lr-250318-oil-09
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: During the morning shift, an inspector followed the instructions, checked the barriers, and submitted a report. Which item names the work the inspector completed and reported on?
+  options:
+  - text: Inspection of the barriers during the morning shift
+    correct: true
+    explanation: This identifies the performer's action within a specific period.
+  - text: Inspector
+    correct: false
+    explanation: This identifies the person who completed the work.
+  - text: Inspection report
+    correct: false
+    explanation: The report records the results of the inspection.
+- id: lr-250318-oil-10
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - tool
+  - technology
+  - job position
+  prompt: 'Select the concepts that belong in this list: Excel software, Petrel software.'
+  options:
+  - text: tNavigator software for oil field calculations
+    correct: true
+    explanation: The engineer uses this software to perform the calculations.
+  - text: Department head
+    correct: false
+    explanation: No, this is a job position, and the list contains tools and technologies.
+  - text: Eclipse software for oil field simulation
+    correct: true
+    explanation: In this case, the engineer uses the software for simulation.
+- id: lr-250318-oil-11
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: The client gave the construction crew installation instructions. The crew followed the instructions, used a crane to build an oil refinery, and handed it over. Focus on the construction work. Identify what guided the performer, what tool the performer used, and what the performer handed over as the work product.
+  categories:
+  - output
+  - tool
+  - prescription
+  options:
+  - text: The client's installation instructions
+    category: prescription
+    explanation: These are the instructions the performer followed.
+  - text: The construction crew's crane
+    category: tool
+    explanation: The performer used this tool to produce the result.
+  - text: The refinery at handover to the client
+    category: output
+    explanation: This is what the performer built and handed over. It may serve a different purpose in subsequent work.
+- id: lr-250318-oil-12
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  - role performer
+  prompt: The staffing plan lists “shift engineer.” Ivan holds this job position. Today his assignment is to regulate the oil supply. The daily duty roster lists this assignment as “unit operator.” Identify the job position, the assigned duty in this work, and the person.
+  categories:
+  - job position
+  - role performer
+  - role
+  options:
+  - text: Shift engineer
+    category: job position
+    explanation: The entry in the staffing plan identifies the job position.
+  - text: Unit operator
+    category: role
+    explanation: This names the assigned role in this work. Another organization may use the same name for a job position.
+  - text: Ivan
+    category: role performer
+    explanation: This is the employee who accepted the assignment for the day.
+- id: lr-250318-oil-13
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work
+  - method
+  - tool
+  prompt: During the night shift, a crew drilled a section of a well using directional drilling and pumped drilling fluid. Distinguish the completed work, the method, and the equipment.
+  categories:
+  - tool
+  - method
+  - work
+  options:
+  - text: Drilling the section during the night shift
+    category: work
+    explanation: The crew performed a specific action during the stated period.
+  - text: Steering the wellbore as drilling progresses
+    category: method
+    explanation: Crews can use this method when drilling other wells.
+  - text: Drilling fluid pump
+    category: tool
+    explanation: The crew used the pump to supply drilling fluid.
+- id: lr-250318-oil-14
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  prompt: 'Classify each item as a system, a system characteristic, or a method:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  options:
+  - text: Network of pipelines and stations supplying gas
+    category: system
+    explanation: The stations build pressure, and the pipelines carry the gas.
+  - text: Oil recovery factor
+    category: system characteristic
+    explanation: This measures the fraction of oil recovered.
+  - text: Surfactant slug injection
+    category: method
+    explanation: This is a method.
+  - text: Refinery processing oil
+    category: system
+    explanation: The refinery's units work together to process oil.
+  - text: Water cut
+    category: system characteristic
+    explanation: This characteristic measures the fraction of water in the produced fluid.
+  - text: Displacing oil by injecting steam
+    category: method
+    explanation: This method specifies a repeatable action.
+- id: lr-250318-oil-16
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work product
+  prompt: A laboratory technician tested an oil sample with an analyzer and submitted a measurement record. What was the work product of the analysis?
+  options:
+  - text: Measurement record
+    correct: true
+    explanation: This is the result the technician prepared and handed over.
+  - text: Oil sample
+    correct: false
+    explanation: This is what the technician received for analysis at the start of the work.
+  - text: Analyzer
+    correct: false
+    explanation: This is what the technician used during the work.
+- id: lr-250318-oil-19
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - state
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Volume the pipeline can carry in one hour
+    correct: false
+    explanation: No, this is a system characteristic that determines how much oil the pipeline can carry.
+  - text: Pump energy efficiency
+    correct: false
+    explanation: No, this is a system characteristic that shows how efficiently the pump uses energy.
+  - text: The oil pressure in the well is 250 atmospheres
+    correct: true
+    explanation: Yes, this is not a system characteristic. It is the current value of a characteristic (pressure) and helps assess the state of the well.
+  - text: Oil field production capacity
+    correct: false
+    explanation: No, this is a system characteristic that determines the field's overall oil production potential.
+  - text: Oil viscosity
+    correct: false
+    explanation: No, this is a system characteristic that affects how easily the oil can be transported.
+- id: lr-250318-oil-20
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: The pumping station's operating mode is tracked. At 10 a.m., the station was running. It shut down at 11 a.m. Which item shows the station's state at 11 a.m.?
+  options:
+  - text: The station is stopped at 11 a.m.
+    correct: true
+    explanation: This identifies the state of a specific station at the stated time.
+  - text: The station is running at 10 a.m.
+    correct: false
+    explanation: This specifies a different time.
+  - text: Operating mode without a specified time or value
+    correct: false
+    explanation: This only names the characteristic being tracked.
+- id: lr-250318-oil-21
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Oil temperature
+    correct: false
+    explanation: No, this is a system characteristic that determines the physical properties of the oil.
+  - text: Gas pressure in the well
+    correct: false
+    explanation: No, this is a system characteristic that affects the extraction process.
+  - text: The oil in the pipeline is at 50 °C
+    correct: true
+    explanation: Yes, this is not a system characteristic. It is the current value of a characteristic (oil temperature).
+  - text: Sulfur content of oil
+    correct: false
+    explanation: No, this is a system characteristic that affects how easily the oil can be processed.
+  - text: Oil density
+    correct: false
+    explanation: No, this is an oil characteristic that depends on the composition of the oil.
+- id: lr-250318-oil-22
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Leak monitoring system
+    correct: false
+    explanation: No. This system helps keep oil transport safe.
+  - text: Hydraulic fracturing equipment package
+    correct: false
+    explanation: No. This system helps increase oil production.
+  - text: 'Oil flow velocity: 1.2 m/s'
+    correct: true
+    explanation: Yes. This is not a system. It is a value of a characteristic (flow velocity) that reflects the current transport conditions.
+  - text: Pressure monitoring system
+    correct: false
+    explanation: No. This system monitors equipment operation.
+  - text: Compressor station system
+    correct: false
+    explanation: No. This system maintains pressure in trunk pipelines.
+- id: lr-250318-oil-23
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - function
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Protecting pipes from corrosion
+    correct: false
+    explanation: No. This system function prevents pipeline deterioration.
+  - text: Removing impurities from oil
+    correct: false
+    explanation: No. This system function ensures product quality.
+  - text: 'Pumping station capacity: 5,000 m³/day'
+    correct: true
+    explanation: Yes. This is not a system function. It is a value of a system characteristic that indicates how much the station can pump.
+  - text: Regulating pipeline pressure
+    correct: false
+    explanation: No. This system function keeps oil transport stable.
+  - text: Controlling storage tank temperature
+    correct: false
+    explanation: No. This system function prevents oil losses and protects oil quality.
+- id: lr-250318-oil-24
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Oil refinery
+    correct: false
+    explanation: No. This system produces petroleum products.
+  - text: Oil pipeline
+    correct: false
+    explanation: No. This system transports oil between facilities.
+  - text: 'Water content of the oil: 3%'
+    correct: true
+    explanation: Yes. This is not a system. It is a value of an oil characteristic that affects product quality.
+  - text: Offshore production platform
+    correct: false
+    explanation: No. This system enables oil extraction from the continental shelf.
+  - text: Storage facility with tanks
+    correct: false
+    explanation: No. This system stores oil.
+- id: lr-250318-oil-25
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - subsystem
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Operator touchscreen
+    correct: false
+    explanation: No. This system interface lets the operator view parameters and enter commands.
+  - text: Pumping station control panel
+    correct: false
+    explanation: No. This system interface lets the operator control oil pumping.
+  - text: Temperature sensor
+    correct: true
+    explanation: Yes. This is not a system interface. It is a system component that measures a physical parameter.
+  - text: Drilling rig control console
+    correct: false
+    explanation: No. This system interface lets the operator control drilling.
+  - text: Emergency stop button
+    correct: false
+    explanation: No. This system interface lets the operator stop the equipment immediately.
+- id: lr-250318-oil-26
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - state
+  prompt: Which item does not belong in this list?
+  options:
+  - text: 'Current well production rate: 120 m³/day'
+    correct: false
+    explanation: No. This is the current value of a characteristic. It helps assess the state of the well.
+  - text: 'Sulfur content in the current batch of oil: 1.8%'
+    correct: false
+    explanation: No. This is the current value of a characteristic. It helps assess the state of the batch.
+  - text: Drilling rig power
+    correct: true
+    explanation: Yes. This names a system characteristic without giving a value or a time. The other items give current values of characteristics.
+  - text: 'Current trunk pipeline pressure: 60 atmospheres'
+    correct: false
+    explanation: No. This is the current value of a characteristic. It helps assess the state of the pipeline.
+  - text: 'Current gas-to-oil ratio at the well: 80 m³/t'
+    correct: false
+    explanation: No. This is the current value of a characteristic. It helps assess the state of the well.
+- id: lr-250318-oil-27
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: The well operates normally
+    correct: false
+    explanation: No. This system state shows that the well is operational.
+  - text: The pumping station is in emergency mode
+    correct: false
+    explanation: No. This system state affects how the station operates.
+  - text: 'Oil viscosity: 40 mPa·s'
+    correct: true
+    explanation: Yes. This is not a system state. It is a value of a characteristic (oil viscosity) that affects oil transport.
+  - text: The water treatment facilities are undergoing maintenance
+    correct: false
+    explanation: No. This system state affects whether the facilities can operate.
+  - text: The storage facility is in filling mode
+    correct: false
+    explanation: No. This system state determines how the storage facility currently operates.
+- id: lr-250318-oil-28
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Emissions control system
+    correct: false
+    explanation: No. This system helps protect the environment.
+  - text: Petrochemical plant
+    correct: false
+    explanation: No. This system processes oil into petrochemical products.
+  - text: 'Oil temperature in the tank: 60 °C'
+    correct: true
+    explanation: Yes. This is not a system. It is a value of an oil characteristic that affects how well the oil keeps in storage.
+  - text: Drilling rig
+    correct: false
+    explanation: No. This system supports oil extraction.
+  - text: Liquefied gas transport system
+    correct: false
+    explanation: No. This system transports hydrocarbons.
+- id: lr-250318-oil-29
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Gasoline
+    correct: false
+    explanation: No. This is an oil refining product that a refinery makes.
+  - text: Heavy fuel oil
+    correct: false
+    explanation: No. This is a by-product of oil refining.
+  - text: Gasoline production report
+    correct: true
+    explanation: Yes. This is a document that contains a description of the work, not an oil refining product.
+  - text: Diesel fuel
+    correct: false
+    explanation: No. This is an oil refining product.
+  - text: Lubricating oils
+    correct: false
+    explanation: No. These are oil refining products that reduce friction in machinery.
+- id: lr-250318-oil-30
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - document
+  prompt: The team assigned duties to the engineer, the operator, and the lab technician for the shift. Which item holds the record of the shift results?
+  options:
+  - text: Shift report file
+    correct: true
+    explanation: The file holds the results.
+  - text: Shift engineer
+    correct: false
+    explanation: The team assigned the engineer to perform the technical check.
+  - text: Unit operator
+    correct: false
+    explanation: The team assigned the operator to run the unit.
+  - text: Shift lab technician
+    correct: false
+    explanation: The team assigned the lab technician to analyze samples.
+- id: lr-250318-oil-31
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - method
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Oil distillation
+    correct: false
+    explanation: No. This action takes place during feedstock processing.
+  - text: Hydrotreating
+    correct: false
+    explanation: No. This action removes impurities from petroleum products.
+  - text: Distillation guide
+    correct: true
+    explanation: Yes. This is a document that contains a description of the method (how to run distillation), not an action.
+  - text: Isomerization
+    correct: false
+    explanation: No. This action changes the structure of hydrocarbons to improve fuel characteristics.
+  - text: Catalytic cracking
+    correct: false
+    explanation: No. This action breaks down long hydrocarbon molecules to increase gasoline output.
+- id: lr-250318-oil-32
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Oil viscosity
+    correct: false
+    explanation: No. This is a property of a thing that determines how readily the oil flows.
+  - text: Boiling temperature of gasoline
+    correct: false
+    explanation: No. This is a property of a thing that affects how readily the gasoline evaporates.
+  - text: Fuel quality certificate
+    correct: true
+    explanation: Yes. This is not a property of a thing. It is a description of the thing’s parameters in a document.
+  - text: Oil density
+    correct: false
+    explanation: No. This is a property of a thing that affects how easily the oil can be processed.
+  - text: Pour point of diesel fuel
+    correct: false
+    explanation: No. This is a property of a thing that affects its use in cold conditions.
+- id: lr-250318-oil-33
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Controlling reactor temperature
+    correct: false
+    explanation: No. Operators and automated systems perform this action.
+  - text: Assessing finished product quality
+    correct: false
+    explanation: No. This action involves analyzing fuel characteristics.
+  - text: Fuel quality test record
+    correct: true
+    explanation: Yes. This is not an action. It is a description of an action that records its results.
+  - text: Adjusting the unit’s operating parameters
+    correct: false
+    explanation: No. This action helps optimize petroleum product production.
+  - text: Maintaining pressure in the distillation column
+    correct: false
+    explanation: No. This action affects how efficiently the column separates the oil components.
+- id: lr-250318-oil-34
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Catalytic cracking system
+    correct: false
+    explanation: 'No. This is a thing: equipment for refining oil.'
+  - text: Oil storage tank
+    correct: false
+    explanation: No. This is a thing that stores feedstock.
+  - text: Reactor operation report
+    correct: true
+    explanation: Yes. This is not a thing. It is a description of how the equipment operated, in document form.
+  - text: Gas fractionation unit
+    correct: false
+    explanation: No. This is a thing that separates gas into fractions.
+  - text: Trunk pipeline
+    correct: false
+    explanation: No. This is a thing that transports petroleum products.
+- id: lr-250318-oil-35
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  - job position
+  prompt: Darya worked as a lab technician. The team assigned her to coordinate shipments as a dispatcher for the night shift only. Which assignment ends in the morning?
+  options:
+  - text: Coordinating shipments
+    correct: true
+    explanation: The dispatcher assignment lasts only for the night shift.
+  - text: Holding the lab technician job position
+    correct: false
+    explanation: The lab technician job position is not limited to this shift.
+  - text: Working for the company
+    correct: false
+    explanation: The case does not say that her employment ends.
+- id: lr-250318-oil-36
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - method
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Pumping oil through a pipeline
+    correct: false
+    explanation: No. Pumping stations perform this action.
+  - text: Analyzing a fuel sample
+    correct: false
+    explanation: No. This action is part of checking product quality.
+  - text: Pumping station operating instructions
+    correct: true
+    explanation: Yes. This is a document that contains a description of the method (how to operate the equipment), not an action.
+  - text: Removing impurities from oil
+    correct: false
+    explanation: No. This action affects oil quality.
+  - text: Monitoring the liquid level in a tank
+    correct: false
+    explanation: No. Operators and automation systems perform this action.
+- id: lr-250318-oil-37
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - document
+  - description
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Flash point of diesel fuel
+    correct: false
+    explanation: No. This is a property of a thing that determines the fuel’s fire safety.
+  - text: Sulfur content of heavy fuel oil
+    correct: false
+    explanation: No. This is a property of a thing that determines its environmental characteristics.
+  - text: Environmental compliance certificate
+    correct: true
+    explanation: Yes. This is not a property of a thing. It is a description of the thing’s parameters in a document.
+  - text: Kerosene density
+    correct: false
+    explanation: No. This is a property of a thing that affects its use in aviation.
+  - text: Engine oil viscosity
+    correct: false
+    explanation: No. This is a property of a thing that determines its performance characteristics.
+- id: lr-250318-oil-15
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - method
+  - characteristic
+  prompt: In the drilling shift plan, specialist titles indicate the expected contributions. The team is still selecting performers. Sort the examples into roles, investigation methods, and rock characteristics.
+  categories:
+  - role
+  - method
+  - characteristic
+  options:
+  - text: Drilling supervisor
+    category: role
+    explanation: The expected contribution during the shift is to supervise drilling. The plan does not yet name a performer.
+  - text: Electrical prospecting
+    category: method
+    explanation: This is a method for investigating the subsurface.
+  - text: Porosity
+    category: characteristic
+    explanation: This measures the fraction of the rock’s volume that consists of pores.
+  - text: Geomechanics specialist
+    category: role
+    explanation: The plan names the contribution of a rock mechanics specialist. The team has not yet decided who will take on the role.
+  - text: Well logging
+    category: method
+    explanation: This is a method for investigating a well.
+  - text: Permeability
+    category: characteristic
+    explanation: This measures how readily liquid or gas passes through the rock.
+- id: lr-250318-oil-17
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - job position
+  prompt: Ivan held the job position of production engineer. He knew how to compare well operating modes. His supervisor assigned him to select an operating mode, but Ivan declined to take on that role for the shift. What can you conclude from this case?
+  options:
+  - text: Ivan’s refusal proves that he lacks the required skill.
+    correct: false
+    explanation: Ivan knew how to compare operating modes. The case does not say why he declined.
+  - text: Ivan declined to make a specific contribution during this shift.
+    correct: true
+    explanation: He responded to the assignment to select a well operating mode.
+  - text: Ivan’s job position alone proves that he agreed.
+    correct: false
+    explanation: Ivan explicitly declined the offered role.
+  - text: The supervisor’s assignment decision and Ivan’s response are distinct.
+    correct: true
+    explanation: The supervisor made the assignment. Ivan said whether he would take on the role.
+- id: lr-250318-oil-12
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - job position
+  - role
+  - role performer
+  prompt: The staffing plan listed the job position of shift engineer. Ivan held that position. His supervisor assigned him the role of unit operator for the morning shift. Ivan agreed and regulated the oil feed during the shift. Which labels identify the job position, the role, and the performer in this case?
+  categories:
+  - job position
+  - role performer
+  - role
+  options:
+  - text: Shift engineer
+    category: job position
+    explanation: The staffing plan lists this job position.
+  - text: Unit operator
+    category: role
+    explanation: This is the role the supervisor assigned to Ivan for the morning shift. In that role, Ivan was responsible for regulating the oil feed.
+  - text: Ivan
+    category: role performer
+    explanation: Ivan agreed to perform the role and regulated the oil feed during the shift.
+- id: lr-250318-oil-31
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - method
+  prompt: An oil refinery reviews the morning shift. Which item holds instructions for the work rather than naming completed work?
+  options:
+  - text: Distillation of a batch of oil by the operators in the morning
+    correct: false
+    explanation: The operators separated a batch of oil into fractions during the morning shift.
+  - text: Hydrotreating of a batch of fuel by the crew in the morning
+    correct: false
+    explanation: The crew treated a batch of fuel during that shift.
+  - text: A copy of the distillation guide
+    correct: true
+    explanation: The guide describes the distillation method. The copy holds that record.
+  - text: Isomerization of a batch of feedstock by the crew in the morning
+    correct: false
+    explanation: The crew carried out isomerization on a batch during that shift.
+  - text: Cracking of a batch of feedstock by the crew in the morning
+    correct: false
+    explanation: The crew processed a specific batch using the selected method.
+- id: lr-250318-oil-33
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - description
+  prompt: The lab and the operator finished the morning checks on the unit. Which item names the content of a record rather than completed work?
+  options:
+  - text: Reactor temperature check by the operator in the morning
+    correct: false
+    explanation: The operator checked the temperature during the morning shift.
+  - text: Measurement of sulfur content in a sample by the lab technician in the morning
+    correct: false
+    explanation: The lab technician measured the sulfur content in a specific sample.
+  - text: Information about the check results in the test record
+    correct: true
+    explanation: This information tells you what the check showed.
+  - text: Adjustment of the feedstock supply by the operator in the morning
+    correct: false
+    explanation: The operator adjusted the feedstock supply during that shift.
+  - text: Column pressure check by the operator in the morning
+    correct: false
+    explanation: The operator compared the actual pressure with the allowable pressure.
+- id: lr-250318-oil-36
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - method
+  prompt: The crew reports on the night shift. Which item holds operating instructions rather than naming completed work?
+  options:
+  - text: Pumping of a batch of oil by the crew at night
+    correct: false
+    explanation: The crew pumped a batch of oil during the night shift.
+  - text: Analysis of a fuel sample by the lab technician at night
+    correct: false
+    explanation: The lab technician checked a specific sample during the night shift.
+  - text: File containing the pumping station operating instructions
+    correct: true
+    explanation: The file holds a description of how to operate the station.
+  - text: Removal of impurities from a batch of oil by the crew at night
+    correct: false
+    explanation: The crew removed impurities from a batch during that shift.
+  - text: Liquid level check by the operator at night
+    correct: false
+    explanation: The operator checked the liquid level during that shift.

@@ -1,0 +1,2667 @@
+note: Snapshot of SA.CAT.001 numbers for checking the model.
+unproductive:
+  M-001:
+    text: “I already know this”
+    antithesis: “Recognizing the name does not mean I have learned the distinction. If I cannot explain it to someone else, I do not know it”
+    transition: 2→3
+    diagnostic: Closes the textbook after reading the heading. Says “I have seen this” without checking their understanding
+  M-002:
+    text: “Theory is useless. I need practice”
+    antithesis: “Theory distills the experience of thousands of people. Without it, practice = repeating other people's mistakes”
+    transition: 1→2
+    diagnostic: Says “Just tell me what to do.” Skips explanations and looks for “step-by-step instructions”
+  M-003:
+    text: “My experience tells me otherwise, so this must be wrong”
+    antithesis: “Experience is a sample from one life. State-of-the-art (SoTA) knowledge draws on thousands of samples”
+    transition: 3→4
+    diagnostic: Dismisses a new method by saying “That has not worked for me.” Does not test the new method
+  M-004:
+    text: “This does not apply to me. My situation is different”
+    antithesis: “Principles transfer. Situations are unique, but the patterns behind them are not”
+    transition: 2→3
+    diagnostic: Says “That is for engineers / young people / IT professionals. I am different.” Does not try applying the principles to their own situation
+  M-005:
+    text: “I read the book, so I know the material”
+    antithesis: “Reading = loading the source code. Knowing = compiling it into behavior”
+    transition: 2→3
+    diagnostic: Takes courses and passes tests, but their behavior does not change. Reverts to old patterns under pressure
+  M-006:
+    text: “The description itself is the knowledge”
+    antithesis: “A description is source code. Knowledge is the compiled program in the agent's worldview”
+    transition: 2→3
+    diagnostic: Collects notes and considers themselves knowledgeable. Cannot apply what they wrote without reading it again
+  M-007:
+    text: “I need to learn everything before I act”
+    antithesis: “Action is part of learning. Iteration (action → feedback → adjustment) is faster than a waterfall approach”
+    transition: 2→3
+    diagnostic: Puts off starting the project until they are “ready.” Months pass without a single work product
+  M-008:
+    text: “Everything is as it should be. I am fine”
+    antithesis: “When unresolved problems pile up, that signals a gap in intelligence. It is not a sign that things are normal”
+    transition: 1→2
+    diagnostic: Sees no problems. Blames the lack of progress on external factors. Has no sense that “something is wrong”
+  M-009:
+    text: “Success is when the problems go away”
+    antithesis: “Success means moving on to the next level of problems. Problems do not go away. They grow in scale”
+    transition: 3→4
+    diagnostic: Says “Things will be good once I earn enough / finish this / reach my goal.” Life = waiting
+  M-010:
+    text: “Other people's lives are definitely better than mine”
+    antithesis: “I only see the surface of other people's lives. Everyone has their own dissatisfactions”
+    transition: 1→2
+    diagnostic: Compares themselves with others. Discounts their achievements. Focuses on what they lack
+  M-011:
+    text: “I need to find my calling. Then everything will fall into place”
+    antithesis: “You find your calling by doing things, not before you start. Start doing something and notice what resonates with you. That points you in a direction”
+    transition: 1→2
+    diagnostic: Spends years looking for “the right thing for me” without trying anything. Waits for a revelation
+  M-012:
+    text: “I am not qualified enough for this role yet”
+    antithesis: “Impostor syndrome is not a diagnosis. It is a predictable crisis when you move between levels. Your old way of working no longer works, and you have not built a new one yet”
+    transition: 3→4
+    diagnostic: Turns down opportunities to lead, teach, or appear in public despite a verifiable record of achievement
+  M-051:
+    text: “I already know everything I need. There is nothing left to learn”
+    antithesis: '“The half-life of knowledge is 5–7 years. The feeling that ‘I know everything’ is a predictable crisis at stage 3: knowledge has grown rigid, and the worldview no longer updates”'
+    transition: 3→4
+    diagnostic: Does not read new material. Says “I already understand the essentials.” Filters information through their current model without updating it
+  M-052:
+    text: “Proactivity = taking more initiative at my current level”
+    antithesis: “Proactivity starts with releasing a product that has proven demand. It is not ‘I do more.’ It is ‘I start something new and take responsibility for the result’”
+    transition: 3→4
+    diagnostic: Does more work without changing the kind of work they do. Has no projects of their own. Responds to requests rather than creating demand
+  M-065:
+    text: “I am who I am. That is my character”
+    antithesis: “Character is a by-product of the roles you can perform. If you want to become ‘braver,’ take on a role that calls for courage. As you master the role, courage follows”
+    transition: 1→2
+    diagnostic: 'Describes themselves with labels: “I am introverted,” “I am lazy,” “I am not creative.” Does not try new roles'
+  M-066:
+    text: “To understand myself, I need to figure out my character”
+    antithesis: “Understanding yourself = seeing your roles, methods, and work products. Action teaches you more about yourself than reflection does. Perform roles and use feedback to understand yourself”
+    transition: 2→3
+    diagnostic: Reads psychology books and takes tests (MBTI, Enneagram), but their behavior does not change. Looks for “the real reasons” instead of acting
+  M-067:
+    text: “There is one correct way to describe myself. I need to find it”
+    antithesis: “You need different descriptions for different goals. For development, describe your roles. For planning, describe your resources. For strategy, describe your trajectory. Together, these descriptions give you a fuller picture”
+    transition: 2→3
+    diagnostic: Sticks to one way of describing themselves, such as listing only traits or naming only their profession. Cannot answer “Who are you?” in any other way
+  M-119:
+    text: “Development depends on natural ability. Methods do not work for everyone”
+    antithesis: “A method does not promise the same ceiling for everyone. It raises YOUR baseline above yesterday's. In the AI era, talent without discipline loses to talent backed by discipline. Discipline multiplies natural ability rather than replacing it”
+    transition: 1→2
+    diagnostic: Attributes other people's success to “natural talent” and their own limitations to “not having what it takes.” Does not give the method a serious try
+  M-121:
+    text: “Agency means I have to keep pushing everyone to act and change the world”
+    antithesis: “Agency is the ability to act when you see what needs doing and to take responsibility. It is not a duty to be an activist. Knowing when NOT to intervene is also a sign of mature agency. Agency gives you more choice, not more obligations”
+    transition: 4→5
+    diagnostic: Hears “Exercise agency” as “Push yourself on everyone” and dismisses the approach on that basis. Confuses agency with hyperactivity
+  M-122:
+    text: “A strong intellectual system turns into dogma sooner or later. Better to keep my distance”
+    antithesis: '“What turns knowledge into dogma is the refusal to accept criticism, not the strength of the system. Criticism and revision are part of the method: courses change as the state of the art advances. ‘A tool, not a silver bullet’ is a mature stance, not a compromise”'
+    transition: 3→4
+    diagnostic: Puts off getting involved for fear of “being drawn into dogma or a cult.” Judges the system by how strongly it asserts its worldview, not by how it responds to criticism
+  M-013:
+    text: “I need a perfect knowledge base. Then I will be productive”
+    antithesis: “A knowledge base is a by-product of thinking through writing, not the goal. The value is in the process, not the archive”
+    transition: 2→3
+    diagnostic: Spends more time classifying notes than creating work products. Feels guilty about an “imperfect” knowledge base
+  M-014:
+    text: “A tool will fix my problem with the method”
+    antithesis: “A tool makes a method more effective. It does not replace the method. Without a method, the tool is useless”
+    transition: 1→2
+    diagnostic: Has tried at least five apps for notes, tasks, or tracking. Each time, says “This is the one” and then drops it
+  M-015:
+    text: “AI will tell me what to do”
+    antithesis: “AI is an exoskeleton, not a prosthesis. Ask ‘Here is what I think. What am I missing?’ rather than ‘What should I do?’”
+    transition: 3→4
+    diagnostic: Starts every interaction with AI without a hypothesis of their own. Over time, the skill of spotting opportunities atrophies
+  M-016:
+    text: “My notes will come in handy someday”
+    antithesis: “Notes with no link to a priority project are dead weight. Letting a note go is normal, not a loss”
+    transition: 2→3
+    diagnostic: Has hundreds of notes they never revisit. Feels guilty about unprocessed notes. Spirals through capture → accumulation → abandonment → restart
+  M-017:
+    text: “Time accounting is a way to police and punish myself”
+    antithesis: “Like a thermometer, a time tracker records facts without taking sides. It informs rather than judges”
+    transition: 1→2
+    diagnostic: Uses “useful / useless” categories in the tracker. Feels anxious when looking at the data. Stops tracking after a week
+  M-018:
+    text: “Pomodoro = time accounting”
+    antithesis: “Pomodoro structures future intervals. Time accounting records the past. The methods are different, and you can use both”
+    transition: 1→2
+    diagnostic: Says “I will do 25-minute time accounting sessions.” Expects time accounting itself to improve focus
+  M-019:
+    text: “Pomodoro is just a timer. I start it and get to work”
+    antithesis: '“Pause when you start the timer. That pause is a ritual: Who am I right now (what role am I in)? What method am I using? What work product am I creating?”'
+    transition: 2→3
+    diagnostic: Starts the timer and works without pausing. Cannot answer “Who am I right now?”
+  M-020:
+    text: “I have no time for development”
+    antithesis: “‘No time’ reflects what you prioritize now. It is not an objective fact. Things will never settle down on their own”
+    transition: 1→2
+    diagnostic: Says “I will start when things settle down” for months. Has no protected slot in the calendar
+  M-021:
+    text: “Development means making sacrifices and giving up things I enjoy”
+    antithesis: “Development is a way of life, not a heroic feat. Spread about 10 hours across all seven days to give it daily attention, rather than forcing yourself through five two-hour sessions”
+    transition: 1→2
+    diagnostic: Says “I have to give up my weekends.” Quits after 2–3 weeks. Feels guilty about resting
+  M-022:
+    text: “I am lazy / I lack motivation / I have no discipline”
+    antithesis: '“That is the language of psychology. In engineering terms: ‘no protected slot’ / ‘no link between the task and a dissatisfaction’ / ‘no infrastructure’”'
+    transition: 1→2
+    diagnostic: 'Describes problems in terms of character: “weak,” “unmotivated.” Does not look for a systemic solution'
+  M-023:
+    text: “A mistake is a reason to punish myself”
+    antithesis: “Mistake → hypothesis → correction → praise for making the correction. Self-criticism drains cognitive resources without producing a work product”
+    transition: 2→3
+    diagnostic: Replays a mistake for hours. Cannot name three things they accomplished that day. Proudly says “I am my own harshest critic”
+  M-024:
+    text: “I am ashamed to show unfinished work”
+    antithesis: “Shame keeps work mediocre. Every time you show someone an unfinished draft, you create another chance to improve it”
+    transition: 2→3
+    diagnostic: Does not publish, speak in public, or show work in progress. Says “I will show it when it is ready,” but it is never ready
+  M-025:
+    text: “I have to be perfect before I start”
+    antithesis: “Iteration matters more than perfection. An imperfect work product out in the world > a perfect plan in your head”
+    transition: 2→3
+    diagnostic: Refines the plan endlessly. Does not start the project. Feels “not ready yet”
+  M-026:
+    text: “If I cannot do it perfectly, it is better not to do it at all”
+    antithesis: “A minimum viable standard beats perfection. Architecture keeps entropy in check, not heroics”
+    transition: 2→3
+    diagnostic: Makes a heroic effort to clean up once a month → chaos returns after three days. Or gives up on keeping things in order altogether
+  M-027:
+    text: “Turning things over in my head is thinking”
+    antithesis: “If you do not write it down, it is rumination, not thinking. Thinking is a linear process that yields a work product. Rumination goes in circles and yields nothing”
+    transition: 2→3
+    diagnostic: Says “I think about it a lot” but writes nothing down. Goes over the same topic for weeks without reaching a decision
+  M-028:
+    text: “Insight = change. Now that I understand, I will change”
+    antithesis: “Without a regular rhythm, insight is a burst of emotion that fades in 3–7 days. Change = a protected slot + a small advance each week”
+    transition: 2→3
+    diagnostic: 'Cycle: insight → enthusiasm → 2–3 days of intense work → a complete stop → the next insight'
+  M-029:
+    text: “I will do it someday. Now is not the time”
+    antithesis: “‘Later’ = ‘never.’ An intention without a date and a time slot is a wish, not a plan”
+    transition: 1→2
+    diagnostic: The “someday” list keeps growing. None of its items lead to action for more than three months
+  M-030:
+    text: “I am too old / It is too late to change anything”
+    antithesis: “Mental aging is cognitive, not physical. It starts when old knowledge becomes obsolete faster than new knowledge comes in”
+    transition: 3→4
+    diagnostic: Says “It is too late at my age.” Does not read, learn, or explore
+  M-031:
+    text: “I will tackle the important things this evening”
+    antithesis: “Do important work in the morning, when your cognitive resources are at their peak. Save the evening for lighter tasks and intentionally chosen leisure”
+    transition: 2→3
+    diagnostic: Regularly falls short of their evening plans. Feels guilty in the morning. Repeats the pattern more than three times a week
+  M-046:
+    text: “I do not know enough yet to do a great job on this project”
+    antithesis: “I will show the first useful result and use feedback to find out what I still need to learn”
+    transition: 1→2
+    diagnostic: Chooses to study again even though they can already show a small, usable result to the intended recipient. If they say they lack knowledge, find out what action depends on it and what evidence would confirm that dependency
+  M-047:
+    text: “No need to change how I work. It already works”
+    antithesis: “A waterfall approach is safe while tasks are simple. At the next level of complexity, the old approach breaks down. You need iterations, feedback, and smaller tasks”
+    transition: 1→2
+    diagnostic: Uses the same approach for tasks of different complexity. Plans “everything up front” and does not test intermediate results. Projects stall
+  M-048:
+    text: “Being busy = being productive”
+    antithesis: “When you mistake routine for stability, your life gradually narrows. Being busy without creating work products is motion without progress”
+    transition: 1→2
+    diagnostic: Stays busy but cannot name three work products from the past week. Has tasks but no projects. Runs on autopilot
+  M-123:
+    text: “I like it, but I do not feel drawn to do it. I must not like it anymore”
+    antithesis: “‘Liking’ and ‘wanting’ involve different brain circuits (Berridge). You can genuinely enjoy an activity without feeling the urge to start. The wanting circuit is quiet, but that says nothing about whether you enjoy the activity. Adjust the trigger (time, place, ritual), not the feeling”
+    transition: 1→2
+    diagnostic: Says “I probably do not like it anymore,” but admits enjoying it the last time they did it
+  M-124:
+    text: “I stopped wanting to do it in the moment, so I must have had a good reason to change my mind”
+    antithesis: “We systematically judge the same decision differently in a ‘cold’ state (calm in the evening) and a ‘hot’ state (in the moment of temptation) (Loewenstein). Reconsidering in a hot state gives you a more biased view, not a more honest one. Set things up in advance so you do not have to choose in the moment. For example, put your running shoes by the bed”
+    transition: 2→3
+    diagnostic: Regularly reverses evening decisions the next morning or in the moment. Calls this “seeing things more clearly”
+  M-125:
+    text: “I forgot, so I must not have really wanted to do it”
+    antithesis: “An event-based reminder (‘read after the kettle boils’) is more reliable than a time-based reminder (‘read at eight’). The brain picks up environmental cues more readily than clock times (Einstein & McDaniel, prospective memory). Forgetting is about the reminder cue, not willpower”
+    transition: 2→3
+    diagnostic: Blames themselves for being forgetful instead of checking whether an event cues the intended action
+  M-126:
+    text: “A promise is reliable even if no one else knows about it”
+    antithesis: '“Self-imposed deadlines work less well than external ones. We consistently underestimate how much slack we will give ourselves (Ariely & Wertenbroch). Build in accountability ahead of time: tell a partner, post in a chat, or put something at stake”'
+    transition: 2→3
+    diagnostic: Keeps goals and deadlines in their head or in a private note. Does not tell anyone the date
+  M-127:
+    text: “I have practiced for years. Mastery will come on its own”
+    antithesis: '“Without purposeful practice that targets a specific weakness and gives immediate feedback, a skill can plateau indefinitely (Ericsson). A meta-analysis qualifies the claim: deliberate practice accounts for about 12% of the variation in performance (Macnamara). It matters, but it is not the only factor”'
+    transition: 3→4
+    diagnostic: Practices regularly, but results do not change for years. Cannot name a specific weakness they are currently working on
+  M-128:
+    text: “There is one right way to read, whatever the task”
+    antithesis: “Choose the method based on the input and the work product (VDV), not on an absolute ranking of methods. Speed reading works when the material is simple and you need a quick overview. It does not work for complex knowledge”
+    transition: 2→3
+    diagnostic: Argues that speed reading or slow reading is “better” without considering the task
+  M-032:
+    text: “My environment is a given. I cannot change it”
+    antithesis: “You can design your environment. It is not a constant. You are the average of the five people closest to you”
+    transition: 1→2
+    diagnostic: Mirrors the goals, values, and behavior of their closest circle. Cannot name three beliefs of their own that differ from those of the people around them
+  M-033:
+    text: “Everyone around me does this, so it must be right”
+    antithesis: “Social proof is not an argument. Check your beliefs against the state of the art, not what is popular”
+    transition: 1→2
+    diagnostic: Makes decisions “like everyone else” about career, purchases, and lifestyle. Does not check where their beliefs come from
+  M-034:
+    text: “I am my role”
+    antithesis: “I am an agent who performs many roles. I can switch roles. Criticism of my performance in a role is not criticism of me as a person”
+    transition: 2→3
+    diagnostic: Takes feedback on their work as a personal attack. Cannot switch between roles. Asks “If I am not a manager, who am I?”
+  M-035:
+    text: “Success = money and job title”
+    antithesis: “Overall success means building one of the best systems in at least one area and doing reasonably well in all the others”
+    transition: 3→4
+    diagnostic: 'Measures life by a single metric: salary, job title, or follower count. Neglects health, family, and relationships'
+  M-036:
+    text: “Life will be easy once I get rich”
+    antithesis: “Money changes the kinds of problems you face. It does not eliminate them. Without mastery in how you live, the time you free up goes to quick pleasures”
+    transition: 1→2
+    diagnostic: Their strategy is “Make money first, live later.” Has no current practices for leisure or for investing time
+  M-037:
+    text: “I am weak. Help me” (victim stance)
+    antithesis: “Agency is the ability to see opportunities and act. You can reframe a problem as a task”
+    transition: 1→2
+    diagnostic: Describes themselves as a victim of circumstances. Expects others to provide solutions. Does not formulate hypotheses
+  M-038:
+    text: “My career comes first. Everything else can wait”
+    antithesis: “‘I will fix it later’ does not work. The areas you neglect undermine the very thing you sacrifice everything else for”
+    transition: 3→4
+    diagnostic: Says “I have no time for family or health. I am building a company.” Has broken relationships and chronic illness
+  M-039:
+    text: “I do not need teachers. I will figure it out myself”
+    antithesis: “Master → learner → master is a natural cycle. Giving up a learning environment makes growth three to five times slower”
+    transition: 3→4
+    diagnostic: Does not ask for help or join learning communities. Repeats the same mistakes for years
+  M-049:
+    text: “I have nothing to teach other people”
+    antithesis: “Mastery stalls when you do not pass it on. Mentoring is not an optional extra. It is part of how you keep growing”
+    transition: 3→4
+    diagnostic: Has experience but does not share it. Does not write posts or speak in public. Asks “Who would care?”
+  M-050:
+    text: “Teaching means telling people everything I know”
+    antithesis: “Use Mentoring through Case Review rather than lecturing. Pass on how to learn the material, not just the material itself”
+    transition: 3→4
+    diagnostic: Tries to “explain everything at once.” Gets discouraged when the learner does not change. Stops trying
+  M-120:
+    text: “You cannot teach a new way of thinking. Either it clicks with someone or there is no point explaining it”
+    antithesis: “Influence people through results, not preaching. People notice when you consistently get better results faster. Look beyond one team for like-minded people to work with rather than trying to convert those who disagree”
+    transition: 3→4
+    diagnostic: Tried to “explain the ideas” to colleagues. When that failed, concluded “There is no point.” Measures influence by whether colleagues accept the terminology, not by results
+  M-129:
+    text: “Competencies do not advance your career. Office politics and going along with others do”
+    antithesis: “Resistance to change is not a wall. It signals a gap in systems thinking. Systems operators advance by delivering results and influencing their environment, not just by going along with others”
+    transition: 3→4
+    diagnostic: Blames career stagnation entirely on office politics and colleagues who go along with others. Cannot say what they might change about how they take initiative
+  M-040:
+    text: “Sleep is for the weak. I will sleep once I reach my goal”
+    antithesis: “Sleep is the foundation of all practices. Without a consistent 7–8 hours of sleep, all other methods work at 30–50% of their potential”
+    transition: 1→2
+    diagnostic: Goes to bed at different times. Sleeps 5–6 hours and catches up on weekends. Feels chronically tired
+  M-041:
+    text: “Rest is a waste of time”
+    antithesis: “Recovery is a necessary phase for adaptation. Training without recovery leads to overtraining and declining performance”
+    transition: 2→3
+    diagnostic: Cannot relax. Feels guilty about resting. Works seven days a week. Productivity falls
+  M-042:
+    text: “I can just zone out in my free time”
+    antithesis: '“When passive leisure is the default, it starts to crowd out other activities: you create less → you lose your taste for creating → easy pleasures become more appealing”'
+    transition: 1→2
+    diagnostic: Spends free time scrolling, watching series, or playing games. Has no hobbies or active leisure. A dream stays in the background
+  M-043:
+    text: “Burnout is the normal price of success”
+    antithesis: “Burnout reflects a gap between agency and mastery. Big ambitions + low mastery = chronic stress”
+    transition: 3→4
+    diagnostic: Goes through cycles of heroic starts → burnout → recovery → another heroic start. Repeats the cycle for years
+  M-044:
+    text: “My body can wait. My mind matters more right now”
+    antithesis: “The body is the platform that intelligence runs on. When the platform deteriorates, computing power declines”
+    transition: 2→3
+    diagnostic: Gets no physical activity. Feels chronically tired. Cognitive performance declines
+  M-045:
+    text: “Life should be easy”
+    antithesis: “Ease does not mean having no problems. It means knowing what to do. When you know what you are doing and why, even difficult work feels easy”
+    transition: 1→2
+    diagnostic: Faces the same unresolved problems month after month. Chooses easy tasks and puts off important ones
+  M-053:
+    text: “Nothing interests me anymore. I have tried everything”
+    antithesis: “Your sensitivity to novelty fades if you do not exercise it. Fewer things resonate with you because you expose yourself to less variety, not because the world is boring”
+    transition: 3→4
+    diagnostic: Spends leisure time the same way despite the variety of options. Has not tried a new hobby in over a year. Says “I have seen it all”
+  M-054:
+    text: “I get enough rest. Work just wears me out”
+    antithesis: '“Passive leisure restores physical energy, not mental energy. New experiences are a stream of their own: without them, life feels monotonous even when you get enough sleep”'
+    transition: 3→4
+    diagnostic: Gets enough sleep, but life feels “gray.” Cannot recall anything memorable from the past month. A vacation does not help. After three days, it feels as though they never took a break
+  M-055:
+    text: “By evening, all I have energy for is the couch”
+    antithesis: “Willpower predictably runs low by evening. Plan your leisure in the morning rather than deciding in the evening. Otherwise, autopilot will pick the couch”
+    transition: 3→4
+    diagnostic: Plans an active evening but spends it passively. Repeats the pattern more than three times a week. Feels guilty in the morning
+  M-056:
+    text: “Rest is just not working”
+    antithesis: '“Like work, leisure is an activity with methods, roles, and work products. Organizing leisure takes practice: choose your practices, track how well you follow through, and shape the experiences you want to have. Become a professional at leisure”'
+    transition: 0→1
+    diagnostic: 'Cannot name a single active leisure practice. “I just need some time away from my coworkers.” After the weekend: “I took time off, but I do not feel rested.”'
+  M-057:
+    text: “Leisure does not need planning. It should be spontaneous.”
+    antithesis: '“Active leisure takes initiative: prepare, book, and coordinate. Without a plan, passive defaults win: phones, TV, and scrolling. Planning leisure protects new experiences from autopilot.”'
+    transition: 1→2
+    diagnostic: The calendar has no leisure events. Whatever comes along fills the free time. “Leisure should be spontaneous, not planned.”
+  M-058:
+    text: “I will hold out until my vacation. Then I will get some real rest.”
+    antithesis: '“Leisure across scales means experiences on EVERY scale: minutes for a break, hours for a walk, days for an outing, weeks for a trip, and a year for an adventure. Do not leave any scale empty. This is a systematic safeguard against fatigue.”'
+    transition: 1→2
+    diagnostic: An annual vacation is the only leisure practice. Chronic fatigue sets in between vacations. “Three months until my vacation. I can hold out.”
+  M-059:
+    text: “Set an alarm for the morning, not the evening.”
+    antithesis: “You do not need to get up early. You need to go to bed on time. Set an alarm for 10 p.m. to remind you to go to bed. Wake up without an alarm. Morning productivity comes from an evening routine, not from forcing yourself out of bed.”
+    transition: 0→1
+    diagnostic: Sets the alarm for 6 a.m. and goes to bed “whenever I can.” Sleeps 5–6 hours. Makes up for it with coffee. Takes pride in “getting up early” despite chronic fatigue.
+  M-060:
+    text: “If I plan everything, I will lose all spontaneity in life.”
+    antithesis: “A routine FREES UP attention. Routine actions like brushing your teeth take little effort. Structure gives spontaneity room within clear boundaries. Set the time slots and leave what you do in them open.”
+    transition: 2→3
+    diagnostic: 'Starts planning leisure but gives up: “I feel like a robot.” Feels guilty about deviating from the plan. Leisure feels like “one more task.”'
+  M-061:
+    text: “I just need to pull myself together and push through.”
+    antithesis: “Recovery is the adaptation phase. Training without recovery depletes capacity instead of building it. Counter entropy through architecture—routines and standards—not through willpower.”
+    transition: 1→2
+    diagnostic: “I just need to try harder.” Still feels chronically tired after sleep. Productivity falls as effort increases.
+  M-062:
+    text: “Life is fine as it is. Why change what I do in my free time?”
+    antithesis: '“Autopilot gives no crisis signal. You can spend a decade in this mode. Nothing goes badly enough to sound an alarm, but life keeps passing you by. Test: Name something you CREATED, not just maintained, in the past six months.”'
+    transition: 0→1
+    diagnostic: Drifts instead of shaping their own life. Reacts to whatever comes up. Repeats “Now is not the time” for months. Creates no artifacts in a year.
+  M-063:
+    text: “I am not a creative person. My roles at work are enough for me.”
+    antithesis: “The more roles you perform and the more varied they are, the more interesting life becomes. Roles outside work are easier to learn. Each new role brings new experiences and social connections. Performing only work roles gets boring.”
+    transition: 1→2
+    diagnostic: Performs only work roles. No hobbies, sports, or creative practices. “I have no time for it, and I am not interested.”
+  M-064:
+    text: “I get enough sleep and exercise, but life still feels dull.”
+    antithesis: '“The two leisure substreams operate on different scales. Energy works on the scale of minutes and days: sleep, breaks, and movement. Experiences work on the scale of weeks and years: outings, travel, new roles, and things to try at least once. Without experiences, a rested body has nothing to put that energy into.”'
+    transition: 2→3
+    diagnostic: Keeps a regular routine, exercises, and sleeps 7–8 hours. But more than a month goes by without a new experience, a trip, or an adventure. “Everything is fine, but nothing is interesting.”
+  M-068:
+    text: “I have Claude or ChatGPT, so I have IWE.”
+    antithesis: “A chat loses context; IWE accumulates it. An assistant waits for a command; IWE offers structure. A database stores information as is; IWE transforms it. A set of functions is not an environment.”
+    transition: 2→3
+    diagnostic: Uses the bot for one-off requests. Context disappears between sessions.
+  M-069:
+    text: “The tool solves the problem. Pick it up, do the job, get the result.”
+    antithesis: “With a tool, you do the job and get a result. With an environment, you do the work and the system grows. The effect is nonlinear because context accumulates.”
+    transition: 2→3
+    diagnostic: Does not accumulate context. Starts from scratch every time.
+  M-070:
+    text: “An IWE crash is a technical failure.”
+    antithesis: “The IWE machine is not malicious; it is powerful. A crash happens when the pilot loses focus. Without a culture of good driving, that power is destructive.”
+    transition: 3→4
+    diagnostic: Blames the tool after a failure instead of examining their own stop list.
+  M-071:
+    text: '“Google Drive + Notion + ChatGPT: that is my environment.”'
+    antithesis: “That is a collection of rented compartments. The BYOB principle starts with what a provider cannot shut down tomorrow. That is the foundation of an IWE perimeter you fully control.”
+    transition: 2→3
+    diagnostic: Keeps all data with providers and has no copy of their own.
+  M-072:
+    text: “The provider surely has a backup.”
+    antithesis: “The cloud provider protects itself, not you. Backing up is your method, not someone else's service. Follow the 3-2-1 rule.”
+    transition: 2→3
+    diagnostic: Has no backups of their own and relies on the provider.
+  M-073:
+    text: “The IWE machine is just a pilot plus a tool.”
+    antithesis: '“A race car is more than a pilot plus a machine. The combination creates a new capability. Without a pilot, the machine runs on autopilot: it moves, but it does not know where to go.”'
+    transition: 3→4
+    diagnostic: Uses AI as a calculator, not as part of an IWE perimeter.
+  M-074:
+    text: “A Pack is just documentation.”
+    antithesis: '“The Pack is the constitution: it says what we do NOT do. DS is the law: it says how we work today. A conflict between the Pack and DS signals drift.”'
+    transition: 3→4
+    diagnostic: Edits the Pack like a set of notes instead of treating it as a source of truth.
+  M-075:
+    text: “Tool choice is neutral.”
+    antithesis: “Choosing an environment means choosing a culture, even if you go with the defaults. VS Code, Git, and your issue tracker all encourage particular habits.”
+    transition: 2→3
+    diagnostic: Picks tools without a clear rationale and leaves habits to chance.
+  M-076:
+    text: “Claude Code will do everything on its own.”
+    antithesis: '“Without MCP, the agent is a theorist: it can suggest a change but cannot commit it. MCP lets the agent act as a practitioner within your IWE perimeter.”'
+    transition: 3→4
+    diagnostic: The agent gives advice but takes no action in the system.
+  M-077:
+    text: “Once you set it up, leave it alone.”
+    antithesis: “The IWE machine does not run exactly as intended. It veers a little today, and a month later you are somewhere else. Drift happens. The question is how quickly you detect it, not how to prevent it altogether.”
+    transition: 3→4
+    diagnostic: Has not checked the Pack against practice in six months.
+  M-078:
+    text: “An audit is a one-off event.”
+    antithesis: “Maintenance is a 15-minute weekly habit, not a quarterly scramble. Check once a quarter and you find 10 problems without fixing them. Check weekly and you can fix one in five minutes.”
+    transition: 2→3
+    diagnostic: Audits the environment once a quarter or not at all.
+  M-079:
+    text: “The knowledge base is the Pack.”
+    antithesis: '“A knowledge base is a dump: hundreds of results. A Pack helps you navigate: find the concept in a minute. In a knowledge base you search; in a Pack you find.”'
+    transition: 2→3
+    diagnostic: Piles up notes without building an ontology.
+  M-080:
+    text: “The method works. Its foundations do not matter.”
+    antithesis: “Methods without foundations work until the first exception. The ZP–SPF–FPF–Pack–DS hierarchy makes them resilient.”
+    transition: 3→4
+    diagnostic: The method breaks when the context changes.
+  M-081:
+    text: “The structure of a Pack is packaging, not substance.”
+    antithesis: “The structure of a Pack is load-bearing. Leave a gap in one wall and the whole structure shifts, even while it seems to work.”
+    transition: 3→4
+    diagnostic: Some sections of the Pack have much more content than others.
+  M-082:
+    text: “Ontological clarity is bureaucracy.”
+    antithesis: “It is not bureaucracy. It keeps thinking clear. Give each concept one definition and one place. Do not mix up terms like ‘focus’ and ‘concentration.’”
+    transition: 3→4
+    diagnostic: Homonyms create confusion when nothing distinguishes their meanings.
+  M-083:
+    text: “The meeting minutes are enough.”
+    antithesis: “Minutes record WHAT people said. An ADR records WHY they made the decision. In three months, the minutes cannot tell you why, but the ADR can.”
+    transition: 3→4
+    diagnostic: Records decisions without reasons. The same arguments recur.
+  M-084:
+    text: “The model matters more than the role. I will pick the smartest one.”
+    antithesis: “The role matters more than the model. A weak model in the navigator role beats an excellent model with no navigator role.”
+    transition: 3→4
+    diagnostic: Gives the agent a task without a role or context.
+  M-085:
+    text: “The more context the agent gets, the more accurate it is.”
+    antithesis: “Excess context is noise. An agent that sees everything can mix things up and apply a comment from one task to another.”
+    transition: 3→4
+    diagnostic: One agent holds the entire project in context, and its outputs become vague.
+  M-086:
+    text: “The agent does not make mistakes. I will accept the output as is.”
+    antithesis: “Accepting an artifact without checking it is careless. An error costs ten times as much to fix once the artifact is in use as it does during creation.”
+    transition: 2→3
+    diagnostic: Commits the agent's output without a review.
+  M-087:
+    text: “Work Rhythm (ORZ) is bureaucracy.”
+    antithesis: “ORZ is an investment. Spend 10 minutes on architecture and save an hour of chaos, including 30 minutes of context switching and the toll of background anxiety.”
+    transition: 1→2
+    diagnostic: Starts a task without Opening and loses context.
+  M-088:
+    text: “A to-do list is a plan.”
+    antithesis: “If you cannot explain how a task moves you toward a goal, it is an activity, not a task. It takes time without moving you forward.”
+    transition: 2→3
+    diagnostic: Keeps a long list with no link to a goal.
+  M-089:
+    text: “I trust my intuition. I will start right away.”
+    antithesis: “The emergency brake is not about slowing down. It is about getting pointed in the right direction. A five-second check saves 50 minutes of rework.”
+    transition: 2→3
+    diagnostic: Rushes into the task without a pre-action gate.
+  M-090:
+    text: “I will remember. It is obvious.”
+    antithesis: “‘I will remember’ is not a strategy. What seems obvious now does not seem obvious in a week. You forget 70% in 24 hours.”
+    transition: 2→3
+    diagnostic: Does not record decisions and has to make them again a week later.
+  M-091:
+    text: “Time is money. AI saves time.”
+    antithesis: “You pay in skills, not money. Every thinking step you skip is one you can lose the ability to perform. (Distinction between P-003 and P-025)”
+    transition: 3→4
+    diagnostic: Delegates thinking, and the skill atrophies.
+  M-092:
+    text: “Maintenance takes me away from work.”
+    antithesis: “Maintenance is part of the work. Just as a car needs oil changes, IWE needs regular audits.”
+    transition: 2→3
+    diagnostic: Rituals lapse, and clutter builds up in the environment.
+  M-093:
+    text: “Multi-session work is multitasking, and multitasking is harmful.”
+    antithesis: '“Multi-session work multiplies usable time through planned alternation. Multitasking burns time: two switches an hour can waste 40–60 minutes.”'
+    transition: 3→4
+    diagnostic: Either focuses on a single work product or jumps chaotically between them.
+  M-094:
+    text: “Unfinished work does not get in the way. I keep it in my head.”
+    antithesis: '“The Zeigarnik effect: an unfinished task occupies working memory even when you are not working on it. Record everything you need for carry-over and free up your mind.”'
+    transition: 2→3
+    diagnostic: Keeps about a dozen open loops in their head.
+  M-095:
+    text: “One model for everything.”
+    antithesis: “Using one model for everything is like driving a race car to buy bread. Match the model to the task.”
+    transition: 3→4
+    diagnostic: Uses an expensive model for trivial tasks.
+  M-096:
+    text: “A messy desk is a sign of a creative person.”
+    antithesis: '“Chaos creates unmanaged overhead. Creativity needs order: a mind free to think, not one keeping track of 10 unfinished tasks.”'
+    transition: 2→3
+    diagnostic: Uses “creativity” to justify disorganized files and tasks.
+  M-097:
+    text: “Driving someone else's race car well is the pinnacle.”
+    antithesis: “Driving (M2) is a skill. Building a race car others can drive (M5) is creation. Driver and architect are different professions.”
+    transition: 4→5
+    diagnostic: Uses what others build but creates nothing for others.
+  M-098:
+    text: “If my skills start to decline, I will notice.”
+    antithesis: '“Four quiet signs show that AI is replacing your thinking: ‘I have no time,’ ‘the agent is usually right,’ ‘my idea is not ready,’ and ‘there is no point without AI.’ Together, they signal a loss of autonomy.”'
+    transition: 3→4
+    diagnostic: Each sign seems reasonable on its own.
+  M-099:
+    text: “Effort and intentions count as contribution.”
+    antithesis: “Effort is input. Contribution is output that passes validation. Agents can generate endless ‘work’ with no impact.”
+    transition: 3→4
+    diagnostic: Says “I did a lot” but has no verifiable result.
+  M-100:
+    text: “The Pack is the source of truth.”
+    antithesis: '“The Pack records thinking: facts, hypotheses, and guesses can sit side by side. Without an epistemic status for each claim, it becomes a hall of mirrors.”'
+    transition: 4→5
+    diagnostic: Claims in the Pack carry no indication of how well supported they are.
+  M-101:
+    text: “The Pack is a knowledge warehouse.”
+    antithesis: '“The Pack is a production line: input → processing → integration → output. The brain forgets to make room. The Pack needs to forget, too.”'
+    transition: 3→4
+    diagnostic: Obsolete material stays, and the warehouse fills with clutter.
+  M-102:
+    text: “I can tell on my own when something is going wrong.”
+    antithesis: '“Recency and confirmation bias distort self-assessment. The IWE machine gives the pilot an outside view without those biases: the attestor counts bh, and the diagnostician measures cp.”'
+    transition: 3→4
+    diagnostic: 'Dismisses reports: “I know my work.”'
+  M-103:
+    text: “If I deviate from the Pack, I must be wrong.”
+    antithesis: '“A deviation is not a moral failing. It calls for a source-of-truth decision: update the Pack or change the practice. Forcing everything back into line with the Pack stifles evolving practice.”'
+    transition: 3→4
+    diagnostic: Treats the Pack as a museum piece and suppresses changes in practice.
+  M-104:
+    text: “Every document is a special case. Templates are stifling.”
+    antithesis: “A document family frees you up rather than limiting you. When the form is set, you can focus your thinking on the content.”
+    transition: 2→3
+    diagnostic: Starts every document from scratch, making navigation harder.
+  M-105:
+    text: “The new model is better. Let us connect it right away.”
+    antithesis: “‘Better’ hides a different set of constraints. Connecting a model without IntegrationGate is like hiring without an interview. The gate protects your investment.”
+    transition: 3→4
+    diagnostic: Connects an agent without checking its role or IWE perimeter.
+  M-106:
+    text: “Kimi is a cheap substitute for Claude.”
+    antithesis: “Kimi is not a substitute. It is a tool with different characteristics that you connect as an agent with a role and context. Ask which agent fits the role, not which one is smarter.”
+    transition: 3→4
+    diagnostic: Sorts agents into “smart” and “dumb.”
+  M-107:
+    text: “One agent can handle everything.”
+    antithesis: '“One agent loses context as it switches tasks. Multiple agents act as a multiplier: one does the work, another prepares context, and a third checks the result.”'
+    transition: 3→4
+    diagnostic: Runs everything sequentially through one agent.
+  M-108:
+    text: “There are 24 hours in a day. The multiplier is just marketing.”
+    antithesis: “While one work product is on hold, work on another. Two work products that take two hours apiece, completed in two hours of clock time, give a 2× multiplier. This measures rhythm, not effort.”
+    transition: 3→4
+    diagnostic: Counts only clock time.
+  M-109:
+    text: “The more tasks I put in the plan, the more I get done.”
+    antithesis: “With 1–2 tasks, there is little parallelism. With 5 or more, switching eats up the gains. The sweet spot is 2–4 work products of different kinds.”
+    transition: 2→3
+    diagnostic: Plans seven or more tasks and completes two.
+  M-110:
+    text: “A true professional finishes the job, no matter how long it takes.”
+    antithesis: “Pushing through at all costs often leads to burnout. When bh.stb drops below the threshold, quality falls exponentially. A stop list protects you from trying to be a hero.”
+    transition: 3→4
+    diagnostic: Keeps working on a work product past its stop criteria, and quality drops.
+  M-111:
+    text: “Protocols are bureaucracy. I already know what to do.”
+    antithesis: “An instruction guides action. A protocol guides attention. A good protocol sets boundaries for decisions so you do not have to recall the obvious.”
+    transition: 3→4
+    diagnostic: Has to recall how to do it every time.
+  M-112:
+    text: “The agent can only do what it already knows. I will wait for the developers.”
+    antithesis: “MCP connects external tools. The agent stays the same, but the IWE perimeter expands. The right MCP tools turn a generalist into a specialist for your task.”
+    transition: 3→4
+    diagnostic: Waits for features instead of designing the IWE perimeter.
+  M-113:
+    text: “The agent is smart. It will figure it out. Why spell out the task?”
+    antithesis: “Half the quality of the answer comes from how you design the context (Write/Select/Compress/Isolate), not from the model. The agent does not remember your priorities on its own.”
+    transition: 3→4
+    diagnostic: Throws in a half-formed question and gets noise back.
+  M-114:
+    text: “The more changes I make, the faster I grow.”
+    antithesis: “Evolution means keeping what works, removing what does not, and making at most one change per period. Otherwise, you cannot tell what caused the result.”
+    transition: 3→4
+    diagnostic: Changes five things at once and destabilizes the system.
+  M-115:
+    text: “After a crash, the main thing is to get back to work quickly.”
+    antithesis: “If you do not record a crash, you do not learn from it. Recovery means fixing the problem, understanding why it happened, and preventing it from happening again.”
+    transition: 3→4
+    diagnostic: The same crash recurs for the same reason.
+  M-116:
+    text: “I pay attention. Detectors are for people who do not.”
+    antithesis: '“Attention is limited. You cannot do the work, monitor your state, and track drift all at once. A detector extends your attention: the IWE machine does not get tired.”'
+    transition: 3→4
+    diagnostic: Misses trends that only show up in the data.
+  M-117:
+    text: “I know where I am going. I do not need a navigator.”
+    antithesis: '“Knowing the goal gives you one coordinate. A guide answers three questions: Where am I? What is the next step? Am I still on course? Without that guidance, the IWE machine just helps you get lost faster.”'
+    transition: 3→4
+    diagnostic: Moves quickly in the wrong direction as the goal drifts.
+  M-118:
+    text: “It works. Leave it alone. Why dig into why it works?”
+    antithesis: “‘It works’ is not enough. It can work by chance and fail next time. Or it can work locally despite violating principles and fail disastrously at scale. Trace why it works so you can learn.”
+    transition: 3→4
+    diagnostic: Does not check why the solution worked.
+  M-130:
+    text: “On the first pass, the auditor tends to take a plausible explanation by analogy as a verified fact without checking it against the data.”
+    antithesis: “Check the explanation against the data before closing the item. Plausible does not mean verified.”
+    transition: ?→?
+    diagnostic: The initial audit incorrectly marked F5 as passing for 10 CF Workers. The reasoning was “They use wrangler, so they must have CI...” No one checked.
+  M-131:
+    text: “The auditor tends to check every item in list order instead of prioritizing by risk, even when hindsight shows that a risk-first approach would have been more efficient.”
+    antithesis: “Before the audit, rank items by risk and start with the highest-risk items. Do not just go down the list.”
+    transition: ?→?
+    diagnostic: In hindsight, approach A (list order) cost more than approach B (risk-first order).
+  M-132:
+    text: “People avoid setting ambitious goals because they fear losing. They think in terms of a finite game, even though life is an infinite game.”
+    antithesis: “Frame the goal as part of an infinite game. What matters is not winning once but staying in the game.”
+    transition: ?→?
+    diagnostic: “We are afraid to set ambitious goals because we are used to finite games.”
+  M-133:
+    text: “People try to change in one big leap instead of letting small changes build up and sink in.”
+    antithesis: See P-056.
+    transition: ?→?
+    diagnostic: “Most people try to change in one big leap... What works is letting small changes sink in.”
+  M-134:
+    text: '“People start relying on willpower instead of flow when one of three elements of work is missing: direction, skills, or resources.”'
+    antithesis: “Before you lean on willpower, check whether you have direction, skills, and resources.”
+    transition: ?→?
+    diagnostic: “If even one element is missing, willpower takes the place of flow.”
+  M-135:
+    text: “When AI devalues their skills, professionals aged 30–55 fall into ‘rational waiting.’ They put off investing in development and wait for the market to tell them which skills they need.”
+    antithesis: “Invest in development now. Do not wait for the market to show you the ‘right’ skills. That signal comes too late.”
+    transition: ?→?
+    diagnostic: “‘Let us wait until the market shows us...’ Rational waiting is an invisible trap.”
+  M-136:
+    text: “When people aged 18–30 face widespread rejection as they enter the job market, they fall into choice paralysis. They do not give up on learning, but they cannot decide what to learn.”
+    antithesis: “Use a reversible experiment to choose a direction instead of waiting for a guarantee of success. A trial is better than paralysis.”
+    transition: ?→?
+    diagnostic: “People have not given up on learning. They are stuck in choice paralysis.”
+  M-137:
+    text: “When people assess their own personality model, they mistake a self-assessment filtered through that same model for objective validation. The reasoning is circular.”
+    antithesis: See P-058.
+    transition: ?→?
+    diagnostic: “The author's self-assessment... that is circular reasoning, not validation.”
+  M-138:
+    text: “People avoid a task they see as threatening when they do not believe they can handle it (Bandura's self-efficacy).”
+    antithesis: “Break down the task that feels threatening. Start with a step you are sure you can handle.”
+    transition: ?→?
+    diagnostic: Doubt about one's ability to handle the task triggers avoidance.
+  M-139:
+    text: “A skill you learn only because someone else expects it falls apart when external pressure goes away (Deci and Ryan's self-determination theory).”
+    antithesis: “Find your own reason to use the skill BEFORE the external pressure goes away.”
+    transition: ?→?
+    diagnostic: A skill learned to meet someone else's requirement falls apart as soon as oversight ends.
+  M-140:
+    text: “A goal intention does not work without an implementation intention (Gollwitzer).”
+    antithesis: '“Do not just state the goal. Make a plan: ‘When X happens, I will do Y.’”'
+    transition: ?→?
+    diagnostic: A review of 94 studies (Gollwitzer and Sheeran, 2006) finds that people are less likely to reach a goal without an implementation intention.
+  M-141:
+    text: '“At peak enthusiasm, people take on more than they can handle (Fogg: motivation × ability × trigger).”'
+    antithesis: “At peak enthusiasm, take on a task SMALLER than you think you can handle. Enthusiasm fades; your ability remains.”
+    transition: ?→?
+    diagnostic: A surge of motivation leads to a workload the person cannot sustain once the enthusiasm fades.
+  M-142:
+    text: “People do not use a skill consistently unless the action is part of their routine (Wood et al.).”
+    antithesis: “Build the new skill into an existing routine, after X or before Y, instead of relying on a separate act of willpower.”
+    transition: ?→?
+    diagnostic: People do not use skills consistently unless they anchor them in an existing daily routine.
+  M-143:
+    text: “A repeated action becomes less enjoyable as skill increases (hedonic adaptation, Frederick and Loewenstein).”
+    antithesis: “As your mastery grows, deliberately change the difficulty or form of the practice to keep it enjoyable.”
+    transition: ?→?
+    diagnostic: The practice becomes less enjoyable because the person adapts to its difficulty, not because they no longer like it.
+  M-144:
+    text: “When people get stuck in their development, they assume something is wrong with them or that they lack willpower. They do not check the why → what → how loop.”
+    antithesis: See P-060.
+    transition: ?→?
+    diagnostic: “Getting stuck usually means the loop breaks somewhere, not that you lack willpower.”
+  M-145:
+    text: “When learners first encounter a complex topic, they take the difficulty they feel as a sign that they are not smart or capable enough.”
+    antithesis: “Difficulty signals that the topic is new, not that you lack ability.”
+    transition: ?→?
+    diagnostic: “If it is hard, it is not for me.” The learner jumps to this conclusion on the first encounter without testing it.
+  M-146:
+    text: “The learner believes that pursuing self-development means giving up a full life.”
+    antithesis: “Development is part of a full life, not a sacrifice of it.” (Clarifies M-021/P-005.)
+    transition: ?→?
+    diagnostic: “If I spend time learning, I am missing out on life.”
+  M-147:
+    text: “A person who gets used to frequent small dopamine rewards loses the ability to stay focused for long without a reward.”
+    antithesis: “Practice staying focused WITHOUT small rewards. Do not interrupt a long task for a quick dopamine fix.”
+    transition: ?→?
+    diagnostic: The habit of giving yourself “small rewards” makes it harder to stay focused for long.
+  M-148:
+    text: “A person keeps fine-tuning a tool instead of paying attention to their own needs, even though the more fundamental problem is self-management.”
+    antithesis: “If the ‘first cell’ (self-management) is not working, fix it rather than the tool that supports it.”
+    transition: ?→?
+    diagnostic: “The person gets absorbed in polishing the tool, but the first cell is where they are stuck.”
+  M-149:
+    text: “A person forms a worldview by adopting other people's values and beliefs (‘code’) uncritically, without understanding how they work.”
+    antithesis: “Before you adopt an inherited belief as your own, examine how it works and ask why it holds.”
+    transition: ?→?
+    diagnostic: “We live by code we copy from other people.”
+  M-150:
+    text: “A person tries to change by updating only surface habits (‘apps’), leaving deeper beliefs (‘the operating system’) untouched.”
+    antithesis: “When you change a habit, examine and update the belief beneath it (‘the operating system’). Otherwise, you revert to the old habit.”
+    transition: ?→?
+    diagnostic: “Many attempts to ‘change’ fail because we leave the old operating system untouched.”
+  M-151:
+    text: “A person or team lets small departures from the standard pass without review during routine work. The lower standard becomes the new norm (normalization of deviance, Diane Vaughan).”
+    antithesis: “Review each departure from the standard on its own. Do not let it become the new norm by default.”
+    transition: ?→?
+    diagnostic: “Errors you let slide become normal. Standards slip.”
+  M-152:
+    text: “Learners ignore a static self-development checklist unless an active process or agent guides them through it.”
+    antithesis: “Build the checklist into an active process, such as a pipeline or an agent. Do not leave it as a static document.”
+    transition: ?→?
+    diagnostic: “Checklists alone do not work very well.”
+  M-153:
+    text: “A person goes over the same worries endlessly instead of recording them somewhere outside their head.”
+    antithesis: See P-062.
+    transition: ?→?
+    diagnostic: “Start a document called ‘My Dissatisfactions’ instead of going over the same worries endlessly.”
+  M-154:
+    text: “A person who suddenly gains substantial resources, such as money or power, ruins their life if they have not already developed a worldview and a sense of agency.”
+    antithesis: “Develop your worldview and agency BEFORE you gain substantial resources. Resources alone do not make you mature.”
+    transition: ?→?
+    diagnostic: “Many lottery winners end up worse off within a couple of years.”
+  M-155:
+    text: '“A person or society takes the ‘ostrich approach’: they ignore uncomfortable ethical questions instead of examining the trade-offs openly.”'
+    antithesis: “Name and examine the ethical trade-off instead of ignoring it.”
+    transition: ?→?
+    diagnostic: “The ‘ostrich approach’ does not protect you from problems.”
+  M-156:
+    text: “A person chooses a simple, comforting explanation instead of doing the hard work of learning. This makes them susceptible to manipulation.”
+    antithesis: See P-064.
+    transition: ?→?
+    diagnostic: The parable of the philosopher and the merchant illustrates the choice of a comforting explanation over the hard work of learning.
+  M-157:
+    text: '“A person or society acts as a consumer rather than a creator when that feels socially safer: they demand and criticize instead of thinking for themselves.”'
+    antithesis: '“Act as a creator: take action and make proposals instead of demanding and criticizing, even when doing so feels less safe.”'
+    transition: ?→?
+    diagnostic: “The new social norm is to demand rather than think. Childishness becomes a widespread survival strategy.”
+  M-158:
+    text: “Institutions and individuals use politics to put off dealing with systemic problems. A systemic solution looks daunting and seems to work against their interests.”
+    antithesis: “Name the systemic problem directly and propose a solution, even if it runs against current interests.”
+    transition: ?→?
+    diagnostic: “Political maneuvering often puts problems off rather than solving them.”
+  M-159:
+    text: “Parents relax discipline around third or fourth grade. As a result, the child abandons a solid educational foundation in favor of an easier path.”
+    antithesis: “Maintain expectations for discipline during the critical period of third and fourth grade. Do not give in to the child.”
+    transition: ?→?
+    diagnostic: “Many parents start giving in to their children around third or fourth grade and lose their influence over them.”
+  M-160:
+    text: “Young people choose what looks like a quick route to success, such as blogging or coaching, over a longer path that builds a solid foundation, such as science or academic competitions.”
+    antithesis: “Judge a path by its actual chances of success and its long-term value, not by how quickly it seems to pay off.”
+    transition: ?→?
+    diagnostic: “Becoming a social media star looks like a more accessible route to success.”
+  M-180:
+    text: “I consume knowledge to get smarter” (passive consumption instead of creation).
+    antithesis: “Development means creating work products that you can test in real life, not piling up reading.”
+    transition: ?→?
+    diagnostic: Studies or reads a lot but cannot show a single artifact tested in practice.
+  M-181:
+    text: “We should ban the new tool (AI) rather than learn to use it.”
+    antithesis: “Treat AI like a calculator. Instead of banning it, build it into the method and teach people how to use it.”
+    transition: ?→?
+    diagnostic: An institution or individual bans AI instead of developing a method for working with it.
+  M-182:
+    text: “Chasing outward signs of success instead of understanding what produces it.”
+    antithesis: After a couple of weeks of chasing the image, the person burns out and falls back into the old loop.
+    transition: ?→?
+    diagnostic: Sets a goal based on someone else's image of success without examining how their own actions produce results. Burns out after two weeks.
+  M-183:
+    text: “I am fine as I am” (stopping at the Master stage).
+    antithesis: Mastery is a way of life. Development continues beyond formal learning.
+    transition: ?→?
+    diagnostic: Stops at the Master stage and repeats stock phrases to justify stopping.
+  M-184:
+    text: “We talked about it, so it is done” (talk displaces action).
+    antithesis: Measure progress by a physical artifact you can test in practice, not by a conversation.
+    transition: ?→?
+    diagnostic: Spend a lot of time discussing systems and solutions but never implement any of them.
+  M-185:
+    text: “I stick with what used to work” (clinging to old approaches when times change).
+    antithesis: Distinguish “what used to work” from “what holds us back now.” What works depends on the times.
+    transition: ?→?
+    diagnostic: Insists on an approach that used to work, even though conditions have changed and the approach now holds them back.
+  M-186:
+    text: “I will start with the hard part” (neglecting the daily routine before an important start).
+    antithesis: 'Ask: “Do I have 25 minutes in the morning to prepare?” If not, it is too soon to dive into the material.'
+    transition: ?→?
+    diagnostic: Dives into difficult material without preparing in the morning, then makes excuses when things go wrong.
+  M-187:
+    text: “I read it, so I understand it” (a fast-thinking trap when too much easy content overwhelms attention).
+    antithesis: Look for the gap between “I understood it quickly” and “I can apply it.” That gap signals the trap.
+    transition: ?→?
+    diagnostic: After consuming easy content, overestimates how well they understand the topic.
+  M-188:
+    text: “Things used to be better” (consuming more and more nostalgic content).
+    antithesis: 'Ask: “Do I listen only to old songs?” If so, you may be exposing yourself to fewer new things.'
+    transition: ?→?
+    diagnostic: Over time, chooses more content about the past and less new content.
+  M-189:
+    text: “The AI sounds sure, so I can skip the check” (the more confident the AI sounds, the less critically the person thinks).
+    antithesis: Form your own explanation or hypothesis before reading the AI answer, regardless of how confident it sounds.
+    transition: ?→?
+    diagnostic: The more confident the AI answer sounds, the less the person checks it (CHI 2025 data, MSR+CMU).
+  M-190:
+    text: “This takes too much effort to think through” (ethical questions never reach conscious attention).
+    antithesis: '“Skin in the game” (Taleb): personal responsibility for the consequences brings the question back into conscious attention.'
+    transition: ?→?
+    diagnostic: Makes decisions with ethical consequences without noticing that no one has discussed the ethical question.
+  M-191:
+    text: “I gave in, so I must have weak willpower” (a vicious cycle of escaping into easy pleasures).
+    antithesis: Build enjoyment into the work itself rather than saving it as a separate reward for willpower.
+    transition: ?→?
+    diagnostic: Cycles through tension → escape into easy pleasure → guilt → getting stuck, and takes this as a sign of weak willpower.
+  M-192:
+    text: “Joy gets in the way of development” (blaming pleasure for setbacks).
+    antithesis: Unexamined habits get in the way of development, not joy. Look for the habit instead of suppressing joy.
+    transition: ?→?
+    diagnostic: After a setback, blames the desire for pleasure or rest and tightens self-control.
+  M-193:
+    text: “I get stuck in one role” (carrying a state from work to home or vice versa without a ritual).
+    antithesis: Switch roles deliberately. Use an explicit ritual to exit one role and enter the next when you change contexts.
+    transition: ?→?
+    diagnostic: Comes home still in work mode, or goes to work still in home mode. The role from the previous context lingers.
+  M-194:
+    text: “My character is fixed, or there is only one right way to describe myself” (unproductive beliefs about self-description).
+    antithesis: A self-description is a working hypothesis. You can and should revise it as you gain experience.
+    transition: ?→?
+    diagnostic: Explains behavior by invoking a fixed “character,” or searches for the one correct self-description instead of testing hypotheses.
+  M-195:
+    text: “It is my trauma or my character” (explaining a difficulty in psychological rather than systemic terms).
+    antithesis: 'Reframe the complaint in systemic terms: replace “I am lazy” with “I have not set up a system for managing my tasks.”'
+    transition: ?→?
+    diagnostic: Explains the difficulty in psychological terms, such as trauma or character, and gets stuck in endless “work on oneself.”
+  M-196:
+    text: “I procrastinate, so I must be afraid or lazy” (reaching for a psychological explanation instead of examining the step).
+    antithesis: Break the task down to the smallest doable step. Procrastination more often signals a missing step than fear.
+    transition: ?→?
+    diagnostic: Blames missed deadlines on fear or laziness without trying to restate the task as the smallest doable step.
+  M-197:
+    text: “Two days before the exam” + “I will pick it up faster than everyone else” (cramming instead of practicing regularly, racing AI instead of understanding).
+    antithesis: Thinking mastery grows through regular practice. AI does not compete with the person. It carries out what the person understands.
+    transition: ?→?
+    diagnostic: Cramps preparation into the last moment and tries to beat AI on speed instead of understanding what AI does.
+  M-198:
+    text: “I will change the core processes right away” (skipping levels of complexity in organizational change).
+    antithesis: Build a reputation and earn the right to make changes through a series of small, verifiable steps.
+    transition: ?→?
+    diagnostic: Tries to restructure the organization's core process right away without first making smaller changes (Mark's case).
+  M-199:
+    text: “The brain saves energy by cutting out novelty” (overload makes new things harder to notice).
+    antithesis: Deliberately introduce small doses of novelty at the first signs of overload, before you get stuck.
+    transition: ?→?
+    diagnostic: Under cognitive overload, takes in fewer new things and gets stuck in familiar routines and the past.
+  M-200:
+    text: “I am bored. I need something to do right now” (boredom undermines agency).
+    antithesis: Notice boredom and treat it as a signal. Do not escape it by immediately switching to something unrelated.
+    transition: ?→?
+    diagnostic: Cannot sit with boredom and slips into procrastination instead of using it as a signal.
+  M-201:
+    text: “I will keep seeing a therapist until I feel better” (relying on therapy or psychology instead of developing life mastery).
+    antithesis: Psychotherapy is one tool, not a substitute for deliberately developing life mastery.
+    transition: ?→?
+    diagnostic: Continues therapy or reads about psychology for years without developing concrete life skills alongside it.
+  M-202:
+    text: '“Drifting”: living on autopilot until a crisis hits.'
+    antithesis: '“Rewiring”: make small, targeted updates daily instead of waiting for a crisis and a radical overhaul.'
+    transition: ?→?
+    diagnostic: Repeats the same routines by inertia for years and notices a problem only when it becomes a crisis.
+  M-203:
+    text: “I can get both done at the same time” (divided attention).
+    antithesis: Set aside a separate strategizing session for worries and thoughts about the future so you can focus on the work at hand.
+    transition: ?→?
+    diagnostic: While working, thinks about the task, worries, and plans for the future all at once. Performance drops sharply.
+  M-204:
+    text: “I force myself” (discipline as an act of willpower rather than a way of life).
+    antithesis: A method built into your way of life is more sustainable than discipline that relies on willpower. See P-093 “Rewiring.”
+    transition: ?→?
+    diagnostic: Keeps up the practice by sheer willpower rather than building the method into daily life. Drops the practice when energy runs low.
+  M-205:
+    text: “I hide what matters behind a safe label” (concealing an ambitious goal for years).
+    antithesis: State the real goal explicitly. A concrete decision or step eases the shame; hiding the goal does not.
+    transition: ?→?
+    diagnostic: Uses a label more modest than the real goal for years, such as “school” in place of the actual vision.
+  M-206:
+    text: “It is evening. This will do” (accepting the first AI answer without scrutiny because of fatigue).
+    antithesis: Follow the same protocol for checking AI answers regardless of the time of day or how tired you are.
+    transition: ?→?
+    diagnostic: Challenges AI answers in the morning but settles for almost the first answer in the evening without examining it. The skill of assessing trade-offs atrophies.
+  M-207:
+    text: “How do I do X?” with no context (a low-effort prompt from an expert in their own domain).
+    antithesis: When asking AI about your own domain, give it the full context. Saving a few seconds costs you answer quality.
+    transition: ?→?
+    diagnostic: A senior practitioner asks AI a question in their own domain without context, as a beginner might, to save a few seconds writing the prompt.
+  M-230:
+    text: “I do not know how, so I cannot start.”
+    antithesis: “Turn what you do not know into explicit questions. Structuring what you need to learn closes the gap faster than waiting to feel ready.”
+    transition: ?→?
+    diagnostic: Stops before starting and cites the lack of a method as the reason.
+  M-231:
+    text: “I keep learning but never create anything.”
+    antithesis: 'Make every learning effort produce an artifact: goal → method → product → adjustment.'
+    transition: ?→?
+    diagnostic: Takes courses for years but cannot name a product they have created.
+  M-232:
+    text: “I cannot move forward without a clear picture of the world.”
+    antithesis: Move forward with an incomplete picture. Action brings it into focus.
+    transition: ?→?
+    diagnostic: Puts off the next step, citing the lack of an overall strategy.
+  M-233:
+    text: “I already know how to learn.”
+    antithesis: Learning is a mastery in its own right. Develop it deliberately.
+    transition: ?→?
+    diagnostic: Refuses to train basic learning practices because they consider them “mastered.”
+  M-234:
+    text: “I have already finished learning.”
+    antithesis: Being a learner is an ongoing role, not a one-time stage.
+    transition: ?→?
+    diagnostic: Cannot stay focused on learning material for one to two hours and drops courses.
+  M-235:
+    text: “This role is not for me. It does not suit me.”
+    antithesis: Identify what specifically went wrong. Then invest in learning the theory and practicing the role ahead of time.
+    transition: ?→?
+    diagnostic: Gives up the role without diagnosing what went wrong.
+  M-236:
+    text: “That is just how things are done.”
+    antithesis: A protected time slot keeps everyday habits from crowding out strategy.
+    transition: ?→?
+    diagnostic: Everyday habits regularly crowd out strategic intentions.
+  M-237:
+    text: “Learning is like watching a movie at the theater.”
+    antithesis: A learner takes responsibility for the outcome. A customer does not.
+    transition: ?→?
+    diagnostic: Objects to the demands of learning and expects the convenience of a customer service experience.
+  M-238:
+    text: “I said it out loud, so I must have thought it through.”
+    antithesis: Think through writing or through a pipeline that produces a result, not by talking for the sake of talking.
+    transition: ?→?
+    diagnostic: After a long conversation, there is no recorded result or change in understanding.
+  M-239:
+    text: “There is no harm in slacking off a little.”
+    antithesis: Cut out easy pleasures and learn to enjoy the effort that development takes.
+    transition: ?→?
+    diagnostic: Seeks more easy pleasures and finds development less appealing.
+  M-240:
+    text: “I am not the kind of person who changes.”
+    antithesis: Identity can survive a change in form.
+    transition: ?→?
+    diagnostic: Rejects change by saying, “That is not me.”
+  M-241:
+    text: “A thinking pipeline is not for me. I am not a researcher.”
+    antithesis: A thinking pipeline is a tool for any complex task.
+    transition: ?→?
+    diagnostic: Refuses to build a writing pipeline because they are “not the type.”
+  M-242:
+    text: “I already think everything through in my head.”
+    antithesis: AI can replace reasoning in your head more easily than it can replace a writing pipeline.
+    transition: ?→?
+    diagnostic: Relies on an internal monologue without recording the train of thought outside their head.
+  M-243:
+    text: “This is not my territory.”
+    antithesis: Connect the term to a physical object you can point at. That makes the domain feel less foreign.
+    transition: ?→?
+    diagnostic: Avoids an entire domain by saying, “This is not my thing.”
+  M-244:
+    text: “AI just helps me think a little.”
+    antithesis: Check periodically which parts of your thinking are still your own when you remove AI assistance.
+    transition: ?→?
+    diagnostic: Does not notice when they stop forming hypotheses on their own.
+  M-245:
+    text: “Things will get easier after this milestone.”
+    antithesis: Development has no finish line after which things get easier.
+    transition: ?→?
+    diagnostic: Puts off making an effort until after the next institutional transition.
+  M-246:
+    text: “The idea will come when it comes.”
+    antithesis: An idea pipeline produces material systematically instead of waiting for inspiration.
+    transition: ?→?
+    diagnostic: Waits idly for inspiration instead of starting a regular process.
+  M-247:
+    text: “It sounds convincing, so it must be true.”
+    antithesis: Separate the emotional effect of a speech from the truth of what it says.
+    transition: ?→?
+    diagnostic: Agrees with what the speaker says because the speaker sounds confident.
+  M-248:
+    text: “I am nothing without AI.”
+    antithesis: What you can still do with AI off is your actual mastery.
+    transition: ?→?
+    diagnostic: Cannot name what they can do on their own without the tool.
+  M-249:
+    text: “The tool approved it, so I got it right.”
+    antithesis: Check your competency without the tool. Borrowed confidence is the first thing to collapse.
+    transition: ?→?
+    diagnostic: Confidence in doing the task drops sharply without access to the tool.
+  M-250:
+    text: “I say one thing, but I do what I always do.”
+    antithesis: Check your code against what you actually do, not what you say.
+    transition: ?→?
+    diagnostic: Claims to hold a value but routinely acts against it.
+  M-251:
+    text: “I will publish it when it is perfect.”
+    antithesis: When the allotted time is up, publish the draft as is rather than waiting for perfection.
+    transition: ?→?
+    diagnostic: Keeps working on a draft for months because the quality standard is unreachable.
+  M-252:
+    text: “Making a mistake is shameful.”
+    antithesis: Separate the result, the reaction, and the method. Feeling shame is not an assessment of the method.
+    transition: ?→?
+    diagnostic: Reacts to criticism or a mistake with automatic shame before examining what actually happened.
+  M-253:
+    text: “If you make a mistake, it is your fault.”
+    antithesis: Support the person who makes a mistake instead of judging them.
+    transition: ?→?
+    diagnostic: Judges people for their mistakes instead of helping them.
+  M-254:
+    text: “They appointed me, so I hold the role.”
+    antithesis: An appointment alone does not mean you accept the role. You accept it when you make it your own.
+    transition: ?→?
+    diagnostic: Holds the title but avoids decisions and responsibility.
+  M-255:
+    text: “If it is bearable, that is good enough.”
+    antithesis: Ask “Can it get better?” instead of “Is it bearable?”
+    transition: ?→?
+    diagnostic: Settles for “not terrible” and uses easy pleasures to compensate for discomfort.
+  M-256:
+    text: “I have built up enough experience. Now I can just draw on it.”
+    antithesis: Spend 1.5–2 hours a day on something new. Otherwise, anxiety wears you down as you rely on what you already know.
+    transition: ?→?
+    diagnostic: Stops learning new things and acts on autopilot. Anxiety grows.
+  M-257:
+    text: “Learning has to be fun, or it is not for me.”
+    antithesis: Complex disciplines do not have to feel like games. Difficulty does not mean the method is wrong.
+    transition: ?→?
+    diagnostic: Rejects serious learning formats and demands gamification.
+  M-258:
+    text: “I will rest, and it will sort itself out.”
+    antithesis: '“Activity Parity”: design leisure as deliberately as you design work.'
+    transition: ?→?
+    diagnostic: Regularly spends free time procrastinating to compensate for the demands of work.
+  M-259:
+    text: “Work is something you just have to endure.”
+    antithesis: Design work so that it is not something people simply have to endure.
+    transition: ?→?
+    diagnostic: Regularly puts off tasks because they see work as nothing but a cost.
+  M-260:
+    text: “The easy path (social media) offers a realistic chance of success.”
+    antithesis: Assess the actual chances of success on the easy path, not how accessible it feels.
+    transition: ?→?
+    diagnostic: Invests time in the “easy” route and overestimates the odds of success.
+  M-261:
+    text: “I failed at my limit, so I will play it safe across the board.”
+    antithesis: Failure at a new limit signals a move to a new level. It is not a reason to play it safe everywhere.
+    transition: ?→?
+    diagnostic: Sharply narrows the range of actions they consider acceptable after one failure.
+  M-262:
+    text: “My strengths always work in my favor.”
+    antithesis: Check what grounds a strength in reality. Without that grounding, the strength can become a trap.
+    transition: ?→?
+    diagnostic: Uses a strength without limits until it backfires.
+  M-263:
+    text: “I listen only to old songs.”
+    antithesis: Ask “Do I listen only to old songs?” to check regularly how much of what you take in is new.
+    transition: ?→?
+    diagnostic: Consistently chooses what is familiar or old over what is new.
+  M-264:
+    text: “I dream of more.”
+    antithesis: Test the dream by making a concrete change in your behavior. Otherwise, it is a fantasy.
+    transition: ?→?
+    diagnostic: Describes a desired future but does not change their behavior for years.
+  M-265:
+    text: “I am just being lazy.”
+    antithesis: Use a 0–5 state scale. Low productivity often signals depletion.
+    transition: ?→?
+    diagnostic: 'Explains low productivity as a character flaw: “laziness.”'
+  M-266:
+    text: “I will force the decision through.”
+    antithesis: Make important decisions only when your energy is at 4 or 5 on the scale.
+    transition: ?→?
+    diagnostic: Makes significant decisions while depleted.
+  M-267:
+    text: “If they are silent, they must agree or be sitting it out.”
+    antithesis: The silent majority is a normal participation pattern (90-9-1), not a sign of agreement
+    transition: ?→?
+    diagnostic: Judges the community's views by the activity of its visible minority
+  M-268:
+    text: “I will just get lucky”
+    antithesis: Mastery helps you recognize and make use of good luck
+    transition: ?→?
+    diagnostic: Waits for a lucky break instead of building mastery
+  M-269:
+    text: “Once I get rich, everything will take care of itself”
+    antithesis: Wealth without the mastery to manage it creates new problems instead of solving old ones
+    transition: ?→?
+    diagnostic: Expects a sudden influx of resources to solve current problems on its own
+  M-270:
+    text: '“Intellectual development is like a project: make one big push and hand it in”'
+    antithesis: Intellectual development is an ongoing rhythm of growth, not a project with a deadline
+    transition: ?→?
+    diagnostic: Spends years alternating between bursts of effort and setbacks without settling into a sustainable rhythm
+  M-271:
+    text: “I can manage on my own without a boss or a schedule”
+    antithesis: Focus on real problems and use AI to strengthen the idea → project → artifact cycle. Together, these replace external structure
+    transition: ?→?
+    diagnostic: Retreats into escapism after losing external structure
+  M-272:
+    text: “I will start when conditions are perfect”
+    antithesis: Take a small step today rather than waiting for perfect conditions
+    transition: ?→?
+    diagnostic: Puts off starting for years, citing reasons why conditions are not ideal
+  M-273:
+    text: “I know this”
+    antithesis: Reinforce knowledge through practice, or you will not be able to use it when it matters
+    transition: ?→?
+    diagnostic: Knows the principle in theory but falls back on old habits when it matters
+  M-330:
+    text: “I push through the fatigue until Friday or my vacation. Then I will get some real rest”
+    antithesis: Take short breaks at intervals throughout the day instead of waiting for a long block of rest
+    transition: ?→?
+    diagnostic: Ignores signs of fatigue as they arise and waits for Friday or a vacation
+  M-331:
+    text: “I started it but did not finish it. It is good enough”
+    antithesis: Explicitly complete the cycle, even for small tasks
+    transition: ?→?
+    diagnostic: Leaves many tasks unfinished and grows increasingly frustrated with themselves
+  M-332:
+    text: “I do what is urgent and what I feel like doing”
+    antithesis: 'Bottleneck-pick: identify the main constraint in the pipeline'
+    transition: ?→?
+    diagnostic: Task throughput does not increase despite all the activity
+  M-333:
+    text: “AI just helps me think”
+    antithesis: 'Before making a decision, ask: “Could I do this without AI?”'
+    transition: 3→4
+    diagnostic: Cannot explain the decision without referring to the AI suggestion
+  M-334:
+    text: “I will buy a course and it will change me”
+    antithesis: Buying a course does not change you. Applying what you learn and practicing it does
+    transition: ?→?
+    diagnostic: Collects courses without completing them or applying what they teach
+  M-335:
+    text: “Shame, pride, insight, or reflection as the endpoint”
+    antithesis: 'Move beyond the emotion: practice, learn, establish a rhythm, or produce artifacts'
+    transition: ?→?
+    diagnostic: Experiences something intensely but takes no concrete action
+  M-336:
+    text: “Something unexpected happened, so there must be something wrong with me”
+    antithesis: '“I can act”: unexpected events are part of the work'
+    transition: ?→?
+    diagnostic: Responds to the unexpected with self-blame rather than action
+  M-337:
+    text: “I do not have time”
+    antithesis: You have time, but the task is not a priority. Your usual lifestyle dictates how you spend it
+    transition: ?→?
+    diagnostic: Says “I do not have time” about lower-priority tasks
+  M-338:
+    text: “I will close the file and work on something I understand”
+    antithesis: 'State which it is: a problem (the method is unknown) or a task (the method is known)'
+    transition: ?→?
+    diagnostic: Looks away or closes the file when faced with uncertainty
+  M-339:
+    text: “My thinking defaults to familiar paths”
+    antithesis: Use a daily creative slot and slow reading to keep your thinking from narrowing
+    transition: ?→?
+    diagnostic: Repeats the same wording or solutions regardless of context
+  M-340:
+    text: “What worked for me before is a reliable guide”
+    antithesis: Check whether past experience still applies in the new context before relying on it
+    transition: ?→?
+    diagnostic: Reuses an old formula for success in a new context without checking whether it still works
+  M-341:
+    text: “Lots of commits and completed work products mean I am making progress”
+    antithesis: Measure progress against the week's bottleneck, not by total output
+    transition: ?→?
+    diagnostic: The counts make the week look productive, but the main constraint remains unchanged
+  M-342:
+    text: “I will do it tomorrow”
+    antithesis: Track small dependent tasks separately and set explicit reminders for them
+    transition: ?→?
+    diagnostic: Keeps putting off a task that takes an hour or less until “tomorrow,” day after day
+  M-343:
+    text: “I feel like I am doing fine”
+    antithesis: Use telemetry and digital traces rather than relying on how you feel
+    transition: ?→?
+    diagnostic: Ignores objective signals, such as hours and pace, in favor of “I am managing”
+  M-344:
+    text: “It is just one work product. I will do it myself”
+    antithesis: List everyone who needs to contribute when you define the work product
+    transition: ?→?
+    diagnostic: The work product makes no progress for weeks, even though it is marked “in progress”
+  M-345:
+    text: “I stick to what I already know how to do”
+    antithesis: Set aside 15–120 minutes each day for something new and uncomfortable
+    transition: ?→?
+    diagnostic: Finds the work easy but feels no growth
+  M-346:
+    text: “I will adjust my ambitions to what I already know how to do”
+    antithesis: Build mastery instead of scaling back your ambitions to match your current level
+    transition: ?→?
+    diagnostic: Lowers their ambitions when they feel they have reached the limits of their mastery
+  M-347:
+    text: “I will numb the difficult feeling”
+    antithesis: Treat a difficult feeling as a signal to investigate
+    transition: ?→?
+    diagnostic: Regularly uses a substance to numb a difficult feeling instead of examining it
+  M-348:
+    text: “If I get lucky, happiness will come on its own”
+    antithesis: Happiness is a state you create deliberately, not something that happens by chance
+    transition: ?→?
+    diagnostic: Waits for something external to make them happy instead of acting to create that state
+  M-349:
+    text: “This is the bottleneck, so I will keep fixing it”
+    antithesis: Check again whether the element is still the bottleneck
+    transition: ?→?
+    diagnostic: Keeps improving an element that no longer constrains the flow
+  M-350:
+    text: “I have a good reason not to give it up”
+    antithesis: Treat the urge to rationalize as a signal, not an argument
+    transition: ?→?
+    diagnostic: A “good” reason to keep going appears just as they try to give it up
+  M-351:
+    text: “An easy pleasure now, a hard one later”
+    antithesis: Plan challenging but worthwhile activities in advance
+    transition: ?→?
+    diagnostic: Defaults to what is easy or quick and consistently puts off what is hard
+  M-352:
+    text: “I have reached a new activity scope level”
+    antithesis: Move to the next activity scope level only after at least six months of practice at the previous one
+    transition: ?→?
+    diagnostic: Claims a new activity scope level without sustained practice at the previous one
+  M-353:
+    text: “I am too complex to be a system”
+    antithesis: You can apply an engineering approach to yourself just as you can to any complex system
+    transition: ?→?
+    diagnostic: Uses their own complexity as a reason not to examine themselves methodically
+  M-354:
+    text: “I will find another career path just as straightforward as the last one”
+    antithesis: Develop the broader skill of finding your way instead of looking for a ready-made career path
+    transition: ?→?
+    diagnostic: When a career path no longer fits, looks for another with the same structure instead of developing a method for choosing one
+  M-355:
+    text: “This is manipulation or a self-help scam”
+    antithesis: Separate the presentation from the content and assess the substance on its merits
+    transition: ?→?
+    diagnostic: Dismisses the content precisely when it threatens their status as an expert
+  M-356:
+    text: “Give me a step-by-step algorithm”
+    antithesis: Build mastery in thinking by practicing judgment
+    transition: ?→?
+    diagnostic: Insists on step-by-step instructions for tasks that have no single method
+  M-357:
+    text: “I will wait until I have the right environment”
+    antithesis: Build the environment through small actions instead of waiting for it to appear fully formed
+    transition: ?→?
+    diagnostic: Puts off starting until the “right” conditions appear
+  M-358:
+    text: “I will buy another tool and things will get easier”
+    antithesis: A tool is not a result. Decide why you need it before choosing it
+    transition: ?→?
+    diagnostic: Acquires more tools without gaining a clearer sense of the goal
+  M-359:
+    text: “There is a systemic reason I cannot do it”
+    antithesis: Every excuse comes down to not making the task a priority or not having a method
+    transition: ?→?
+    diagnostic: The excuse sounds convincing until someone asks, “What if this is a priority?”
+  M-360:
+    text: “One difficult team member does not matter that much”
+    antithesis: One destructive team member reduces team performance by 30–40% (attributed to Phelps)
+    transition: ?→?
+    diagnostic: Tolerates a destructive team member and underestimates the cost to the team
+  M-361:
+    text: “I do not need much”
+    antithesis: Check whether this is a deliberate choice or a way to avoid asking what your strengths are
+    transition: ?→?
+    diagnostic: Says “I do not need much” precisely where their strengths are unclear
+  M-362:
+    text: “I know this pace is unhealthy, but now is not the time to slow down”
+    antithesis: Slow down as soon as you recognize that your pace is unhealthy
+    transition: ?→?
+    diagnostic: Acknowledges that the pace is unhealthy but keeps it up for at least another week
+  M-363:
+    text: “I am already managing. What is there to learn?”
+    antithesis: Seek an external check of your competency rather than relying on self-assessment
+    transition: ?→?
+    diagnostic: Resists acknowledging gaps despite feedback that points to them
+  M-364:
+    text: “A school grade is just a number from childhood”
+    antithesis: Recognize the “heroic push to meet the deadline” as a habit learned at school, not a character trait
+    transition: ?→?
+    diagnostic: Regularly puts off work until the deadline and explains it as part of their “character”
+  M-365:
+    text: “I will numb the pain with an anesthetic”
+    antithesis: Pain is a signal to investigate, not just something to numb
+    transition: ?→?
+    diagnostic: Regularly reaches for an “anesthetic” instead of examining the source of the pain
+  M-366:
+    text: The “precautionary principle” at the societal level
+    antithesis: 'Distinguish the scales of risk: the societal principle is not the same as personal caution'
+    transition: ?→?
+    diagnostic: Puts off a personal decision by citing societal-scale risks
+  M-367:
+    text: “I am following the same path as the previous generation”
+    antithesis: 'Ask explicitly: does this path still lead to the goal under current conditions?'
+    transition: ?→?
+    diagnostic: Chooses a path because others took it before, not because it still makes sense
+  M-368:
+    text: “There are many reasons why it is not working”
+    antithesis: Narrow the list to the main reason and address it directly
+    transition: ?→?
+    diagnostic: Lists many reasons for the setback instead of identifying the main one
+  M-369:
+    text: “Numbing the pain cost me dearly”
+    antithesis: Consider the cost of numbing the pain in advance, not after the fact
+    transition: ?→?
+    diagnostic: Recognizes the cost of numbing the pain only after it has built up
+  M-370:
+    text: “I will wait for the new version of the course, then start”
+    antithesis: Start with the available version instead of waiting for the ideal one
+    transition: ?→?
+    diagnostic: Repeatedly puts off starting until the course gets an update or a new version
+  M-430:
+    text: “With a more powerful tool or more authority, I can take on more work”
+    antithesis: '“Rest is a layered defense: as your agency grows, plan rest across several time horizons at once—daily, weekly, monthly, and yearly”'
+    transition: ?→?
+    diagnostic: Takes on more work as soon as they master a new tool without reconsidering how they rest
+  M-431:
+    text: “I am a victim of circumstances” (victim theory)
+    antithesis: “Invest time in building life mastery instead of looking for an external cause”
+    transition: ?→?
+    diagnostic: Blames a lack of progress on external factors instead of examining their own method
+  M-432:
+    text: '“Cultural code”: follows a daily routine because it is the norm, without checking whether it works for them'
+    antithesis: “When changing your daily routine, start with bedtime, not an early wake-up time”
+    transition: ?→?
+    diagnostic: 'Copies someone else''s entire daily routine without checking what comes first: sleep or getting up'
+  M-433:
+    text: A harsh inner critic dismisses small results
+    antithesis: “Use an evening ritual to praise yourself for specific work products from the day”
+    transition: ?→?
+    diagnostic: Ends the day listing unfinished tasks without noticing what they completed
+  M-434:
+    text: “What is the big deal? Everyone does it”—an excuse for an outdated practice
+    antithesis: '“Keep improving outdated practices: check whether they still work, not how widespread they are”'
+    transition: ?→?
+    diagnostic: When asked about the quality of a practice, answers that everyone does it
+  M-435:
+    text: 'Four breakdowns in the development loop: want to act but do not / act but do not measure / see that it does not work but keep going / adjust tactics while keeping an outdated goal'
+    antithesis: “Five specific fixes for each type of breakdown in the loop”
+    transition: ?→?
+    diagnostic: Identify the breakdown by finding which of the four steps regularly stalls
+  M-436:
+    text: Development is not a non-negotiable part of daily life in the way that eating and hygiene are
+    antithesis: “Did you forget to eat?”—treat development as a basic need, just like eating
+    transition: ?→?
+    diagnostic: Drops development first when short on time but never skips meals or sleep
+  M-437:
+    text: “No time” (a thinking bug)
+    antithesis: “You do not find time for development. You commit to setting it aside”
+    transition: ?→?
+    diagnostic: Blames a lack of time or unsuitable conditions instead of acknowledging that no time was set aside
+  M-438:
+    text: 'Replaces creating something real with a polished imitation: writes about it without putting it into practice'
+    antithesis: '“7-day contract: do it → show it → measure it → improve it”'
+    transition: ?→?
+    diagnostic: Writes documents about a method but does not apply it to real material
+  M-439:
+    text: “I am following the program” (the role of the disciplined learner) instead of finding a purpose of their own
+    antithesis: “Give more weight to reality and your own hypothesis than to approval from the audience or the program”
+    transition: ?→?
+    diagnostic: Keeps going through the motions after the program stops addressing their question
+  M-440:
+    text: Dismisses irritation at useful knowledge as “just an emotion”
+    antithesis: “Irritation signals accumulated ‘creative debt.’ Interpret it across four levels”
+    transition: ?→?
+    diagnostic: Gets irritated by a useful recommendation and rejects it without examining where the irritation comes from
+  M-441:
+    text: “I do not have time”
+    antithesis: “You set aside time for development. You do not find it” (see P-182)
+    transition: ?→?
+    diagnostic: Turns down an assignment because they are busy without checking the calendar
+  M-442:
+    text: “If I miss a day, I have ruined everything”
+    antithesis: “Missing one day is not a failure. Pick up the practice the next day”
+    transition: ?→?
+    diagnostic: Stops the practice altogether after missing one day
+  M-443:
+    text: “I need to understand it perfectly before I start”
+    antithesis: “Start with a rough draft and figure things out as you go”
+    transition: ?→?
+    diagnostic: Does not begin the assignment until they have studied the topic “completely”
+  M-444:
+    text: Fear of a new technology delays the start for months
+    antithesis: “Set a five-hour timebox with no expectations about the result”
+    transition: ?→?
+    diagnostic: Puts off working with a new technology for months because it seems complex
+  M-445:
+    text: '“Vibe coding”: working on autopilot without understanding the architecture'
+    antithesis: “Document the architecture first, then write the code”
+    transition: ?→?
+    diagnostic: Starts writing code or configuration without first documenting the invariants
+  M-446:
+    text: “I am not ready to work on something important until the time and place are right”
+    antithesis: “Work wherever and whenever you can. Use the reward Pomodoro technique”
+    transition: ?→?
+    diagnostic: Puts off an important assignment until external conditions are “right”
+  M-447:
+    text: “I already know what I want”—skipping the assignment on dissatisfaction
+    antithesis: “Review your dissatisfactions once a week”
+    transition: ?→?
+    diagnostic: Skips the exercise for identifying dissatisfactions because they think they already know them all
+  M-448:
+    text: Carries “waterfall thinking” from work into personal life
+    antithesis: “Take an iterative approach to personal decisions instead of using waterfall planning”
+    transition: ?→?
+    diagnostic: Puts off a personal decision for years while waiting for a complete plan “like at work”
+  M-449:
+    text: Technical work crowds out administrative work because administrative work offers no immediate reward
+    antithesis: “Set aside a dedicated time slot for administrative tasks”
+    transition: ?→?
+    diagnostic: Regularly puts off administrative tasks in favor of technical ones
+  M-450:
+    text: 'Three antipatterns when starting time tracking: buy a course instead of a tracker / aim for 10 hours right away / quit after the first lapse'
+    antithesis: “Start with a basic tracker and a small target. Keep going after a lapse”
+    transition: ?→?
+    diagnostic: Buys learning material instead of acting, increases the workload abruptly, or quits after a lapse
+  M-451:
+    text: 'Gets stuck in one of two roles: configuring the environment or using it'
+    antithesis: “Deliberately alternate between configuring the environment and using it”
+    transition: ?→?
+    diagnostic: Spends all their time either tweaking the tool or using it
+  M-452:
+    text: “AI made the choice for me, so I am making progress” (Michelangelo analogy)
+    antithesis: “State what function AI serves in the task before accepting its choice”
+    transition: ?→?
+    diagnostic: Accepts the AI's proposed solution without formulating their own request
+  M-453:
+    text: “Spend money to improve the exocortex” instead of taking meaningful action
+    antithesis: “Improve the exocortex through method and practice. Money comes second”
+    transition: ?→?
+    diagnostic: Responds to a lack of progress by buying a new tool instead of examining the method
+  M-454:
+    text: '“Prompt calculator”: using AI like a calculator without thinking deeply'
+    antithesis: “Formulate a hypothesis before asking AI”
+    transition: ?→?
+    diagnostic: Asks AI for a ready-made answer without reasoning through the problem first
+  M-455:
+    text: Development stalls after earning a diploma or certificate
+    antithesis: “A diploma is a milestone, not the finish line”
+    transition: ?→?
+    diagnostic: Stops practicing regularly as soon as they receive formal confirmation of their qualification
+  M-456:
+    text: Accumulating notes and “clutter” without formalizing the knowledge in a Pack
+    antithesis: “Regularly formalize what you collect in a Pack instead of putting it off”
+    transition: ?→?
+    diagnostic: The archive of notes grows without structure or regular review
+  M-457:
+    text: Pride uses “it is not ready yet” as an excuse not to publish
+    antithesis: “Publish a list of known issues alongside the artifact”
+    transition: ?→?
+    diagnostic: Delays publication because the artifact is not ready, but cannot list what remains unfinished
+  M-458:
+    text: Increasing the workload all at once rather than in stages
+    antithesis: “Increase the workload in stages. Make sure you can sustain each stage before moving on”
+    transition: ?→?
+    diagnostic: Jumps straight to a high volume of practice and skips the intermediate levels
+  M-459:
+    text: Learning by trial and error without a conceptual framework (downhill skiing example)
+    antithesis: “Introduce a basic conceptual framework before practice”
+    transition: ?→?
+    diagnostic: Practices a skill blindly and repeats the same mistakes
+  M-460:
+    text: 'Rumination: getting stuck in a negative view of yourself'
+    antithesis: “Write down recurring thoughts to turn them into an artifact you can examine”
+    transition: ?→?
+    diagnostic: Keeps returning to the same failure mentally without writing it down or examining it
+  M-461:
+    text: Treating work as having negative utility—as nothing but a burden
+    antithesis: '“Three antidotes: future preferences / risk and mastery / flow”'
+    transition: ?→?
+    diagnostic: Describes upcoming work only in terms of how burdensome it is
+  M-462:
+    text: “Learner culture develops on its own in the background”—a false expectation
+    antithesis: “Learner culture develops through deliberate practice, not in the background”
+    transition: ?→?
+    diagnostic: Takes no deliberate action to develop attitudes that support learning
+  M-463:
+    text: Treats savings, rather than life mastery, as the main asset in a crisis
+    antithesis: “Life mastery is the only aggregate asset in a crisis”
+    transition: ?→?
+    diagnostic: Prepares for a crisis only financially, without investing in mastery
+  M-464:
+    text: Adult learners rely on intuition and use a one-size-fits-all approach to learning problems
+    antithesis: “Before choosing a method, diagnose the specific problem with the intuitive approach to learning”
+    transition: ?→?
+    diagnostic: Applies the same learning method to every difficulty
+  M-465:
+    text: “Armchair analysis” or work on autopilot wastes attention
+    antithesis: “Focus your attention on what you can do instead of commenting on what others do”
+    transition: ?→?
+    diagnostic: Spends time judging others' decisions instead of doing their own task
+  M-466:
+    text: Puts off practicing a daily routine until a “better moment”
+    antithesis: “Start practicing under current conditions instead of waiting for ideal ones”
+    transition: ?→?
+    diagnostic: Sets conditions that must be met before they start practicing
+  M-467:
+    text: Treating a regular Strategizing ritual as sacred
+    antithesis: “Strategizing is a working tool, not a sacred ritual”
+    transition: ?→?
+    diagnostic: Goes through the motions of a Strategizing session without changing any priorities
+  M-468:
+    text: Measures rest in blocks of hours rather than by the daily balance
+    antithesis: “Assess rest by the daily balance, not just by long blocks of time”
+    transition: ?→?
+    diagnostic: Plans rest only for vacations or weekends
+  M-469:
+    text: A student demands a step-by-step algorithm for an open-ended task
+    antithesis: “Formulate a heuristic and verification criteria instead of demanding an algorithm”
+    transition: ?→?
+    diagnostic: Stalls when faced with a task that has no step-by-step instructions
+  M-470:
+    text: Treating getting a job as a one-time action and the end goal
+    antithesis: “Continuing to build mastery matters more than the one-time event of getting a job”
+    transition: ?→?
+    diagnostic: Puts off development until they get a job, which they treat as the final goal
+  M-471:
+    text: Dodging difficult interview questions signals "weak intellect"
+    antithesis: '"State what you do not know instead of dodging the question"'
+    transition: ?→?
+    diagnostic: Dodges a difficult question without saying exactly what they do not know
+  M-472:
+    text: A parent explains away a child's difficulties by saying, "They are not a math person"
+    antithesis: '"Admit that you lack the patience to explain rather than assume the child lacks the ability"'
+    transition: ?→?
+    diagnostic: Attributes the child's failure to an innate lack of ability
+  M-473:
+    text: Collecting new learning methods without changing learner culture
+    antithesis: '"Change learner culture, not just the collection of methods"'
+    transition: ?→?
+    diagnostic: Goes through the motions of learning a new method but still acts on the old assumption
+  M-474:
+    text: Families pass down beliefs about poverty and wealth without examining them
+    antithesis: '"Identify and test your inherited beliefs about money"'
+    transition: ?→?
+    diagnostic: Follows family patterns when making financial decisions without recognizing where those patterns come from
+  M-475:
+    text: '"The guru makes it sound clear and elegant, so the knowledge must be useful"'
+    antithesis: '"A counterintuitive test: a slick, easy-to-follow explanation is a sign that the knowledge has little practical use"'
+    transition: ?→?
+    diagnostic: Chooses a source based on how clearly it explains the material rather than how well the material applies
+  M-476:
+    text: '"Fear of a difficult new topic is a sign of aging"'
+    antithesis: '"Fear of complexity signals a lack of practice tackling difficult topics, not age"'
+    transition: ?→?
+    diagnostic: Cites age as the reason for avoiding a difficult topic
+  M-477:
+    text: 'All-or-nothing perfectionism: either I do it perfectly or I do not do it at all'
+    antithesis: '"Add this to the antidote checklist: allow a rough draft"'
+    transition: ?→?
+    diagnostic: Puts off or abandons a task at the first sign of imperfection
+  M-478:
+    text: An experienced specialist becomes a prisoner of their own experience at the peak of their career
+    antithesis: '"Regularly check whether your method still holds up against SoTA"'
+    transition: ?→?
+    diagnostic: Keeps using a method that worked in the past without checking whether it fits current conditions
+  M-479:
+    text: Does not treat at least 10 hours of self-development per week as a non-negotiable minimum, like sleep
+    antithesis: '"Protect at least 10 hours of self-development per week, just as you protect sleep"'
+    transition: ?→?
+    diagnostic: Cuts development time first when time is tight but leaves sleep untouched
+  M-480:
+    text: An established professional aged 35 or older tackles new tasks with proven but outdated methods
+    antithesis: '"Develop your intellect for the new class of tasks instead of reusing the same method"'
+    transition: ?→?
+    diagnostic: Applies a familiar method to a new type of task and cites experience to justify it
+  M-481:
+    text: Letting others choose your role leads to a quiet dead end where nothing changes
+    antithesis: '? (the source does not specify an antidote)'
+    transition: ?→?
+    diagnostic: Accepts an offered role without checking whether it fits their own development trajectory
+  M-482:
+    text: A creator depends on external recognition
+    antithesis: '"Build an ''idea pipeline'': generate a steady stream of ideas so that a lack of recognition makes you stronger"'
+    transition: ?→?
+    diagnostic: Stops creating when one artifact receives no response
+  M-483:
+    text: People overlook time invested out of sight as a contribution (the case of Cheval's palace)
+    antithesis: '"The time you put in every day is a legitimate investment, even when no one sees it"'
+    transition: ?→?
+    diagnostic: Discounts years of regular practice that no one sees or acknowledges
+  M-484:
+    text: 'Using the cult of SoTA to manipulate people: "You are behind the times"'
+    antithesis: '"Check whether SoTA applies to your task. Do not pursue novelty for its own sake"'
+    transition: ?→?
+    diagnostic: Abandons a method that works as soon as someone mentions a newer one
+  M-485:
+    text: '"You want less as you age" is learned helplessness'
+    antithesis: '"Desire is like a muscle: exercise strengthens it, and disuse weakens it"'
+    transition: ?→?
+    diagnostic: Attributes a lack of desires to age without trying to articulate new ones
+  M-486:
+    text: An intellectual slips into misanthropy when faced with other people's incompetence
+    antithesis: '"Teach instead of looking down on people"'
+    transition: ?→?
+    diagnostic: Reacts to other people's incompetence with irritation or contempt
+  M-560:
+    text: '"The perfect place is already out there. I just need to move there"'
+    antithesis: '"You make a place ideal yourself. You do not find it ready-made"'
+    transition: ?→?
+    diagnostic: Keeps looking for the perfect place, job, or environment instead of improving the current one
+  M-561:
+    text: '"I am an expert. I already know how it works" (the expert trap)'
+    antithesis: '"I move from solving problems myself to designing an environment where agents solve them"'
+    transition: 3→4
+    diagnostic: Talks about the technology in theory but does not integrate it into the workflow
+  M-562:
+    text: '"Systems thinking is only for work"'
+    antithesis: '"Strategizing applies to every area of life, including your personal life"'
+    transition: ?→?
+    diagnostic: Puts off personal decisions and turns to easy pleasures for a quick dopamine hit
+  M-563:
+    text: '"Just enjoy life," "There is no shame in burning out"'
+    antithesis: '"Take an engineering view: focus on how the system works rather than on how you feel"'
+    transition: ?→?
+    diagnostic: Justifies inaction by citing how they feel or what the culture considers normal
+  M-564:
+    text: '"I will start learning when the time is right"'
+    antithesis: '"I start with a small, regular practice instead of waiting for the right conditions"'
+    transition: 2→3
+    diagnostic: Keeps putting it off, and the "right time" never arrives
+  M-565:
+    text: '"I plan around the hours I have, not the state I am in"'
+    antithesis: '"Plan around your productive state on a 0–5 scale, not just the time available"'
+    transition: 3→4
+    diagnostic: Fills the schedule without accounting for fatigue or energy, so plans regularly fall through
+  M-566:
+    text: '"I am an experienced professional. I do not need a learning routine. I can learn as needed"'
+    antithesis: '"A learning routine matters more than the content. Regular practice keeps development going"'
+    transition: ?→?
+    diagnostic: Learns sporadically and explains missed sessions by saying, "Day-to-day work left me no time"
+  M-567:
+    text: '"If the system does not work, I will redo everything by hand myself"'
+    antithesis: '"An organizational development manager addresses the systemic problem. Personal heroics do not"'
+    transition: ?→?
+    diagnostic: Grows more exhausted from carrying everything alone. Manual work increases while the system stays the same
+  M-568:
+    text: '"I will fast-forward through the unpleasant public event"'
+    antithesis: '"I take part in the whole process, including unpleasant events that I am required to attend"'
+    transition: ?→?
+    diagnostic: Routinely speeds through or skips webinars and homework reviews
+  M-569:
+    text: '"I will leave a buffer for urgent work"'
+    antithesis: '"Do not leave a buffer for urgent work. Fill the schedule completely"'
+    transition: ?→?
+    diagnostic: The buffer routinely fills with tasks that were not urgent to begin with
+  M-570:
+    text: '"I will polish the draft a little more before publishing"'
+    antithesis: '"Use a checklist to move the draft to the seed stage or to publication. Do not wait until it feels ready"'
+    transition: 3→4
+    diagnostic: Drafts pile up without reaching "published" status
+  M-571:
+    text: '"Working with advanced AI is easy"'
+    antithesis: '"Advanced AI, like any tool, takes skill to use"'
+    transition: ?→?
+    diagnostic: Gets frustrated after the first few unsuccessful attempts and gives up on AI
+  M-572:
+    text: '"Just write the strategy. The culture will adapt on its own"'
+    antithesis: '"Assess and change the culture alongside the strategy, not afterward"'
+    transition: ?→?
+    diagnostic: The organization formally adopts the strategy, but employees do not change their behavior
+  M-573:
+    text: '"Living by your mood is just chaos"'
+    antithesis: '"Structured flexibility differs from chaos. You can follow your mood within clear boundaries"'
+    transition: ?→?
+    diagnostic: Rejects flexible planning for fear of slipping into chaos
+  M-574:
+    text: '"I am on a hamster wheel, stuck in this role"'
+    antithesis: '"Being stuck in a role is a reason to change it, not a permanent state"'
+    transition: ?→?
+    diagnostic: Repeatedly complains that the role is monotonous without trying to change it
+  M-575:
+    text: '"Time accounting is a straitjacket: it is about tight control"'
+    antithesis: '"Time accounting is a low-pressure way to record what happened, not a punishment"'
+    transition: ?→?
+    diagnostic: Avoids time accounting because they associate it with coercion
+  M-576:
+    text: '"I make up for too little sleep by using caffeine and getting up later"'
+    antithesis: '"Address sleep loss by going to bed earlier, not by making up for it in the morning"'
+    transition: ?→?
+    diagnostic: Chronic fatigue, rising caffeine intake, and a drifting sleep schedule
+  M-577:
+    text: '"I am irreplaceable in my position"'
+    antithesis: '"To grow into a senior executive role, delegate the function"'
+    transition: ?→?
+    diagnostic: Refuses to delegate tasks because "no one else can handle them"
+  M-578:
+    text: '"With this much experience, making mistakes is embarrassing, especially in public"'
+    antithesis: '"Making mistakes in public while learning a new skill is normal. It is nothing to be ashamed of"'
+    transition: ?→?
+    diagnostic: Avoids trying the new skill in public and practices in private
+  M-579:
+    text: '"I will put off the difficult reading until the deadline"'
+    antithesis: '"Do difficult reading in short, regular slots, not just before a deadline"'
+    transition: 2→3
+    diagnostic: The same pattern of postponement occurs four times
+  M-580:
+    text: '"Leisure is just downtime. It does not take any thought"'
+    antithesis: '"Treat leisure as a deliberate practice. Choose the activity in advance"'
+    transition: ?→?
+    diagnostic: Feels scattered despite a normal workload
+  M-620:
+    text: Quick, easy pleasures fill the day instead of starting difficult work
+    antithesis: '"Reaching for an easy pleasure signals avoidance. Do 10 minutes of difficult work before opening social media"'
+    transition: ?→?
+    diagnostic: Small tasks fill the day, and by evening the main task remains untouched
+  M-621:
+    text: Putting off practice until you "understand it fully" or find "the right teacher"
+    antithesis: '"Practice builds understanding, not the other way around. Start with what you know and the mentor you have"'
+    transition: ?→?
+    diagnostic: Spends years "getting ready" to start without trying under imperfect conditions
+  M-622:
+    text: Using AI as an "autopilot for thinking" weakens the ability to model and verify
+    antithesis: '"AI is an exoskeleton, not an autopilot. Form your own hypothesis, then use AI to check it" (DP.D.046)'
+    transition: 3→4
+    diagnostic: Consults AI before forming a hypothesis and grows increasingly dependent on it
+  M-623:
+    text: 'AI chat as a "drug": sense a problem, ask about it, get advice, ignore it, then repeat a week later'
+    antithesis: '"Advice without action is worth nothing. Take action within 24 hours of getting an AI response"'
+    transition: ?→?
+    diagnostic: Keeps asking AI similar questions without any visible change in behavior
+  M-624:
+    text: Unchecked rumination instead of thinking through writing
+    antithesis: '"Fight, flee, or write": writing provides relief and produces a work product instead of feeding a destructive thought loop'
+    transition: ?→?
+    diagnostic: Carries on long internal monologues without writing anything down. Mood worsens without any relief
+  M-625:
+    text: '"Get it right the first time" perfectionism lowers the chances of success'
+    antithesis: '"The first version must be bad. The number of attempts matters more than the quality of the first"'
+    transition: ?→?
+    diagnostic: Puts off starting because the first attempt has to be flawless
+  M-626:
+    text: 'Using notes to record thoughts after the fact: I write down what I have already thought through'
+    antithesis: '"Writing is the thinking itself. The thought takes shape as you write, not before"'
+    transition: ?→?
+    diagnostic: Notes record conclusions but do not show the reasoning. The thinking happens "in the head" before anything goes on the page
+  M-627:
+    text: Provocative wording leads readers to take a principle literally and reject it
+    antithesis: '"Recognize hyperbole as a way to sharpen the point. Separate the wording from the principle itself"'
+    transition: ?→?
+    diagnostic: Rejects the whole idea because of blunt wording and argues over the words rather than the point
+  M-628:
+    text: 'The "naive meme": success comes down to a set of techniques'
+    antithesis: '"Success means being ready to tackle problems at the next level, not having a collection of techniques"'
+    transition: ?→?
+    diagnostic: Collects techniques and life hacks without tackling more complex tasks
+  M-629:
+    text: 'The expert trap at the macro level: too much freedom to choose without a "grammar" leads back to dogmatism'
+    antithesis: '"Build a basic grammar for making choices: define your criteria before demanding freedom"'
+    transition: ?→?
+    diagnostic: Reverts to rigid rules instead of making deliberate choices when external constraints disappear
+  M-630:
+    text: The "hedonistic loop" of self-optimization crowds out long-term projects that create value for others
+    antithesis: '"Self-optimization is a means, not an end. Measure progress by the value you create for others"'
+    transition: ?→?
+    diagnostic: Spends years "working on themselves" without producing artifacts or making a contribution that others can use
+  M-631:
+    text: Regularly accepting AI answers that sound just reasonable enough lowers your standards for thinking
+    antithesis: '"Reject a mediocre AI answer just as you would reject a mediocre answer from a colleague"'
+    transition: ?→?
+    diagnostic: Gradually expects less from wording and solutions and gets used to saying, "That will do"
+  M-632:
+    text: The gap between T4 at work and T1 in personal life
+    antithesis: '"Your mastery stage does not transfer automatically between domains. Personal life takes its own practice"'
+    transition: ?→?
+    diagnostic: Operates at a high level at work but behaves like a beginner in personal matters such as health, finances, and relationships
+  M-633:
+    text: The note repository grows, but there is no navigation layer that leads to the goal
+    antithesis: '"Keep a note only if it helps you find a way toward your current goal"'
+    transition: ?→?
+    diagnostic: The notes pile up, but there is no quick way to find what a specific task requires
+  M-634:
+    text: Hitting a roadblock feels like failing the whole week
+    antithesis: '"A roadblock is not a failure. It is something to work on this week. Examine it instead of hiding it"'
+    transition: ?→?
+    diagnostic: Leaves the roadblock out of retrospectives and reports. Feels ashamed instead of analyzing it
+  M-635:
+    text: Passively consuming experiences instead of deliberately shaping them
+    antithesis: '"Shape your experiences deliberately. Choose what you take in instead of consuming whatever comes your way" (general wording, D1 risk)'
+    transition: ?→?
+    diagnostic: The week's experiences come from whatever appears in the feed or in ads, not from deliberate choices
+  M-636:
+    text: '"Development goes on forever, and that is enough"'
+    antithesis: '"Name what will change and for whom as a result of what you are developing"'
+    transition: 4→5
+    diagnostic: The person explicitly says that continuous development alone is enough. When asked about the goal, they name only further development. Preparation for a specific undertaking has a verifiable external result
+    lr_mark: required LR check
+  M-637:
+    text: '"I will get to it when the time is right"'
+    antithesis: '"Find a manageable first step under current conditions, or say when you will return to the work and what will trigger your return"'
+    transition: 1→2
+    diagnostic: '"I need to find the time," "I need to get myself together," "After I hand in this project," "I will do it on vacation." The sign: the person keeps postponing and never checks whether the condition for starting is met. If the postponement has a realistic condition and a check on whether work resumes, assess what actually happens'
+    lr_mark: LR observation
+  M-638:
+    text: '"But when do I get to live?"'
+    antithesis: '"Check how much time and energy you have. Leave room for rest and find a manageable amount of development"'
+    transition: 2→3
+    diagnostic: '"If I have to work on my development too, when do I get to live?" "Work, slots, plans. When do I get to live?" The sign: the person consistently rejects even attempts to combine responsibilities, rest, and development. Check separately for an actual shortage of time, money, or energy'
+    lr_mark: LR observation
+productive:
+  P-001:
+    text: '"To know is to compile knowledge into behavior"'
+    mirrors:
+    - M-005
+    - M-006
+  P-002:
+    text: '"Success means moving up to a harder class of problems, not running out of problems"'
+    mirrors:
+    - M-009
+    - M-052
+  P-003:
+    text: '"AI is an exoskeleton, not a prosthesis"'
+    mirrors:
+    - M-015
+  P-004:
+    text: '"A knowledge base is a by-product of thinking through writing, not its goal"'
+    mirrors:
+    - M-013
+    - M-016
+  P-049:
+    text: '"AI does not replace the person. It replaces the professional whose thinking is weak"'
+    mirrors:
+    - M-015
+    - M-091
+  P-005:
+    text: '"Development is a way of life, not a heroic feat"'
+    mirrors:
+    - M-021
+    - M-061
+  P-006:
+    text: '"Iteration matters more than perfection"'
+    mirrors:
+    - M-007
+    - M-024
+    - M-025
+  P-007:
+    text: '"Thinking leaves a trace"'
+    mirrors:
+    - M-027
+  P-050:
+    text: '"Did you remember to eat?" Development is basic hygiene, part of your routine rather than a heroic feat'
+    mirrors:
+    - M-020
+    - M-021
+  P-008:
+    text: '"I am the average of the five people closest to me"'
+    mirrors:
+    - M-032
+    - M-033
+  P-009:
+    text: '"I am an agent who performs many roles"'
+    mirrors:
+    - M-034
+  P-010:
+    text: '"The body is the platform that intelligence runs on"'
+    mirrors:
+    - M-040
+    - M-044
+  P-011:
+    text: '"First go to bed on time, then get up early"'
+    mirrors:
+    - M-031
+    - M-059
+  P-012:
+    text: '"Experiences are a separate stream of leisure, not a by-product of sleep"'
+    mirrors:
+    - M-054
+    - M-064
+  P-013:
+    text: '"Lay one stone for something greater: a cathedral builder lays a wall without seeing the dome"'
+    mirrors:
+    - M-007
+    - M-029
+  P-014:
+    text: '"Composure is your multiplier in the formula ''intellect × AI''"'
+    mirrors:
+    - M-020
+    - M-021
+  P-015:
+    text: '"A community of people who create together keeps the pace. Alone, you lose sight of the standard. Together, you keep it"'
+    mirrors:
+    - M-032
+    - M-061
+  P-016:
+    text: '"Turning problems into tasks is a skill AI does not give you. That is where creating begins and mere survival ends"'
+    mirrors:
+    - M-002
+    - M-037
+  P-017:
+    text: '"Projects on the scale of civilization need people who see systems. You are one of them. Train the next ones"'
+    mirrors:
+    - M-049
+    - M-051
+  P-018:
+    text: '"You climb a mountain by taking steps from the ledge you stand on, not by staring at the summit. Your freedom is the step you can take today"'
+    mirrors:
+    - M-007
+    - M-029
+  P-019:
+    text: '"The outer and the inner are not two rooms with a door between them. They are two sides of the same fabric"'
+    mirrors:
+    - M-020
+  P-020:
+    text: '"Your style carries across roles. You cannot be organized at work and careless at home"'
+    mirrors:
+    - M-047
+  P-021:
+    text: '"Each small action is a brick in a new style"'
+    mirrors:
+    - M-025
+    - M-028
+  P-022:
+    text: '"Worldview is machine code. Mastery is runtime: ''I understand but do not act'' versus ''I act but do not see why''"'
+    mirrors:
+    - M-005
+    - M-027
+  P-023:
+    text: '"A systems perspective without case review is passive understanding. Case review without a systems perspective is technique without the big picture"'
+    mirrors:
+    - M-002
+    - M-066
+  P-024:
+    text: '"Be your own client. Decide what comes next and keep the rhythm without outside pressure"'
+    mirrors:
+    - M-037
+    - M-052
+  P-025:
+    text: '"An AI tool is an Iron Human suit. You do not put on a ready-made one. You design your own"'
+    mirrors:
+    - M-015
+  P-026:
+    text: '"Where others see fog, the creator sees architecture. They build what does not yet exist rather than analyzing from the sidelines"'
+    mirrors:
+    - M-003
+    - M-008
+  P-027:
+    text: '"You see a problem where before you saw only chaos"'
+    mirrors:
+    - M-008
+    - M-045
+  P-028:
+    text: '"Changing the world around you changes you too. That is a consequence, not the goal"'
+    mirrors:
+    - M-038
+    - M-066
+  P-029:
+    text: '"Without new methods, your style hits a ceiling. The baseline may shift, but the top of the scale stays put"'
+    mirrors:
+    - M-001
+    - M-051
+  P-030:
+    text: '"A proactive person answers four questions in both directions: why, what, when, and how, for themselves and for the outside world. That makes eight cells"'
+    mirrors:
+    - M-035
+    - M-052
+  P-031:
+    text: '"Drivers with cars pushed horse-drawn cab drivers out of the market"'
+    mirrors:
+    - M-001
+    - M-005
+  P-032:
+    text: '"Mr. President, I am helping send a person to the Moon" (a NASA janitor)'
+    mirrors:
+    - M-008
+  P-033:
+    text: '"Too much urgent work is a direct result of spending too little time on important work"'
+    mirrors:
+    - M-020
+    - M-031
+  P-034:
+    text: '"A deadline does not make a task urgent. Routine and important work both have deadlines. Work is urgent only if the pipeline might stop"'
+    mirrors:
+    - M-020
+  P-035:
+    text: '"Time you account for can be invested or spent, but it cannot be lost"'
+    mirrors:
+    - M-017
+  P-036:
+    text: '"You perform the learner role all your life, just as you keep brushing your teeth"'
+    mirrors:
+    - M-030
+    - M-051
+  P-037:
+    text: '"When resources are scarce, systems thinking gives you a chance to beat the leaders"'
+    mirrors: []
+  P-038:
+    text: '"The average person gives 80% of their attention to form and 20% to substance. A composed person changes that balance"'
+    mirrors:
+    - M-024
+  P-039:
+    text: '"You work as professionally as you rest"'
+    mirrors:
+    - M-041
+    - M-056
+  P-040:
+    text: '"A strategy document contains hypotheses. If the strategy proves sound, turn it into a pipeline of checklists"'
+    mirrors:
+    - M-025
+  P-041:
+    text: '"Do not look for a place where things are good. Develop the mastery to make things good wherever you are"'
+    mirrors:
+    - M-032
+    - M-045
+  P-042:
+    text: '"Being systematic (doing things regularly) is not the same as thinking systemically (seeing how to divide the world into systems)"'
+    mirrors: []
+  P-043:
+    text: '"The hammer as a system is not the same as the hammer as an object. What matters to other things is the function the hammer performs, not the object itself"'
+    mirrors:
+    - M-014
+  P-044:
+    text: '"Personal Development (LR) is like washing your hands. It does not make you a surgeon, but without it you fall short on the basics"'
+    mirrors:
+    - M-002
+    - M-020
+  P-045:
+    text: '"I am the client for my own development" (I do not live only for my manager''s or company''s interests)'
+    mirrors:
+    - M-009
+  P-046:
+    text: '"A stop moment is data, not an error"'
+    mirrors:
+    - M-017
+    - M-023
+  P-047:
+    text: '"Hours logged do not equal material mastered"'
+    mirrors: []
+  P-048:
+    text: '"I regain control like a self-righting toy"'
+    mirrors:
+    - M-022
+    - M-026
+  P-051:
+    text: '"A skill is a pipeline of connected steps, not a character trait. Find the loose link instead of fighting yourself"'
+    mirrors:
+    - M-022
+    - M-061
+    - M-123
+    - M-127
+  P-052:
+    text: '"Your brain cannot stop consuming information. You can only choose what to feed it"'
+    mirrors:
+    - M-053
+  P-053:
+    text: '"Build a reading routine like you make borscht: start with the challenging material, follow with lighter reading, and use fiction to tie it together"'
+    mirrors: []
+  P-054:
+    text: '"A text making an impression on you is not the same as it changing your view of the world"'
+    mirrors:
+    - M-005
+  P-055:
+    text: '"I fix a bug as soon as I find it instead of putting it off"'
+    mirrors: []
+  P-056:
+    text: '"Change takes hold gradually: exposure → trial → repetition → habit. It does not take hold in a single burst"'
+    mirrors:
+    - M-133
+  P-057:
+    text: '"A master makes a rough first draft quickly and improves it with each iteration instead of waiting to get it perfect on the first try"'
+    mirrors:
+    - M-026
+  P-058:
+    text: '"I check my model of myself with an intellectual partner instead of relying on self-assessment alone"'
+    mirrors:
+    - M-137
+  P-059:
+    text: '"A creator shapes their environment to make positive experiences a regular part of life. They do not put life on hold to resolve other people''s dissatisfactions"'
+    mirrors: []
+  P-060:
+    text: '"When I get stuck, I check why → what → how, take a smaller step, and test a hypothesis without punishing myself"'
+    mirrors:
+    - M-144
+  P-061:
+    text: '"I take a deliberate brief pause (a stop moment) before acting to check why → what → how and avoid running on autopilot"'
+    mirrors: []
+  P-062:
+    text: '"I write down worrying thoughts as soon as they come up instead of replaying them in my head"'
+    mirrors:
+    - M-153
+  P-063:
+    text: '"I deliberately replace easy pleasures such as scrolling and watching series with hard ones such as learning, taking notes, and playing sports"'
+    mirrors: []
+  P-064:
+    text: '"I deliberately step into the learner role and check whether the teacher practices what they preach"'
+    mirrors:
+    - M-156
+  P-075:
+    text: '"Develop through an explicit mechanism, not through an image of success"'
+    mirrors:
+    - M-182
+  P-076:
+    text: '"Switch tasks infrequently and deliberately rather than switching often"'
+    mirrors: []
+  P-077:
+    text: '"The test: do I have 25 minutes in the morning?"'
+    mirrors:
+    - M-186
+  P-078:
+    text: '"Keep a note only if it links explicitly to a priority project"'
+    mirrors: []
+  P-079:
+    text: '"Form your own explanation before looking at the AI answer"'
+    mirrors:
+    - M-189
+  P-080:
+    text: '"Skin in the game" (personal accountability brings ethics back into view)'
+    mirrors:
+    - M-190
+  P-081:
+    text: '"Joy is part of the process, not a reward you get afterward"'
+    mirrors:
+    - M-191
+  P-082:
+    text: '"Look for the habit instead of judging the pleasure"'
+    mirrors:
+    - M-192
+  P-083:
+    text: '"Use a deliberate ritual when switching roles"'
+    mirrors:
+    - M-193
+  P-084:
+    text: '"A self-description is a working hypothesis, not a verdict"'
+    mirrors:
+    - M-194
+  P-085:
+    text: '"I have not set up a task system" (restating a complaint in systems terms)'
+    mirrors:
+    - M-195
+  P-086:
+    text: '"Practice regularly and understand what the AI does"'
+    mirrors:
+    - M-197
+  P-087:
+    text: '"Build your reputation in small steps before a major change"'
+    mirrors:
+    - M-198
+  P-088:
+    text: '"Do not say ''it works'' without evidence"'
+    mirrors: []
+  P-089:
+    text: '"Read slowly and regularly, then run the echo test after 24 hours"'
+    mirrors: []
+  P-090:
+    text: '"Leisure is a condition for work, not a reward for it"'
+    mirrors: []
+  P-091:
+    text: '"Brief protocols for adjusting your state quickly"'
+    mirrors: []
+  P-092:
+    text: “One unproductive thought per week, one new meme to replace it”
+    mirrors: []
+  P-093:
+    text: “Reprogramming” means making small, targeted updates to your lifestyle every day
+    mirrors:
+    - M-202
+    - M-204
+  P-094:
+    text: “Set aside a separate strategizing session for your worries and the future”
+    mirrors:
+    - M-203
+  P-095:
+    text: “Structured knowledge bridges the gap between ‘I need to’ and ‘I do not know how’”
+    mirrors:
+    - M-230
+  P-096:
+    text: “A slot for important work makes urgent work the exception”
+    mirrors: []
+  P-097:
+    text: “Being a learner is an ongoing role, not a stage you leave behind”
+    mirrors:
+    - M-234
+  P-098:
+    text: “Theory and training established in advance sustain the role”
+    mirrors:
+    - M-235
+  P-099:
+    text: “A weekly self-check checklist reveals the bottleneck”
+    mirrors: []
+  P-100:
+    text: “Ontological chatter is a signal, not a fault”
+    mirrors: []
+  P-101:
+    text: “Hard fun is a skill you build”
+    mirrors:
+    - M-239
+  P-102:
+    text: “Pointing to it makes it feel less like someone else's territory”
+    mirrors:
+    - M-243
+  P-103:
+    text: “Could I do this now without AI, even if it took longer and the result was worse?”
+    mirrors: []
+  P-104:
+    text: “Before you assess a talk's quality, determine whether its purpose is to inspire or to teach”
+    mirrors: []
+  P-105:
+    text: “What stays with me when the AI is off” (attributed to Asimov)
+    mirrors:
+    - M-248
+  P-106:
+    text: “Publish it ‘as is’ when the allotted time is up”
+    mirrors:
+    - M-251
+  P-107:
+    text: “The result, the reaction, and the method are three distinct layers”
+    mirrors:
+    - M-252
+  P-108:
+    text: “Offer support rather than assess”
+    mirrors:
+    - M-253
+  P-109:
+    text: “A role is the capacity in which you act, not the title you are given”
+    mirrors:
+    - M-254
+  P-110:
+    text: “Can it get better?” instead of “Is it tolerable?”
+    mirrors:
+    - M-255
+  P-111:
+    text: “Development = state × slot × environment × worldview”
+    mirrors: []
+  P-112:
+    text: “Spend 1.5–2 hours a day on something new to counter the anxiety that comes with accumulated experience”
+    mirrors:
+    - M-256
+  P-113:
+    text: “Design leisure the way you design work” (activity parity)
+    mirrors:
+    - M-258
+  P-114:
+    text: “Change the context instead of relying on willpower”
+    mirrors: []
+  P-115:
+    text: “In the evening, praise yourself for the day's work products”
+    mirrors: []
+  P-116:
+    text: “Failure at your limit signals a transition to the next level. It is not a verdict”
+    mirrors:
+    - M-261
+  P-117:
+    text: “Success = a new level of problems” / “Develop yourself to make life interesting”
+    mirrors: []
+  P-118:
+    text: “The ‘Do I only listen to old songs?’ test”
+    mirrors:
+    - M-263
+  P-119:
+    text: “Use a 0–5 state scale instead of labeling yourself ‘lazy’”
+    mirrors:
+    - M-265
+  P-120:
+    text: “Make important decisions only when your state is 4 or 5”
+    mirrors:
+    - M-266
+  P-121:
+    text: “Luck is what mastery lets you recognize”
+    mirrors:
+    - M-268
+  P-122:
+    text: “Development follows an evolutionary rhythm, not a one-off project push”
+    mirrors:
+    - M-270
+  P-123:
+    text: “Think in terms of problems and use AI to amplify the idea → project → artifact cycle”
+    mirrors:
+    - M-271
+  P-124:
+    text: “Take a small step today instead of waiting for ideal conditions tomorrow”
+    mirrors:
+    - M-272
+  P-125:
+    text: “Knowledge rooted in practice comes through when it matters most”
+    mirrors:
+    - M-273
+  P-135:
+    text: “Layer short breaks throughout the day instead of taking one long break”
+    mirrors:
+    - M-330
+  P-136:
+    text: '“Exoskeleton, not prosthesis” — the test: can I explain the solution without saying “AI suggested it”?'
+    mirrors: []
+  P-137:
+    text: “Close the cycle explicitly at every scale”
+    mirrors:
+    - M-331
+  P-138:
+    text: “Pick the bottleneck instead of choosing what feels both urgent and appealing”
+    mirrors:
+    - M-332
+  P-139:
+    text: “State the role and success criterion before the conversation”
+    mirrors: []
+  P-140:
+    text: “Ask ‘Could I do it without AI?’ before making a decision”
+    mirrors:
+    - M-333
+  P-141:
+    text: “Shame → practice, arrogance → learning, insight → rhythm, reflection → artifacts”
+    mirrors:
+    - M-335
+  P-142:
+    text: “People who take action do not fear surprises, and I am one of them”
+    mirrors:
+    - M-336
+  P-143:
+    text: “A daily creative slot and slow reading keep your thinking from narrowing”
+    mirrors:
+    - M-339
+  P-144:
+    text: “Make progress by tackling the week's bottleneck, not by doing more”
+    mirrors:
+    - M-341
+  P-145:
+    text: “Use telemetry and digital traces instead of relying on how you feel”
+    mirrors:
+    - M-343
+  P-146:
+    text: “Record everyone who needs to help produce a work product when you define it”
+    mirrors:
+    - M-344
+  P-147:
+    text: “Spend 15–120 minutes a day on something new to counter creative debt”
+    mirrors:
+    - M-345
+  P-148:
+    text: “Build mastery instead of scaling your ambitions to fit it”
+    mirrors:
+    - M-346
+  P-149:
+    text: “Step out of your role before bed to switch roles quickly”
+    mirrors: []
+  P-150:
+    text: “Motivation gets you started with a method. Habit sustains a mature practice”
+    mirrors: []
+  P-151:
+    text: “Plan demanding, worthwhile activities before it is time to choose”
+    mirrors:
+    - M-351
+  P-152:
+    text: “Sustained focus comes from process design, not willpower”
+    mirrors: []
+  P-153:
+    text: “Short-term reinforcement is fine if it leads to long-term reinforcement”
+    mirrors: []
+  P-154:
+    text: “Build the meta-skill of finding your bearings instead of looking for a ready-made script”
+    mirrors:
+    - M-354
+  P-155:
+    text: “Build your environment through small actions instead of waiting for one to be ready”
+    mirrors:
+    - M-357
+  P-156:
+    text: “Start with ‘why,’ then choose the tool”
+    mirrors:
+    - M-358
+  P-157:
+    text: “An excuse means you lack a clear priority or a method. Nothing more”
+    mirrors:
+    - M-359
+  P-158:
+    text: “Keep the rhythm with a minimal dose instead of making a heroic push”
+    mirrors: []
+  P-159:
+    text: “Develop autonomy and the ability to change your surroundings at the same time”
+    mirrors: []
+  P-160:
+    text: “Three lines of context before each AI session” (what we did / what we need / pitfalls)
+    mirrors: []
+  P-161:
+    text: “Regular slow reading and a creative slot keep your thinking from narrowing”
+    mirrors:
+    - M-339
+  P-162:
+    text: “Use one aggregate metric (hours) to avoid fooling yourself in the year-end review”
+    mirrors: []
+  P-163:
+    text: “The ratio of actual to planned effort is a signal about the structure of the work, not a failed estimate”
+    mirrors: []
+  P-164:
+    text: “Which monthly result does this contribute to?” — an explicit gate question before starting a work product that takes at least 3 hours
+    mirrors: []
+  P-165:
+    text: “Limit the number of concurrent priority projects to 5–7”
+    mirrors: []
+  P-166:
+    text: “Slow down as soon as you realize you need to”
+    mirrors:
+    - M-362
+  P-167:
+    text: “Closed → reopened is part of the full operational cycle, not a regression”
+    mirrors: []
+  P-168:
+    text: '“Layer motivation across five time horizons: hour, day, week, month, and year”'
+    mirrors: []
+  P-169:
+    text: “Spread leisure across time scales instead of relying on one long vacation”
+    mirrors:
+    - M-330
+  P-170:
+    text: “Tracked hours confirm the benefit of not porting legacy code”
+    mirrors: []
+  P-175:
+    text: “Rest is a layered defense, not a single block”
+    mirrors:
+    - M-430
+  P-176:
+    text: “Invest time in mastering life skills, not in finding someone to blame”
+    mirrors:
+    - M-431
+  P-177:
+    text: “Start with bedtime when you change your daily routine”
+    mirrors:
+    - M-432
+  P-178:
+    text: “I praise myself every day for my work products”
+    mirrors:
+    - M-433
+  P-179:
+    text: “Continuously update outdated practices”
+    mirrors:
+    - M-434
+  P-180:
+    text: “Five patches for four breaks in the development loop”
+    mirrors:
+    - M-435
+  P-181:
+    text: '“Development is like food: a daily necessity, no exceptions”'
+    mirrors:
+    - M-436
+  P-182:
+    text: “Set aside time for development rather than trying to find it”
+    mirrors:
+    - M-437
+  P-183:
+    text: “Do it → show it → measure it → improve it” (7-day contract)
+    mirrors:
+    - M-438
+  P-184:
+    text: “Put reality and your own hypothesis ahead of approval”
+    mirrors:
+    - M-439
+  P-185:
+    text: “Irritation signals creative debt. It is not noise”
+    mirrors:
+    - M-440
+  P-186:
+    text: “Set a 5-hour timebox with no expectations for the result”
+    mirrors:
+    - M-444
+  P-187:
+    text: “Architecture first, code second”
+    mirrors:
+    - M-445
+  P-188:
+    text: “Work anywhere, anytime” (reward Pomodoro)
+    mirrors:
+    - M-446
+  P-189:
+    text: “I review my dissatisfactions every week”
+    mirrors:
+    - M-447
+  P-190:
+    text: “Keep the tracker simple and the workload small. A lapse does not mean you stop”
+    mirrors:
+    - M-450
+  P-191:
+    text: “I publish with a list of known issues”
+    mirrors:
+    - M-457
+  P-192:
+    text: “I increase the workload in stages”
+    mirrors:
+    - M-458
+  P-193:
+    text: “I write down what I am ruminating about and turn the thought into an artifact”
+    mirrors:
+    - M-460
+  P-194:
+    text: '“Work is more than a burden: consider future preferences, risk and mastery, and flow”'
+    mirrors:
+    - M-461
+  P-195:
+    text: “Rest is part of daily balance, not just something you do in large blocks”
+    mirrors:
+    - M-468
+  P-196:
+    text: “Mastery keeps growing. Getting a job is not the finish line”
+    mirrors:
+    - M-470
+  P-197:
+    text: “I change my mindset as a learner, not just my collection of methods”
+    mirrors:
+    - M-473
+  P-198:
+    text: “A draft that does just enough beats a perfect one”
+    mirrors:
+    - M-477
+  P-199:
+    text: “An idea pipeline helps you grow stronger even without recognition”
+    mirrors:
+    - M-482
+  P-200:
+    text: “Desire is a muscle you train through practice”
+    mirrors:
+    - M-485
+  P-201:
+    text: “Teach instead of looking down on people”
+    mirrors:
+    - M-486
+  P-225:
+    text: “Build your ideal place yourself instead of looking for one ready-made”
+    mirrors:
+    - M-560
+  P-226:
+    text: “Move from solving problems yourself to designing an environment where agents solve them”
+    mirrors:
+    - M-561
+  P-227:
+    text: “Plan around your productive state (on a 0–5 scale), not just the time available”
+    mirrors:
+    - M-565
+  P-228:
+    text: “Your learning routine matters more than the content. Regularity sustains development”
+    mirrors:
+    - M-566
+  P-229:
+    text: “Solving a systemic problem takes the organizational development manager role, not individual heroics”
+    mirrors:
+    - M-567
+  P-230:
+    text: “Publish on time instead of waiting for perfection”
+    mirrors: []
+  P-231:
+    text: “Fill the schedule without leaving a buffer for urgent work”
+    mirrors:
+    - M-569
+  P-232:
+    text: “Use a checklist to take a draft to the Seed stage or to publication. Do not wait until it feels ready”
+    mirrors:
+    - M-570
+  P-233:
+    text: “Heroic effort is acceptable in a serious crisis, but only if you define when to return to the planned trajectory”
+    mirrors:
+    - M-021
+    - M-061
+  P-234:
+    text: “Move productive tasks from the evening to the morning ‘golden hour’”
+    mirrors: []
+  P-235:
+    text: “Four diagnostic questions reveal burnout before a breakdown”
+    mirrors: []
+  P-236:
+    text: “Things getting worse is an expected cost of change, not a signal to stop”
+    mirrors: []
+  P-237:
+    text: “Ground an abstract goal in three action–object pairs”
+    mirrors: []
+  P-238:
+    text: “Separate the roles of ‘thinker’ and ‘AI editor’ to ease fear of AI”
+    mirrors: []
+  P-239:
+    text: “Set a timer for an unproductive activity instead of banning it outright”
+    mirrors: []
+  P-255:
+    text: “I handle expert work and development myself. I put infrastructure and routine tasks on autopilot”
+    mirrors:
+    - M-622
+  P-256:
+    text: “I wrote the code using Claude” — wording that makes responsibility clear
+    mirrors:
+    - M-623
+  P-257:
+    text: “Fight, flee, or write” — writing as an antidote to rumination
+    mirrors:
+    - M-624
+  P-258:
+    text: “The hook rule” — a plan in your calendar or environment works; one you keep in your head does not
+    mirrors: []
+  P-259:
+    text: “Writing is the process of thinking itself”
+    mirrors:
+    - M-626
+  P-260:
+    text: “Success means being ready to tackle the problems of the next level”
+    mirrors:
+    - M-628
+  P-261:
+    text: Describe your own method as a role contract for an agent
+    mirrors: []
+  P-262:
+    text: Remove a barrier to practice by switching modes (speak instead of typing)
+    mirrors: []
+  P-263:
+    text: “Getting stuck gives you something to work on this week. It is not a failure”
+    mirrors:
+    - M-634
+  P-264:
+    text: “Deliberately shape your experiences” instead of consuming passively
+    mirrors:
+    - M-635
+  P-265:
+    text: Look back on traumatic memories and reassess them
+    mirrors: []
+  P-266:
+    text: “Look at the system at multiple scales and across different time horizons”
+    mirrors: []
+  P-267:
+    text: “When examining evolution, ask what changes, what gets selected, and what persists”
+    mirrors: []

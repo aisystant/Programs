@@ -1,0 +1,325 @@
+schema_version: 2
+note: The main examples describe fictional situations. The stage in the heading sets the context for the hint. Each action example has its own synthetic inputs and an expected result from the current activity-based calculation. The numbers define the test conditions. They do not come from the participant's account. The Activity Assessor can return at most 4, even if the participant already has stage 5. Testing the new event-based requirements must wait for a new test stand. Text review requires the participant's consent and access to the Text Assessor. You can discuss a meme or a specific sticking point based on the example itself. Quick survey answers alone do not establish either one. The hints remain hypotheses.
+diagnostic_hypotheses:
+  LR.L1.STUCK.01:
+  - cp.rhy
+  LR.L1.STUCK.02:
+  - cp.rhy
+  LR.L1.STUCK.03:
+  - cp.agt
+  LR.L2.STUCK.01:
+  - cp.skl
+  LR.L2.STUCK.02:
+  - cp.agt
+  LR.L2.STUCK.03: []
+  LR.L3.STUCK.01:
+  - cp.agt
+  LR.L3.STUCK.02:
+  - cp.skl
+  - cp.int
+  LR.L3.STUCK.03: []
+  LR.L3.STUCK.04: []
+  LR.L4.STUCK.01:
+  - cp.int
+  LR.L4.STUCK.02: []
+  LR.L4.STUCK.03: []
+  LR.L5.STUCK.01:
+  - cp.agt
+cases:
+- id: LR.REF.L1.01
+  level_ref: LR.L1
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 1
+      m: 0
+      a: 0
+      stb: 0
+    clarity_wp_count: 0
+    expected_stage: 1
+  signal: Marked the first work item on Monday. No further marks for nine days.
+  stuck_ref: LR.L1.STUCK.01
+  hint: Return to one manageable work item for 20 minutes today. Setbacks are part of the method.
+  status: hypothesis
+- id: LR.REF.L1.02
+  level_ref: LR.L1
+  channel: text
+  signal: “Once I deliver this project, I will finally work on my English while I am on vacation. Right now I need to focus.”
+  meme_ref: LR.L1.MEME.04
+  hint: Show the meme about waiting for the perfect time. Pick one work item and give it a slot this week instead of waiting for vacation.
+  status: hypothesis
+- id: LR.REF.L1.03
+  level_ref: LR.L1
+  channel: text
+  signal: “There is no time for development. Work eats up all my time. I need to find some time first.”
+  meme_ref: LR.L1.MEME.04
+  hint: Find 20 minutes in your morning routine before work and set them aside for development.
+  status: hypothesis
+- id: LR.REF.L1.04
+  level_ref: LR.L1
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 1
+      m: 1
+      a: 1
+      stb: 1
+    clarity_wp_count: 0
+    expected_stage: 1
+  signal: Marked development slots on Monday and Tuesday, with no marks from Wednesday onward. This happened three weeks in a row.
+  stuck_ref: LR.L1.STUCK.02
+  checklist_ref: LR.L2.REQ.02
+  hint: Plan the day around one work product with a completion criterion. Take a smaller step.
+  status: hypothesis
+- id: LR.REF.L1.05
+  level_ref: LR.L1
+  channel: text
+  signal: “I spend my evenings on my phone. That is how I relax.”
+  meme_ref: M-056
+  hint: Write down two recovery practices you enjoy and schedule one for tonight.
+  status: hypothesis
+- id: LR.REF.L1.06
+  level_ref: LR.L1
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 1
+      m: 0
+      a: 0
+      stb: 1
+    clarity_wp_count: 0
+    expected_stage: 1
+  signal: Small tasks filled the day. The participant made no progress on their own work for two weeks and had not tried any methods from the catalog.
+  stuck_ref: LR.L1.STUCK.03
+  missing_required_ref: LR.L2.REQ.01
+  hint: Start with the daily development slot method. Give your own work a slot at the start of the day and handle small tasks afterward.
+  status: hypothesis
+- id: LR.REF.L2.01
+  level_ref: LR.L2
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 2
+      m: 0
+      a: 2
+      stb: 1
+    clarity_wp_count: 0
+    expected_stage: 2
+  signal: Started new work products for four weeks in a row without completing any of them.
+  stuck_ref: LR.L2.STUCK.01
+  missing_required_ref: LR.L3.REQ.03
+  hint: Make a list of what to stop doing. Pick one main work product for the week and define its completion criterion.
+  status: hypothesis
+- id: LR.REF.L2.02
+  level_ref: LR.L2
+  channel: text
+  signal: “I have a 40-item to-do list. That is my plan for the month.”
+  meme_ref: M-088
+  hint: Turn the to-do list into a work product list for the week. Give each work product a completion criterion.
+  status: hypothesis
+- id: LR.REF.L2.03
+  level_ref: LR.L2
+  channel: text
+  signal: “I put 25 tasks on my plan for the week, and now I am supposed to fit in development too. When do I get to live?”
+  meme_ref: LR.L2.MEME.02
+  stuck_ref: LR.L2.STUCK.01
+  hint: Show the “When do I get to live?” meme. Keep 3–5 work products for the week and make room for both rest and development in your time budget.
+  status: hypothesis
+- id: LR.REF.L2.04
+  level_ref: LR.L2
+  channel: text
+  signal: “By Wednesday, requests from colleagues had swallowed up my whole plan. I did not start my own work again.”
+  stuck_ref: LR.L2.STUCK.02
+  hint: Use your own slot first, then handle requests. Renegotiate the deadlines for those requests.
+  status: hypothesis
+- id: LR.REF.L2.05
+  level_ref: LR.L2
+  channel: text
+  signal: “I explain everything to ChatGPT from scratch every time. I have ChatGPT, so I already have an AI environment.”
+  meme_ref: M-068
+  stuck_ref: LR.L2.STUCK.03
+  hint: Keep your notes in one place your AI can access. Review them once a week and turn them into a work product list.
+  status: hypothesis
+- id: LR.REF.L2.06
+  level_ref: LR.L2
+  channel: text
+  signal: In a planning note, the participant wrote, “To me, a work product is a task I need to do.”
+  checklist_ref: LR.L3.REQ.05
+  hint: Distinguish a task from a work product. A work product is a result you can show and has a completion criterion.
+  status: hypothesis
+- id: LR.REF.L3.01
+  level_ref: LR.L3
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 3
+      m: 1
+      a: 2
+      stb: 2
+    clarity_wp_count: 0
+    expected_stage: 3
+  signal: Created no new work products for four weeks and did only what others assigned.
+  stuck_ref: LR.L3.STUCK.01
+  missing_required_ref: LR.L4.REQ.03
+  hint: Use your dissatisfaction to choose a project and a recipient. Pick one work product for that recipient this week.
+  status: hypothesis
+- id: LR.REF.L3.02
+  level_ref: LR.L3
+  channel: text
+  signal: “Once I finish this project, things will finally settle down.”
+  meme_ref: M-009
+  hint: Name the kind of problems the project will put you in a position to tackle, instead of waiting to feel that you have “arrived.”
+  status: hypothesis
+- id: LR.REF.L3.03
+  level_ref: LR.L3
+  channel: text
+  signal: “I do not like my job, but I stick with it. I work on my development to make it easier to put up with.”
+  checklist_ref: LR.L4.REQ.01
+  hint: Examine what dissatisfies you about your work and choose a project that interests you.
+  status: hypothesis
+- id: LR.REF.L3.04
+  level_ref: LR.L3
+  channel: text
+  signal: “I do everything on my own and have no energy left by delivery time. I already have one agent that does everything for me.”
+  meme_ref: M-107
+  stuck_ref: LR.L3.STUCK.03
+  hint: Review your agreements and workload. Delegate routine tasks to your AI environment and divide the work among agents.
+  status: hypothesis
+- id: LR.REF.L3.05
+  level_ref: LR.L3
+  channel: text
+  signal: “I am in my third week of revising the draft report for the client, and I am still not ready to show it.”
+  meme_ref: M-570
+  stuck_ref: LR.L3.STUCK.02
+  hint: Use a checklist to turn the draft into a version you can share. Agree on the result with the recipient.
+  status: hypothesis
+- id: LR.REF.L3.06
+  level_ref: LR.L3
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 3
+      m: 1
+      a: 3
+      stb: 3
+    clarity_wp_count: 1
+    expected_stage: 3
+  signal: Tried “Style Change (replacing one method by a trigger)” twice and stopped at the maintenance step both times.
+  checklist_ref: LR.L4.REQ.02
+  hint: Make one change using the style change method. Check that it sticks as part of your weekly maintenance.
+  status: hypothesis
+- id: LR.REF.L4.01
+  level_ref: LR.L4
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 4
+      m: 2
+      a: 3
+      stb: 3
+    clarity_wp_count: 3
+    expected_stage: 4
+  signal: Three projects competed for the same slots, and each missed its deadline in turn.
+  stuck_ref: LR.L4.STUCK.01
+  hint: Put all the projects in one view and find the main constraint they share.
+  status: hypothesis
+- id: LR.REF.L4.02
+  level_ref: LR.L4
+  channel: text
+  signal: “I manage my manager's projects well. For me, that is as good as it gets.”
+  meme_ref: M-097
+  checklist_ref: LR.L5.REQ.01
+  hint: Name one change you want to make in the world yourself and identify the first work product that will help make it happen.
+  status: hypothesis
+- id: LR.REF.L4.03
+  level_ref: LR.L4
+  channel: text
+  signal: “My goal is to keep developing forever. That is enough.”
+  checklist_ref: LR.L5.REQ.02
+  hint: 'State what changes in the world because of your development: who benefits and what result they get.'
+  status: hypothesis
+- id: LR.REF.L4.04
+  level_ref: LR.L4
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 4
+      m: 3
+      a: 4
+      stb: 3
+    clarity_wp_count: 4
+    expected_stage: 4
+  signal: During a week of vacation, all project work stopped. The agents did nothing.
+  stuck_ref: LR.L4.STUCK.02
+  hint: Delegate one type of recurring work to an agent. Have it follow your method and check the result.
+  status: hypothesis
+- id: LR.REF.L4.05
+  level_ref: LR.L4
+  channel: text
+  signal: “Agency means constantly prodding everyone and changing everything around me.”
+  meme_ref: M-121
+  hint: Use your selection criteria to decide what to change. Choose one initiative with a clear result instead of changing everything at once.
+  status: hypothesis
+- id: LR.REF.L4.06
+  level_ref: LR.L4
+  channel: text
+  signal: In a review of their project, the participant wrote, “I have not explored third-generation systems thinking or ideas about evolution yet. I do not see how they relate to my projects.”
+  checklist_ref: LR.L5.REQ.03
+  hint: Choose one change in your project. Review which options came up, how you chose among them, and what you kept in the next version.
+  status: hypothesis
+- id: LR.REF.L5.01
+  level_ref: LR.L5
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 4
+      m: 2
+      a: 2
+      stb: 3
+    clarity_wp_count: 2
+    expected_stage: 3
+  signal: Followed the same routine for six months without starting a new development cycle.
+  stuck_ref: LR.L5.STUCK.01
+  hint: 'Move up to the next scale: a team or an organization. Use the Work Development (RR) program.'
+  status: hypothesis
+- id: LR.REF.L5.02
+  level_ref: LR.L5
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 5
+      m: 4
+      a: 5
+      stb: 4
+    clarity_wp_count: 5
+    expected_stage: 4
+  signal: The participant described their method for reviewing meetings. A colleague applied it to their own meeting without guidance.
+  hint: Share the method with the community and ask others to check it.
+  status: hypothesis
+- id: LR.REF.L5.03
+  level_ref: LR.L5
+  channel: text
+  signal: “I started a project review club in my city. Twelve people are already running their own projects.”
+  hint: Describe the club's environment as a system and hand over responsibility for running it to someone else.
+  status: hypothesis
+- id: LR.REF.L5.04
+  level_ref: LR.L5
+  channel: text
+  signal: “I want my method to work without me, so I am teaching it to agents and people at the same time.”
+  hint: Write the method as a role contract for an agent and test it on a new task.
+  status: hypothesis
+- id: LR.REF.L5.05
+  level_ref: LR.L5
+  channel: activity
+  activity_fixture:
+    bh:
+      s: 4
+      m: 2
+      a: 3
+      stb: 3
+    clarity_wp_count: 2
+    expected_stage: 4
+  signal: Stopped leading new initiatives and only maintained those already underway.
+  stuck_ref: LR.L5.STUCK.01
+  hint: 'Revisit your meaning canvas: what system will you change next, and for whom?'
+  status: hypothesis

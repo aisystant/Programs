@@ -1,0 +1,1702 @@
+collection: oshibki-ponyatiy
+block: oshibki-ponyatiy
+title: Common errors
+domain: general
+tasks:
+- id: lr-oshibki-ponyatiy-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - description
+  prompt: Which statement contains an error?
+  options:
+  - text: A battery is part of a laptop.
+    correct: false
+    explanation: No, this is correct. You can carry away both the laptop and the battery. One system is part of another.
+  - text: The washing machine manual has five sections.
+    correct: false
+    explanation: No, this is correct. The manual is a description, and a description has sections.
+  - text: 'A laptop has characteristics: weight, memory capacity, and battery life.'
+    correct: false
+    explanation: No, this is correct. A system has characteristics. The verb “has” expresses the relationship.
+  - text: Weight and screen brightness are parts of a laptop.
+    correct: true
+    explanation: Yes, this is an error. You cannot carry away a characteristic, so it is not a part. The laptop has weight, and its screen has brightness.
+- id: lr-oshibki-ponyatiy-02
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  - work
+  prompt: Select the correct statements.
+  options:
+  - text: A kettle consists of a body, a heating element, and a lid.
+    correct: true
+    explanation: Correct. You can carry away each of these items. The kettle is a system made up of systems.
+  - text: The pie recipe consists of three parts.
+    correct: false
+    explanation: Incorrect. A recipe is a description. In this program, a description has “sections,” not “parts.” The recipe has three sections.
+  - text: Yesterday's apartment cleaning took place in three stages.
+    correct: true
+    explanation: Correct. This is one specific instance of work, and it has its own stages.
+  - text: The spaced repetition method consists of subsystems.
+    correct: false
+    explanation: Incorrect. A system has subsystems. A method has steps and submethods.
+  - text: The spaced repetition method has steps.
+    correct: true
+    explanation: Correct. The method has its own steps, and these steps are not parts of a system.
+- id: lr-oshibki-ponyatiy-03
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - description
+  - document
+  - system
+  prompt: 'Fill in the blank: “The text of the lease agreement has five ___.”'
+  options:
+  - text: sections
+    correct: true
+    explanation: Correct. The agreement text is a description of the terms, and a description has sections.
+  - text: parts
+    correct: false
+    explanation: Incorrect. In this program, a description has “sections.” We reserve the word “part” for systems.
+  - text: subsystems
+    correct: false
+    explanation: Incorrect. Only a system has subsystems, and the agreement text is not a system.
+  - text: components
+    correct: false
+    explanation: Incorrect. A system has components. The agreement text has sections.
+- id: lr-oshibki-ponyatiy-04
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - method
+  prompt: Which statement contains an error?
+  options:
+  - text: Moscow is a city.
+    correct: false
+    explanation: No, this is correct. Moscow is an example of the type “city.”
+  - text: A vacuum cleaner is a system.
+    correct: false
+    explanation: No, this is correct. You can unplug the vacuum cleaner and carry it away.
+  - text: Brainstorming is a method.
+    correct: false
+    explanation: No, this is correct. Brainstorming is a reusable way of working, so it is a method.
+  - text: A kitchen renovation is a system.
+    correct: true
+    explanation: 'Yes, this is an error. You cannot unplug or carry away the renovation, so it is not a system. Name the system separately: the crew that renovates the kitchen.'
+- id: lr-oshibki-ponyatiy-05
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - description
+  prompt: What type of error does each statement contain?
+  categories:
+  - Wrong type after "is"
+  - A “part” of something that is not a system
+  - An action is attributed to something other than a system
+  options:
+  - text: Moving house is a system.
+    category: Wrong type after "is"
+    explanation: 'Moving house is an instance of work, not a thing. You cannot carry away the move itself. Name the system separately: the family that is moving or the belongings they are moving.'
+  - text: The slow reading method is a description.
+    category: Wrong type after "is"
+    explanation: A method is a way of doing something, not a text about it. You can describe a method, but the method itself is not a description.
+  - text: The class schedule consists of three parts.
+    category: A “part” of something that is not a system
+    explanation: The schedule is a description. In this program, a description has “sections.” The schedule has three sections.
+  - text: The safety rules stopped the machine.
+    category: An action is attributed to something other than a system
+    explanation: The rules do not act on their own. A worker stopped the machine by following the safety rules.
+  - text: The theory of relativity is a system.
+    category: Wrong type after "is"
+    explanation: The theory is a description. You cannot unplug it. The theory of relativity describes space and time.
+- id: lr-oshibki-ponyatiy-06
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - method
+  - system
+  - description
+  prompt: 'Fill in the blank: “The spaced repetition method is ___.”'
+  options:
+  - text: a reusable way to memorize things
+    correct: true
+    explanation: Correct. A method is a reusable way of doing something.
+  - text: a system for memorizing things
+    correct: false
+    explanation: Incorrect. We call something a system only if you can unplug it or carry it away. A method is a way of doing something.
+  - text: a description
+    correct: false
+    explanation: Incorrect. A method is a way of doing something. A description only tells you about it.
+- id: lr-oshibki-ponyatiy-07
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - document
+  - work
+  prompt: Which statement contains an error?
+  options:
+  - text: 'Kitchen appliances: refrigerator, stove, kettle.'
+    correct: false
+    explanation: No, this is correct. All three are systems, so they are of the same kind.
+  - text: 'Day Planning methods: the Pomodoro Technique, the Eisenhower method, and the Kanban method.'
+    correct: false
+    explanation: No, this is correct. All three are ways of doing something, so they are of the same kind.
+  - text: 'Documents in the folder: a lease agreement, an electricity bill, and a letter confirming employment.'
+    correct: false
+    explanation: No, this is correct. All three are carriers of descriptions, so they are of the same kind.
+  - text: 'Parts of the coffee shop: the espresso machine, the cash register, the drink recipes, and yesterday morning''s cleaning of the seating area.'
+    correct: true
+    explanation: Yes, this is an error. The list mixes systems, descriptions, and an instance of work. Only systems are parts of the coffee shop. The staff follow the recipes.
+- id: lr-oshibki-ponyatiy-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - method
+  - work
+  - description
+  prompt: Select the correct statements.
+  options:
+  - text: The items in the list “refrigerator, stove, kettle” are all of the same kind.
+    correct: true
+    explanation: Correct. You can disconnect all three from power and carry them away. They are systems.
+  - text: The items in the list “the Pomodoro Technique, a laptop, yesterday's call” are all of the same kind.
+    correct: false
+    explanation: Incorrect. The list contains a method, a system, and an instance of work. All items in one list should be of the same kind.
+  - text: A verb expresses the relationship between a system and a description, as in “The cook follows the recipe.”
+    correct: true
+    explanation: Correct. Use a verb to link items of different kinds instead of putting them in the same list.
+  - text: 'Parts of a smartphone: the screen, the battery, and the user manual.'
+    correct: false
+    explanation: Incorrect. The manual is a description. Only systems, such as the screen and battery, are parts of the smartphone.
+  - text: 'For each item in a list, ask: “What kind does this belong to?”'
+    correct: true
+    explanation: Correct. This makes it easy to spot a mixed list.
+- id: lr-oshibki-ponyatiy-09
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - role in a work
+  prompt: What type of error does each statement contain? (In this program, a role is a functional position that a performer occupies. A role in a work describes how an object participates in that instance of work.)
+  categories:
+  - Mixed list
+  - An action, stage, or effect is called a system
+  - Role in the work in place of a kind
+  options:
+  - text: 'Goals of a health project: normal blood pressure, an energetic person, and blood sugar level.'
+    category: Mixed list
+    explanation: Normal blood pressure is a characteristic value. Blood sugar level is a characteristic. An energetic person is a person, which is a system. The list mixes a characteristic, a characteristic value, and a system.
+  - text: 'Roles in the study group: reviewer, trainer, mentor, and the chatbot on Petya''s phone.'
+    category: Mixed list
+    explanation: Reviewer, trainer, and mentor are roles. The chatbot on the phone is a system (a running program). The items in a list should be of the same kind.
+  - text: 'System of interest for the move: the packing stage.'
+    category: An action, stage, or effect is called a system
+    explanation: You cannot point to a stage. It has no mass. The system here is what is being moved or whoever moves it.
+  - text: An input to work (what the work takes in) is a separate kind alongside system and method.
+    category: Role in the work in place of a kind
+    explanation: An input is a role in a work, not a kind. The kind of an object does not depend on the work.
+  - text: My main concern is the system called “good sleep.”
+    category: An action, stage, or effect is called a system
+    explanation: You cannot carry away or weigh sleep. The system here is the person who sleeps.
+- id: lr-oshibki-ponyatiy-10
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  prompt: Select the correct statements.
+  options:
+  - text: Anya assembled a wardrobe by following the instructions.
+    correct: true
+    explanation: Correct. The person acts. The instructions specify the assembly sequence.
+  - text: The instructions checked whether the wardrobe was assembled correctly.
+    correct: false
+    explanation: Incorrect. A description does not act on its own. A person checks the wardrobe against the instructions.
+  - text: The Pomodoro Technique wrote my term paper for me.
+    correct: false
+    explanation: Incorrect. A method specifies how to do something. A person follows the method and does the work.
+  - text: The cook baked a pie by following the recipe.
+    correct: true
+    explanation: Correct. The cook does the baking. The recipe specifies how to bake the pie.
+  - text: The role of person on duty washed the dishes.
+    correct: false
+    explanation: Incorrect. A role does not act on its own. The person on duty washes the dishes.
+- id: lr-oshibki-ponyatiy-11
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - method
+  - work
+  - document
+  prompt: What type of error does each statement contain?
+  categories:
+  - An action is attributed to something other than a system
+  - A way of doing something is confused with a specific undertaking
+  - A carrier is confused with its content
+  options:
+  - text: The budget spreadsheet decided to cut spending on eating out.
+    category: An action is attributed to something other than a system
+    explanation: The spreadsheet does not make decisions. People made the decision after looking at the budget spreadsheet.
+  - text: The policy dismissed an employee.
+    category: An action is attributed to something other than a system
+    explanation: The policy does not act on its own. A manager dismissed the employee by following the policy.
+  - text: Our method for the morning check-in is today's 15-minute meeting starting at 9 a.m.
+    category: A way of doing something is confused with a specific undertaking
+    explanation: A method is reusable. It does not take place at a particular time. The check-in took place today. It was an instance of work that the team carried out using the method.
+  - text: 'My training method: yesterday''s run in the park.'
+    category: A way of doing something is confused with a specific undertaking
+    explanation: Yesterday's run is one instance of work. A training method is a way to run that you can use many times.
+  - text: I renamed the contract file, so the contract changed.
+    category: A carrier is confused with its content
+    explanation: The new file name changes only the carrier. The contract terms, which are the description, stayed the same.
+- id: lr-oshibki-ponyatiy-12
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  prompt: 'Fill in the blank: “___ checked the quality of the assembly.”'
+  options:
+  - text: The inspector
+    correct: true
+    explanation: Correct. A person acts. The checklist only specifies what to check.
+  - text: The checklist itself
+    correct: false
+    explanation: Incorrect. A checklist is a description. It does not do anything physically.
+  - text: The inspection method
+    correct: false
+    explanation: Incorrect. The method specifies how to check. A person or device uses the method to do the checking.
+- id: lr-oshibki-ponyatiy-13
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role in a work
+  - system
+  - description
+  prompt: Which statement contains an error? (A role in a work describes how an object participates in that instance of work.)
+  options:
+  - text: In a repair, the printer plays the role of the object being worked on. Its kind is system.
+    correct: false
+    explanation: No, this is correct. The statement names the role in a work separately from the kind of the object.
+  - text: In cooking, the recipe plays the role of a prescription. Its kind is description.
+    correct: false
+    explanation: No, this is correct. The role can change from one instance of work to another. The kind stays the same.
+  - text: In a printer repair, a new part plays the role of an input.
+    correct: false
+    explanation: No, this is correct. The repair takes in the part. Input is the role of the part in that instance of work.
+  - text: When the printer went in for repair and became the object being worked on, it stopped being a system.
+    correct: true
+    explanation: Yes, this is an error. The work does not change the kind of the object. The printer remains a system. Only its role changes.
+- id: lr-oshibki-ponyatiy-14
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role in a work
+  - system
+  prompt: Select the correct statements.
+  options:
+  - text: Resource, input, and output are roles in a work, not kinds.
+    correct: true
+    explanation: Correct. They describe how an object participates in that instance of work.
+  - text: System, method, and resource are three kinds of concepts.
+    correct: false
+    explanation: Incorrect. A resource is a role in a work. The kind tells you what the object is. The role tells you how it participates in the work.
+  - text: The same printer serves as a printing device in the office and as the object being worked on during a repair. It remains a system in both cases.
+    correct: true
+    explanation: Correct. The role changes from one instance of work to another, but the printer remains a system.
+  - text: An output of work is a separate kind alongside system and description.
+    correct: false
+    explanation: Incorrect. An output is a role in a work. Name the kind of the output separately. For example, an assembled wardrobe is a system.
+  - text: The kind of an object does not change based on which instance of work it participates in.
+    correct: true
+    explanation: Correct. The kind tells you what the object is, regardless of the work.
+- id: lr-oshibki-ponyatiy-15
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role in a work
+  - system
+  prompt: 'Fill in the blank: “In a printer repair, a new part plays the role of an input. Its kind is ___.”'
+  options:
+  - text: system
+    correct: true
+    explanation: Correct. You can pick up the part and carry it away. It is a system.
+  - text: input
+    correct: false
+    explanation: Incorrect. An input is a role in a work, but the question asks for the kind.
+  - text: resource
+    correct: false
+    explanation: Incorrect. A resource is also a role in a work, not a kind.
+- id: lr-oshibki-ponyatiy-16
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - description
+  prompt: Which statement contains an error?
+  options:
+  - text: The same description can appear in several files.
+    correct: false
+    explanation: No, this is correct. A description does not depend on a single carrier.
+  - text: A recipe file stores a description of a way to prepare a dish.
+    correct: false
+    explanation: No, this is correct. The file is the carrier. It stores the description.
+  - text: A printout of the rules of chess is a document. The rules themselves are a description.
+    correct: false
+    explanation: No, this is correct. The statement distinguishes the carrier from its content.
+  - text: I copied the file containing my term paper, so now I have two different term papers.
+    correct: true
+    explanation: Yes, this is an error. The file copy is a new carrier, but the description is the same. You get a new description only if you change the content.
+- id: lr-oshibki-ponyatiy-17
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  prompt: What type of error does each statement contain?
+  categories:
+  - A carrier is confused with its content
+  - A description is mistaken for a system
+  - Wrong type after "is"
+  options:
+  - text: The traffic rules weigh 200 grams. I weighed the booklet.
+    category: A carrier is confused with its content
+    explanation: You can weigh the booklet because it is a document. The rules themselves are a description and have no weight. This confuses the carrier with its content.
+  - text: The accountant renamed the file, so the report changed.
+    category: A carrier is confused with its content
+    explanation: The file name belongs to the carrier. The report would have changed if the accountant had changed its content.
+  - text: The subway map broke down, so the trains stopped.
+    category: A description is mistaken for a system
+    explanation: The subway can break down. The map only describes it. You correct a map rather than repair it.
+  - text: The monthly household budget plan broke down and needs repairs.
+    category: A description is mistaken for a system
+    explanation: A budget plan is not a thing. You revise it rather than repair it.
+  - text: Yesterday's move is a system.
+    category: Wrong type after "is"
+    explanation: The move is an instance of work, not a thing. You cannot carry away the move itself. The family and their belongings are the systems here.
+- id: lr-oshibki-ponyatiy-18
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  - description
+  prompt: 'Fill in the blank: “The contract file is a document. The terms of the contract are ___.”'
+  options:
+  - text: a description
+    correct: true
+    explanation: Correct. The terms are statements. The file carries them.
+  - text: a document
+    correct: false
+    explanation: Incorrect. The file is the document and serves as the carrier. The terms stay the same whether they appear in a file or on paper.
+  - text: a system
+    correct: false
+    explanation: Incorrect. You cannot unplug or carry away the terms.
+- id: lr-oshibki-ponyatiy-19
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - method
+  - work
+  prompt: Select the correct statements.
+  options:
+  - text: You can use one method for many instances of work.
+    correct: true
+    explanation: Correct. A method is reusable. Each instance of work happens only once.
+  - text: The marketing team's brainstorming session yesterday from 10 to 11 a.m. is an instance of work.
+    correct: true
+    explanation: Correct. The statement names the performer, the method, and the time.
+  - text: The brainstorming method took place in the meeting room yesterday.
+    correct: false
+    explanation: Incorrect. A method is reusable. It does not take place at a particular time. What took place yesterday was an instance of work that used the method.
+  - text: Switching from one task tracking app to another means changing the method.
+    correct: false
+    explanation: Incorrect. A task tracking app is a system when it is running. You use it as a tool. The planning method can stay the same.
+  - text: 'To tell work from a method, ask: Is this one specific instance (who did it, and when), or a way of doing something that you can use many times?'
+    correct: true
+    explanation: Correct. An instance of work happens once. It has a performer and a time. A method is reusable.
+- id: lr-oshibki-ponyatiy-20
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - method
+  - work
+  - description
+  - system
+  prompt: What type of error does each statement contain?
+  categories:
+  - A way of doing something is confused with a specific undertaking
+  - An action is attributed to something other than a system
+  - A “part” of something that is not a system
+  options:
+  - text: The department's monthly work report listed brainstorming, the Five Whys method, and the spaced repetition method.
+    category: A way of doing something is confused with a specific undertaking
+    explanation: These are names of methods, not instances of work that took place. Report what the department did, for example, “held a brainstorming session on 3 March.”
+  - text: The assembly instructions describe how Petya assembled the wardrobe yesterday.
+    category: A way of doing something is confused with a specific undertaking
+    explanation: The instructions describe the assembly method. A record of the work, such as a log entry, describes what happened yesterday.
+  - text: The Five Whys method found the cause of the breakdown.
+    category: An action is attributed to something other than a system
+    explanation: The method does not find anything on its own. An engineer found the cause using the Five Whys method.
+  - text: The morning exercise method consists of subsystems.
+    category: A “part” of something that is not a system
+    explanation: Only a system has subsystems. The exercise method has steps.
+  - text: 'My language learning method: yesterday''s English lesson from 6 to 7 p.m.'
+    category: A way of doing something is confused with a specific undertaking
+    explanation: Yesterday's lesson is one instance of work. A method is a way to study that you can use many times.
+- id: lr-oshibki-ponyatiy-21
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - work
+  - method
+  prompt: 'Fill in the blank: “Olya cleaned the kitchen from 7 to 8 p.m. yesterday using her usual method. That cleaning is ___.”'
+  options:
+  - text: an instance of work
+    correct: true
+    explanation: Correct. The statement names the performer, the method, and the time.
+  - text: a method
+    correct: false
+    explanation: Incorrect. A method is reusable. This is one specific instance.
+  - text: a description
+    correct: false
+    explanation: Incorrect. Cleaning is an action. A record of the cleaning would be a description.
+- id: lr-oshibki-ponyatiy-22
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - system
+  prompt: Which statement contains an error?
+  options:
+  - text: The planting plan describes the garden.
+    correct: false
+    explanation: No, this is correct. The plan describes the garden. The plants grow in the garden itself.
+  - text: Trains run in the subway. The subway map describes it.
+    correct: false
+    explanation: No, this is correct. The statement distinguishes the system from its description.
+  - text: The theory of evolution is a description.
+    correct: false
+    explanation: No, this is correct. The theory is a set of statements about the living world.
+  - text: A city map is a system because you can drive along it.
+    correct: true
+    explanation: Yes, this is an error. You drive through the city. The map describes it. A paper map is a document that carries a description of the city. You can carry the paper map away, but you do not drive on it.
+- id: lr-oshibki-ponyatiy-23
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - description
+  - system
+  prompt: Select the correct statements.
+  options:
+  - text: A house drawing describes the house. You can live only in the house itself.
+    correct: true
+    explanation: Correct. The statement distinguishes the description from the system it describes.
+  - text: A description of a dance and the dance itself are the same object.
+    correct: false
+    explanation: Incorrect. A description of a dance consists of statements. The dance itself is either a way to move (a method) or a specific performance by a person (an instance of work). These are different objects.
+  - text: 'The apartment listing is a system: it has three rooms and a balcony.'
+    correct: false
+    explanation: Incorrect. The apartment has rooms. The listing describes the apartment.
+  - text: A description is not part of a system.
+    correct: true
+    explanation: Correct. Only a system can be part of another system. A description only tells you about the system.
+- id: lr-oshibki-ponyatiy-24
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - system
+  prompt: What type of error does each statement contain?
+  categories:
+  - A description is mistaken for a system
+  - An action or effect is called a system
+  - One word for different objects
+  options:
+  - text: We are renovating an apartment. Right now, we are renovating the model of the apartment in a design app.
+    category: A description is mistaken for a system
+    explanation: The model describes the apartment. The apartment itself is what you renovate.
+  - text: We are opening a store and call the combined effects of advertising our system.
+    category: An action or effect is called a system
+    explanation: A system can produce an effect, but you cannot point to the effect itself. The store is an example of a system.
+  - text: We are organizing a concert and call the performance of a song our system.
+    category: An action or effect is called a system
+    explanation: Performing the song is an action, not a thing. The singer or the stage can be a system here.
+  - text: The database stopped responding, so we printed it out.
+    category: One word for different objects
+    explanation: 'The word “database” refers to two objects here: the running program and the records. You can print only the records.'
+  - text: We are remodeling a hall and call the floor plan in the presentation our system.
+    category: A description is mistaken for a system
+    explanation: The floor plan is a description. A description is not a system.
+- id: lr-oshibki-ponyatiy-25
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  prompt: Which statement contains an error?
+  options:
+  - text: A person sleeps. The system here is the person.
+    correct: false
+    explanation: No, this is correct. You can point to the system, but you cannot point to sleep.
+  - text: You cannot weigh or carry away a stage of a move. It is a segment of the work, not a thing.
+    correct: false
+    explanation: No, this is correct. A stage is not a thing.
+  - text: You can point to an espresso machine and weigh it, so it is a system.
+    correct: false
+    explanation: No, this is correct. The espresso machine has mass and a location.
+  - text: Our club's system of interest is a walk in the park.
+    correct: true
+    explanation: Yes, this is an error. A walk is an action. You cannot weigh it. The system here is the person who walks.
+- id: lr-oshibki-ponyatiy-26
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - characteristic
+  prompt: Select the correct statements.
+  options:
+  - text: An effect of advertising is a system.
+    correct: false
+    explanation: Incorrect. A system can produce an effect, but the effect itself is not a thing.
+  - text: Automating a warehouse is a system.
+    correct: false
+    explanation: Incorrect. “Automating” names an action, not a thing. The warehouse or its robots can be systems here.
+  - text: You can point to a system and state its mass and location.
+    correct: true
+    explanation: Correct. This is how you check whether something is a thing.
+  - text: A person pays attention. The system here is the person.
+    correct: true
+    explanation: Correct. A system can have attention, but attention is not a thing.
+  - text: You can say “during the performance” about an action, but you cannot say “during the piano” about a thing.
+    correct: true
+    explanation: Correct. An action takes place over time. A thing has mass and a location.
+- id: lr-oshibki-ponyatiy-27
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - system
+  - characteristic
+  prompt: 'Fill in the blank: “The system of interest in the bicycle repair project is ___.”'
+  options:
+  - text: the bicycle
+    correct: true
+    explanation: Correct. You can point to the bicycle, weigh it, and carry it away.
+  - text: a repair stage
+    correct: false
+    explanation: Incorrect. You cannot weigh or carry away a stage. It is a segment of the work.
+  - text: a smooth ride
+    correct: false
+    explanation: Incorrect. “Smooth” is a value of a bicycle characteristic, not a system.
+- id: lr-oshibki-ponyatiy-28
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  prompt: Which statement contains an error? (In this program, a role is a functional position that a performer occupies. You identify it by what the performer does and how they do it. A job position is an entry in an organization's staffing chart.)
+  options:
+  - text: An organization appoints a performer to a job position. The job position requires or authorizes the performer to play certain roles.
+    correct: false
+    explanation: No, this is correct. In this program, an organization appoints a performer to a job position, and the performer plays roles according to that job position.
+  - text: What a performer does and how they do it determine the role.
+    correct: false
+    explanation: No, this is correct. The work and the method identify the role, not its name.
+  - text: The words “dispatcher,” “process technologist,” and “lab technician” name roles when they describe what a person does rather than an entry in the staffing chart.
+    correct: false
+    explanation: No, this is correct. A role takes its name from what the role performer does, not from an entry in the staffing table.
+  - text: Senior specialist, second grade, is a role just like dispatcher.
+    correct: true
+    explanation: Yes, this is an error. Senior specialist, second grade, is a job position, while dispatcher is a role. The organization appoints someone to a job position. That position determines which roles the person must or may perform.
+- id: lr-oshibki-ponyatiy-29
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - role in a work
+  - system
+  prompt: What type of error does each statement contain? (A role in a work describes how an object participates in the work. In our program, a person's role is the functional position they occupy.)
+  categories:
+  - A role is confused with a job position
+  - An action is attributed to something other than a system
+  - Role in the work in place of a kind
+  options:
+  - text: Director is a role just like quality inspector.
+    category: A role is confused with a job position
+    explanation: Director is a job position in an organization. The work and the method define the role, such as quality inspector.
+  - text: The shift supervisor job position is vacant, so there is no dispatcher role on the shop floor.
+    category: A role is confused with a job position
+    explanation: A job position is a place in the organization to which it appoints someone. The shop floor needs the dispatcher role whether or not the job position is filled.
+  - text: The builder role built the shed.
+    category: An action is attributed to something other than a system
+    explanation: A role does not act on its own. A person in the builder role built the shed.
+  - text: A resource is a kind, just like a system.
+    category: Role in the work in place of a kind
+    explanation: A resource is a role in a work, not a kind.
+  - text: The refrigerator stopped being a system when it became the object of the repair work.
+    category: Role in the work in place of a kind
+    explanation: The work does not change the object's kind. The refrigerator remains a system. Only its role changes.
+- id: lr-oshibki-ponyatiy-30
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - method
+  prompt: 'Fill in the blank: “Ivanov was hired as a quality engineer and now inspects parts. Here, ‘quality engineer’ is ___.”'
+  options:
+  - text: a job position, and his role is “parts inspector”
+    correct: true
+    explanation: Correct. In our program, “quality engineer” names the job position Ivanov was appointed to, while “parts inspector” names the role he performs.
+  - text: a role, and his job position is “parts inspector”
+    correct: false
+    explanation: Incorrect. A job position names a place in the organization. Inspecting parts is what he does in his role.
+  - text: both a job position and a role
+    correct: false
+    explanation: Incorrect. A job position is a place in the organization. A role is a functional position in the work.
+- id: lr-oshibki-ponyatiy-31
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - method
+  prompt: Select the correct statements.
+  options:
+  - text: “Database” can refer to both the running program and the records themselves, so clarify what you mean.
+    correct: true
+    explanation: Correct. Before you reason about an object, say which object you mean.
+  - text: The internet and search are the same thing.
+    correct: false
+    explanation: Incorrect. The internet is a network of computers. A person uses it to search.
+  - text: If one word in a text refers to two different objects, use different words for them.
+    correct: true
+    explanation: Correct. A word in a text should refer to one object.
+  - text: “Method” and “way” are different words, so they name different concepts.
+    correct: false
+    explanation: Incorrect. Different words can name the same thing. The answer to the checking question determines the kind, not the word.
+  - text: A laser is a technology.
+    correct: false
+    explanation: Incorrect. A laser is a device, so it is a system. A technology is a way of doing something, such as using a laser to treat a patient.
+- id: lr-oshibki-ponyatiy-32
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - work
+  - description
+  prompt: What type of error does each statement contain?
+  categories:
+  - One word for different objects
+  - A way of doing something is confused with a specific undertaking
+  - A description is mistaken for a system
+  options:
+  - text: Someone invented this technology in 1960. Yesterday it broke down, and someone took it in for repair.
+    category: One word for different objects
+    explanation: “Technology” refers to both the way of doing something that someone invented and the device that broke down. One word names two objects.
+  - text: The presentation took place at 10 a.m. and is 2 megabytes.
+    category: One word for different objects
+    explanation: “Presentation” refers to both the talk and the file. Use different words for them.
+  - text: The brainstorming method ended at 11 a.m.
+    category: A way of doing something is confused with a specific undertaking
+    explanation: A method is reusable and does not end. The work that used the method ended at 11 a.m.
+  - text: The bridge drawing is a system. Cars drive across it.
+    category: A description is mistaken for a system
+    explanation: Cars drive across the bridge. The drawing describes it.
+  - text: Accounting was making mistakes, so it moved to another office.
+    category: One word for different objects
+    explanation: “Accounting” refers to both the bookkeeping and the department with its staff. Only the department can move.
+- id: lr-oshibki-ponyatiy-33
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - system
+  - description
+  prompt: 'Fill in the blank: “The library is closed for repairs. ___ is not admitting readers.”'
+  options:
+  - text: the staffed library building
+    correct: true
+    explanation: Correct. The library building and its staff together admit readers when the library is operating. They form a system.
+  - text: the list of books in the catalog
+    correct: false
+    explanation: Incorrect. The list of books does not admit anyone. It describes the collection.
+  - text: the set of rules for using the library
+    correct: false
+    explanation: Incorrect. The rules are a description. They do not act on their own.
+- id: lr-oshibki-ponyatiy-34
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  - description
+  prompt: Which statement contains an error?
+  options:
+  - text: The state of the kettle is the kettle at a given moment.
+    correct: false
+    explanation: No, this is correct. In our program, a state is the system itself at a given moment.
+  - text: The entry “90 degrees, 1 liter” describes the state of the water in the kettle.
+    correct: false
+    explanation: No, this is correct. A set of values describes a state.
+  - text: Temperature is a characteristic of the water in the kettle.
+    correct: false
+    explanation: No, this is correct. You can measure temperature. It is a characteristic.
+  - text: 'The state of the water in the kettle is a set of values: 90 degrees and 1 liter.'
+    correct: true
+    explanation: Yes, this is an error. In our program, a set of values describes the state. The state itself is the water in the kettle at a given moment.
+- id: lr-oshibki-ponyatiy-35
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - state
+  - characteristic
+  prompt: Select the correct statements.
+  options:
+  - text: My average heart rate for the month is my state.
+    correct: false
+    explanation: Incorrect. Your average heart rate for the month is a characteristic. A state refers to a specific moment.
+  - text: A state and a characteristic are the same thing.
+    correct: false
+    explanation: Incorrect. You measure a characteristic. In our program, a state is the system at a given moment.
+  - text: Heart rate is a characteristic of a person, and 70 beats per minute is its value.
+    correct: true
+    explanation: Correct. The statement distinguishes the characteristic from its value.
+  - text: The runner just after crossing the finish line, with a heart rate of 150, is the runner's state.
+    correct: true
+    explanation: Correct. In our program, a state is the system itself at a given moment.
+  - text: The fitness tracker's entry “heart rate 150 at 10:05 a.m.” describes the person's state.
+    correct: true
+    explanation: Correct. A set of values describes a state.
+- id: lr-oshibki-ponyatiy-36
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  - system
+  - description
+  prompt: What type of error does each statement contain?
+  categories:
+  - A state is confused with a set of values
+  - A characteristic is called a system
+  - A state is called a method
+  - Mixed list
+  options:
+  - text: 'The state of the aquarium is a set of numbers: 24 degrees and a pH of 7.'
+    category: A state is confused with a set of values
+    explanation: The numbers describe the state. In our program, the state is the aquarium itself at a given moment.
+  - text: The patient's health is the system that receives treatment.
+    category: A characteristic is called a system
+    explanation: Health is a characteristic of the patient. The patient is the system.
+  - text: The state of the phone is a 15 percent charge and a screen that is off.
+    category: A state is confused with a set of values
+    explanation: The values describe the state. In our program, the state is the phone itself at a given moment.
+  - text: 'Warehouse equipment: forklift, air temperature, fire safety instructions.'
+    category: Mixed list
+    explanation: The forklift is a system, the temperature is a characteristic, and the instructions are a description. They belong in separate lists.
+  - text: Flow, a state of deep concentration, is a work method.
+    category: A state is called a method
+    explanation: Flow is a person's state, not a way of acting.
+- id: lr-oshibki-ponyatiy-37
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - document
+  - characteristic
+  prompt: Which statement contains an error?
+  options:
+  - text: The electricity bill held to the refrigerator by a magnet is a document.
+    correct: false
+    explanation: No, this is correct. The paper bill is a carrier for the description.
+  - text: 'The number 1520 on the electricity meter is the value of a characteristic: the amount of energy used.'
+    correct: false
+    explanation: No, this is correct. You measure the characteristic, and the number is its value.
+  - text: The text of the notice about a residents' meeting is a description.
+    correct: false
+    explanation: No, this is correct. The notice makes statements about the meeting, so its text is a description.
+  - text: The to-do list on the refrigerator belongs to the kind “information.”
+    correct: true
+    explanation: 'Yes, this is an error. “Information” is not a kind. Be specific: the text of the list is a description, and the sheet of paper that carries it is a document.'
+- id: lr-oshibki-ponyatiy-38
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - description
+  - document
+  - characteristic
+  prompt: 'Fill in the blank: “After a trip to the country house, Anya recorded in a report how much they spent on gas. The kind of thing the report text represents is ___.”'
+  options:
+  - text: a description
+    correct: true
+    explanation: Correct. The report text makes statements about the trip, so it is a description.
+  - text: information
+    correct: false
+    explanation: 'Incorrect. “Information” is not a kind. Be specific: the text is a description, the file or sheet of paper is a document, and the number is the value of a characteristic.'
+  - text: data
+    correct: false
+    explanation: 'Incorrect. “Data” is not a kind either. Say exactly what you mean: the text, the carrier, or the value.'
+  - text: a system
+    correct: false
+    explanation: Incorrect. You cannot unplug or carry away the text itself. It is not a system.
+- id: lr-oshibki-ponyatiy-39
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  - work
+  prompt: Select the correct statements.
+  options:
+  - text: '“The cafe has bad service” is unclear until you say what you mean: the waitstaff, the promise on the sign (“We will serve you within 10 minutes”), or how the staff served you yesterday.'
+    correct: true
+    explanation: Correct. “Service” has several meanings. First, say which object you mean.
+  - text: A service is a system.
+    correct: false
+    explanation: Incorrect. “Service” can refer to a workshop, a promise, a way of doing something, or one specific instance of service delivery. A workshop or a running program can be a system, but not everything called a “service” is a system.
+  - text: The auto repair shop on the next street, with its mechanics and lifts, is a system.
+    correct: true
+    explanation: Correct. You can point to the workshop. It has a location and mass.
+  - text: The dry cleaner's promise “We will clean your coat in three days” is a description.
+    correct: true
+    explanation: Correct. The promise says what the dry cleaner will do. It does not clean anything itself.
+  - text: Yesterday's wheel replacement at the auto repair shop from 10 to 11 a.m. is a method.
+    correct: false
+    explanation: Incorrect. One specific occasion with a role performer and a time is an instance of work. A method is a way to replace wheels that you can use repeatedly.
+- id: lr-oshibki-ponyatiy-40
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - description
+  - work
+  prompt: “Service” refers to a different object in each statement. What does it refer to here?
+  categories:
+  - 'Functioning whole: a department or a program'
+  - Promise (description)
+  - One specific instance of service delivery (an instance of work)
+  options:
+  - text: The grocery delivery service (the app on the phone) froze and will not open.
+    category: 'Functioning whole: a department or a program'
+    explanation: A running program operates and can freeze. It is a system.
+  - text: The store's service department, with three technicians, their workbenches, and their tools, moved to the second floor.
+    category: 'Functioning whole: a department or a program'
+    explanation: Only something with a location can move. The department with its staff is a system.
+  - text: 'The hotel''s website says: “Our service: daily room cleaning.”'
+    category: Promise (description)
+    explanation: This statement says what the hotel will do for guests. The promise is a description. It does not clean the room itself.
+  - text: 'The kettle''s warranty card lists a service: free repairs for one year.'
+    category: Promise (description)
+    explanation: The promise on the card is a description. The card is its carrier.
+  - text: 'We received a service yesterday from 3 to 4 p.m.: a technician adjusted the washing machine.'
+    category: One specific instance of service delivery (an instance of work)
+    explanation: The statement names a role performer and a time. It refers to one specific occasion, so it is an instance of work.
+- id: lr-oshibki-ponyatiy-41
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - system
+  prompt: Which statement contains an error? (In this family, the person on kitchen duty cooks and washes the dishes for the week.)
+  options:
+  - text: Anya is on kitchen duty this week. Next week, Pyotr takes over the role.
+    correct: false
+    explanation: No, this is correct. The role stays the same, but the role performers change.
+  - text: The robot vacuum performs the role of floor cleaner in the house.
+    correct: false
+    explanation: No, this is correct. A device running a program can perform a role, just as a person can.
+  - text: If Anya goes on vacation, the kitchen duty role does not disappear. Someone else takes over.
+    correct: false
+    explanation: No, this is correct. This checks that you distinguish the role from the role performer.
+  - text: People on kitchen duty are a distinct kind of person, like left-handed people.
+    correct: true
+    explanation: Yes, this is an error. Being on duty is not a permanent property of a person. In our program, a role is a functional position that a role performer occupies for a time. A left-handed person stays left-handed, but people take turns on duty.
+- id: lr-oshibki-ponyatiy-42
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - system
+  - method
+  prompt: Select the correct statements.
+  options:
+  - text: Anya answers office calls during the day, and an answering program performs that role at night.
+    correct: true
+    explanation: Correct. Different role performers occupy the same role at different times.
+  - text: The answering program is a role.
+    correct: false
+    explanation: Incorrect. The program is the role performer. You can start and stop it. The role is the functional position the program occupies at night.
+  - text: Anya can answer calls during the day and check reports in the evening. Each is a different role.
+    correct: true
+    explanation: Correct. One role performer can occupy several roles at different times.
+  - text: The paperweight on the desk is an agent because it holds papers in place.
+    correct: false
+    explanation: Incorrect. In our program, an agent is a system that sets or accepts goals, plans, and acts on its own. The paperweight does none of that, even though it holds papers down.
+  - text: A role name does not determine the role by itself. To identify a person's role, look at what contribution others expect from them in the work.
+    correct: true
+    explanation: Correct. The name is only a label. The expected contribution to the work identifies the role.
+- id: lr-oshibki-ponyatiy-43
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - method
+  - description
+  - document
+  - work
+  prompt: 'Fill in the blank: “The borscht recipe in Grandma''s notebook is a description, while the way she has made borscht for years is ___.”'
+  options:
+  - text: a method
+    correct: true
+    explanation: Correct. The way she cooks the same dish repeatedly is a method. The recipe describes it.
+  - text: a description
+    correct: false
+    explanation: Incorrect. A description only tells you about the way of doing something. The way you carry out the work is the method.
+  - text: a document
+    correct: false
+    explanation: Incorrect. The notebook is the document. It is the carrier for the recipe.
+  - text: an instance of work
+    correct: false
+    explanation: Incorrect. Cooking one batch on a particular day is an instance of work. The way of cooking it is reusable.
+- id: lr-oshibki-ponyatiy-44
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - method
+  - description
+  - document
+  prompt: What type of error does each statement contain?
+  categories:
+  - A description is called a method
+  - A carrier is called a method
+  - A way of doing something is confused with a specific undertaking
+  options:
+  - text: The instructions for watering cucumbers are the method Anya uses to water them.
+    category: A description is called a method
+    explanation: The instructions are a description. The method is the way Anya waters the cucumbers.
+  - text: The pruning algorithm in the book is Pyotr's method itself.
+    category: A description is called a method
+    explanation: The algorithm in the book lists the steps, so it is a description of the method. The method itself is how Pyotr prunes.
+  - text: The booklet “Pruning Apple Trees” is a pruning method.
+    category: A carrier is called a method
+    explanation: The booklet is a document that carries a description. The booklet does not contain the method itself.
+  - text: My way of making borscht is the notebook on the shelf.
+    category: A carrier is called a method
+    explanation: The notebook is a document. The method is the way you make borscht each time.
+  - text: My watering method is the half hour I spent with the watering can today.
+    category: A way of doing something is confused with a specific undertaking
+    explanation: Today's half hour is one instance of work. The method is the way you water on repeated occasions.
+- id: lr-oshibki-ponyatiy-45
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - role
+  - work
+  - system
+  prompt: Which statement contains an error? (Anya cooks for the family on weekends, so she performs the cook role at home.)
+  options:
+  - text: Anya made soup in her role as cook.
+    correct: false
+    explanation: No, this is correct. The role performer acts. The role names the performer's place in the work.
+  - text: When Anya is away, Pyotr takes the role of cook in the family.
+    correct: false
+    explanation: No, this is correct. The role stays the same. The role performer changes.
+  - text: Anya makes the soup, not the cook role she occupies.
+    correct: false
+    explanation: No, this is correct. The role does not act on its own.
+  - text: “Feed the family” is Anya's role in the kitchen.
+    correct: true
+    explanation: Yes, this is an error. Feeding the family is an action Anya performs. In our program, a role is a functional position, such as “cook.”
+- id: lr-oshibki-ponyatiy-46
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - work
+  - method
+  prompt: 'Fill in the blank: “On a school camping trip, Pyotr was in charge of the campfire. ___ lit the campfire.”'
+  options:
+  - text: Pyotr, who took the role,
+    correct: true
+    explanation: Correct. The role performer acts. The role names the performer's place in the work.
+  - text: the duty of tending the campfire
+    correct: false
+    explanation: Incorrect. A duty does not light anything. It is a description of what someone needs to do.
+  - text: the campfire attendant job position on the duty roster
+    correct: false
+    explanation: Incorrect. A job position on the roster is an entry. It does not do anything.
+  - text: the campfire attendant role
+    correct: false
+    explanation: Incorrect. A role does not do anything on its own. The person who took the role lit the fire.
+- id: lr-oshibki-ponyatiy-47
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - description
+  - system
+  prompt: Select the correct statements.
+  options:
+  - text: Kitchen drawings describe the kitchen. People cook in the kitchen once it is built.
+    correct: true
+    explanation: Correct. The drawings describe the intended kitchen. People cook in a kitchen that already exists.
+  - text: The oven instructions say “200 degrees,” so the oven is now at 200 degrees.
+    correct: false
+    explanation: Incorrect. The description tells you what is intended. To find out what is happening now, check the oven itself, for example by reading its thermometer.
+  - text: The pie recipe and the pie on the table are the same object at different times.
+    correct: false
+    explanation: Incorrect. The recipe is a description. The pie is an object you can pick up. They are different objects, not one object at different times.
+  - text: The table is not assembled yet, but the carpenter is already sawing the boards, so we can eat at the table.
+    correct: false
+    explanation: Incorrect. You can eat at the table once the carpenter finishes the work and the table exists.
+  - text: You cannot eat at the table while the carpenter is making it. The table you can eat at will be ready after the carpenter finishes the work.
+    correct: true
+    explanation: Correct. The table under construction and the finished table correspond to different points in time.
+- id: lr-oshibki-ponyatiy-48
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - system
+  prompt: Which statement contains an error?
+  options:
+  - text: The house exists only in drawings, and no one lives in it yet.
+    correct: false
+    explanation: No, this is correct. You cannot live in a house that exists only in drawings.
+  - text: You cannot drive across a bridge while it exists only in a drawing.
+    correct: false
+    explanation: No, this is correct. You cannot drive across a drawing. It describes a future bridge.
+  - text: You can draw up plans for a bridge in a week and build the bridge in a year.
+    correct: false
+    explanation: No, this is correct. The drawing and the bridge come into existence at different times.
+  - text: The builders already live in the house they are building, so the house is finished.
+    correct: true
+    explanation: Yes, this is an error. People living in the house does not mean the work is finished. The house is finished when the builders complete the work.
+- id: lr-oshibki-ponyatiy-49
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - work
+  prompt: Which statement contains an error?
+  options:
+  - text: The plan for cleaning the apartment on Saturday describes what needs to be done.
+    correct: false
+    explanation: No, this is correct. A plan is a description of the intended work.
+  - text: After cleaning, you check the windows by looking at the glass.
+    correct: false
+    explanation: No, this is correct. You confirm that the work is done by checking the result.
+  - text: You can write the plan in five minutes, but cleaning takes half a day.
+    correct: false
+    explanation: No, this is correct. Writing the plan and cleaning the apartment are two separate instances of work, each with its own timing.
+  - text: Saturday's plan includes “wash the windows,” so the windows are clean.
+    correct: true
+    explanation: Yes, this is an error. The plan describes the work but does not prove anyone did it. Observations confirm what people did.
+- id: lr-oshibki-ponyatiy-50
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - description
+  - work
+  prompt: Select the correct statements.
+  options:
+  - text: I saved the pilaf recipe on my phone, so I have already made the pilaf.
+    correct: false
+    explanation: Incorrect. The recipe describes a way to cook the pilaf. Check the pilaf on the stove to see whether it is ready.
+  - text: A shopping list in your pocket does not mean you bought the groceries.
+    correct: true
+    explanation: Correct. The list describes what you intend to buy. You still need to buy it.
+  - text: The principal approved the plan to renovate the chemistry classroom, so the classroom is now renovated.
+    correct: false
+    explanation: Incorrect. An approved plan is still a description. You confirm the renovation by inspecting the renovated classroom.
+  - text: The school approved evacuation instructions, so the students already know how to leave the building quickly.
+    correct: false
+    explanation: Incorrect. The instructions say what to do, but a drill tests whether the students can do it.
+  - text: Before you say “done,” look at the result or observe how people did the work. Do not rely on the plan.
+    correct: true
+    explanation: Correct. Observations, not a description, confirm that people did the work.
+- id: lr-oshibki-ponyatiy-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - description
+  prompt: Which statement contains an error?
+  options:
+  - text: The laptop includes a battery.
+    correct: false
+    explanation: The built-in battery powers the laptop's components and is part of its physical structure.
+  - text: The washing machine instructions have five sections.
+    correct: false
+    explanation: No, this is correct. The instructions are a description, and a description has sections.
+  - text: 'The laptop has characteristics: weight, memory capacity, and battery life.'
+    correct: false
+    explanation: No, this is correct. A system has characteristics. The verb “has” expresses the relationship.
+  - text: Weight and screen brightness are parts of the laptop.
+    correct: true
+    explanation: Weight and brightness characterize the object. They are properties, not laptop components.
+- id: lr-oshibki-ponyatiy-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  - work
+  prompt: Select the correct statements.
+  options:
+  - text: The kettle consists of a body, a heating element, and a lid.
+    correct: true
+    explanation: The heating element transfers heat to the water, the body holds the water, and the lid limits how much steam escapes. They work together.
+  - text: The pie recipe consists of three parts.
+    correct: false
+    explanation: Incorrect. A recipe is a description. In our program, a description has “sections,” not “parts.” The recipe has three sections.
+  - text: Yesterday's apartment cleaning took place in three stages.
+    correct: true
+    explanation: Correct. This is one specific instance of work, with its own stages.
+  - text: The spaced repetition method consists of subsystems.
+    correct: false
+    explanation: Incorrect. A system can have subsystems. A method has steps and submethods.
+  - text: The spaced repetition method has steps.
+    correct: true
+    explanation: Correct. A method has its own steps. They are not parts of a system.
+- id: lr-oshibki-ponyatiy-04
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - method
+  prompt: Which statement contains an error?
+  options:
+  - text: Moscow is a city.
+    correct: false
+    explanation: No, this is correct. Moscow belongs to the type “city.”
+  - text: A vacuum cleaner is a system.
+    correct: false
+    explanation: The motor and fan create airflow, and the filter traps dust. Together they enable the vacuum cleaner to clean.
+  - text: Brainstorming is a method.
+    correct: false
+    explanation: No, this is correct. Brainstorming is a reusable way of working, so it is a method.
+  - text: A kitchen renovation is a system.
+    correct: true
+    explanation: The tradespeople carry out the work of renovating the kitchen. The kitchen and its equipment can be viewed as a system.
+- id: lr-oshibki-ponyatiy-05
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - description
+  prompt: What type of error does each statement contain?
+  categories:
+  - Wrong type after "is"
+  - A “part” of something that is not a system
+  - An action is attributed to something other than a system
+  options:
+  - text: Moving house is a system.
+    category: Wrong type after "is"
+    explanation: When people move house, they transport their belongings. The statement names an action that people carry out over a period of time.
+  - text: The slow reading method is a description.
+    category: Wrong type after "is"
+    explanation: A method is a way of doing something, not a text about it. You can describe a method, but the method itself is not a description.
+  - text: The class schedule consists of three parts.
+    category: A “part” of something that is not a system
+    explanation: 'The schedule is a description. In this program, we use "sections" for a description. Correct: the schedule has three sections.'
+  - text: The safety rules stopped the machine.
+    category: An action is attributed to something other than a system
+    explanation: 'The rules do not act on their own. Correct: the worker stopped the machine by following the safety rules.'
+  - text: The theory of relativity is a system.
+    category: Wrong type after "is"
+    explanation: The theory makes claims about physical phenomena. The question is about the content of those claims.
+- id: lr-oshibki-ponyatiy-06
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - method
+  - system
+  - description
+  prompt: 'Fill in the blank: "The spaced repetition method is ___."'
+  options:
+  - text: a way to memorize things that you can use repeatedly
+    correct: true
+    explanation: 'Correct: a method is a reusable way of doing something.'
+  - text: a system for memorization
+    correct: false
+    explanation: The method specifies how to repeat the material. A person or a program applies it.
+  - text: a description
+    correct: false
+    explanation: 'Incorrect: a method is a way of doing something. A description only tells you about it.'
+- id: lr-oshibki-ponyatiy-08
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - method
+  - work
+  - description
+  prompt: Select the correct statements.
+  options:
+  - text: The items in the list "refrigerator, stove, kettle" are all of the same kind.
+    correct: true
+    explanation: Each item is a functioning device. For example, the compressor and heat exchangers in a refrigerator work together to cool it.
+  - text: The items in the list "Pomodoro method, laptop, yesterday's call" are all of the same kind.
+    correct: false
+    explanation: 'Incorrect: the list includes a method, a system, and an instance of work. A single list should contain items of one kind.'
+  - text: 'Use a verb to express the relationship between a system and a description. For example: "The cook follows the recipe."'
+    correct: true
+    explanation: 'Correct: instead of putting items of different kinds in one list, use a verb to connect them.'
+  - text: A smartphone consists of a screen, a battery, and a user manual.
+    correct: false
+    explanation: 'Incorrect: the manual is a description. Only systems, such as the screen and battery, make up the smartphone.'
+  - text: For each item in a list, it helps to ask, "What kind is this?"
+    correct: true
+    explanation: 'Correct: this makes it easy to spot a mixed list.'
+- id: lr-oshibki-ponyatiy-09
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - role in a work
+  prompt: What type of error does each statement contain? (In this program, a role is a functional position that a role performer occupies. A role in a work is how an object participates in an instance of work.)
+  categories:
+  - List that mixes kinds
+  - Mistaking an action, state, or effect for a system
+  - Role in the work in place of a kind
+  options:
+  - text: 'Goals of a health project: normal blood pressure, an energetic person, blood sugar level.'
+    category: List that mixes kinds
+    explanation: Normal blood pressure is a value of a characteristic. Blood sugar level is a characteristic. An energetic person is the person themselves, which is a system. The list mixes a characteristic, a characteristic value, and a system.
+  - text: 'Roles in a study group: reviewer, trainer, mentor, chatbot on Petya''s phone.'
+    category: List that mixes kinds
+    explanation: Reviewer, trainer, and mentor name roles. The chatbot on the phone is a system (a program). A list should contain items of one kind.
+  - text: 'System of interest for the move: the stage of packing belongings.'
+    category: Mistaking an action, state, or effect for a system
+    explanation: Packing is a stage of the work involved in moving. The statement does not identify a whole whose elements interact.
+  - text: An input to the work (what the work takes in) is a separate kind alongside system and method.
+    category: Role in the work in place of a kind
+    explanation: An input is a role in a work, not a kind. An object's kind does not depend on the work.
+  - text: My main concern is the system called "good sleep."
+    category: Mistaking an action, state, or effect for a system
+    explanation: The statement refers to the state of a sleeping person. To study how the organs function, look at the person.
+- id: lr-oshibki-ponyatiy-12
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  prompt: 'Fill in the blank: "The ___ checked the quality of the assembly."'
+  options:
+  - text: inspector
+    correct: true
+    explanation: 'Correct: the person performs the check. The checklist only specifies what to check.'
+  - text: checklist
+    correct: false
+    explanation: 'Incorrect: a checklist is a description. It does not perform any physical action.'
+  - text: inspection method
+    correct: false
+    explanation: 'Incorrect: the method specifies how to check. A person or device follows the method to perform the check.'
+- id: lr-oshibki-ponyatiy-15
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  prompt: A technician replaced a damaged printer module. In the new module, the motor and rollers work together to feed paper. What justifies treating the module as a system?
+  options:
+  - text: The motor and rollers interact to feed paper
+    correct: true
+    explanation: This identifies what the elements work together to do within the module.
+  - text: You can carry the module away
+    correct: false
+    explanation: Portability tells you nothing about how the whole is built or how it works.
+  - text: The cost of a replacement module
+    correct: false
+    explanation: The price does not explain how the whole works.
+- id: lr-oshibki-ponyatiy-17
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - system
+  prompt: What type of error does each statement contain?
+  categories:
+  - A carrier is confused with its content
+  - A description is mistaken for a system
+  - Wrong type after "is"
+  options:
+  - text: The traffic rules weigh 200 grams. I know because I weighed the booklet.
+    category: A carrier is confused with its content
+    explanation: You can weigh the booklet because it is a document. The rules themselves are a description and have no weight. This confuses the carrier with its content.
+  - text: The accountant renamed the file, so the report changed.
+    category: A carrier is confused with its content
+    explanation: The file name belongs to the carrier. The report would change only if someone changed its content.
+  - text: The subway map broke down, so the trains stopped running.
+    category: A description is mistaken for a system
+    explanation: The subway can break down. The map only describes it. You correct the map rather than repair it.
+  - text: The monthly family budget plan broke down and needs repair.
+    category: A description is mistaken for a system
+    explanation: A budget plan is not a physical thing. You revise it rather than repair it.
+  - text: Yesterday's move is a system.
+    category: Wrong type after "is"
+    explanation: During the move, people did the work of transporting their belongings. The statement names an event that took place over a specific period.
+- id: lr-oshibki-ponyatiy-18
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - document
+  - description
+  prompt: 'Fill in the blank: "The file containing the contract is a document, and the terms of the contract are ___."'
+  options:
+  - text: a description
+    correct: true
+    explanation: 'Correct: the terms are statements, and the file carries them.'
+  - text: a document
+    correct: false
+    explanation: 'Incorrect: the document here is the file, which is the carrier. The terms stay the same whether they are in a file or on paper.'
+  - text: a system
+    correct: false
+    explanation: The contract terms express what the parties agree to. The question is about the meaning of the record.
+- id: lr-oshibki-ponyatiy-22
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - description
+  - system
+  prompt: Which statement contains an error?
+  options:
+  - text: The planting plan describes the garden.
+    correct: false
+    explanation: 'No, this is correct: the plan describes the garden, and the plants grow in the garden itself.'
+  - text: Trains run in the subway, and the subway map describes the subway.
+    correct: false
+    explanation: 'No, this is correct: the statement distinguishes the system from its description.'
+  - text: The theory of evolution is a description.
+    correct: false
+    explanation: 'No, this is correct: the theory makes claims about the living world.'
+  - text: A city map is a system because you can use it to drive around.
+    correct: true
+    explanation: The map shows where the streets are. You study traffic on the streets in the city itself. The content of the map describes the city.
+- id: lr-oshibki-ponyatiy-24
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - description
+  - system
+  prompt: What type of error does each statement contain?
+  categories:
+  - A description is mistaken for a system
+  - Mistaking an action or effect for a system
+  - One word with different meanings
+  options:
+  - text: 'We are renovating the apartment: right now we are renovating its model in the design software.'
+    category: A description is mistaken for a system
+    explanation: The model describes the apartment. You renovate the apartment itself.
+  - text: We are opening a store, and we call the combined effects of the advertising our system.
+    category: Mistaking an action or effect for a system
+    explanation: An effect characterizes the consequences of the advertising campaign. You study how the store is organized separately.
+  - text: We are organizing a concert, and we call the performance of a song our system.
+    category: Mistaking an action or effect for a system
+    explanation: The performance is an action, not a thing. You could treat the singer or the stage as a system.
+  - text: The database server stopped responding, so we printed out the database.
+    category: One word with different meanings
+    explanation: 'The same word refers to two objects: a running program and the records. You can print only the records.'
+  - text: We are remodeling the hall, and we call the floor plan in the presentation our system.
+    category: A description is mistaken for a system
+    explanation: The floor plan is a description, not a system.
+- id: lr-oshibki-ponyatiy-25
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: An engineer tests a passport with a chip to see how the antenna and chip work together. An inspector treats the same passport as a carrier of information and checks the place of birth. Identify which example focuses on device interaction, which on the carrier of the record, and which on its content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: The passport during a test of how the antenna and chip interact
+    category: system
+    explanation: The test checks how distinct elements work together to make the whole function.
+  - text: The passport as the carrier of the record of birth
+    category: document
+    explanation: The focus is on the carrier of a specific record.
+  - text: The information about the place of birth
+    category: description
+    explanation: The focus is on what the record means. Another carrier can convey the same meaning.
+- id: lr-oshibki-ponyatiy-26
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - characteristic
+  prompt: What justifies treating a coffee machine as a system when it makes coffee?
+  options:
+  - text: The pump and heater work together to supply hot water
+    correct: true
+    explanation: This identifies how the elements interact to produce a shared result.
+  - text: The mass of the coffee machine
+    correct: false
+    explanation: A single property does not show how the whole works.
+  - text: You can unplug the coffee machine
+    correct: false
+    explanation: Unplugging the machine does not explain how it makes coffee.
+- id: lr-oshibki-ponyatiy-27
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - characteristic
+  prompt: A mechanic checked the assembled bicycle after a repair. On a test ride, he tested the drivetrain, steering, and brakes together. What did he test as a whole?
+  options:
+  - text: The bicycle during the post-repair check
+    correct: true
+    explanation: The mechanic checked how the drivetrain, steering, and brakes worked together so the bicycle could move and stop.
+  - text: The chain replacement stage
+    correct: false
+    explanation: This names a stage of the mechanic's work.
+  - text: Ride smoothness
+    correct: false
+    explanation: This is a property of the bicycle's motion.
+- id: lr-oshibki-ponyatiy-30
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  - job position
+  prompt: 'Fill in the blank: "The company hired Ivanov as a quality engineer, and he now inspects parts. Here, ''quality engineer'' is ___."'
+  options:
+  - text: a job position, and his role is "parts inspector"
+    correct: true
+    explanation: 'Correct: in this program, "quality engineer" names the job position Ivanov was hired for, and "parts inspector" names the role he performs.'
+  - text: a role, and his job position is "parts inspector"
+    correct: false
+    explanation: 'Incorrect: a job position names a place in the organization. Inspecting parts is what Ivanov does in his role.'
+  - text: both a job position and a role
+    correct: false
+    explanation: 'Incorrect: a job position and a role are different. A job position is a place in the organization. A role is a functional position in the work.'
+- id: lr-oshibki-ponyatiy-38
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - description
+  - document
+  - characteristic
+  prompt: 'Fill in the blank: "After a trip to the country house, Anya recorded in a report how much they spent on fuel. The kind that the report text belongs to is ___."'
+  options:
+  - text: description
+    correct: true
+    explanation: 'Correct: the report text makes statements about the trip, so it is a description.'
+  - text: information
+    correct: false
+    explanation: 'Incorrect: "information" is not a kind. Be specific: the text is a description, the file or sheet of paper is a document, and the number is a value of a characteristic.'
+  - text: data
+    correct: false
+    explanation: 'Incorrect: "data" is not a kind either. Specify whether you mean the text, the carrier, or the value.'
+  - text: system
+    correct: false
+    explanation: Anya recorded information about the expenses. The question is about the content of the record.
+- id: lr-oshibki-ponyatiy-39
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - description
+  - method
+  - work
+  prompt: Select the correct statements.
+  options:
+  - text: '"The cafe has bad service" is unclear until the speaker says what they mean: the waiting staff, the promise on the sign ("We serve you within 10 minutes"), or how the staff served customers yesterday.'
+    correct: true
+    explanation: 'Correct: "service" has several meanings. First identify the object.'
+  - text: A service is a system.
+    correct: false
+    explanation: 'Incorrect: "service" can refer to a workshop, a promise, a way of doing something, or one specific instance of service delivery. A workshop or a running program can be a system, but not everything called a "service" is a system.'
+  - text: The auto repair shop on the next street (a workshop with mechanics and vehicle lifts) is a system.
+    correct: true
+    explanation: In the workshop, people use equipment and work together to repair cars.
+  - text: The dry cleaner's promise "We will clean your coat within three days" is a description.
+    correct: true
+    explanation: 'Correct: the promise states what the dry cleaner will do. The promise itself does not clean anything.'
+  - text: The wheel change at the auto repair shop yesterday from 10 to 11 a.m. is a method.
+    correct: false
+    explanation: 'Incorrect: this is an instance of work, with a specific performer and time. The method is the way people change wheels, which they can use repeatedly.'
+- id: lr-oshibki-ponyatiy-47
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - description
+  - system
+  prompt: Select the correct statements.
+  options:
+  - text: The kitchen plans describe the kitchen. People cook in the kitchen once it is built.
+    correct: true
+    explanation: 'Correct: the plans describe the intended kitchen. People cook in a kitchen that already exists.'
+  - text: The oven instructions say "200 degrees," so the oven is now at 200 degrees.
+    correct: false
+    explanation: 'Incorrect: the description states the intended temperature. To find out the current temperature, check the oven itself, for example with a thermometer.'
+  - text: The pie recipe and the pie on the table are the same object at different times.
+    correct: false
+    explanation: The recipe describes how to make the pie. You can bake several pies from one recipe.
+  - text: The table is not assembled yet, but since the carpenter is already cutting the boards, you can eat lunch at it.
+    correct: false
+    explanation: 'Incorrect: you can eat lunch at the table once the carpenter finishes the work and the table exists.'
+  - text: You cannot eat lunch at the table while the carpenter is still building it. The table you can eat at will be ready once the carpenter finishes.
+    correct: true
+    explanation: 'Correct: the unfinished table and the finished table belong to different points in time.'

@@ -1,0 +1,685 @@
+collection: '250318'
+block: t02
+title: Practice Session 2
+domain: general
+tasks:
+- id: lr-250318-t02-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: Which item does not belong, and why?
+  options:
+  - text: car
+    correct: false
+    explanation: No. A car is a system designed for travel.
+  - text: locomotive
+    correct: false
+    explanation: No. A locomotive is a transport system designed to move freight and passengers.
+  - text: patent for an internal combustion engine
+    correct: true
+    explanation: Yes. A patent is not a system. It is a document that contains a description of a technology.
+  - text: airplane
+    correct: false
+    explanation: No. An airplane is an aircraft, which is also a system.
+- id: lr-250318-t02-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - document
+  - system
+  - description
+  prompt: Which item does not belong, and why?
+  options:
+  - text: scientific article
+    correct: false
+    explanation: No. A scientific article is a document that contains a description of the physical world.
+  - text: power plant
+    correct: true
+    explanation: Yes. A power plant is not a document. It is a physical system that converts energy.
+  - text: engineering drawing
+    correct: false
+    explanation: No. An engineering drawing is also a document. It carries a description of a design for use in engineering design.
+  - text: government standard
+    correct: false
+    explanation: No. A government standard is a normative document that sets requirements.
+- id: lr-250318-t02-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong, and why?
+  options:
+  - text: power plant
+    correct: false
+    explanation: No. A power plant is a physical object that occupies space and generates electricity.
+  - text: bridge
+    correct: false
+    explanation: No. A bridge is a physical object that provides a transport link.
+  - text: satellite
+    correct: false
+    explanation: No. A satellite is a physical object used for communication and navigation.
+  - text: market value of a building
+    correct: true
+    explanation: Yes. Market value is a characteristic of the building (a measurable aspect), not a system. A description records its value, such as 10 million rubles.
+  - text: oil rig
+    correct: false
+    explanation: No. An oil rig is a physical object used to extract resources.
+- id: lr-250318-t02-04
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - role
+  prompt: Which item does not belong, and why?
+  options:
+  - text: Conducting negotiations
+    correct: false
+    explanation: 'No. This is an instance of work: people interact to reach an agreement.'
+  - text: Conducting a brainstorming session
+    correct: false
+    explanation: 'No. This is an instance of work: a group generates ideas.'
+  - text: Analyzing a market
+    correct: false
+    explanation: 'No. This is an instance of work: someone gathers and processes information to support decisions.'
+  - text: Programmer
+    correct: true
+    explanation: Yes. This is not an instance of work. It is a role that an agent performs in a professional setting. For now, that agent is often a person.
+  - text: Developing a marketing strategy
+    correct: false
+    explanation: 'No. This is an instance of work: planning how to promote a product.'
+- id: lr-250318-t02-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts belong on this list and explain your choice in writing: speed, stability, complexity.'
+  options:
+  - text: Scale
+    correct: true
+    explanation: Yes. Scale is a system characteristic that indicates its size and influence. The list contains only system characteristics.
+  - text: Hypothesis
+    correct: false
+    explanation: No. A hypothesis is a description of a possible state. The list contains only system characteristics.
+  - text: Flexibility
+    correct: true
+    explanation: Yes. Flexibility is a system characteristic that indicates its ability to adapt. The list contains only system characteristics.
+- id: lr-250318-t02-06
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - document
+  - method
+  - work
+  prompt: 'Choose which concepts belong on this list and explain your choice in writing: passport, charter, meeting minutes.'
+  options:
+  - text: License
+    correct: true
+    explanation: Yes. A license is a document that records permissions and conditions. The list contains only documents.
+  - text: Contract
+    correct: true
+    explanation: Yes. A contract is a document that records the parties' obligations. The list contains only documents.
+  - text: Modeling
+    correct: false
+    explanation: No. Modeling is not a document. As a way to build models, it is a method. When someone builds a model, that is an instance of work. The list contains only documents.
+- id: lr-250318-t02-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  - work product
+  prompt: 'Classify each item as a system, a system characteristic, a method, or a work product:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  - work product
+  options:
+  - text: Car
+    category: system
+    explanation: This is a system.
+  - text: Speed
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Scrum
+    category: method
+    explanation: This is a method.
+  - text: Balance sheet
+    category: work product
+    explanation: 'This is the accountant''s work product: the result of their work.'
+- id: lr-250318-t02-07
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - method
+  - work product
+  prompt: 'Classify each item as a system, a system characteristic, a method, or a work product:'
+  categories:
+  - system
+  - system characteristic
+  - method
+  - work product
+  options:
+  - text: Car
+    category: system
+    explanation: A car is a system because it is a physical object that operates. It is not a characteristic. It has characteristics of its own, including speed.
+  - text: Speed
+    category: system characteristic
+    explanation: Speed is a system characteristic because it is a measurable aspect of a car. It is not a method because it does not describe a way of acting.
+  - text: Scrum
+    category: method
+    explanation: Scrum is a method because it is a reusable way to organize work. It is not a system because it is not a physical object.
+  - text: Balance sheet
+    category: work product
+    explanation: 'This is the accountant''s work product: the result of their work.'
+- id: lr-250318-t02-08
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  - technology
+  - document
+  prompt: 'Classify each item as a role performer, a role, a technology, or a document:'
+  categories:
+  - role performer
+  - role
+  - technology
+  - document
+  options:
+  - text: Teacher
+    category: role
+    explanation: This is a role.
+  - text: Video communication
+    category: technology
+    explanation: This is a technology.
+  - text: Curriculum plan
+    category: document
+    explanation: A curriculum plan is a description by kind. When someone records it on paper or in a file, that record is a document.
+  - text: Maria Ivanovna
+    category: role performer
+    explanation: This is a role performer.
+- id: lr-250318-t02-08
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - role
+  - role performer
+  - technology
+  - document
+  prompt: 'Classify each item as a role performer, a role, a technology, or a document:'
+  categories:
+  - role performer
+  - role
+  - technology
+  - document
+  options:
+  - text: Teacher
+    category: role
+    explanation: 'Teacher is a role because it names a functional position: it tells you what someone does. It does not name a specific person, so it does not identify a role performer.'
+  - text: Video communication
+    category: technology
+    explanation: Video communication is a technology because it is a way to communicate using equipment. It is not a document because it does not serve as a medium for a description.
+  - text: Curriculum plan
+    category: document
+    explanation: A curriculum plan is a description by kind. When someone records it on paper or in a file, that record is a document.
+  - text: Maria Ivanovna
+    category: role performer
+    explanation: Maria Ivanovna is a role performer because she is a specific person who performs a role. A role names a functional position, not a person.
+- id: lr-250318-t02-09
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - method
+  - work product
+  - tool
+  - work
+  prompt: 'Classify each item as a method, a work product, a tool, or an instance of work:'
+  categories:
+  - method
+  - work product
+  - tool
+  - work
+  options:
+  - text: 3D printer
+    category: tool
+    explanation: This is a tool.
+  - text: Creating a model of a building
+    category: work
+    explanation: This is an instance of work.
+  - text: Speed-reading method
+    category: method
+    explanation: This is a method.
+  - text: 3D-printed model of a house
+    category: work product
+    explanation: This is a work product.
+- id: lr-250318-t02-09
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - method
+  - work product
+  - tool
+  - work
+  prompt: 'Classify each item as a method, a work product, a tool, or an instance of work:'
+  categories:
+  - method
+  - work product
+  - tool
+  - work
+  options:
+  - text: 3D printer
+    category: tool
+    explanation: A 3D printer is a tool because people use it to perform work. It is not the work product here because it helps produce the result rather than being the result.
+  - text: Creating a model of a building
+    category: work
+    explanation: Creating a model is an instance of work because it is an action that takes place over a period of time. It is not a work product. The work product is the result, not the action.
+  - text: Speed-reading method
+    category: method
+    explanation: Speed-reading is a method because it is a reusable way of reading. It is not an instance of work because it does not name a specific action over a period of time.
+  - text: 3D-printed model of a house
+    category: work product
+    explanation: The printed model is a work product because it is the result of the completed work. It is not a tool here because no one uses it to perform the work.
+- id: lr-250318-t02-10
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work
+  - tool
+  - method
+  prompt: How do the concepts of "work," "tool," "method," and "result" relate to one another?
+  options:
+  - text: The tool performs the work on its own, and the method creates the result.
+    correct: false
+    explanation: Incorrect. A tool helps with the work. An agent follows a method to perform the work and produce the result.
+  - text: The method defines how to perform the work, the tool supports the work as the agent follows the method, and the result is what applying the method produces.
+    correct: true
+    explanation: Correct. A method is a way to perform work. A tool makes the work easier, and the result is the final product of the activity.
+  - text: Work is a tool that lets someone use a method to create a result.
+    correct: false
+    explanation: Incorrect. Work is a process, and a tool does not perform the work on its own.
+- id: lr-250318-t02-11
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - job position
+  - project
+  prompt: How do the concepts of "team," "role," "job position," and "project" relate to one another?
+  options:
+  - text: 'A role and a job position are the same thing: they identify who works on the project.'
+    correct: false
+    explanation: Incorrect. A role is a function defined by how a system behaves. A job position is a formal status with authority and responsibilities, which can include performing specific roles.
+  - text: Each team member performs a role that may differ from their job position. Together, the team members work on a project.
+    correct: true
+    explanation: Correct. It is important to distinguish roles in a project. One job position can cover several roles, and several job positions can share a role.
+  - text: A project is a team of people who perform the same roles and hold roughly the same job positions.
+    correct: false
+    explanation: Incorrect. A project can involve different roles and job positions, and the two do not necessarily match.
+- id: lr-250318-t02-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - thinking by speaking
+  - practice
+  prompt: 'Give examples of thinking by speaking and persuasive speaking that help you communicate in your professional and personal life:'
+  reference: Thinking by speaking is a practice in which learners make sense of what they are learning by talking it through aloud. For example, you can explain a complex concept to yourself in front of a mirror or to a colleague to understand the material better. Persuasive speaking is the ability to communicate your point of view and convince others. For example, you can give your manager a presentation that makes a case for a new project.
+  rubric: []
+- id: lr-250318-t02-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - strategizing
+  - planning
+  prompt: 'Give examples of planning and strategizing that help you in your work and self-development:'
+  reference: Planning means allocating time and resources to complete tasks. For example, you can make a weekly schedule that includes work, exercise, rest, and learning. Strategizing means forming a long-term vision, setting goals, and choosing methods to achieve them. For example, you can chart a career path that includes gaining further qualifications, choosing a new workplace, or starting your own business.
+  rubric: []
+- id: lr-250318-t02-14
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - system
+  prompt: Explain how the biosphere, an ecosystem, and a human being relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: The biosphere is the global system that includes all living organisms and their environment. An ecosystem is part of the biosphere where living organisms interact with their environment. A human being is a living organism that belongs to an ecosystem and affects the biosphere. For example, when people clear forests to create fields, they change ecosystems and affect the biosphere.'
+  rubric: []
+- id: lr-250318-t02-15
+  edition: 1
+  status: retired
+  format: relate_concepts
+  level: explain
+  concepts:
+  - plan
+  prompt: Explain how a budget, expenses, and income relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A budget is a plan for managing money that accounts for income and expenses. Income is money a person earns, and expenses are money they spend. For example, a learner receives 2,000 rubles per month in pocket money (income) and spends 1,000 rubles on cafeteria meals (an expense). The learner plans their budget so that some money remains for other needs.'
+  rubric: []
+- id: lr-250318-t02-16
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - role
+  - job position
+  - method
+  prompt: Explain the difference between a role, a job position, and a method.
+  parts:
+  - question: Role.
+    reference: A role is the behavior or function an agent performs in a given system. Examples include marketer and teacher.
+  - question: Job position.
+    reference: A job position is a formal appointment, such as department head or chief executive officer, with specific authority and resources. It sets the organizational boundaries within which a person performs roles.
+  - question: Method.
+    reference: A method is a way or technique that defines how to perform work to produce a result (a work product). A structured interview is one example. Theory defines the principles that the method relies on.
+  rubric: []
+- id: lr-250318-t02-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - physical object
+  - document
+  prompt: Explain the difference between a physical object and a document.
+  parts:
+  - question: Physical object.
+    reference: A physical object is something material that exists in space and time and has specific physical characteristics. A car and a stone are examples. A document or a system can be a physical object.
+  - question: Document.
+    reference: A document is a physical or digital object that serves as a medium for a description. People use documents such as reports, contracts, and files to record and share knowledge. The same object can also be a system, as in the case of a book. A document often contains a description of a system.
+  rubric: []
+- id: lr-250318-t02-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: Which item does not belong?
+  options:
+  - text: car
+    correct: false
+    explanation: No. A car is a system designed for travel.
+  - text: locomotive
+    correct: false
+    explanation: No. A locomotive is a transport system designed to move freight and passengers.
+  - text: patent for an internal combustion engine
+    correct: true
+    explanation: Yes. A patent is not a system. It is a document that contains a description of a technology.
+  - text: airplane
+    correct: false
+    explanation: No. An airplane is an aircraft, which is also a system.
+- id: lr-250318-t02-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - document
+  - system
+  prompt: An archivist shows the media that hold the records. An engineer studies how generators and transformers work together to feed power into the grid. Which option identifies what the engineer studies?
+  options:
+  - text: The power plant in operation
+    correct: true
+    explanation: The engineer studies how the plant's components work together.
+  - text: A sheet of paper with a drawing of the generator
+    correct: false
+    explanation: The sheet of paper carries the drawing.
+  - text: A file containing the text of the government standard
+    correct: false
+    explanation: The file stores the text of the standard.
+- id: lr-250318-t02-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong?
+  options:
+  - text: power plant
+    correct: false
+    explanation: No. A power plant is a physical object that occupies space and generates electricity.
+  - text: bridge
+    correct: false
+    explanation: No. A bridge is a physical object that provides a transport link.
+  - text: satellite
+    correct: false
+    explanation: No. A satellite is a physical object used for communication and navigation.
+  - text: market value of a building
+    correct: true
+    explanation: Yes. Market value is a characteristic of the building (a measurable aspect), not a system. A description records its value, such as 10 million rubles.
+  - text: rig for drilling oil wells
+    correct: false
+    explanation: No. A drilling rig is a physical object used to extract resources.
+- id: lr-250318-t02-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: Yesterday, from 10 to 11 a.m., a programmer acting as a reviewer checked the code against a list of requirements. Which option identifies the completed work?
+  options:
+  - text: Checking the code yesterday from 10 to 11 a.m.
+    correct: true
+    explanation: This option identifies an action the role performer took during a specific period.
+  - text: Reviewer
+    correct: false
+    explanation: This option identifies who was responsible for checking the code by naming the role.
+  - text: Plan for next week
+    correct: false
+    explanation: The plan states an intention. It does not confirm that anyone has performed the work.
+- id: lr-250318-t02-05
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - characteristic
+  prompt: 'Choose which concepts belong on this list: speed, stability, complexity.'
+  options:
+  - text: Scale
+    correct: true
+    explanation: Yes. Scale is a system characteristic that indicates its size and influence. The list contains only system characteristics.
+  - text: Hypothesis
+    correct: false
+    explanation: No. A hypothesis is a description of a possible state. The list contains only system characteristics.
+  - text: Flexibility
+    correct: true
+    explanation: Yes. Flexibility is a system characteristic that indicates its ability to adapt. The list contains only system characteristics.
+- id: lr-250318-t02-06
+  edition: 2
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - document
+  - method
+  - work
+  prompt: 'Choose which concepts belong on this list: passport, charter, meeting minutes.'
+  options:
+  - text: License
+    correct: true
+    explanation: Yes. A license is a document that records permissions and conditions. The list contains only documents.
+  - text: Contract
+    correct: true
+    explanation: Yes. A contract is a document that records the parties' obligations. The list contains only documents.
+  - text: Modeling
+    correct: false
+    explanation: No. Modeling is not a document. As a way to build models, it is a method. When someone builds a model, that is an instance of work. The list contains only documents.
+- id: lr-250318-t02-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: An accountant received a ledger extract. They used accounting software to prepare a balance sheet and gave it to the director. Identify what the accountant received to process, what tool they used, and what they delivered as the work product.
+  categories:
+  - input
+  - output
+  - tool
+  options:
+  - text: Ledger extract
+    category: input
+    explanation: The accountant received this material to process and used its content to prepare the result.
+  - text: Accounting software
+    category: tool
+    explanation: The accountant used this tool to produce the result.
+  - text: Balance sheet prepared from the ledger extract
+    category: output
+    explanation: This is what the accountant created and delivered. Someone may use it differently in a later instance of work.
+- id: lr-250318-t02-08
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: A teacher checks how the scheduling server and the application exchange data. The teacher then opens a file with a plan and checks the order of the classes. Identify which option concerns the interaction between components, which concerns the medium that holds the record, and which concerns the content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: The server and application as they exchange data
+    category: system
+    explanation: The teacher checks how distinct components work together so that the whole system functions.
+  - text: The file containing the class plan
+    category: document
+    explanation: This option concerns the medium that holds the specific record.
+  - text: The order of the classes specified in the plan
+    category: description
+    explanation: This option concerns what the record says. Another medium can carry the same content.
+- id: lr-250318-t02-09
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - work product
+  - tool
+  prompt: A design engineer followed the customer's instructions, created a model of a part in a modeling editor, and sent it to a workshop technician. The technician later printed the part. Focus on the design engineer's work. Identify what they followed, what tool they used, and what they delivered as the work product.
+  categories:
+  - output
+  - tool
+  - prescription
+  options:
+  - text: The customer's instructions for building the model
+    category: prescription
+    explanation: This option identifies the instructions the design engineer followed.
+  - text: Modeling editor
+    category: tool
+    explanation: The design engineer used this tool to produce the result.
+  - text: The model of the part sent to the workshop technician
+    category: output
+    explanation: This is what the design engineer created and delivered. Someone may use it differently in a later instance of work.
+- id: lr-250318-t02-10
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work
+  - tool
+  - method
+  prompt: Vera, acting as the logistics coordinator, used a map on her smartphone to compare arrival times for two routes and gave the driver a detour map. Select all correct statements.
+  options:
+  - text: Vera used a method for comparing arrival times.
+    correct: true
+    explanation: She compared two options using one criterion.
+  - text: The smartphone decided on its own to take on the logistics coordinator role.
+    correct: false
+    explanation: Vera used the smartphone as a tool. The scenario does not say that the device chose a role.
+  - text: Vera gave the driver a detour map.
+    correct: true
+    explanation: The map is Vera's work product in this instance of work.
+  - text: The comparison method gave the driver the map on its own.
+    correct: false
+    explanation: Vera followed the method and gave the driver the map.
+- id: lr-250318-t02-16
+  edition: 2
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - role
+  - job position
+  - method
+  prompt: A manager appointed Svetlana, an engineer, as the meeting facilitator. She agreed and gave each participant a turn to speak. Identify the role, the job position, and the method.
+  parts:
+  - question: Role.
+    reference: The meeting facilitator organizes the discussion. Svetlana agreed to take on that role. She could choose how to facilitate the discussion separately.
+  - question: Job position.
+    reference: Svetlana's official job position is engineer.
+  - question: Method.
+    reference: Going around the group gives each participant a turn to speak. The meeting facilitator could have chosen a different method.
+  rubric: []
+- id: lr-250318-t02-11
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - role
+  - job position
+  - project
+  prompt: Lev holds the job position of engineer on a project team. The manager appointed him as the meeting facilitator, but Lev has not responded yet. Select all conclusions the scenario supports.
+  options:
+  - text: Lev's job position in the organization is engineer.
+    correct: true
+    explanation: The scenario states his job position. The appointment as meeting facilitator does not change it.
+  - text: Lev volunteered to facilitate the meeting.
+    correct: false
+    explanation: The scenario states what the manager decided. It does not say that Lev volunteered.
+  - text: The manager decided who should organize the discussion.
+    correct: true
+    explanation: The appointment identifies the contribution the project team expects from Lev.
+  - text: Lev agreed and already facilitated the meeting.
+    correct: false
+    explanation: The scenario does not report a response from Lev or say that the meeting took place.

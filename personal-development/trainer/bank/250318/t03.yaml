@@ -1,0 +1,584 @@
+collection: '250318'
+block: t03
+title: Practice Session 3
+domain: general
+tasks:
+- id: lr-250318-t03-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - discipline
+  - system
+  prompt: Which item does not belong, and why?
+  options:
+  - text: computer
+    correct: true
+    explanation: Yes. A computer is a physical object used for computation, not a scientific discipline.
+  - text: game theory
+    correct: false
+    explanation: No. Game theory is a mathematical theory that explains the strategic behavior of agents.
+  - text: cybernetics
+    correct: false
+    explanation: No. Cybernetics is a scientific discipline that studies control in systems.
+  - text: systems analysis
+    correct: false
+    explanation: No. Systems analysis is a methodological discipline used to manage complex systems.
+- id: lr-250318-t03-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - work
+  - document
+  - description
+  prompt: Which item does not belong, and why?
+  options:
+  - text: software development
+    correct: false
+    explanation: No. This is an instance of work in which different systems and role performers interact.
+  - text: programming textbook
+    correct: true
+    explanation: Yes. This is a document that contains a description of knowledge, not an instance of work.
+  - text: building a bridge
+    correct: false
+    explanation: No. This is an instance of engineering work that involves creating a physical system.
+  - text: organizing a scientific conference
+    correct: false
+    explanation: No. This is also an instance of work. It requires coordinating participants.
+- id: lr-250318-t03-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - theory
+  - work
+  prompt: Which item does not belong, and why?
+  options:
+  - text: mathematics
+    correct: false
+    explanation: No. Mathematics is a fundamental science that studies numerical patterns.
+  - text: thermodynamics
+    correct: false
+    explanation: No. Thermodynamics is a physical theory that studies the laws governing heat and energy.
+  - text: business data analysis
+    correct: true
+    explanation: Yes. This is an instance of work that involves processing information, not a theory.
+  - text: mechanics
+    correct: false
+    explanation: No. Mechanics is a branch of physics that studies the laws of motion.
+  - text: probability theory
+    correct: false
+    explanation: No. Probability theory is a mathematical discipline that deals with the analysis of random processes.
+- id: lr-250318-t03-04
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: decision-making, learning, research.'
+  options:
+  - text: Product development
+    correct: true
+    explanation: Yes. Product development is an instance of work that involves interaction among different elements of a system. The list contains instances of work.
+  - text: Job position
+    correct: false
+    explanation: No. A job position is an agent's status. The list contains instances of work.
+  - text: Mentoring
+    correct: true
+    explanation: Yes. Mentoring is an instance of work that involves passing on knowledge. The list contains instances of work.
+- id: lr-250318-t03-05
+  edition: 1
+  status: checked
+  format: complete_list
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  - AI agent
+  prompt: 'Choose which concepts you can add to this list and explain your choices in writing: human, AI agent, collective intelligence.'
+  options:
+  - text: Robot
+    correct: true
+    explanation: Yes. A robot is a role performer that can act according to specified algorithms. The list contains role performers.
+  - text: Strategist
+    correct: false
+    explanation: No. Strategist is a role. The list contains role performers.
+  - text: Animal
+    correct: true
+    explanation: Yes. An animal can perform specific roles in an ecosystem and in economic activity. The list contains role performers.
+- id: lr-250318-t03-06
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - characteristic
+  - work
+  prompt: 'Classify each of the following as a document, a description, a system characteristic, or an instance of work:'
+  categories:
+  - document
+  - description
+  - system characteristic
+  - work
+  options:
+  - text: USB flash drive
+    category: document
+    explanation: This is a document.
+  - text: Report text in a file on a USB flash drive
+    category: description
+    explanation: This is a description.
+  - text: Computer performance
+    category: system characteristic
+    explanation: This is a system characteristic.
+  - text: Updating the operating system
+    category: work
+    explanation: This is an instance of work.
+- id: lr-250318-t03-06
+  edition: 2
+  status: draft
+  format: classify
+  level: distinguish
+  concepts:
+  - document
+  - description
+  - characteristic
+  - work
+  prompt: 'Classify each of the following as a document, a description, a system characteristic, or an instance of work:'
+  categories:
+  - document
+  - description
+  - system characteristic
+  - work
+  options:
+  - text: USB flash drive
+    category: document
+    explanation: This is a document.
+  - text: Report text in a file on a USB flash drive
+    category: description
+    explanation: 'The report text is a description. It makes statements about the subject of the report, but those statements do not act on their own. The text is not a document: the file and the USB flash drive only carry it.'
+  - text: Computer performance
+    category: system characteristic
+    explanation: Performance is a system characteristic because it is a measurable aspect of the computer. It is not a description because it is not a set of statements about the computer.
+  - text: Updating the operating system
+    category: work
+    explanation: Updating the system is an instance of work because the action takes place over a period of time. It is not a characteristic because it is not a measurable aspect of the system.
+- id: lr-250318-t03-07
+  edition: 1
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - work
+  - characteristic
+  prompt: 'Classify each of the following as a system, a method, an instance of work, or a characteristic:'
+  categories:
+  - system
+  - method
+  - work
+  - characteristic
+  options:
+  - text: Guitar
+    category: system
+    explanation: This is a system.
+  - text: Method for tuning a guitar with a tuning fork
+    category: method
+    explanation: This is a method.
+  - text: Tuning a guitar before a concert
+    category: work
+    explanation: This is an instance of work.
+  - text: Loudness of a guitar's sound
+    category: characteristic
+    explanation: This is a characteristic.
+- id: lr-250318-t03-07
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - work
+  - characteristic
+  prompt: 'Classify each of the following as a system, a method, an instance of work, or a characteristic:'
+  categories:
+  - system
+  - method
+  - work
+  - characteristic
+  options:
+  - text: Guitar
+    category: system
+    explanation: 'A guitar is a system because it is a physical object that works. It is not a characteristic: the guitar itself has characteristics such as loudness.'
+  - text: Method for tuning a guitar with a tuning fork
+    category: method
+    explanation: Tuning with a tuning fork is a method because it describes a repeatable way to tune a guitar. It is not an instance of work because it does not refer to a particular occasion when someone tunes a guitar.
+  - text: Tuning a guitar before a concert
+    category: work
+    explanation: 'Tuning a guitar before a concert is an instance of work because it is one specific action that takes place over a period of time. It is not a method: a method is a way to perform the action, not the action itself.'
+  - text: Loudness of a guitar's sound
+    category: characteristic
+    explanation: Loudness is a characteristic because it is a measurable aspect of the guitar. It is not a system because it is not an object.
+- id: lr-250318-t03-08
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - work
+  - project
+  - method
+  - tool
+  prompt: How do the concepts "programming," "code," "computer," and "project" relate to one another?
+  options:
+  - text: Code is a programming method, and a computer is a project.
+    correct: false
+    explanation: Incorrect. Code is the result of programming, and a computer is a tool, not a project.
+  - text: Programming is the work of writing code that runs on a computer as part of a project.
+    correct: true
+    explanation: Correct. Here, programming means the work a programmer does as part of a project. For example, it can refer to the programming Ivan did yesterday. Code is the result of this work and runs on a computer. A project is an organized activity that includes programming. When programming refers to a way of creating programs, it is a method.
+  - text: A project is a tool that runs code and creates programming.
+    correct: false
+    explanation: Incorrect. A project is an activity that includes programming. The code runs on a computer.
+- id: lr-250318-t03-09
+  edition: 1
+  status: checked
+  format: choose_correct
+  level: recognize
+  concepts:
+  - system
+  - method
+  - tool
+  prompt: How do the concepts "tools," "method," and "system" relate to one another?
+  options:
+  - text: A tool is a technology, and a method is a system for development.
+    correct: false
+    explanation: 'Incorrect. A tool is a system, but a technology is not. A method is not a system either: it is a way to perform work. A system can follow a method. For example, a runner can use the Pose Method of running.'
+  - text: Tools contain methods that people apply using tools to support development.
+    correct: false
+    explanation: Incorrect. A tool is a physical object and does not contain methods. A tool consists of subsystems, and people can use technologies to put methods into practice. For example, a runner uses running shoes as a tool.
+  - text: A system, such as a runner, follows a method and uses tools, such as running shoes. A tool is also a system. It does not contain the method.
+    correct: true
+    explanation: Correct.
+- id: lr-250318-t03-10
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  prompt: A person who develops a strategic vision of the future is called ___.
+  options:
+  - text: a visionary
+    correct: true
+    explanation: Yes, this fits.
+  - text: an IT architect
+    correct: false
+    explanation: No. An IT architect works on the architecture of the system that the visionary described at a strategic level.
+  - text: an intellectual
+    correct: false
+    explanation: No. "Intellectual" is too broad to capture the specific idea.
+  - text: a professional
+    correct: false
+    explanation: No. "Professional" is too broad to capture the specific idea.
+- id: lr-250318-t03-11
+  edition: 1
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - exocortex
+  - knowledge
+  - self-development
+  prompt: To organize Systemic Self-Development, you need to capture knowledge, analyze information, and connect concepts. The tool that supports this is called ___.
+  options:
+  - text: an exocortex
+    correct: true
+    explanation: Yes, this fits.
+  - text: a computer
+    correct: false
+    explanation: No. "Computer" is too broad. "Exocortex" captures the idea more precisely.
+- id: lr-250318-t03-12
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - slow reading
+  - method
+  prompt: 'Give examples of Systematic Slow Reading and speed reading that help you at work and in your studies:'
+  reference: Systematic Slow Reading is a method for studying information in depth by analyzing and remembering key ideas. For example, read a book about your profession carefully and take notes. Speed reading is a method for quickly extracting the main points from a text. For example, skim a scientific article to identify its key ideas before reading it in detail.
+  rubric: []
+- id: lr-250318-t03-13
+  edition: 1
+  status: checked
+  format: give_examples
+  level: apply
+  concepts:
+  - thinking in writing
+  - practice
+  prompt: 'Give examples of thinking in writing and business correspondence that help you in your professional work:'
+  reference: Thinking in writing is the practice of making sense of ideas by putting them into words. For example, keep a personal journal to organize your thoughts about an important project. Business correspondence is the skill of communicating clearly and persuasively in writing. For example, write a letter to a client that explains the terms of a deal clearly and briefly.
+  rubric: []
+- id: lr-250318-t03-14
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - knowledge
+  - document
+  - method
+  prompt: Explain how a textbook, knowledge, and a teacher relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: A textbook presents knowledge as information for the learner. A teacher uses methods of explanation to help the learner gain that knowledge. For example, a mathematics textbook presents theory and problems, the teacher explains them, and the learner applies the knowledge in practice.'
+  rubric: []
+- id: lr-250318-t03-15
+  edition: 1
+  status: checked
+  format: relate_concepts
+  level: explain
+  concepts:
+  - theory
+  prompt: Explain how an experiment, data, and a scientific theory relate to one another. Give an example.
+  reference: 'Compare your answer with the reference answer: An experiment produces data. Researchers analyze the data and use it to support or refute a scientific theory. For example, in physics, an experiment with falling objects yields speed data that supports Galileo''s law of free fall.'
+  rubric: []
+- id: lr-250318-t03-16
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - discipline
+  - system
+  - description
+  prompt: Explain the difference between a "discipline," a "system," and a "description."
+  parts:
+  - question: Discipline.
+    reference: A discipline is an area of scientific knowledge, such as biology. It provides the theoretical basis for a method of describing or explaining part of the physical world. It also provides a framework for studying different phenomena.
+  - question: System.
+    reference: A system is a physical whole that functions, such as a car or a business. It consists of subsystems and is itself part of a supersystem.
+  - question: Description.
+    reference: 'A description is information about part of the physical world. It records the properties or states of objects and helps people understand their characteristics. For example, "Car price: 2 million rubles" is a description. The price itself is a characteristic. People use a method to create a description.'
+  rubric: []
+- id: lr-250318-t03-17
+  edition: 1
+  status: checked
+  format: explain_in_writing
+  level: explain
+  concepts:
+  - description
+  - document
+  - theory
+  prompt: Explain the difference between a "description of the physical world," a "document," and a "theory."
+  parts:
+  - question: Description of the physical world.
+    reference: 'A description of the physical world records information about the properties and states of objects. It helps people understand the world around them. For example, "Water temperature: 20 °C" is a description. Temperature and speed are themselves characteristics.'
+  - question: Document.
+    reference: A document is a physical medium that preserves descriptions or data. Examples include a technical data sheet or a report.
+  - question: Theory.
+    reference: A theory provides scientific explanations for phenomena in the physical world. It also provides rules for creating descriptions of parts of that world, putting a method into practice, or both.
+  rubric: []
+- id: lr-250318-t03-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - discipline
+  - system
+  prompt: Which item does not belong?
+  options:
+  - text: computer
+    correct: true
+    explanation: Yes. A computer is a physical object used for computation, not a scientific discipline.
+  - text: game theory
+    correct: false
+    explanation: No. Game theory is a mathematical theory that explains the strategic behavior of agents.
+  - text: cybernetics
+    correct: false
+    explanation: No. Cybernetics is a scientific discipline that studies control in systems.
+  - text: systems analysis
+    correct: false
+    explanation: No. Systems analysis is a methodological discipline used to manage complex systems.
+- id: lr-250318-t03-02
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  prompt: Yesterday Anna followed the instructions to compile a program and saved the build log. Which option names the work she completed?
+  options:
+  - text: Anna's build of the program yesterday
+    correct: true
+    explanation: This names the action, who performed it, and when it took place.
+  - text: Build log file
+    correct: false
+    explanation: The file stores a record of the actions.
+  - text: Plan for next week
+    correct: false
+    explanation: The plan states an intention. It does not confirm that anyone has done the work.
+- id: lr-250318-t03-03
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - theory
+  - work
+  prompt: Yesterday an analyst spent two hours comparing observational data with a forecast based on the least squares method. Which option names the work the analyst completed?
+  options:
+  - text: The analyst's comparison of the data yesterday
+    correct: true
+    explanation: This names the action, who performed it, and when it took place.
+  - text: Probability theory
+    correct: false
+    explanation: The theory describes patterns.
+  - text: Fitting method based on the sum of squared deviations
+    correct: false
+    explanation: You can use the method more than once.
+- id: lr-250318-t03-04
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - work
+  - job position
+  prompt: Which item refers to work that someone already completed?
+  options:
+  - text: The cost estimate review Anna performed yesterday from 10 to 11 a.m.
+    correct: true
+    explanation: This names who performed the action, what they did, and when they did it.
+  - text: Auditor job position in the staffing plan
+    correct: false
+    explanation: The job position does not tell you whether anyone performed the review.
+  - text: Plan for tomorrow's review
+    correct: false
+    explanation: The plan describes an intention.
+- id: lr-250318-t03-05
+  edition: 2
+  status: checked
+  format: choose_correct
+  level: distinguish
+  concepts:
+  - role performer
+  - role
+  prompt: Leonid was assigned to lead a seminar, and Anna was assigned to take the minutes. For leading the seminar, which option names the role first and the role performer second?
+  options:
+  - text: Seminar facilitator and Leonid
+    correct: true
+    explanation: Leonid was assigned to lead the seminar.
+  - text: Leonid and seminar facilitator
+    correct: false
+    explanation: This lists the person first and the assigned role second.
+  - text: Secretary and Leonid
+    correct: false
+    explanation: Anna was assigned to record the decisions.
+- id: lr-250318-t03-06
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: An engineer examines how a USB flash drive's controller and memory work when the drive saves a report. An editor opens the file and checks the author's conclusions. Identify which option refers to how the components interact, which refers to the medium that carries the record, and which refers to the content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: USB flash drive while it writes data
+    category: system
+    explanation: The engineer examines how distinct components work together to make the whole device function.
+  - text: Report file
+    category: document
+    explanation: Here, what matters is the medium that carries this particular record.
+  - text: The author's conclusions about the causes of the failure
+    category: description
+    explanation: This refers to the meaning of the record. You can convey the same meaning on another medium.
+- id: lr-250318-t03-07
+  edition: 3
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - method
+  - work
+  - characteristic
+  prompt: 'Classify each of the following as a system, a method, an instance of work, or a characteristic:'
+  categories:
+  - system
+  - method
+  - work
+  - characteristic
+  options:
+  - text: Guitar
+    category: system
+    explanation: 'A guitar is a system because it is a physical object that works. It is not a characteristic: the guitar itself has characteristics such as loudness.'
+  - text: Method for tuning a guitar with a tuning fork
+    category: method
+    explanation: Tuning with a tuning fork is a method because it describes a repeatable way to tune a guitar. It is not an instance of work because it does not refer to a particular occasion when someone tunes a guitar.
+  - text: The musician's tuning of the guitar with a tuning fork before yesterday's concert
+    category: work
+    explanation: This names the specific action, who performed it, and when it took place.
+  - text: Loudness of a guitar's sound
+    category: characteristic
+    explanation: Loudness is a characteristic because it is a measurable aspect of the guitar. It is not a system because it is not an object.
+- id: lr-250318-t03-10
+  edition: 2
+  status: checked
+  format: fill_gap
+  level: recognize
+  concepts:
+  - role
+  prompt: A person who develops a strategic vision of the future is called ___.
+  options:
+  - text: a visionary
+    correct: true
+    explanation: Yes, this fits.
+  - text: an IT architect
+    correct: false
+    explanation: No. An IT architect works on the architecture of the system that the visionary described at a strategic level.
+  - text: an intellectual
+    correct: false
+    explanation: No. "Intellectual" is too broad to capture the specific idea.
+  - text: a professional
+    correct: false
+    explanation: No. "Professional" is too broad to capture the specific idea.
+- id: lr-250318-t03-06
+  edition: 4
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - system
+  - document
+  - description
+  prompt: An engineer checks how a USB flash drive's controller exchanges data with its memory when the drive saves a report. An editor opens the report file and reads the author's conclusions. Identify which option refers to how the device's parts work together, which refers to the file that carries the report, and which refers to the report's content.
+  categories:
+  - document
+  - description
+  - system
+  options:
+  - text: USB flash drive during the data exchange check
+    category: system
+    explanation: The engineer examines how the drive's controller and memory interact.
+  - text: Report file
+    category: document
+    explanation: Here, what matters is the medium that carries this particular record.
+  - text: The author's conclusions in the report
+    category: description
+    explanation: The conclusions convey the meaning of the record. You can record the same meaning in another file.

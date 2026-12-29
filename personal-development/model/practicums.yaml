@@ -1,0 +1,170 @@
+practicums:
+- id: LR.PR.S0
+  code: S0
+  name: Rhythmicity
+  tagline: From scattered attention to results in 2 weeks
+  entry_level_ref: LR.L1
+  onboarding: You complete the diagnostic, write a note about yourself, and schedule 5–15-minute slots. You gain access to the subscription and the marathon. During the marathon, you choose what to work on and what result to aim for. You need your own IWE by the end of the marathon.
+  work_material: One work item and a first version of its result. You do not need a project.
+  ai_environment: Browser-based IWE. At the first meeting, we connect or check it and reopen the result you saved.
+  ai_relation: I start working with AI and ask it for help regularly.
+  iwe_structure:
+    entry: Nothing is required. Your own note is enough until you connect IWE.
+    by_end: You connect your own IWE and save the practicum result in it. You do not need the Personal Development (LR) repository yet. You create it by the end of S1.
+    check: A new chat opens the saved result and picks up where you left off.
+  can_do_at_end: You return to your work after a break.
+  outcomes:
+  - You establish a rhythm and produce a first result.
+  - You name 2–3 ways you work and explain the role AI plays in them.
+  - You open your work product in IWE and pick up where you left off.
+  - You get a recommendation on where to start in S1.
+  mastery_shares:
+    LR.MK.SELF_MANAGE: 70
+    LR.MK.ENV_MANAGE: 15
+    LR.MK.SELF_DEVELOP: 10
+    LR.MK.ENV_DEVELOP: 5
+  defense: After missing a session, you return to the work on your own, make an edit, and show the result.
+- id: LR.PR.S1
+  code: S1
+  name: Composure
+  tagline: Bring one project after another to completion
+  entry_level_ref: LR.L1
+  onboarding: We check how you resume work, what result you produce, and which ways of working you use in S0. You prepare an essay and identify your main work items for the week. You draft a list of 3–5 work products.
+  work_material: You start with one work item. By the end, you organize all your work for the week. A project is optional.
+  ai_environment: Browser-based IWE with access to your work materials and decisions for the week. At the first meeting, we connect or check it.
+  ai_relation: I run a project with AI that has access to my materials.
+  iwe_structure:
+    entry: You do not need any repositories. Your own note is enough until you create them. On entry, IWE does not ask about the Personal Development (LR) repository, the strategy repository, or the WeekPlan.
+    weeks:
+    - week: 1
+      adds: 'Use the repository map to review the IWE structure: which repositories exist, what each is for, and which ones you already have. Keep the week''s Work Product List and a record of the review in your own note.'
+    - week: 2
+      adds: Set up the strategy repository from the IWE template. It contains the WP-Registry, the WeekPlan, the DayPlan, and a folder with a card for each work product. Move the first week's list there.
+    - week: 3
+      adds: Add a stop list and record the hours you actually spend.
+    - week: 4
+      adds: Add Fleeting Notes and a Dissatisfaction List.
+    - week: 5
+      adds: Add a method log and a Time Budget.
+    - week: 6
+      adds: Write the WeekReport and the next WeekPlan. Create a private Personal Development (LR) repository (DS-personal-development), move your essay and practicum materials into it, and link to the plan. Review the entire structure. Close each gap or set a date to address it.
+    by_end: 'Your IWE structure includes the Personal Development (LR) repository and the strategy repository with the WeekPlan, WP-Registry, and cards. You know what the other repositories are for: data about yourself, a conversation log, and your own packs. You create each one when you first need to record something in it.'
+    check: A new chat opens the WeekPlan, finds a work product and its card, and names the sources. After an edit, the same record has no duplicate.
+    if_missing: Create a repository only with the participant's consent. If they decline, they keep the plan in their own note and record the gap with a deadline.
+  can_do_at_end: You complete the most important work for the week.
+  outcomes:
+  - You organize all your work for the week. You release the main work products and record a scheduling decision for each of the others.
+  - You master four core methods and replace one of your own methods independently.
+  - Your IWE structure is in place. In a new chat, you open the WeekPlan, cards, and decision history and use them to continue working.
+  mastery_shares:
+    LR.MK.SELF_MANAGE: 60
+    LR.MK.ENV_MANAGE: 25
+    LR.MK.SELF_DEVELOP: 10
+    LR.MK.ENV_DEVELOP: 5
+  defense: Run the same check using your actual work for the week.
+- id: LR.PR.S2
+  code: S2
+  name: Agency
+  tagline: Take on larger tasks
+  entry_level_ref: LR.L3
+  onboarding: We check your WeekPlan and weekly result, the four methods, and the IWE structure from S1. You prepare an essay, a project with a recipient, and an AI assistant in your own IWE. You list all your work products for the week.
+  work_material: You start with one work project for an external recipient. By the end, you organize all your projects and work items.
+  ai_environment: Your own Template-based IWE and an AI assistant. We recommend a terminal-based setup, for example in VS Code.
+  ai_relation: I set up my own AI environment and bring my work together in it.
+  iwe_structure:
+    entry: 'Use the IWE structure you set up in S1: the Personal Development (LR) repository and the strategy repository with the WeekPlan, WP-Registry, and work product cards.'
+    by_end: Your Template-based IWE runs every day. It includes a project list, a hypothesis log, a strategy with the month's results, and a description of yourself.
+    check: At entry, run the same check as at the end of S1. At the end, a new chat uses one project work product to identify the recipient, the version, and the next step.
+    if_missing: A gap does not prevent entry. Set up what is missing during the first week, following the order of the S1 weeks.
+  entry_questions:
+  - What did your organization contribute to the last result you achieved on a complex task?
+  - What did it cost to achieve that result?
+  postponed_own_undertaking:
+    when: The participant handles complex tasks in an organization and has been putting off a project of their own for a long time.
+    project_choice: In S2.1, suggest taking on that personal project if there is no reason to choose a work project instead. The participant decides.
+    optional_trial: In S2.2, you can invite one capable person to join your project and record their response.
+  can_do_at_end: You take the initiative on a project for a specific person.
+  outcomes:
+  - You deliver the result of one project to a specific person. You verify that they use it or set a date to check.
+  - You record all your projects in the project list. For each priority project, you record the work products for the current phase, the recipient, the deadline, and the hours. The WeekPlan contains all work items for the week.
+  - You create a first Stakeholder Map for one project and use it in a trial.
+  - 'You review a case from your own work: the constraint, what you changed, and how things look before and after the change.'
+  - Your own Template-based IWE runs every day.
+  - You start writing a description of yourself that explains what your strategy draws on.
+  mastery_shares:
+    LR.MK.SELF_MANAGE: 20
+    LR.MK.ENV_MANAGE: 30
+    LR.MK.SELF_DEVELOP: 40
+    LR.MK.ENV_DEVELOP: 10
+  defense: The recipient shows how they use the result. When a new requirement comes up, you review the project, the project list, and the WeekPlan.
+- id: LR.PR.S3
+  code: S3
+  name: Systemic thinking
+  tagline: Bring people, tools, and AI together for your project
+  entry_level_ref: LR.L4
+  entry_extra:
+  - You have your own AI environment running, preferably in VS Code.
+  - A mentor must approve your entry.
+  onboarding: We check the result with its recipient, the project list, the WeekPlan, the Stakeholder Map, and the method you use to address a difficulty from S2. You prepare an essay, map the links between projects, define the agent's permissions, and identify how to restore IWE. You list the work products across all projects.
+  work_material: Your organized projects and work items, the links between them, a shared resource, your own IWE with a team of your own AI agents, and agreements with people in your projects.
+  ai_environment: We recommend a terminal-based IWE. You verify that work resumes after a model change and that an agent can run a service under supervision.
+  ai_relation: I design and develop my own AI environment. I build my own team of AI agents systematically and organize the work of people and agents in my projects.
+  iwe_structure:
+    entry: Use the working IWE structure from S2 to manage all your projects and maintain your description of yourself.
+    by_end: You have a routing map and a Personal IWE architecture. You can restore the structure after a failure or a model change.
+    check: Use a copy to verify that you can restore work from remote repositories and that the records you check match.
+  can_do_at_end: You see your projects as systems and pass on your method.
+  outcomes:
+  - You connect your projects and manage them as one program.
+  - You maintain Stakeholder Maps for your work projects and update agreements based on what happens when you act.
+  - You describe and restructure your AI environment. Your agent runs one service under supervision.
+  - You write a systemic description of the system, the project, and your own environment.
+  - You document your rules and methods and pass them on.
+  - A persistent AI agent remembers lessons and continues working after a model change.
+  - You use the description and architecture of your environment to build your own team of AI agents systematically. The team works under supervision.
+  mastery_shares:
+    LR.MK.SELF_MANAGE: 10
+    LR.MK.ENV_MANAGE: 40
+    LR.MK.SELF_DEVELOP: 20
+    LR.MK.ENV_DEVELOP: 30
+  defense: Show the effect on related projects, have a colleague try your method independently, and show that your team of agents continues working after a model change.
+  boundary: 'We recommend S3 before Work Development (RR), but it is not a required phase. A mentor can award stage 5 without the S1–S3 practicums, and you can choose to enter Work Development on your own. S3 is for people who first want to organize their own work as a system: their projects run as one program, their AI environment includes a team of AI agents they build systematically, and someone else tests their method. In S3, you agree on results with other people, a colleague tries your method independently, and you develop characteristics that help in Work Development. In S3, you do not design a team of people, assign roles or authority in a team or organization, or change its processes. That is part of Work Development. The S3 demonstration shows readiness for stage 5, but a mentor awards the stage separately.'
+  trainings:
+  - name: Model, instruction, and data
+    content: Identify what makes up an AI agent in your environment. A running program calls a model with its weights, follows an instruction, and receives data. Distinguish the system, its description, and the document.
+    basis_refs:
+    - LR.SRC.23
+    - LR.SRC.25
+  - name: Systems Thinking — Personal AI Environment Architecture
+    content: A creation system makes another system or a document that describes it. In *The Matrix*, the character receives an uploaded description of how to fly a helicopter, but she flies it herself.
+    basis_refs:
+    - LR.SRC.23
+    - LR.SRC.25
+  - name: Kinds of system decomposition
+    content: 'Apply four kinds of system decomposition to your project and AI environment: functional (how it works), modular (what it is made of), placement (where it is), and pipeline (which creators make it and in what order).'
+    basis_refs:
+    - LR.SRC.24
+    - LR.SRC.25
+    - LR.SRC.26
+  - name: Roles of the system and its subsystems
+    content: One system can play different roles without becoming a different system, as a Swiss Army knife does. A system can also serve as a subsystem of a larger system, as a person's exocortex does. Decide whether to name a system by its role or by its construction.
+    basis_refs:
+    - LR.SRC.23
+    - LR.SRC.25
+  - name: System description, document, and implementation
+    content: Use your own project and IWE to distinguish a working system, its description, and the document that carries the description.
+    basis_refs:
+    - LR.SRC.23
+    - LR.SRC.25
+    - LR.SRC.26
+  - name: Personal IWE architecture
+    content: 'Describe how your IWE is structured and how to connect other systems to it: new agents, services, and other people''s environments.'
+    basis_refs:
+    - LR.SRC.16
+    - LR.SRC.26
+    - LR.SRC.45
+  - name: Physical object, system, agent, role
+    content: 'Use a hammer as an example: a physical object becomes a hammer when you assign it that role. Likewise, Agency is a role you assign to a system, not a separate kind of thing.'
+    basis_refs:
+    - LR.SRC.23
+    - LR.SRC.25

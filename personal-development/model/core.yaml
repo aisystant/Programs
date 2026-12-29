@@ -1,0 +1,360 @@
+id: LR.CORE
+name: Program core and skeleton
+gist: 'The core contains everything that changes only when the program author decides to change it. It has two sets. The skeleton runs through all stages and practicums: the growth lines stay the same, but their content develops as the person progresses through the program. A growth line is not a development direction: the six directions are the axes of the pack (PD.FORM.002). The standing rules stay the same from start to finish.'
+objects:
+- id: LR.CORE.SCOPE
+  name: Work items and projects
+  part: skeleton
+  fixed: What the person works with at each stage
+  open: Week-by-week breakdown for the practicums
+  where:
+  - core.yaml lines
+  line_ref: LR.LINE.SCOPE
+- id: LR.CORE.WP_SCOPE
+  name: Work product scope
+  part: skeleton
+  fixed: Which work products the person tracks at each stage
+  open: Week-by-week breakdown for the practicums
+  where:
+  - core.yaml lines
+  line_ref: LR.LINE.WORK_PRODUCTS
+- id: LR.CORE.RECIPIENT
+  name: Result recipient
+  part: skeleton
+  fixed: Who the result is for at each stage
+  open: Examples
+  where:
+  - core.yaml lines
+  line_ref: LR.LINE.RECIPIENT
+- id: LR.CORE.METHOD
+  name: Working with a method
+  part: skeleton
+  fixed: What the person does with the method at each stage
+  open: Examples and evidence for the defense
+  where:
+  - core.yaml lines
+  line_ref: LR.LINE.METHOD
+- id: LR.CORE.PRODUCTIVE_STATE
+  name: Managing a productive state
+  part: skeleton
+  fixed: How the person manages their productive state at each stage
+  open: Methods for maintaining and improving the person's state, examples, and ways to measure it
+  where:
+  - core.yaml lines
+  - 'Pack: PD.PRINC.031'
+  - 'Pack: PD.STATE.008'
+  - 'Pack: PD.FORM.038'
+  - 'Pack: PD.FORM.039'
+  - 'Pack: PD.FORM.068'
+  line_ref: LR.LINE.PRODUCTIVE_STATE
+- id: LR.CORE.ASPIRATION
+  name: Your own vision (Lifework)
+  part: skeleton
+  fixed: What the person wants and which documents they keep for their own vision at each stage
+  open: Lifework document templates and examples
+  where:
+  - core.yaml lines
+  - Stage cards — key_work_products
+  - 'Pack: PD.METHOD.018'
+  line_ref: LR.LINE.ASPIRATION
+- id: LR.CORE.COHERENCE
+  name: Alignment across work items
+  part: skeleton
+  fixed: What the person checks for alignment across work items, projects, roles, and commitments at each stage
+  open: Examples of conflicts, questions for checking alignment, and a week-by-week breakdown for the practicums
+  where:
+  - core.yaml lines
+  - 'Pack: PD.METHOD.008'
+  - 'Pack: PD.METHOD.093'
+  line_ref: LR.LINE.COHERENCE
+- id: LR.CORE.ENV
+  name: The person's AI environment
+  part: skeleton
+  fixed: The person's relationship with AI and the person's AI environment at each stage
+  open: IWE tools and functions
+  where:
+  - Stage cards — ai_environment
+  - iwe-capabilities.yaml
+  card_section: ai_environment
+- id: LR.CORE.CHARACTERISTICS
+  name: Progress across characteristics
+  part: skeleton
+  fixed: The characteristics that determine the stage and the value of each characteristic at each stage
+  open: Other characteristics and ways to measure them
+  where:
+  - recommendations.yaml characteristics
+  - 'Pack: PD.FORM.089'
+  - 'Pack: PD.FORM.093'
+  card_section: state
+- id: LR.CORE.MASTERY_SHARES
+  name: Proportions of each kind of mastery
+  part: skeleton
+  fixed: Proportions of each kind of mastery across the four kinds in each practicum
+  open: The ten masteries within these kinds are still hypotheses
+  where:
+  - practicums.yaml mastery_shares
+  card_section: mastery_focus
+- id: LR.CORE.DEFENSE
+  name: Exit ability and defense
+  part: skeleton
+  fixed: What the person can do at the end of the practicum and what they demonstrate at the defense
+  open: Defense forms and questions
+  where:
+  - practicums.yaml — can_do_at_end and defense
+- id: LR.CORE.CONCEPTS
+  name: Concepts
+  part: skeleton
+  fixed: List of concepts for each stage
+  open: Recommendations on what else to study at the stage, and trainer tasks
+  where:
+  - Stage cards — offered
+  offered_kind: concept
+- id: LR.CORE.MEMES
+  name: Memes
+  part: skeleton
+  fixed: List of memes for each stage
+  open: Meme catalog in the pack and recommendations
+  where:
+  - Stage cards — worldview and offered
+  - 'Catalog: SA.CAT.001'
+  card_section: worldview
+  offered_kind: meme
+- id: LR.CORE.METHODS
+  name: Methods
+  part: skeleton
+  fixed: List of methods for each stage
+  open: Method catalog and recommendations
+  where:
+  - Stage cards — offered
+  - 'Method catalog: LMS.M'
+  offered_kind: method
+- id: LR.CORE.WORK_PRODUCTS
+  name: Main work products
+  part: skeleton
+  fixed: At least three main work products per stage. A work product repeats at the next stage only if the completion criterion becomes more demanding.
+  open: Additional work products in the recommendations
+  where:
+  - Stage cards — key_work_products
+  - 'Pack: PD.WP'
+  card_section: key_work_products
+- id: LR.CORE.STUCK
+  name: Difficulties and hints
+  part: skeleton
+  fixed: Difficulties at each stage, with a hint for each one
+  open: Hint wording and examples
+  where:
+  - Stage cards — stuck
+  card_section: stuck
+- id: LR.CORE.ROLES
+  name: Human roles
+  part: skeleton
+  fixed: Roles the person masters at each stage
+  open: Examples of performing a role
+  where:
+  - Stage cards — roles
+  card_section: roles
+- id: LR.CORE.REQUIREMENTS
+  name: Stage requirements
+  part: skeleton
+  fixed: Requirements and checklist items for each stage
+  open: Examples of evidence
+  where:
+  - Stage cards — required and checklist
+  card_section: transition
+- id: LR.CORE.LEVELS
+  name: Learner stages
+  part: rules
+  fixed: The five stages, their names, and their order
+  open: Examples and explanations for the stages
+  where:
+  - program.yaml levels
+  - 'Pack: PD.FORM.003'
+  card_section: portrait
+- id: LR.CORE.ASSIGNMENT
+  name: Stage assignment rule
+  part: rules
+  fixed: Who assigns the stage, how they assign it, and which characteristic catalog they use
+  open: Thresholds and windows follow the pack rules
+  where:
+  - program.yaml characteristics
+  - 'Pack: PD.FORM.089 §5'
+- id: LR.CORE.MASTERY
+  name: Kinds of mastery
+  part: rules
+  fixed: The four kinds of mastery and their names
+  open: Explanations of the kinds
+  where:
+  - program.yaml mastery_kinds
+  - 'Pack: PD.FORM.139'
+- id: LR.CORE.RESULT
+  name: Program result
+  part: rules
+  fixed: The result and six pieces of evidence
+  open: Examples of results
+  where:
+  - program.yaml result
+- id: LR.CORE.PATHS
+  name: Paths and practicums
+  part: rules
+  fixed: 'Two paths: on your own or with a mentor. The S0–S3 practicums, the entry stage for each, and the boundary between S3 and Work Development (RR).'
+  open: Schedules, cohorts, and meeting materials
+  where:
+  - program.yaml paths
+  - practicums.yaml
+  - practicums.yaml boundary
+- id: LR.CORE.INTENT
+  name: Program conception
+  part: rules
+  fixed: Why the person goes through the program
+  open: Examples
+  where:
+  - program.yaml intent
+- id: LR.CORE.PROMISE
+  name: Main promise
+  part: rules
+  fixed: 'What the agent does to support the person''s work items along their path: the promise of scenario DP.SC.070'
+  open: Ways to fulfill the promise in IWE and its services
+  where:
+  - program.yaml promise
+  - 'Pack: DP.SC.070'
+- id: LR.CORE.NEXT
+  name: Transition to Work Development (RR)
+  part: rules
+  fixed: Who moves on to Work Development and when, and where the scope of one program ends and the other begins
+  open: Description of the Work Development program itself
+  where:
+  - program.yaml next_program
+  - 'Pack: PD.FORM.001'
+- id: LR.CORE.PLACE
+  name: Where the program fits in education
+  part: rules
+  fixed: A statement on where the program fits, the sequence of programs, and a comparison with higher education that identifies the kind of basis for the comparison
+  open: Sources in the registry of supporting grounds for the positions the program takes
+  edition: Not included
+lines:
+- id: LR.LINE.SCOPE
+  name: What the person works with
+  steps:
+  - level_ref: LR.L1
+    text: One work item
+    status: active
+  - level_ref: LR.L2
+    text: The main work items for the week, plus an optional project
+    status: active
+  - level_ref: LR.L3
+    text: One project for a specific person, then all projects in the project list and work items in the WeekPlan
+    status: active
+  - level_ref: LR.L4
+    text: 'All projects considered together: their connections, shared resource, and main constraint'
+    status: active
+  - level_ref: LR.L5
+    text: The person's own projects and changes in their immediate circle, without restructuring team processes or roles
+    status: in preparation
+- id: LR.LINE.WORK_PRODUCTS
+  name: Which work products the person tracks
+  steps:
+  - level_ref: LR.L1
+    text: One work product
+    status: active
+  - level_ref: LR.L2
+    text: Several work products for the week's main work items
+    status: active
+  - level_ref: LR.L3
+    text: All work products for the week, with the month's results named in the strategy
+    status: active
+  - level_ref: LR.L4
+    text: All work products across all projects for the week and the month
+    status: in preparation
+  - level_ref: LR.L5
+    text: 'Work products for the person''s own projects and for passing on a method: a method description, a Learner Diagnostic Map, and a session plan'
+    status: in preparation
+- id: LR.LINE.RECIPIENT
+  name: Who the result is for
+  steps:
+  - level_ref: LR.L1
+    text: For the person themselves
+    status: active
+  - level_ref: LR.L2
+    text: The person names a recipient for each work product
+    status: in preparation
+  - level_ref: LR.L3
+    text: The person agrees on the project result with one recipient and creates their first Stakeholder Map
+    status: active
+  - level_ref: LR.L4
+    text: The person identifies recipients for all work projects and updates the maps based on what happens after they act
+    status: active
+  - level_ref: LR.L5
+    text: Another person or agent uses the result independently, without spoken explanations from the author
+    status: in preparation
+- id: LR.LINE.METHOD
+  name: What the person does with the method
+  steps:
+  - level_ref: LR.L1
+    text: Notices and names how they work
+    status: active
+  - level_ref: LR.L2
+    text: Applies the program's main methods and independently replaces one of their own ways of working
+    status: active
+  - level_ref: LR.L3
+    text: Chooses a method that addresses their difficulty and checks whether it helps
+    status: active
+  - level_ref: LR.L4
+    text: Creates their own method, tests it, and passes it on to someone else
+    status: active
+  - level_ref: LR.L5
+    text: 'Manages their set of methods as a system: someone else applies a method to a new task, and the author adjusts the set based on the result'
+    status: in preparation
+- id: LR.LINE.PRODUCTIVE_STATE
+  name: How the person manages their productive state
+  steps:
+  - level_ref: LR.L1
+    text: Notices their state, names its level on the scale, keeps a regular sleep schedule, and knows what kind of rest helps them recover
+    status: in preparation
+  - level_ref: LR.L2
+    text: 'Returns to the working range on the scale (levels 3–4) using their own set of methods: breaks, time set aside for recovery, a day off each week, physical activity, and sleep that matches the week''s workload. Distinguishes recovery from entertainment.'
+    status: in preparation
+  - level_ref: LR.L3
+    text: Chooses tasks that match their state and works at their current capacity without a drop the next day
+    status: in preparation
+  - level_ref: LR.L4
+    text: Increases their capacity and spends more time in the working range without lengthening the workday. Plans leisure over longer periods, including short breaks and vacations in their monthly and annual plans, gradually increases physical activity, and monitors their health.
+    status: in preparation
+  - level_ref: LR.L5
+    text: Adjusts their set of state management methods based on experience, maintains their capacity as conditions change, and passes a tested method on to someone else
+    status: in preparation
+- id: LR.LINE.ASPIRATION
+  name: What the person wants
+  steps:
+  - level_ref: LR.L1
+    text: Records their Dissatisfactions in their own words and chooses one for their first work item
+    status: active
+  - level_ref: LR.L2
+    text: Adds Dissatisfactions and ideas to their notes, connects the week's main work items to what they want, and pays attention to what they enjoy without pressuring themselves
+    status: hypothesis
+  - level_ref: LR.L3
+    text: Writes a strategy with goals and hypotheses about projects that address their Dissatisfactions, revisits it in the Strategizing cycle, and sets up a Lifework Repository with a Personal Charter
+    status: in preparation
+  - level_ref: LR.L4
+    text: Writes down their mission and professional position and uses them to choose the month's projects
+    status: in preparation
+  - level_ref: LR.L5
+    text: Writes the Iron Human charter and community manifesto and makes strategic bets
+    status: in preparation
+- id: LR.LINE.COHERENCE
+  name: How the person coordinates their work items
+  steps:
+  - level_ref: LR.L1
+    text: The work item has a place in the Daily Routine and does not displace sleep or commitments to others
+    status: in preparation
+  - level_ref: LR.L2
+    text: The person checks the week's work items against the time available and their commitments, then drops or reschedules what does not fit
+    status: in preparation
+  - level_ref: LR.L3
+    text: The person checks projects and work items against their list of roles, names at least one conflict, and changes the plan
+    status: in preparation
+  - level_ref: LR.L4
+    text: Each month, the person checks projects, roles, and commitments against the shared resource and records what the previous decision achieved
+    status: in preparation
+  - level_ref: LR.L5
+    text: The person agrees on any change that affects their immediate circle with the people whose time or plans it changes
+    status: in preparation

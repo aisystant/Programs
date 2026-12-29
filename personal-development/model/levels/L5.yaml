@@ -1,0 +1,389 @@
+id: LR.L5.CARD
+level_ref: LR.L5
+status: in preparation
+portrait:
+  id: LR.L5.PORTRAIT
+  status: active
+  who: They take the initiative to change things around them. As the methodologist for their own work, they understand the method they use to work with AI. They can improve it, train agents to use it, and pass it on to others. They start the next development cycle on their own. They move away from what bores them and toward what interests them. They want to do something at a global level, and their personal caliber grows with each stage. They use systems concepts to reason about any issue. They enjoy what they do.
+  hard:
+  - The changes they want to make are limited by how other people work
+  - The team can still use the method only with help from its author
+  typical_situations:
+  - They want to bring their way of working to a team or company
+  - The method helps them in their own work, but others cannot yet use it
+  within_reach: 'They make changes in their immediate circle: they organize the work of people and agents in their own projects and pass on their methods. Redesigning team processes and roles and developing the team''s mastery are part of the Work Development (RR) program'
+state:
+  id: LR.L5.NORM
+  status: in preparation
+  now:
+    source_ref: PD.FORM.089
+    note: 'Only a human mentor assigns stage 5. The diagnostician can determine whether the learner meets the criteria. The gate has three parts: scores of 5 in all five required diagnostic areas, from the past six months; a Proactive profile with scores of at least 4 and at least medium confidence for all five characteristics (clarity, agency, composure, regularity, and ability to produce; PD.FORM.093 §7.1); and a recent verified change with a scope rating of at least 2 (PD.FORM.093 §7.2). The activity-based route does not award stage 5. See PD.FORM.089 §5.2. The rule is approved, but the calculation currently uses only the diagnostic scores. It does not yet incorporate the profile or verify the change'
+  future:
+    note: A 0–5 scale with three marks.
+ai_environment:
+  id: LR.L5.AI
+  status: idea
+  relation: I develop my own team of AI agents and teach them my methods. Teams of people and the agents of a team or organization come later, in the Work Development program
+  environment: A portable AI environment with persistent agents that remember lessons and remain in place when the provider changes
+mastery_focus:
+  note: Stage 5 has no practicum. Learners decide how to allocate their attention based on their next development cycle.
+impacts:
+- id: LR.L5.ACT.01
+  performer: Assistant in the Visionary role
+  does: Suggests what to do differently and what to study based on the person's work and mastery
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: morning message
+  status: in preparation
+- id: LR.L5.ACT.02
+  performer: Method Library program on the platform
+  does: Accepts the person's method and shows how other people and agents use it and what feedback they give
+  mastery_ref: LR.MK.ENV_DEVELOP
+  via: Method Library
+  status: in preparation
+- id: LR.L5.ACT.03
+  performer: Community of Creators
+  does: Lets the person pass on their method, get it checked, and learn a method in return
+  mastery_ref: LR.MK.SELF_DEVELOP
+  via: the program's club and community
+  status: hypothesis
+stuck:
+- id: LR.L5.STUCK.01
+  sign: No new development cycles start, and work carries on as usual
+  hint: 'Move up to the next scale: work with a team or organization in the Work Development program'
+  status: in preparation
+transition:
+  id: LR.TR.L5-RR
+  to_program: Work Development
+  status: idea
+  note: Stage 5 is the learner's final stage. The next step is the Work Development program, where you organize and develop how people and AI agents work together.
+  next_subjects:
+  - A team of people — assigning roles, changing work processes, managing agreements, and developing employees' mastery
+  - A team or organization's group of AI agents — assigning authority, developing specializations, sharing experience, checking one another's work, and building collective mastery
+  - A mixed team of people and AI agents — dividing labor, assigning responsibility, deciding how much autonomy to allow, changing team membership, and working together
+roles:
+- id: LR.L5.ROLE.01
+  name: Methodologist for their own work with an AI environment
+  status: active
+- id: LR.L5.ROLE.02
+  name: Engineer-manager at the start of the path — organizes the work of people and agents in their own projects
+  status: in preparation
+key_work_products:
+- id: LR.L5.WP.01
+  name: Personal Method Card
+  wp_ref: PD.WP.029
+  mastery_refs:
+  - LR.MS.METHODOLOGY
+  - LR.MS.DELEGATION
+  no_blocking_meme: true
+  done_when:
+  - The method is documented clearly enough for another agent or person to use it
+  - Another agent or person has used the method on a new task without step-by-step help from its author
+  verification:
+    mode: mentor
+    evidence: review with a mentor or in the community; evidence for program outcome LR.RES.P.01.E4
+    affects_level: false
+  status: hypothesis
+- id: LR.L5.WP.02
+  name: Learner Diagnostic Map
+  wp_ref: PD.WP.017
+  mastery_refs:
+  - LR.MS.METHODOLOGY
+  - LR.MS.LEARNING
+  no_blocking_meme: true
+  done_when:
+  - The card is ready for the person who is learning the method
+  verification:
+    mode: mentor
+    evidence: review with a mentor or in the community
+    affects_level: false
+  status: hypothesis
+- id: LR.L5.WP.03
+  name: Meaning Canvas
+  wp_ref: PD.WP.018
+  mastery_refs:
+  - LR.MS.AGENCY
+  no_blocking_meme: true
+  done_when:
+  - 'All parts of the working formula are filled in: “for whom → by what method → which system we change → measure of the result”'
+  verification:
+    mode: self
+    evidence: document in the AI environment
+    affects_level: false
+  status: hypothesis
+- id: LR.L5.WP.04
+  name: Target Mastery Card for Teaching Others
+  wp_ref: PD.WP.032
+  mastery_refs:
+  - LR.MS.METHODOLOGY
+  no_blocking_meme: true
+  done_when:
+  - The card states what mastery the learner has achieved in the method and how to recognize it
+  verification:
+    mode: mentor
+    evidence: review with a mentor or in the community
+    affects_level: false
+  status: hypothesis
+- id: LR.L5.WP.05
+  name: Session Plan for a Personal Method
+  wp_ref: PD.WP.033
+  mastery_refs:
+  - LR.MS.METHODOLOGY
+  no_blocking_meme: true
+  done_when:
+  - You have followed the session plan with another person or agent and checked the result
+  verification:
+    mode: mentor
+    evidence: session record and the learner's result
+    affects_level: false
+  status: hypothesis
+- id: LR.L5.WP.06
+  name: Iron Human Charter and Community Manifesto
+  wp_ref: PD.WP.039
+  mastery_refs:
+  - LR.MS.AGENCY
+  grows_from_ref: LR.L4.WP.03
+  no_blocking_meme: true
+  done_when:
+  - The Iron Human Charter sets out how the person and their AI environment work together
+  - The person has written the manifesto for the community where they pass on their methods
+  verification:
+    mode: mentor
+    evidence: review with a mentor or in the community
+    affects_level: false
+  status: hypothesis
+- id: LR.L5.WP.07
+  name: Architecture Diagram of Personal Systems
+  wp_ref: PD.WP.040
+  mastery_refs:
+  - LR.MS.SYSTEMS
+  - LR.MS.METHODOLOGY
+  grows_from_ref: LR.L4.WP.01
+  no_blocking_meme: true
+  done_when:
+  - One description covers the person's AI environment and its team of agents, the work systems in their projects, and their community. It explains how they connect and why the person made those decisions
+  - The description shows what changes and why, and what the person passes on to another person or agent
+  verification:
+    mode: mentor
+    evidence: review with a mentor or in the community
+    affects_level: false
+  status: hypothesis
+worldview:
+  id: LR.L5.WORLDVIEW
+  source_ref: SA.CAT.001
+  blocked_transition_refs: []
+  memes: []
+  unproductive_reason: Stage 5 is the learner's final stage. The catalog contains no memes for moving beyond it. This section lists productive memes the person passes on to others
+  productive_refs:
+  - P-059
+  - P-045
+  - P-261
+  status: hypothesis
+offered:
+- id: LR.L5.OFFER.01
+  kind: concept
+  name: Third-generation systems thinking
+  status: hypothesis
+- id: LR.L5.OFFER.02
+  kind: concept
+  name: Evolution
+  status: hypothesis
+- id: LR.L5.OFFER.03
+  kind: meme
+  ref: P-122
+  name: Development follows an evolutionary rhythm, not a project sprint
+  status: hypothesis
+- id: LR.L5.OFFER.05
+  kind: method
+  ref: LMS.M.045
+  name: Completing a correction cycle
+  status: hypothesis
+- id: LR.L5.OFFER.06
+  kind: method
+  ref: LMS.M.029
+  name: Revision of One's Set of Methods
+  status: hypothesis
+- id: LR.L5.OFFER.07
+  kind: method
+  ref: LMS.M.040
+  name: Weekly review of recurring failures (scheduled maintenance)
+  status: hypothesis
+- id: LR.L5.OFFER.04
+  kind: surroundings
+  name: Community of Creators — method transfer and reciprocal verification
+  status: hypothesis
+- id: LR.L5.OFFER.08
+  kind: concept
+  name: Rhythmicity
+  status: in preparation
+- id: LR.L5.OFFER.09
+  kind: concept
+  name: Long-term intent
+  status: in preparation
+- id: LR.L5.OFFER.10
+  kind: concept
+  name: Strategic bet
+  status: in preparation
+- id: LR.L5.OFFER.11
+  kind: concept
+  name: Opportunity space
+  status: in preparation
+- id: LR.L5.OFFER.12
+  kind: concept
+  name: Keeping options open
+  status: in preparation
+- id: LR.L5.OFFER.13
+  kind: concept
+  name: Loss of options
+  status: in preparation
+- id: LR.L5.OFFER.14
+  kind: concept
+  name: Cost of keeping an option open
+  status: in preparation
+- id: LR.L5.OFFER.15
+  kind: concept
+  name: Reversible decision
+  status: in preparation
+- id: LR.L5.OFFER.16
+  kind: concept
+  name: Decision that is hard to reverse
+  status: in preparation
+- id: LR.L5.OFFER.17
+  kind: concept
+  name: Option selection
+  status: in preparation
+- id: LR.L5.OFFER.18
+  kind: concept
+  name: Continuity
+  status: in preparation
+- id: LR.L5.OFFER.19
+  kind: concept
+  name: Method transfer
+  tier: required
+  work_product_refs:
+  - LR.L5.WP.01
+  - LR.L5.WP.05
+  status: in preparation
+- id: LR.L5.OFFER.20
+  kind: method
+  name: Comparing long-term bets by the cost of keeping them and the conditions for revisiting them
+  status: in preparation
+- id: LR.L5.OFFER.21
+  kind: meme
+  name: “You can change how you pursue a long-term intent many times”
+  status: hypothesis
+- id: LR.L5.OFFER.22
+  kind: meme
+  name: “Keeping an option open sometimes takes work today”
+  status: hypothesis
+- id: LR.L5.OFFER.23
+  kind: meme
+  name: “I can explore quickly and implement slowly”
+  status: hypothesis
+- id: LR.L5.OFFER.24
+  kind: meme
+  name: “Knowing when to drop one bet lets me keep pursuing others”
+  status: hypothesis
+- id: LR.L5.OFFER.25
+  kind: meme
+  name: “Waiting productively is a skill too”
+  status: hypothesis
+- id: LR.L5.OFFER.26
+  kind: meme
+  name: “I can see my mastery grow by looking at the tasks I can now take on”
+  status: hypothesis
+- id: LR.L5.OFFER.27
+  kind: concept
+  name: Mastery
+  tier: required
+  work_product_refs:
+  - LR.L5.WP.04
+  status: hypothesis
+- id: LR.L5.OFFER.28
+  kind: concept
+  name: Measure of the result
+  tier: required
+  work_product_refs:
+  - LR.L5.WP.03
+  status: hypothesis
+- id: LR.L5.OFFER.29
+  kind: attitude
+  name: If someone wants help, draw on my own experience to help them notice how they get pleasure and try the pleasure of creating something
+  status: hypothesis
+required:
+- id: LR.L5.REQ.05
+  kind: rule
+  ref: PD.FORM.089
+  name: After stage 4, your diagnostic results and profile confirm readiness for stage 5, and a recent change you made affected at least one other person
+  checked_by:
+  - diagnost
+  - mentor_defense
+  evidence: 'You need scores of 5 in rhythm, worldview, mastery, systems thinking, and agency from the past six months. Your profile must score at least 4 in each of these areas: clarity, agency, composure, regularity, and ability to produce. Show an example of a change you brought about, at least in your immediate circle. Both the change and the conversation about it must fall within the past three months. The evidence must support at least medium confidence in both the profile and the example'
+  status: in preparation
+- id: LR.L5.REQ.07
+  kind: attitude
+  name: The person enjoys what they do
+  checked_by:
+  - diagnost
+  - mentor_defense
+  evidence: The diagnostician can assess this by asking whether the person enjoys what they do. Only a human mentor assigns stage 5
+  status: in preparation
+checklist:
+- id: LR.L5.REQ.01
+  kind: attitude
+  name: Wants and tries to change something in the world through an initiative that produces a result for others
+  self_name: 'I want and try to change something in the world: I have an initiative that produces a result for others'
+  self_evidence: I can show work products I took the initiative to create for others and the results they produced
+  checked_by:
+  - assessor_data
+  - assessor_texts
+  - diagnost
+  - mentor_defense
+  evidence: work products the person took the initiative to create for others and the results they produced
+  status: hypothesis
+- id: LR.L5.REQ.02
+  kind: meme
+  ref: M-636
+  name: Rejects the meme “Development is continuous and never-ending, and that is enough” (development for its own sake, without changing the world)
+  self_name: I reject the meme “Development is continuous and never-ending, and that is enough” (development for its own sake, without changing the world)
+  self_evidence: When I talk about my development goal, I describe a change I want to make in the world, not development for its own sake
+  checked_by:
+  - assessor_texts
+  - diagnost
+  - mentor_defense
+  evidence: the person describes their development goal in terms of a change in the world, not development for its own sake
+  status: hypothesis
+- id: LR.L5.REQ.03
+  kind: meme
+  ref: M-562
+  name: Rejects the meme “Systems thinking is only for work” and applies third-generation systems thinking to any system
+  self_name: I apply systems thinking to my work, my AI environment, myself, and my community
+  self_evidence: I show a description that treats my AI environment, myself, or my community as a system and identifies its roles, stakeholders, and supersystem
+  checked_by:
+  - assessor_texts
+  - diagnost
+  - mentor_defense
+  evidence: 'a written description or a review that treats something other than a work system as a system: an AI agent, the person, or the community'
+  status: hypothesis
+- id: LR.L5.REQ.06
+  kind: meme
+  ref: P-267
+  name: 'Applies the evolution meme to their own set of methods: “In evolution, ask what changes, what gets selected, and what stays”'
+  self_name: When I review my methods, I ask what changes, what gets selected, and what stays
+  self_evidence: 'I show the latest revision of my set of methods: which method I changed, which one I dropped, which one I kept, and why'
+  checked_by:
+  - assessor_texts
+  - diagnost
+  - mentor_defense
+  evidence: a record of the revision of the person's set of methods, showing which methods they changed, dropped, and kept
+  status: hypothesis
+- id: LR.L5.REQ.04
+  kind: work_product
+  ref: LR.L4.WP.01
+  name: Personal AI Environment Architecture Diagram
+  self_name: People can understand my AI environment from its description without me explaining it aloud
+  self_evidence: Another person read the description and explained how my AI environment is organized without my help
+  checked_by:
+  - diagnost
+  - mentor_defense
+  evidence: a diagram showing the parts of the environment, their connections, and permission boundaries; no practicum is required
+  status: hypothesis

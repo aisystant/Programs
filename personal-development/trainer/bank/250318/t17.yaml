@@ -1,0 +1,509 @@
+collection: '250318'
+block: t17
+title: Practice Session 17
+domain: general
+tasks:
+- id: lr-250318-t17-01
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Car payload capacity
+    correct: false
+    explanation: No, this is a system characteristic that determines how much cargo the car can carry.
+  - text: Car handling
+    correct: false
+    explanation: No, this is a system characteristic that describes how easily the car can maneuver.
+  - text: Car
+    correct: true
+    explanation: Yes, this is a system with many characteristics.
+  - text: Car energy efficiency
+    correct: false
+    explanation: No, this is a system characteristic that describes how efficiently the car uses fuel.
+  - text: Aerodynamic drag on the car
+    correct: false
+    explanation: No, this is a system characteristic that affects the car's stability and fuel consumption.
+- id: lr-250318-t17-02
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: The car's engine is running
+    correct: false
+    explanation: No, this is a system state that indicates that the engine is running.
+  - text: The car is moving
+    correct: false
+    explanation: No, this is a system state that indicates that the car is performing its function of moving from place to place.
+  - text: The car has stalled
+    correct: false
+    explanation: No, this is a system state that means the engine is not running.
+  - text: Car mass
+    correct: true
+    explanation: Yes, this is not a system state. It is a system characteristic that determines its physical properties.
+  - text: The car is parked
+    correct: false
+    explanation: No, this is a system state that indicates that the car is currently stationary and parked.
+- id: lr-250318-t17-03
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: 'Engine temperature: 95 °C'
+    correct: false
+    explanation: No, this is a characteristic value for the cooling system.
+  - text: 'Tire pressure: 2.3 atmospheres'
+    correct: false
+    explanation: No, this is a characteristic value for the car's tires.
+  - text: The car is moving
+    correct: true
+    explanation: Yes, this describes the car's current state. The other items give characteristic values.
+  - text: 'Battery charge: 80%'
+    correct: false
+    explanation: No, this is a characteristic value for the electrical power system.
+  - text: 'Speed: 60 km/h'
+    correct: false
+    explanation: No, this is the characteristic value for the car's speed.
+- id: lr-250318-t17-04
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Anti-lock braking system (ABS)
+    correct: false
+    explanation: No, this is a system that helps maintain control during braking.
+  - text: Cruise control
+    correct: false
+    explanation: No, this is a system that maintains the car's set speed.
+  - text: Automatic suspension adjustment system
+    correct: false
+    explanation: No, this is a system that adapts the car to road conditions.
+  - text: Aerodynamic drag coefficient
+    correct: true
+    explanation: Yes, this is not a system. It is a system characteristic that describes how air resists the car's motion.
+  - text: Automatic emergency braking system
+    correct: false
+    explanation: No, this is a system that helps prevent crashes.
+- id: lr-250318-t17-05
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Car
+    correct: false
+    explanation: No, this is a system. It has characteristics, can be in different states, and performs functions.
+  - text: Road network
+    correct: false
+    explanation: No, this is a system that enables vehicles to travel.
+  - text: 'Oil temperature: 90 °C'
+    correct: true
+    explanation: Yes, this is not a system. It is a characteristic value for the lubrication system.
+  - text: Engine management system
+    correct: false
+    explanation: No, this is a system that regulates engine operation.
+  - text: Railway infrastructure
+    correct: false
+    explanation: No, this is a system that supports and coordinates train movements.
+- id: lr-250318-t17-06
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - state
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: 'Current traffic flow speed: 20 km/h'
+    correct: false
+    explanation: No, this is a current characteristic value for the transport system. It helps determine the system's state.
+  - text: Car energy efficiency
+    correct: true
+    explanation: Yes, this names a characteristic of a different system, the car, without giving a value or a time. The other items give current characteristic values for the transport system.
+  - text: 'Current public transit occupancy: 90%'
+    correct: false
+    explanation: No, this is a current characteristic value for the transport system.
+  - text: 'Current road noise level: 70 dB'
+    correct: false
+    explanation: No, this is a current characteristic value for the transport system.
+- id: lr-250318-t17-07
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Automatic parking system
+    correct: false
+    explanation: No, this is a system that automatically controls the car during parking.
+  - text: Blind spot monitoring system
+    correct: false
+    explanation: No, this is a system that warns the driver about objects in blind spots.
+  - text: Time to accelerate to 100 km/h
+    correct: true
+    explanation: Yes, this is a car characteristic, not a system.
+  - text: Hill-start assist system
+    correct: false
+    explanation: No, this is a system that prevents the car from rolling backward.
+  - text: Voice control for multimedia
+    correct: false
+    explanation: No, this is a system that lets the user interact with the car through voice commands.
+- id: lr-250318-t17-08
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - system
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Amount of CO₂ emissions
+    correct: false
+    explanation: No, this is a characteristic metric that indicates the car's environmental impact.
+  - text: Aerodynamic drag coefficient
+    correct: false
+    explanation: No, this is a system characteristic that affects its fuel efficiency.
+  - text: Automatic gear-shifting system
+    correct: true
+    explanation: Yes, this is neither a characteristic nor a characteristic metric. It is a system that controls the transmission.
+  - text: Battery charge level
+    correct: false
+    explanation: No, this is a characteristic metric that affects how long the device can operate on battery power.
+  - text: Fuel consumption per 100 km
+    correct: false
+    explanation: No, this is a characteristic metric that indicates the car's fuel economy.
+- id: lr-250318-t17-09
+  edition: 1
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - function
+  - state
+  prompt: Which item does not belong in this list, and why?
+  options:
+  - text: Updating the car's software
+    correct: false
+    explanation: No, this is a system function that allows bug fixes and new features.
+  - text: Updating maps in the navigation system
+    correct: false
+    explanation: No, this is a system function that keeps navigation data up to date.
+  - text: Average car speed
+    correct: true
+    explanation: Yes, this is not a system function. It is a metric of the system's state that depends on driving conditions.
+  - text: Adjusting suspension stiffness to road conditions
+    correct: false
+    explanation: No, this is a system function that supports ride comfort and handling.
+  - text: Facial recognition for unlocking a smartphone
+    correct: false
+    explanation: No, this is a system function that helps protect the device.
+- id: lr-250318-t17-01
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Car payload capacity
+    correct: false
+    explanation: No, this is a system characteristic that determines how much cargo the car can carry.
+  - text: Car handling
+    correct: false
+    explanation: No, this is a system characteristic that describes how easily the car can maneuver.
+  - text: Car
+    correct: true
+    explanation: Yes, this is a system with many characteristics.
+  - text: Car energy efficiency
+    correct: false
+    explanation: No, this is a system characteristic that describes how efficiently the car uses fuel.
+  - text: Air resistance as the car moves
+    correct: false
+    explanation: No, this is a system characteristic that affects the car's stability and fuel consumption.
+- id: lr-250318-t17-02
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: The car's engine is running
+    correct: false
+    explanation: No, this is a system state that indicates that the engine is running.
+  - text: The car is moving
+    correct: false
+    explanation: No, this is a system state that indicates that the car is performing its function of moving from place to place.
+  - text: The car has stalled
+    correct: false
+    explanation: No, this is a system state that means the engine is not running.
+  - text: Car mass
+    correct: true
+    explanation: Yes, this is not a system state. It is a system characteristic that determines its physical properties.
+  - text: The car is parked
+    correct: false
+    explanation: No, this is a system state that indicates that the car is currently stationary and parked.
+- id: lr-250318-t17-03
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: 'Engine temperature: 95 °C'
+    correct: false
+    explanation: No, this is a characteristic value for the cooling system.
+  - text: 'Tire pressure: 2.3 atmospheres'
+    correct: false
+    explanation: No, this is a characteristic value for the car's tires.
+  - text: The car is moving
+    correct: true
+    explanation: Yes, this describes the car's current state. The other items give characteristic values.
+  - text: 'Battery charge: 80%'
+    correct: false
+    explanation: No, this is a characteristic value for the electrical power system.
+  - text: 'Speed: 60 km/h'
+    correct: false
+    explanation: No, this is the characteristic value for the car's speed.
+- id: lr-250318-t17-04
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: System that prevents wheel lockup (ABS)
+    correct: false
+    explanation: No, this is a system that helps maintain control during braking.
+  - text: Cruise control
+    correct: false
+    explanation: No, this is a system that maintains the car's set speed.
+  - text: Automatic suspension adjustment system
+    correct: false
+    explanation: No, this is a system that adapts the car to road conditions.
+  - text: Aerodynamic drag coefficient
+    correct: true
+    explanation: Yes, this is not a system. It is a system characteristic that describes how air resists the car's motion.
+  - text: Automatic emergency braking system
+    correct: false
+    explanation: No, this is a system that helps prevent crashes.
+- id: lr-250318-t17-05
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Car
+    correct: false
+    explanation: No, this is a system. It has characteristics, can be in different states, and performs functions.
+  - text: Road network
+    correct: false
+    explanation: No, this is a system that enables vehicles to travel.
+  - text: 'Oil temperature: 90 °C'
+    correct: true
+    explanation: Yes, this is not a system. It is a characteristic value for the lubrication system.
+  - text: Engine management system
+    correct: false
+    explanation: No, this is a system that regulates engine operation.
+  - text: Railway infrastructure
+    correct: false
+    explanation: No, this is a system that supports and coordinates train movements.
+- id: lr-250318-t17-06
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - characteristic
+  - state
+  prompt: Which item does not belong in this list?
+  options:
+  - text: 'Current traffic flow speed: 20 km/h'
+    correct: false
+    explanation: No, this is a current characteristic value for the transport system. It helps determine the system's state.
+  - text: Car energy efficiency
+    correct: true
+    explanation: Yes, this names a characteristic of a different system, the car, without giving a value or a time. The other items give current characteristic values for the transport system.
+  - text: 'Current public transit occupancy: 90%'
+    correct: false
+    explanation: No, this is a current characteristic value for the transport system.
+  - text: 'Current road noise level: 70 dB'
+    correct: false
+    explanation: No, this is a current characteristic value for the transport system.
+- id: lr-250318-t17-07
+  edition: 2
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  prompt: Which item does not belong in this list?
+  options:
+  - text: Automatic parking system
+    correct: false
+    explanation: No, this is a system that automatically controls the car during parking.
+  - text: Blind spot monitoring system
+    correct: false
+    explanation: No, this is a system that warns the driver about objects in blind spots.
+  - text: Time to accelerate to 100 km/h
+    correct: true
+    explanation: Yes, this is a car characteristic, not a system.
+  - text: Hill-start assist system
+    correct: false
+    explanation: No, this is a system that prevents the car from rolling backward.
+  - text: Multimedia voice control system
+    correct: false
+    explanation: The microphone, command recognizer, and media player work together to carry out the user's command.
+- id: lr-250318-t17-08
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - characteristic value
+  - system
+  - document
+  prompt: A tester measured the car's fuel consumption along a route. Distinguish the object of measurement, the characteristic, the characteristic value, and the recording medium.
+  categories:
+  - document
+  - characteristic value
+  - system
+  - characteristic
+  options:
+  - text: The car in motion
+    category: system
+    explanation: This is the object whose motion the tester studied.
+  - text: Fuel consumption per 100 km
+    category: characteristic
+    explanation: This names the characteristic under measurement without giving the result.
+  - text: A value of 7 L per 100 km
+    category: characteristic value
+    explanation: This gives a specific result with a unit of measurement.
+  - text: Test report file
+    category: document
+    explanation: This is the medium that stores the result.
+- id: lr-250318-t17-09
+  edition: 2
+  status: checked
+  format: classify
+  level: distinguish
+  concepts:
+  - characteristic
+  - characteristic value
+  - system
+  - document
+  prompt: A car traveled 120 km in two hours. The driver recorded the average speed for the whole trip. Distinguish the object of measurement, the characteristic, the characteristic value, and the recording medium.
+  categories:
+  - document
+  - characteristic value
+  - system
+  - characteristic
+  options:
+  - text: The car during the trip
+    category: system
+    explanation: This is the object whose motion the driver studied.
+  - text: The car's average speed over the trip
+    category: characteristic
+    explanation: This names the characteristic under measurement without giving the result.
+  - text: A value of 60 km/h
+    category: characteristic value
+    explanation: This gives a specific result with a unit of measurement.
+  - text: A sheet of paper with the trip record
+    category: document
+    explanation: This is the medium that stores the result.
+- id: lr-250318-t17-03
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - state
+  - characteristic
+  - characteristic value
+  prompt: Which entry states the car's current state directly, while the others report individual measurements?
+  options:
+  - text: 'Engine temperature: 95 °C'
+    correct: false
+    explanation: 95 °C is the value of the engine temperature.
+  - text: 'Tire pressure: 2.3 atmospheres'
+    correct: false
+    explanation: 2.3 atmospheres is the value of the tire pressure.
+  - text: The car is moving
+    correct: true
+    explanation: This entry directly states the car's state at that moment.
+  - text: 'Battery charge: 80%'
+    correct: false
+    explanation: 80% is the value of the battery charge level.
+  - text: 'Distance traveled by the car: 42,000 km'
+    correct: false
+    explanation: 42,000 km is the total distance the car has traveled.
+- id: lr-250318-t17-05
+  edition: 3
+  status: checked
+  format: odd_one_out
+  level: distinguish
+  concepts:
+  - system
+  - characteristic
+  - characteristic value
+  prompt: Which item reports a measured value, while the others name systems?
+  options:
+  - text: Car
+    correct: false
+    explanation: The engine, transmission, and running gear work together to move the car.
+  - text: Road network
+    correct: false
+    explanation: Roads, intersections, and ramps connect to let vehicles travel between locations.
+  - text: 'Oil temperature: 90 °C'
+    correct: true
+    explanation: 90 °C is the oil temperature at the time of measurement.
+  - text: Engine management system
+    correct: false
+    explanation: The sensors and control unit work together to regulate engine operation.
+  - text: Railway infrastructure
+    correct: false
+    explanation: Tracks, stations, and signaling equipment work together to support train movements.
