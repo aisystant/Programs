@@ -4,7 +4,7 @@ status: hypothesis
 actions:
 - id: LR.ACT.020
   name: 'The person sees and tries the Progress Dashboard: where to look and what the tiles mean'
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -17,7 +17,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.021
   name: 'The person sees and tries the AI Mentor: what they can ask at any time and how it prompts them to engage'
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -30,7 +30,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.022
   name: The person sees the bot's command map and tries a command
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -43,7 +43,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.023
   name: 'The person sees and tries what the connected Community of Engineer-Managers server can do: what they can ask in chat'
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -56,7 +56,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.024
   name: 'The person sees how the club works: what happens there and why'
-  evidence: A record of the service demonstration. First use is not required. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration; first use is not required. For a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -69,7 +69,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.025
   name: The person sees and tries daily study sessions with guide materials, from receiving the material to closing the session
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -82,7 +82,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.026
   name: 'The person sees and tries the points and rewards feature: what earns them and where to view them'
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -95,7 +95,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.027
   name: The person sees where to contact support if a problem arises
-  evidence: A record of the service demonstration. First use is not required. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration; first use is not required. For a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -108,7 +108,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.028
   name: 'The person sees and tries the browser dashboard: what it offers and when to use it'
-  evidence: A record of the service demonstration and first use. For a guest without an account, a self-report in the conversation.
+  evidence: Record of the service demonstration and first use; for a guest without an account, a self-report in conversation
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -121,7 +121,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.029
   name: The participant confirms the trajectory
-  evidence: A record in the action data that confirms the trajectory.
+  evidence: Record in the action data that the participant confirms the trajectory
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -136,7 +136,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.030
   name: The platform delivers the first personal guide or instructional material in the conversation the person already uses
-  evidence: A record of the platform delivering the guide or material.
+  evidence: Record of guide or material delivery
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -151,7 +151,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.031
   name: The first lesson has been completed
-  evidence: A record that the first lesson is complete.
+  evidence: Record of the first lesson closing
   level_ref: LR.L1
   recorded_by:
   - activity data
@@ -163,7 +163,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.032
   name: The second step has been completed, and the rhythm has been recorded
-  evidence: Records of the second step and the lesson rhythm during the observation window.
+  evidence: Records of the second step and the lesson rhythm during the observation window
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -177,7 +177,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.033
   name: The person selects a personal project (project card from the short strategizing session)
-  evidence: A record of the project selection without free text.
+  evidence: Record of project selection, with no free-text entry
   level_ref: LR.L2
   recorded_by:
   - mentor
@@ -191,7 +191,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.034
   name: The person records a weekly work product for their personal project at least once
-  evidence: A record of the weekly work product for the project. Course study hours do not count.
+  evidence: Record of the project's weekly work product; course study hours do not count
   level_ref: LR.L2
   recorded_by:
   - mentor
@@ -207,8 +207,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.035
   name: The participant submits the S0 practicum entry essay
-  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage.'
+  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage'
   level_ref: LR.L1
+  stage: S0
   recorded_by:
   - participant
   - mentor
@@ -221,7 +222,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.036
   name: The participant completes the S0 practicum defense checklist
-  evidence: 'With a mentor: a completed S0 defense form. Independently: a self-check file in personal storage.'
+  evidence: 'With a mentor: a completed S0 defense form. Independently: a self-check file in personal storage'
   level_ref: LR.L1
   recorded_by:
   - participant
@@ -234,8 +235,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.037
   name: The participant passes the S0 practicum defense
-  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient data. Independently: a link to the participant''s own video recording, shared with the community of the Personal Development (LR) channel.'
+  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient evidence. Independently: a link to the participant''s own video recording, shared with the Personal Development channel community'
   level_ref: LR.L1
+  stage: S0
   recorded_by:
   - participant
   - mentor
@@ -247,8 +249,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.038
   name: The participant submits the S1 practicum entry essay
-  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage.'
+  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage'
   level_ref: LR.L2
+  stage: S1
   recorded_by:
   - participant
   - mentor
@@ -261,7 +264,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.039
   name: The participant completes the S1 practicum defense checklist
-  evidence: 'With a mentor: a completed S1 defense form. Independently: a self-check file in personal storage.'
+  evidence: 'With a mentor: a completed S1 defense form. Independently: a self-check file in personal storage'
   level_ref: LR.L2
   recorded_by:
   - participant
@@ -274,8 +277,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.040
   name: The participant passes the S1 practicum defense
-  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient data. Independently: a link to the participant''s own video recording, shared with the community of the Personal Development channel.'
+  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient evidence. Independently: a link to the participant''s own video recording, shared with the Personal Development channel community'
   level_ref: LR.L2
+  stage: S1
   recorded_by:
   - participant
   - mentor
@@ -287,8 +291,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.041
   name: The participant submits the S2 practicum entry essay
-  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage.'
+  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage'
   level_ref: LR.L3
+  stage: S2
   recorded_by:
   - participant
   - mentor
@@ -301,7 +306,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.042
   name: The participant completes the S2 practicum defense checklist
-  evidence: 'With a mentor: a completed S2 defense form. Independently: a self-check file in personal storage.'
+  evidence: 'With a mentor: a completed S2 defense form. Independently: a self-check file in personal storage'
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -314,8 +319,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.043
   name: The participant passes the S2 practicum defense
-  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient data. Independently: a link to the participant''s own video recording, shared with the community of the Personal Development channel.'
+  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient evidence. Independently: a link to the participant''s own video recording, shared with the Personal Development channel community'
   level_ref: LR.L3
+  stage: S2
   recorded_by:
   - participant
   - mentor
@@ -327,8 +333,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.044
   name: The participant submits the S3 practicum entry essay
-  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage.'
+  evidence: 'With a mentor: a record of essay submission. Independently: the essay file in personal storage'
   level_ref: LR.L4
+  stage: S3
   recorded_by:
   - participant
   - mentor
@@ -341,7 +348,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.045
   name: The participant completes the S3 practicum defense checklist
-  evidence: 'With a mentor: a completed S3 defense form. Independently: a self-check file in personal storage.'
+  evidence: 'With a mentor: a completed S3 defense form. Independently: a self-check file in personal storage'
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -354,8 +361,9 @@ actions:
   status: hypothesis
 - id: LR.ACT.046
   name: The participant passes the S3 practicum defense
-  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient data. Independently: a link to the participant''s own video recording, shared with the community of the Personal Development channel.'
+  evidence: 'With a mentor: the defense outcome, either confirmed or insufficient evidence. Independently: a link to the participant''s own video recording, shared with the Personal Development channel community'
   level_ref: LR.L4
+  stage: S3
   recorded_by:
   - participant
   - mentor
@@ -367,7 +375,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.047
   name: The GitHub app is connected to the person's selected repositories
-  evidence: A record of the app installation on the person's repositories.
+  evidence: Record of app installation on the person's repositories
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -381,7 +389,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.048
   name: The guide goes to the person's own repository, the guide website, or the person's account with the Community of Engineer-Managers
-  evidence: A record of guide delivery to the person. If the Community of Engineer-Managers stores the guide, the record shows both delivery and the person reopening the same guide in their account.
+  evidence: Record of guide delivery to the person. If the Community of Engineer-Managers stores the guide, the record shows delivery and reopening of the same guide in the person's account
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -394,7 +402,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.049
   name: The club account is linked to the Community of Engineer-Managers account
-  evidence: A record of the club account link.
+  evidence: Record of club account linking
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -409,7 +417,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.050
   name: The person maintains a personal knowledge base deliberately
-  evidence: A self-report and action data showing that the person maintains a personal knowledge base.
+  evidence: 'Evidence that the person maintains a personal knowledge base: self-report and action data'
   level_ref: LR.L3
   recorded_by:
   - activity data
@@ -422,7 +430,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.051
   name: Lessons run on a regular cycle
-  evidence: The number of study sessions with guide materials that the person completes during the period.
+  evidence: Number of study sessions with guide materials that the person closes during the period
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -434,7 +442,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.052
   name: The person uses the Progress Dashboard
-  evidence: The person opens the Progress Dashboard on their own in at least two different weeks.
+  evidence: The person opens the Progress Dashboard on their own in at least two different weeks
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -448,7 +456,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.053
   name: 'Club participation: posts and questions'
-  evidence: A record of the person's posts and questions in the club.
+  evidence: Record of the person's posts and questions in the club
   level_ref: LR.L2
   recorded_by:
   - activity data
@@ -462,7 +470,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.054
   name: The Strategist role is active and makes day and week plans without human input
-  evidence: A record of the Strategist's activity.
+  evidence: Record of Strategist role activity
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -475,7 +483,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.055
   name: The Extractor role is active and collects and reviews findings from sessions, git, and notes
-  evidence: A record of the Extractor's activity.
+  evidence: Record of Extractor role activity
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -488,7 +496,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.056
   name: The Synchronizer role is active and handles notifications and scheduling
-  evidence: A record of the Synchronizer's activity.
+  evidence: Record of Synchronizer role activity
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -501,7 +509,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.057
   name: The participant closes the work session with a closing ritual rather than leaving without a word
-  evidence: A record that the participant closes the work session.
+  evidence: Record of work session closure
   level_ref: LR.L2
   recorded_by:
   - participant
@@ -514,7 +522,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.058
   name: Day and week plans follow from the strategy (planning cascade)
-  evidence: A record of a DayPlan or WeekPlan that links to the strategy.
+  evidence: Record of a DayPlan or WeekPlan with a reference to the strategy
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -527,7 +535,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.059
   name: The person names the work product, role, and method before starting work (time accounting ritual)
-  evidence: A record of the work product, role, and method that the person names before starting work.
+  evidence: Record of the work product, role, and method named before work starts
   level_ref: LR.L2
   recorded_by:
   - participant
@@ -540,7 +548,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.060
   name: The person sets up or demonstrates the separation between principles, the Pack, and derived material
-  evidence: A recorded example that shows how the knowledge structure is divided.
+  evidence: Record of an example showing how the knowledge structure separates principles, the Pack, and derived material
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -553,7 +561,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.061
   name: The participant describes or checks the process through its input, action, and output
-  evidence: A record of the participant describing or checking one process.
+  evidence: Record of the description or check of one process
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -566,7 +574,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.062
   name: A finding goes from a note to an explicit decision to include it in or leave it out of the knowledge base (knowledge capture)
-  evidence: A record of the decision about the finding.
+  evidence: Record of the decision about the finding
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -579,7 +587,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.063
   name: The architecture decision passed through assessment against seven characteristics
-  evidence: A record of the assessment of the architecture decision.
+  evidence: Record of the assessment of the architecture decision
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -592,7 +600,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.064
   name: The stop mechanism makes the person pause before acting, and they do not bypass it
-  evidence: A record that the person stops before acting.
+  evidence: Record that the person stops before acting
   level_ref: LR.L3
   recorded_by:
   - participant
@@ -605,7 +613,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.065
   name: No more than two to four focus work products per day (cautious multitasking)
-  evidence: A record of the number of focus work products for the day.
+  evidence: Record of the number of focus work products for the day
   level_ref: LR.L2
   recorded_by:
   - participant
@@ -618,7 +626,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.066
   name: One agent independently checks another agent's work
-  evidence: A record of one agent checking another agent's work.
+  evidence: Record of one agent checking another agent's work
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -631,7 +639,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.067
   name: 'The participant reviews their own decision: “what AI did and what I did myself”'
-  evidence: A record of the review of what AI did and what the person did.
+  evidence: Record of the review of what AI did and what the person did
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -644,7 +652,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.068
   name: The participant logs an incident or error pattern rather than relying on memory alone
-  evidence: A log entry for an incident or error pattern.
+  evidence: Log entry for an incident or error pattern
   level_ref: LR.L4
   recorded_by:
   - participant
@@ -657,7 +665,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.069
   name: The person deliberately stops work on a work product based on a stop-list criterion
-  evidence: A record that the person stops work on a work product based on a stop-list criterion.
+  evidence: Record that the person stops work on a work product based on the Stop List
   level_ref: LR.L2
   recorded_by:
   - participant
@@ -670,7 +678,7 @@ actions:
   status: hypothesis
 - id: LR.ACT.070
   name: The retrospective identifies a rule that got in the way or was missing (system evolution)
-  evidence: A record of the rule identified in the retrospective.
+  evidence: Record of the rule identified in the retrospective
   level_ref: LR.L4
   recorded_by:
   - participant

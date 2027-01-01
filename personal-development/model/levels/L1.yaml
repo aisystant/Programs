@@ -4,86 +4,86 @@ status: in preparation
 portrait:
   id: LR.L1.PORTRAIT
   status: active
-  who: Makes changes now and then. Wants to try this on their own undertakings. No AI experience or project is necessary. Their own undertakings and tasks are enough.
+  who: 'Makes changes now and then. Wants to try the approach on their own tasks. Everyday tasks are enough: they do not need AI experience or a project.'
   hard:
-  - Puts off important things until “later”
-  - Starts on Monday and quits by Wednesday
-  - Loses their rhythm after a single disruption
+  - Puts off important things “until later”
+  - Starts on Monday and gives up by Wednesday
+  - Loses their rhythm after one disruption
   typical_situations:
   - Goes weeks without working on their resume or thesis or getting any exercise
-  - Small tasks take up the day, and their own work stalls
-  - Has tried planning but does not stick with it
+  - Spends the day on small tasks and makes no progress on their own work
+  - Tries planning but does not stick with it
   within_reach: One manageable undertaking at their own pace
 state:
   id: LR.L1.NORM
   status: active
   now:
     source_ref: PD.FORM.089
-    note: 'The two-path rule applies to stage 1: assess activity and diagnostic results, then take the higher result. For the thresholds, see PD.FORM.089, §13.3–§13.3b and §5.1. The model does not repeat them.'
+    note: The two-path rule assigns stage 1 based on activity or diagnostic results, whichever yields the higher stage. See PD.FORM.089 §13.3–§13.3b and §5.1 for thresholds. The model does not repeat them
   future:
     note: A scale from 0 to 5 with three marked points.
 ai_environment:
   id: LR.L1.AI
   status: active
   relation: I start working with AI
-  environment: Connecting your own AI to the Open-access server for methods (Open MCP) is the first step toward your own AI environment. You can also proceed without AI.
+  environment: You can start building your own AI environment by connecting your AI to the Open-access server for methods (Open MCP). You can also proceed without AI
 mastery_focus:
   note: The shares of attention match those set for the S0 marathon. For the independent path at stage 1, they are a guideline and a hypothesis.
 impacts:
 - id: LR.L1.ACT.01
   performer: Marathon facilitator
-  does: Helps identify what is getting in the way, choose a work product with a completion criterion, and decide which roles AI will play
+  does: Helps you identify what is holding you back, choose a work product, define how you will know it is done, and decide what roles AI will play
   mastery_ref: LR.MK.SELF_MANAGE
-  via: start of the S0 marathon
+  via: S0 marathon kickoff
   status: active
 - id: LR.L1.ACT.02
   performer: Marathon facilitator
-  does: 'Teaches how to structure the day: choose a work product, get started, manage attention, and return to work'
+  does: 'Teaches you how to structure your day: choose a work product, get started, stay focused, and get back to work'
   mastery_ref: LR.MK.SELF_MANAGE
   via: S0 marathon, week 1
   status: active
 - id: LR.L1.ACT.03
   performer: Marathon facilitator
-  does: 'Teaches how to maintain a rhythm: return after a break, use thinking in writing, manage load, and make time for recovery'
+  does: 'Teaches you how to keep your rhythm: resume work after a break, use thinking in writing, and manage load and recovery'
   mastery_ref: LR.MK.SELF_MANAGE
   via: S0 marathon, week 2
   status: active
 - id: LR.L1.ACT.04
   performer: Marathon facilitator
-  does: Gives participants a reinforcement week with no new material so they can work on a weak point
+  does: Gives you a week to work on a weak spot without adding new material
   mastery_ref: LR.MK.SELF_DEVELOP
   via: S0 marathon, reinforcement week
   status: active
 - id: LR.L1.ACT.05
   performer: Assistant in the Mentor role
-  does: Helps work through a difficulty, supports motivation, and explains the method
+  does: Helps you work through a difficulty, stay motivated, and understand the method
   mastery_ref: LR.MK.ENV_MANAGE
   via: bot
   status: active
 - id: LR.L1.ACT.07
   performer: Open-access server for methods (Open MCP)
-  does: Connects the program's methods to the person's AI and helps them get a first useful result on their own undertaking
+  does: Connects the program's methods to your own AI and helps you get a first useful result on one of your own tasks
   mastery_ref: LR.MK.ENV_DEVELOP
-  via: the person's own AI (Claude, ChatGPT)
+  via: your own AI (Claude, ChatGPT)
   status: in preparation
 - id: LR.L1.ACT.06
   performer: Diagnostic Bot
-  does: Uses six questions to determine the person's stage and shows which practicum to start with
+  does: Uses six questions to determine your stage and shows you which practicum to start with
   mastery_ref: LR.MK.SELF_MANAGE
-  via: bot, `/diagnose` command
+  via: bot, /diagnose command
   status: active
 stuck:
 - id: LR.L1.STUCK.01
-  sign: More than a week passes after the start with no work entries
-  hint: Return to one manageable undertaking for 20 minutes. Returning after a disruption is part of the method.
+  sign: More than a week passes after you start without any work logged
+  hint: Return to one manageable undertaking for 20 minutes. Getting back to work after a disruption is part of the method
   status: in preparation
 - id: LR.L1.STUCK.02
-  sign: Work happens in bursts. There is an entry on Monday, but by Wednesday there are no new entries.
-  hint: Build the day around one work product with a completion criterion. Take a smaller step.
+  sign: You work in bursts. You log work on Monday, but by Wednesday there are no new entries
+  hint: Plan your day around one work product and define how you will know it is done. Take a smaller step
   status: in preparation
 - id: LR.L1.STUCK.03
-  sign: Small tasks fill the day, and the person's own work does not move forward
-  hint: Set aside a slot for your own work at the start of the day. Leave small tasks until later.
+  sign: Small tasks fill the day, and your own work does not move forward
+  hint: Set aside a slot for your own work at the start of the day. Leave small tasks until afterward
   status: in preparation
 transition:
   id: LR.TR.L1-L2
@@ -91,9 +91,9 @@ transition:
   status: active
   rule_now:
     source_ref: PD.FORM.089
-    note: Use the same two-path rule to move to stage 2. The stage does not go down.
+    note: The same two-path rule applies to the transition to stage 2. Your stage does not go down
   shows_with_practicum:
-    note: The S0 marathon outcome is not a requirement for moving up. The data determine the stage.
+    note: The S0 marathon outcome is not a requirement for advancing. The data determine your stage
     from_ref: LR.PR.S0
 practicum_ref: LR.PR.S0
 roles:
@@ -104,13 +104,13 @@ key_work_products:
 - id: LR.L1.WP.01
   name: Daily schedule with a development slot
   self_name: I have a daily schedule with a development slot
-  self_evidence: My daily schedule includes a daily development slot with a start time. I use it at least 5 days out of 7 in each of the past two weeks.
+  self_evidence: My daily routine includes a daily development slot with a start time. I used it on at least 5 out of 7 days in each of the last two weeks
   wp_ref: PD.WP.014
   mastery_refs:
   - LR.MS.RHYTHM
   done_when:
-  - The schedule includes a daily development slot with a start time
-  - The person uses the slot at least 5 days out of 7 in each of the past two weeks
+  - The routine includes a daily development slot with a start time
+  - The slot took place on at least 5 out of 7 days in each of the last two weeks
   verification:
     mode: assessor_data
     evidence: development slot entries in the activity data
@@ -119,29 +119,29 @@ key_work_products:
 - id: LR.L1.WP.02
   name: Dissatisfaction List
   self_name: I have a dissatisfaction list
-  self_evidence: I write down at least five of my dissatisfactions in my own words and choose one manageable undertaking from the list for the week
+  self_evidence: I have written down at least five of my own dissatisfactions in my own words and chosen one manageable undertaking from the list for the week
   wp_ref: PD.WP.005
   mastery_refs:
   - LR.MS.PLANNING
   done_when:
-  - The person writes down at least five dissatisfactions in their own words
-  - The person chooses one manageable undertaking from the list for the week
+  - You have written down at least five dissatisfactions in your own words
+  - You have chosen one manageable undertaking from the list for the week
   verification:
     mode: mentor
     evidence: list in the AI environment or bot; review during the S0 marathon
     affects_level: false
   status: hypothesis
 - id: LR.L1.WP.03
-  name: Leisure Practices List
+  name: My Leisure Practices
   self_name: I have a Leisure Practices List
-  self_evidence: I write down the rest and recovery practices I choose and record when I use them this week
+  self_evidence: I have written down the practices I chose for rest and recovery and noted when I did them this week
   wp_ref: PD.WP.013
   mastery_refs:
   - LR.MS.RHYTHM
   done_when:
-  - The person writes down the rest and recovery practices they choose for themselves
-  - The person records when they use the practices this week
-  - The person records their state on the scale before and after the practice
+  - You have written down the practices you chose for rest and recovery
+  - You have noted when you did them this week
+  - You have recorded where your state falls on the scale before and after each practice
   verification:
     mode: self
     evidence: record in the AI environment or bot
@@ -174,7 +174,7 @@ worldview:
   - id: LR.L1.MEME.04
     catalog_proposal: true
     name: “I will get to it when the time is right” — waiting for an ideal time that rarely comes
-    diagnostic: “I need to find the time,” “I need to get my act together,” “I will do it once I hand in the project,” “I will get to it on vacation,” “I will do it someday”
+    diagnostic: “I need to find the time,” “I need to get myself together,” “Once I finish this project,” “I will get to it on vacation,” “I will do it someday”
     variant_refs:
     - M-029
     - M-020
@@ -320,4 +320,4 @@ offered:
   name: “I just need a distraction” → “There are different ways to enjoy myself, and I can choose one”
   status: hypothesis
 required: []
-required_note: There are no required actions for stage 1. An Assessor, a mentor, or a Diagnostician can assign the stage.
+required_note: Stage 1 has no required actions. An Assessor, a mentor, or a Diagnostician can assign the stage

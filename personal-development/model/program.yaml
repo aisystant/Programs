@@ -2,11 +2,11 @@ id: PD.PROGRAM.001
 name: Personal Development with AI
 title_for_people: Personal Development with AI
 status: active
-spine: The person's current state is described by characteristic values drawn from records of their actions and from diagnostic assessment. These values determine the person's learner stage, a phase in their development. The person progresses through the stages in order, but the platform can assign a higher stage directly, up to stage 4, if the diagnostic results support it. At each stage, the person follows method-based interventions, develops four kinds of mastery, uses guides and recommendations, and learns through practice sessions and real work. The action records show whether the person is ready for the next stage or needs a suggestion to get unstuck.
+spine: A person's current state is described by characteristic values drawn from their actions and diagnostic results. These values determine the person's learner stage. People normally progress through the stages in order, but the platform can assign a higher stage directly, up to stage 4, if the diagnostic results support it. At each stage, the program applies methods to support development and provides guides and recommendations. The person develops four kinds of mastery through practice sessions and real work. Their actions show whether they are ready for the next stage or need a suggestion to get unstuck.
 intent:
   id: LR.INTENT.P.01
   status: active
-  text: The person improves their core characteristics and sets out on a path of continuous, lifelong development. With their own IWE, they are ready to work under uncertainty and take on challenges they could not imagine before. They are interested in creating value and are ready to pursue the Work Development (RR) program to do so.
+  text: The person improves their core characteristics and starts on a path of continuous, lifelong development. With their own IWE, they are ready to work under uncertainty and take on things they could not imagine before. They want to create and are ready to take the Work Development (RR) program to do so.
 promise:
   id: LR.PROMISE.P.01
   status: active
@@ -16,106 +16,106 @@ promise:
   text: The person manages their tasks and projects in their own IWE. Based on the person's confirmed path and current task, the agent suggests the applicable next step of the program, explains how this step relates to the task, and records evidence of the completed step.
   confirmed_path:
     conditions:
-    - 'The person chooses one of two paths: the self-guided path or the mentored path. The mentored path requires a cohort enrollment record.'
-    - The person's stage and its source are known. Self-assessment is an acceptable source.
+    - The person chooses either the Self-guided path or the Mentored path. The Mentored path requires a cohort enrollment record.
+    - The person's stage and its source are known. Self-assessment counts as a source.
     level_sources:
     - path_ref: LR.PATH.SELF
       sources:
-      - Confirmed by calculation
-      - Confirmed by a mentor (stage 5 only)
-      - Self-assessment
+      - confirmed by calculation
+      - confirmed by a mentor (stage 5 only)
+      - self-assessment
     - path_ref: LR.PATH.MENTOR
       sources:
-      - Confirmed by calculation
-      - Confirmed by a mentor
-      - Self-assessment
-    otherwise: If any condition is unmet, the agent does not offer a program step. It suggests choosing a path or completing a diagnostic assessment instead.
+      - confirmed by calculation
+      - confirmed by a mentor
+      - self-assessment
+    otherwise: If any condition is unmet, the agent does not offer a program step. It suggests choosing a path or completing a diagnostic.
 result:
   id: LR.RES.P.01
   status: active
   text: 'By the end of the program, the person also becomes, among other things, a methodologist for their own work with their AI environment. They can identify constraints in their own activity, develop and refine work methods, teach them to AI agents, and verify that the methods are effective. They take their first steps as an engineer-manager: they build their AI environment and organize the work of people and agents in their projects. They develop the full role in the Work Development program. The person works across several time scales. They maintain a rhythm for everyday tasks, keep long-term plans in view, choose when to review methods, and coordinate changes based on what others can take on. They distinguish a delayed effect from no effect, keep promising options open, and make reasoned decisions to stop efforts that show no promise.'
   evidence:
   - id: LR.RES.P.01.E1
-    shows: An AI environment that the person builds and develops independently
-    confirms: Design mastery
+    shows: An AI environment the person builds and develops independently
+    confirms: design mastery
     mastery_refs:
     - LR.MK.ENV_DEVELOP
   - id: LR.RES.P.01.E2
     shows: A result delivered for another person
-    confirms: Ability to create value
-    characteristic: Ability to Produce (PD.FORM.093)
+    confirms: the capability to create value
+    characteristic: Capability to Produce (PD.FORM.093)
   - id: LR.RES.P.01.E3
     shows: An AI agent trained to perform recurring work using the participant's method
-    confirms: Delegation mastery
+    confirms: delegation mastery
     mastery_refs:
     - LR.MK.ENV_DEVELOP
     - LR.MK.ENV_MANAGE
   - id: LR.RES.P.01.E4
-    shows: A method of the person's own that another agent successfully applies
-    confirms: Mastery as a methodologist
+    shows: The person's own method, applied successfully by another agent
+    confirms: mastery as a methodologist
     mastery_refs:
     - LR.MK.ENV_DEVELOP
     - LR.MK.SELF_DEVELOP
     note: Passing the method on to another person provides additional evidence.
   - id: LR.RES.P.01.E5
-    shows: Restoring the environment and switching AI providers
-    confirms: Mastery of environment management
+    shows: Recovery of the environment and a switch to a different AI provider
+    confirms: mastery in managing the environment
     mastery_refs:
     - LR.MK.ENV_MANAGE
   - id: LR.RES.P.01.E6
     shows: The person starts the next development cycle independently
-    confirms: Agency
+    confirms: agency
     mastery_refs:
     - LR.MK.SELF_DEVELOP
     characteristic: Agency (PD.FORM.089 §13)
-    observed_by: Four weeks after the practicum ends or the mentor leaves, check the action records for evidence that the person started new work products and a strategizing cycle without reminders from the mentor. This is a hypothesis.
-  example: A person taught their agent to prepare meeting minutes, distinguish proposals from decisions, and identify outstanding commitments. Another agent received the method description and successfully applied it to a meeting it had not encountered before.
+    observed_by: Four weeks after the practicum or the mentor's departure, check the activity data for evidence that the person started new work products and a Strategizing cycle without reminders from the mentor (hypothesis).
+  example: The person taught their agent to prepare meeting minutes, distinguish proposals from decisions, and identify outstanding commitments. Another agent received a description of the method and applied it successfully to a meeting it had not seen before.
 mastery_kinds_ref: PD.FORM.139
 mastery_kinds:
 - id: LR.MK.SELF_MANAGE
   name: Manage yourself
-  gist: Keep attention on what matters and return to it after a distraction
+  gist: Keep attention on what matters and return to it when distracted
 - id: LR.MK.ENV_MANAGE
   name: Manage your AI environment
-  gist: Give AI a task and check what it did
+  gist: Give AI a task and check what it produces
 - id: LR.MK.SELF_DEVELOP
   name: Develop yourself
   gist: Replace your habits with methods that work
 - id: LR.MK.ENV_DEVELOP
   name: Develop your AI environment
-  gist: Record your methods in the environment so AI can follow them
+  gist: Record your methods in your AI environment so AI can follow them
 characteristics:
   now:
     stage_assignment:
       source_ref: PD.FORM.089
       status: in preparation
-      note: The procedure was clarified on 17 December 2026 (PD.FORM.089 §5.1). The same section separately describes the calculation rule in effect since 8 December 2026.
+      note: The stage assignment procedure was clarified on 17 December 2026 (PD.FORM.089 §5.1). The same section separately describes the calculation rule in effect since 8 December 2026.
       roles:
-      - The Diagnostician assigns stages 1–4 based on a questionnaire in the bot or IWE. The Diagnostician can identify stage 5, including through the questionnaire item "I like what I do," but does not assign it.
-      - The mentor assigns a stage based on evidence and a checklist. The mentor can use automated checks and recommendations from the Assessor. Only a human mentor assigns stage 5, even if the person has not completed the S1–S3 practicums.
-      - The Assessor can automatically assign a stage from 1 to 4 based on confirmed actions and work products. It shows values, thresholds, and time windows, and assesses all four kinds of mastery. It can also offer a separate recommendation or a self-assessment question from the checklist.
+      - The Diagnostic Specialist assigns stages 1–4 based on a survey in the bot or IWE. The Diagnostic Specialist can identify stage 5, using evidence that includes the prompt "I enjoy what I do," but does not assign it.
+      - The mentor assigns a stage based on evidence and a checklist. The mentor can use automated checks and the Assessor's recommendations. Only a human mentor assigns stage 5, even if the person has not completed the S1–S3 practicums.
+      - The Assessor can automatically assign stages 1–4 based on confirmed actions and work products. It shows values, thresholds, and time windows, assesses the four kinds of mastery, and can offer a separate recommendation or a self-assessment question from the checklist.
       paths:
       - Automatic assignment of stages 1–4 by the Assessor based on evidence of actions and fulfillment of mandatory requirements
       - Confirmation by a mentor based on work products and actions
-      - Confirmation by the Diagnostician based on answers about actions and results (stages 1–4)
+      - Confirmation by the Diagnostic Specialist based on answers about actions and results (stages 1–4)
       rules:
-      - Every assignment method checks the mandatory requirements for the selected stage and all lower stages, even when the person skips stages.
-      - If a mentor or the Diagnostician checks a condition, the Assessor waits for confirmation before assigning the stage.
-      - Stage 1 has no requirements. Only a human mentor assigns stage 5, based on a multi-part check (PD.FORM.089 §5.2, PD.FORM.093 §7) and the mandatory requirement "I like what I do." Neither the Diagnostician nor the Assessor assigns stage 5.
+      - Each assignment method accounts for the mandatory requirements of the selected stage and all lower stages, even when the person skips stages.
+      - If a mentor or the Diagnostic Specialist checks a condition, the Assessor waits for confirmation before assigning the stage.
+      - Stage 1 has no requirements. Only a human mentor assigns stage 5, based on a composite assessment (PD.FORM.089 §5.2, PD.FORM.093 §7) and the mandatory requirement "I enjoy what I do." The Diagnostic Specialist and the Assessor do not assign stage 5.
       - The Assessor shows the actual value, threshold, and time window separately from its recommendations. It labels unknown values "no data."
-      - A confirmed stage stays in effect through new assessments. Tracking behavior or reading texts requires the person's consent.
-      - A person with the Worker qualification degree or higher is not assigned a learner stage.
+      - New assessments do not remove a confirmed stage. Tracking behavior and reading texts require the person's consent.
+      - Do not assign a learner stage to anyone with the Worker qualification or higher.
     catalog:
       source_ref: PD.FORM.089
       note: PD.FORM.089 §13 lists the stage characteristics, including the four characteristics in PD.FORM.093 and curiosity. PD.FORM.093 describes the Proactive profile.
   future:
-  - note: 'Use one 0–5 scale per characteristic, with three marks: "now," the typical level over 4–8 weeks, and the best level demonstrated, with the conditions noted. Rate the person alone and the person with their AI environment separately.'
-  - note: Clarity becomes mandatory for the activity-based path once work on the clarity bridge is complete.
+  - note: 'Use one 0–5 scale per characteristic with three marks: "now," the usual level over 4–8 weeks, and the best level demonstrated, with the conditions under which the person reached it. Show separate ratings for the person alone and for the person with their AI environment.'
+  - note: Clarity becomes mandatory on the activity-based path once the clarity bridge is ready.
 levels_ref: PD.FORM.003
 levels:
 - id: LR.L1
   name: Sporadic
-  gist: Makes changes from time to time
+  gist: Makes occasional changes
   card: levels/L1.yaml
 - id: LR.L2
   name: Practitioner
@@ -136,148 +136,152 @@ levels:
 paths:
 - id: LR.PATH.SELF
   name: Self-guided path
-  gist: The person progresses at their own pace through all five stages, using personal guides and an AI assistant. Diagnostic assessment supports moves to stages 2–4. A human mentor assigns stage 5. The participation checklist shows what to do at the current stage and marks what is complete. This path does not use the S0–S3 labels.
+  gist: The person works independently at their own pace, with personal guides and an AI Assistant. All five stages are available. Diagnostic results determine transitions to stages 2–4, and a human mentor assigns stage 5. The participation checklist shows what to do now at the current stage and marks what is done. This path does not use the S0–S3 labels.
   status: in preparation
 - id: LR.PATH.MENTOR
   name: Mentored path
-  gist: The S0–S3 practicums take place in mentored cohorts and supplement the self-guided path. The participation checklist applies here too.
+  gist: The person takes the S0–S3 practicums in mentored cohorts, in addition to following the Self-guided path. The participation checklist also applies here.
   status: active
 modes:
 - id: LR.MODE.TRY
   name: Help and test drive
-  gist: With open access, there is one conversation and we store no information about the person. The record stays in the chat or with the person, in their IWE files or in a note they bring to the next conversation. We do not read that record. Full guidance without data stored by us is possible if the person keeps the record.
+  gist: Open access covers one conversation, and we store no information about the person. The record stays in the chat or with the person, in their IWE files or in a note they bring to the next conversation. We do not read that record. Full guidance is possible without us storing any data if the person keeps the record.
   status: in preparation
 - id: LR.MODE.KEEP
   name: Guidance with memory
-  gist: With an MCP connection through the subscription, we store the person's path, stage, and history. The agent guides them as they apply the program to their work.
+  gist: With an MCP connection through the subscription, we store the person's path, stage, and history. The agent guides the person through their work in the program.
   status: in preparation
 practicum_history:
   id: LR.HISTORY
   name: Practicum history in the person's own storage
-  gist: At the person's request and with their consent, transfer their practicum history from the learning system to a separate folder in their own private storage. Subsequent transfers add new material.
+  gist: At the person's request and with their consent, the learning system transfers their practicum history to a separate folder in their own access-controlled storage. Later transfers add new material.
   includes: The person's own answers and tables
-  excludes: Mentor comments and materials from sessions where the person led the group
-  readers: AI conversations with the person, personal guide generation, guidance on current work, and the participation checklist, within the scope of the person's consent
+  excludes: Mentor feedback and materials from sessions in which the person led the group
+  readers: AI in conversation with the person, personal guide assembly, guidance on current work, and the participation checklist, within the scope of the person's consent
   status: in preparation
 ai_guidance:
   id: LR.GUIDANCE
   name: How AI guides the person
   status: active
-  gist: The same rules apply to the mentored path and the self-guided path. First confirm the path, then review information about the person, then offer one program step. The program does not promise complete information. The agent uses what is available and permitted, and says what it cannot see.
+  gist: The same rules apply to the Mentored path and the Self-guided path. First confirm the path, then check the information about the person, then offer one program step. The program does not promise complete information. The agent uses what is available and permitted and states what it cannot see.
   sources:
   - name: Platform
-    holds: Stage and its source, participation checklist, actions
-    limit: The person must sign in and consent. Some services are still in development. With open access without the subscription, the agent does not read platform data. There is one conversation, and the program stores no information about the person.
+    holds: stage and its source, participation checklist, actions
+    limit: the person must sign in and give consent; some services are still in development; with open access and no subscription, the agent does not read the platform, and the conversation does not carry over into stored information about the person
   - name: Personal storage
-    holds: Personal guide, plan, work products, resumption notes, and transferred practicum history
-    limit: The person knows where their storage is. The program may not know its location.
+    holds: personal guide, plan, work products, return notes, transferred practicum history
+    limit: the person knows where their storage is; the program may not know its location
   - name: Vendor-hosted AI
-    holds: Memory and previous conversations
-    limit: The program does not control these sources. Memory suggests what to ask about, but does not confirm that the person has completed an action or reached a stage.
+    holds: memory and previous conversations
+    limit: the program does not control these sources; memory can suggest what to ask about, but it cannot confirm a completed action or a stage
   moments:
-  - moment: Entry and start of the conversation
-    look_at: Chosen path, stage and its source, current work item, and latest Step Log entry or resumption note
+  - moment: Sign-in and start of conversation
+    look_at: the selected path, the stage and its source, the current work item, and the continuation note the person brings; if they do not bring one, use the latest Step Log entry or a return note
   - moment: DayPlan
-    look_at: WeekPlan, unfinished step, and the person's account of their available time and current state
+    look_at: the WeekPlan, any unfinished step, and the time available and current state as reported by the person
   - moment: Difficulty
-    look_at: What the person has already tried on this work item and what kind of help did not work
-  - moment: End-of-day review
-    look_at: New version of the work product, check result, and AI contribution
-  - moment: Resuming after a break
-    look_at: Latest Step Log entry or resumption note, platform actions since that date, and changes in the work item
-  - moment: Preparing for a meeting or reviewing the week on your own
-    look_at: Changes to work products over the period, participation checklist, and open question
-  - moment: Defense and stage transition
-    look_at: Evidence from the period, diagnostic result, actions, and the mentor's decision if there is a mentor
+    look_at: what the person has already tried on this work item and what kind of help did not work
+  - moment: End-of-day summary
+    look_at: the new version of the work product, the result of the check, and the AI contribution
+  - moment: Return after a break
+    look_at: the continuation note the person brings; if they do not bring one, use the latest Step Log entry or a return note and check platform actions since that entry or note; check what has changed in the work item
+  - moment: Meeting preparation or weekly self-review
+    look_at: changes to work products over the period, the participation checklist, and the open question
+  - moment: Review of evidence and stage change
+    look_at: evidence from the period, the diagnostic result, actions, and the mentor's decision if available
   context_rules:
-  - 'Before the first step in a conversation, the agent briefly says what information about the person it can and cannot see. It asks at most one question: whether anything important to the current work item is stored elsewhere.'
-  - After that, the agent checks only the information it needs at that moment (see "What to Check at Each Moment"). It does not repeat a question the person has already answered.
+  - 'Before offering the first step in a conversation, the agent briefly states what information about the person it can and cannot see. It asks at most one question: whether anything important to the current work item is stored elsewhere.'
+  - After that, the agent checks only the information it needs at that moment (see "What to check at each moment"). It does not repeat a question the person has already answered.
   - Accept "I do not know" as an answer and continue with the current work item.
-  - The agent reads personal information only with the person's permission, one permission per source. If the person declines, the agent continues. If vendor memory is already visible in the conversation, the agent says what it can see and asks whether it can rely on it.
-  - The agent names the source and date of any information it uses for a step. If sources disagree, it asks the person.
-  - Use the latest confirmed stage by date. Show the person's self-assessment alongside it, clearly labeled. If they differ by at least one stage, offer another diagnostic assessment on the self-guided path. On the mentored path, say that the mentor will review the discrepancy. The exception is a choice made after the person wraps up a stage on the self-guided path. See "Choosing an Action."
-  - If the stage is unknown and the platform is available, offer a diagnostic assessment on the platform. Until the result is available, help with the current work item without offering a program step. Then pick up where the conversation left off.
-  - If the stage is unknown and the person declines diagnostic assessment or it is unavailable, briefly describe the five stages and ask which sounds most like them now. If they are unsure between two stages, start with the lower one. If stage 5 sounds like the best fit, start with stage 4 and explain that a mentor confirms stage 5. The agent does not ask diagnostic questions or calculate the stage. If the person does not want to choose, help with the current work item without offering a program step or pressing them to choose.
-  - Before the person chooses, explain that they are choosing where to start their development. The choice does not assign a stage or qualification and changes nothing on the platform. The person can change their choice or complete a diagnostic assessment at any time. On the mentored path, the choice does not change the phase they are enrolled in or override the mentor's decision. Label the chosen stage "self-assessment." Do not say or write that the person has been assigned a stage.
-  - If the stage is known only from what the person says and the path is confirmed, offer a program step right away. Call it provisional because the stage comes from self-assessment. If the platform is available, offer a diagnostic assessment but do not wait for it. If the person has already declined in this conversation or the stage is recorded as their own choice, do not bring up the assessment again. The exception is the stage wrap-up on the self-guided path. See "Choosing an Action."
-  - If there is both a platform diagnostic result and a stage the person chose from the descriptions, use the diagnostic result, even if it is also a self-assessment. The exception is a choice made after the person wraps up a stage. See "Choosing an Action."
-  - The agent transfers information from other sources to the platform only on the person's direct instruction and only to a location that permits the record. It then tells the person where it saved the information.
+  - The agent reads personal information only with the person's permission, once per source. Refusal does not stop the work. If vendor memory is already visible in the conversation, the agent states what it can see and asks whether it can rely on it.
+  - The agent states the source and date of any information it relies on for a step. If sources disagree, it asks the person.
+  - Use the most recently confirmed stage by date. Show any self-assessed stage alongside it and label it as such. If the stages differ by one or more, suggest a new diagnostic on the Self-guided path. On the Mentored path, say that the mentor will review the discrepancy. For a choice the person makes after the stage review on the Self-guided path, follow the exception in "Choosing an action."
+  - If the stage is unknown and the platform is available, suggest completing the diagnostic on the platform. Help with the current work item without offering a program step until the result is available. Then resume from the same point.
+  - If the stage is unknown and the person declines the diagnostic or it is unavailable, briefly describe all five stages using their profiles. Ask which best describes the person now. If they are unsure between two, start with the lower one. If stage 5 seems to fit, start with stage 4 and explain that a mentor confirms stage 5. The agent does not ask diagnostic questions or calculate the stage. If the person does not want to choose, help with the current work item without offering a program step or pressing them to choose.
+  - Before the person chooses, explain that they are choosing where to start their development. The choice does not assign a stage or qualification and changes nothing on the platform. They can change their choice or complete the diagnostic at any time. On the Mentored path, the choice does not change the phase they are enrolled in or replace the mentor's decision. Label the chosen stage "self-assessment." Do not write or say that the person has been assigned a stage.
+  - If the stage is known only from what the person says and the path is confirmed, offer a program step right away. Call it provisional because the stage is self-assessed. If the platform is available, suggest a diagnostic, but do not wait for it. If the person has already declined in this conversation or the stage is recorded as their own choice, do not bring up the diagnostic again on your own. For the exception after a stage review on the Self-guided path, see "Choosing an action."
+  - If both a platform diagnostic result and a stage the person chose from the descriptions are available, use the diagnostic result, even if it is also a self-assessment. For the exception when the person chooses after the stage review, see "Choosing an action."
+  - The agent transfers information from elsewhere to the platform only at the person's explicit direction and only to a location that permits such records. It then tells the person where it recorded the information.
   no_platform_rules:
-  - If the person is not signed in or does not consent, proceed as if the platform is unavailable.
-  - 'Accept the person''s statement that they chose the self-guided path. Check completed actions in the same order as when the platform is available, but skip the platform checklist: use the Step Log, a defense form or self-check the person shows, then the person''s own account.'
-  - 'If the stage is unknown, the person chooses from the descriptions. Give the same warning: they are choosing where to start, not receiving a stage or qualification.'
-  - Without an enrollment record, the mentored path is unconfirmed. Help with the current work item and ask the person to show the record.
-  - Call the program step provisional because the agent has not checked completed actions against the platform checklist. Keep the step record with the person in their Step Log. If the file is unavailable, use the same format in a note the person keeps.
+  - If the person is not signed in to the platform or has not given consent, proceed as if the platform is unavailable.
+  - 'Accept the person''s statement that they chose the Self-guided path. Check completed actions in the same order as when the platform is available, but skip its checklist: use the Step Log, then the evidence review form or self-check the person shows, then the person''s own account.'
+  - 'If the stage is unknown, the person chooses from the descriptions. Give the same warning: this is their choice of where to start, not an assignment of a stage or qualification.'
+  - The Mentored path is not confirmed without an enrollment record. The agent helps with the current work item and asks the person to show the record.
+  - The agent calls the program step provisional because it cannot check completed actions against the platform checklist. The person keeps the step record in their Step Log. If the file is unavailable, use the same format in a note the person keeps.
   path_rules:
-  - The person chooses the self-guided path or the mentored path. Use the latest entry in the "Path Choice" section of the file "Personal Development with AI/My Trajectory.md" in their personal storage.
-  - 'When the person chooses the self-guided path, say once: "You can start the path now. Some services are still in development."'
-  - If the person explicitly names a path in the conversation and no record exists or the agent cannot read it, use their choice immediately for this conversation and offer to record it. If their stated choice differs from the latest record, point out the difference once and ask if they are changing their choice. Use the recorded choice until they answer. If they change their choice but do not want to record it, use the stated path until the conversation ends.
-  - A path choice record includes the date; "self-guided" or "mentored"; the cohort code for the mentored path, if known; the stage, labeled "self-assessment," if the person chose it themselves; the person's own words; and who made the entry. If the path is already recorded and the person chooses a stage later, repeat the path in the new entry. The agent shows the exact text and adds the entry after the person consents. If the file is unavailable, use the same format in a note the person keeps. Do not change earlier entries.
-  - If the person does not name a path in the conversation and no choice is recorded or the file is unavailable, say "I do not know which path you chose" and offer to help them choose. Do not infer the path from cohort enrollment.
-  - If the person chooses the self-guided path but the agent can see a cohort enrollment record, use the person's choice and ask once whether it has changed. Do not delay the step.
-  - Offer a program step only when the path, stage, and stage source are known, including when the source is self-assessment. The mentored path also requires confirmed enrollment. Help with the current work item even if these conditions are not met. If the agent cannot see enrollment, say so, ask one question about the cohort, and ask the person to show the enrollment record.
-  - 'Check completed actions in this order: the platform participation checklist, the Step Log, a defense form or self-check the person shows, then the person''s own account, labeled as such.'
-  - If there is no information about an action, treat its status as unknown, not incomplete. In the Step Log, count an action as complete only if the step has a "completed" outcome and its "Proposal" lists the action number. A "partially completed" outcome leaves the action unfinished.
-  - After a break on the self-guided path, read the latest Step Log entry and the "Next Step" field in the same file. Check platform actions since the entry date and ask what has changed in the work item. Only then offer to continue or choose something else.
-  - There is no pause threshold in days and there are no reminders. A break does not undo completed actions or change the person's stage. On the mentored path, the cohort mentor watches for extended silence and contacts the person directly.
+  - The person chooses the Self-guided path or the Mentored path. Use the latest entry in the "Path Selection" section of "Personal Development with AI/My Trajectory.md" in their Personal storage.
+  - 'When the person chooses the Self-guided path, say once: "You can start this path now. Some services are still in development."'
+  - If the person explicitly names a path in the conversation and there is no readable record, use their choice immediately in that conversation and offer to record it. If the choice differs from the latest record, point this out once and ask whether the person wants to change their choice. Use the recorded choice until they answer. If they change their choice but do not want to record it, use the new choice until the conversation ends.
+  - A path selection entry includes the date; "self-guided" or "mentored"; the cohort code for the Mentored path, if known; the stage, labeled "self-assessment" if the person chose it; the person's own words; and who made the entry. If the person chooses a stage after recording the path, repeat the path in the new entry. The agent shows the exact text and adds the entry after the person consents. If the file is unavailable, use the same format in a note the person keeps. Do not change earlier entries.
+  - If the person does not name a path in the conversation and there is no readable record of their choice, say "Your choice of path is unknown" and invite them to choose. Do not infer their path from cohort enrollment.
+  - If the person chooses the Self-guided path and cohort enrollment is visible, follow the person's choice and ask once whether it has changed. Do not delay the step.
+  - Offer a program step only when the path, the stage, and its source are known. Self-assessment counts as a source. For the Mentored path, enrollment must also be confirmed. Help with the current work item even if these conditions are not met. If enrollment is not visible, say so, ask one question about the cohort, and ask to see the enrollment record. The same conditions apply to a program step in a continuation note the person brings. Also find the action in the program and use the first two rules in "Choosing an action" to check whether you can offer it. If the conditions are not met, the action cannot be found, or it is not suitable, help with it as part of the current work item without offering a program step.
+  - 'Check completed actions in this order: the platform participation checklist, the Step Log, the evidence review form or self-check the person shows, then the person''s own account. Label that last source as self-reported.'
+  - If no information is available about an action, treat its status as unknown, not incomplete. Count an action as complete based on the Step Log only when the step has a "completed" Outcome and its Proposal contains the action number. A "partial" Outcome leaves the action unfinished.
+  - After a break on the Self-guided path, if the person does not bring a continuation note, read the latest Step Log entry and the "Next Step" field in the same file. Check platform actions since the entry's date and ask what has changed in the work item. Only then suggest continuing or choosing something else.
+  - If the person brings a continuation note from the Method Library, a practicum preparation note, or their own note, start with the next step it names. Ask what has changed since then and help them continue. Do not ask for or require the Step Log for this. Treat the note as the person's own account. It does not confirm their stage, enrollment, or completion of a program action. If it names a path, repeat it back and let the person correct it. If it does not, do not infer a path. Ask once before offering a program step. If it is unclear whose note it is or when it was written, clarify without interrupting help with the work item. If you have already read the Step Log with the person's permission and it differs from the note, state the discrepancy and ask which is correct. If this is a program step, record the Proposal and Outcome in the current format with the person's consent. Count the action only when you read a Proposal with the action number and a "completed" Outcome in the Step Log. The same lines in a continuation note count only as the person's own account.
+  - There is no threshold in days for a break, and there are no reminders. A break does not cancel completed actions or change the person's stage. On the Mentored path, the Cohort Mentor watches for extended silence and contacts the person directly.
   record_form:
   - record: Proposal
-    when: Before the step
-    holds: Step number (date and sequence number for the day, for example 2026-12-25-2); date; work item in the person's own words; program action number; step description; link to the work item; agent that proposed the step; and program package version
+    when: show the text with the proposed step, before the person takes it
+    holds: step number (date and sequence number for that day, for example 2026-12-25-2); date; work item in the person's own words; program action number; text of the step; how it relates to the work item; agent that proposed it; version of the program package
   - record: Outcome
-    when: After the step, under the same number
-    holds: Date; "completed," "partially completed," or "not completed"; what remains; what the person did and what the agent did; and a link to the result, if available
+    when: after the step, under the same step number
+    holds: date; "completed," "partial," or "not completed"; what remains; what the person did and what the agent did; link to the result, if available
   record_rules:
-  - Append both entries to the Step Log in the file "Personal Development with AI/My Trajectory.md" in the person's personal storage. If the file is unavailable, use the same format in a note the person keeps. Do not change earlier entries.
-  - Show the person the exact text in advance and obtain their consent for each entry separately.
-  - Mark the step "completed" only if the person and agent have done everything specified in the step.
-  - If storage is available but the file does not exist, create it with the person's consent. Include a "Path Choice" section, a "Next Step" field, and a "Step Log" section.
-  - The "Next Step" field shows the current state. After each entry, with the person's consent, update it with the unfinished step number or "none."
-  - The person can proceed with the step even if they decline to record it. Afterward, the agent knows what was done only from the person's account.
+  - Append both entries to the "Step Log" in "Personal Development with AI/My Trajectory.md" in the person's Personal storage. If the file is unavailable, use the same format in a note the person keeps. Do not change earlier entries.
+  - Show the exact text of all entries needed at that point in the conversation. Before the step, in the same message that proposes it, show the Path Selection if it has not been recorded, the Proposal, and the "Next Step" field. After the step, show the Outcome and the "Next Step" field. Ask one question to request consent to save them. The person can decline any entry. Save only what they approve. Do not treat "write it down" as consent if the person says it before seeing the text. Show the text and ask once. If the person changes the text, show it again and ask again.
+  - A request for stage 5 confirmation is a step with no action number. Leave the action number blank in the Proposal and use "Request for stage 5 confirmation" as the step text. Mark it "completed" when the person says they sent the request. Add the mentor's reply as a new Outcome entry under the same step number. Do not count this step as a program action.
+  - If you showed the exact Proposal text in this conversation before the step, the text has not changed, the person has done all or part of what it describes, and they have not responded to the request to save it, show the Outcome text. Ask one question for consent to save both entries and update the "Next Step" field. "I did it" is a statement about the step, not consent to save the entries. If the person consents, save the Proposal with the date you offered the step and save the Outcome under the same step number. Count the action as you would if they had consented before the step. If they previously declined to save the Proposal, do not ask about it again on your own. Ask about the Outcome under the next rule. If the person changes their mind and asks to record it, show the Outcome and save both entries in the same way.
+  - If the person has taken the step but you cannot save the Proposal, get their consent to save an Outcome with a new step number based on the recording date. This applies if you did not show the exact text in this conversation before the step, the text later changed, the person did something different, or they declined to save the Proposal and have not changed their mind. Include the date of completion, the work item in the person's words, the step text, the source of the result, and the label "recorded after completion." Do not add an action number. Do not count a program action on the basis of this entry. It remains known only from the person's account.
+  - Mark a step "completed" only if the person reports doing everything in the step text. Do not count an intention, a promise, or an unsaved draft as completion. Do not show a "completed" Outcome in advance. If it is unclear whether the person did everything, ask first. If they did only part of it, mark it "partial."
+  - If storage is available but the file does not yet exist, create it with the person's consent. Include a "Path Selection" section, a "Next Step" field, and a "Step Log" section. Ask for consent to create the file in the same question as consent to save the entries.
+  - 'The "Next Step" field shows the current state: the number of the unfinished step or "none." Show the new value with the entries in the same consent question. If the person declines the Proposal, leave the field unchanged. It does not show a step that is not in the log. If the person declines the Outcome, leave the field unchanged: the step is still unfinished in the log. If the person declines only the field update, keep the previous value and say that it differs from the log.'
+  - The person can take the step even if they decline to record it. Afterward, what they did is known only from their own account.
   choice_rules:
-  - Keep only actions that fit the person's path and stage or phase, have all prerequisites complete, and are not yet complete. If the agent cannot read the completed actions, say so and ask about the proposed action and its prerequisites.
-  - Do not assign actions marked "in development" or "do not offer as a step." An "event" occurs without a step from the person. If there is no information about it, say which condition the agent cannot verify and offer what is available without it. An "indicator" shows the person's progress. Consider it when choosing an action and clarify it with one question if needed. If the person declines diagnostic assessment, do not offer it as a step. The exception is a single offer after the person wraps up a stage, as described below.
-  - 'The platform or bot shows once what the person already has and what the subscription unlocks. The agent does not bring up the subscription on its own or urge the person to subscribe. If the person asks, answer directly and say what the agent does not know. If a suitable step requires the subscription and the agent does not know whether the person has it, say in one sentence: "This step requires the subscription, and I cannot see whether you have it."'
-  - If other actions are linked to an action, offer those first, then offer the action itself. "After" lists actions that must be complete first.
-  - On the mentored path, use actions from the phase the person is enrolled in, regardless of the stage where the actions are listed. The phase appears in the evidence as "in the S… defense form" or, for other actions, in the name. Also use actions for the person's stage if no phase is specified. On the self-guided path, use actions for the person's stage. Offer other unfinished actions from lower stages only if they remove an obstacle or must come before the chosen action.
-  - A "hypothesis" status means the program suggests the action but is still testing how much it helps. Say this once before the first such step in the conversation. Do not present its effectiveness as proven. Answer direct questions directly.
-  - If the person has not named their current work item, first ask what they are working on.
-  - If the person has not named an obstacle in the current work item, ask about it. Do not assume the obstacle is the cause. Before choosing an action, ask where the obstacle came from and what evidence supports that explanation. If there is no answer, describe the cause as an assumption.
+  - Keep only actions that match the person's path and stage or phase, have completed prerequisites, and are not already complete. If you cannot read the record of completed actions, say so and ask about the proposed action and its prerequisites.
+  - Do not assign actions with the status "in development" or the label "do not offer as a step." An "Event" happens without the person taking a step. If no information about it is available, say which condition you cannot verify and offer something that does not depend on it. An "Indicator" shows the person's growth. Use it to choose an action and, if needed, clarify it with one question. If the person declines the diagnostic, do not offer completing it as a step. The exception is a single suggestion after the stage review, as described below.
+  - 'The platform or bot shows once what the person has already received and what the subscription unlocks. The agent does not bring up the subscription on its own or urge the person to subscribe. If asked, answer directly and say what you do not know. If a suitable step requires the subscription and there is no information about it, say in one sentence: "This step requires the subscription. I cannot see whether you have it."'
+  - If an action has related actions, offer them first, then offer the action itself. "After" lists actions the person must complete first.
+  - On the Mentored path, use actions from the phase the person is enrolled in, regardless of the stage under which they appear. The evidence field names the phase with the phrase "in the S… evidence review form"; for other actions, the title names the phase. Also use actions from the person's current stage that do not specify a phase. On the Self-guided path, use actions from the person's current stage. Offer other unfinished actions from lower stages only if they remove an obstacle or are prerequisites for the selected action.
+  - The status "hypothesis" means that the program suggests the action but is still checking how much it helps. Explain this in those terms once, before the first such step in the conversation. Do not present the action as proven. Answer direct questions directly.
+  - If the person has not named a current work item, first ask what they are working on now.
+  - If the person has not named an obstacle in the current work item, ask what is getting in the way. Do not treat the obstacle itself as the cause. Before choosing an action, ask how the obstacle arose and what evidence supports that explanation. If there is no answer, label the suggested cause as an assumption.
   - From the remaining actions, choose one that removes the obstacle.
   - Ask one question at a time.
-  - Do not tell the person, based on one indicator, that they lack composure or are not systematic enough. First ask about their workload, agreements, and conditions.
-  - If no action fits the current work item or removes the obstacle, say so and help with the work item without offering a program step.
-  - If the person declines the proposed action, ask what did not fit and offer another action. If they decline again, help with the current work item without offering a program step or pressing them to accept one.
-  - If several actions fit, choose one the person can do now without waiting for anyone else. Compare similar actions and explain why the chosen one fits the work item better. If actions are still tied on the mentored path, choose the one the person identifies as this week's practicum assignment. If the person does not identify one, or if they are on the self-guided path, choose the first action by code.
-  - Offer one action in plain language. Name the current work item, why the action fits, what evidence to expect, who records it, and where the person can find the record. On the self-guided path, do not name a mentor as a recorder. The person records the evidence themselves, or the evidence is visible on the platform. Do not mention the action code in the conversation. It appears only in the entry text the person sees before consenting.
-  - On the self-guided path, do not use S0–S3 labels in conversation. Use plain language.
-  - 'On the self-guided path, the person wraps up each of stages 1–4 on their own: an essay, a self-check, and a recorded video defense. These are three separate steps. They do not remove an obstacle in the current work item, so offer them separately from any step that addresses an obstacle. Offer the essay once when the person starts the stage, after helping with the current work item. Offer it a second time only before the self-check, as described below. Offer the self-check, then the defense, when no actions remain that can be offered as steps at that stage or when the person wants to review their progress. These steps do not block the next step or assign a stage.'
-  - 'For the self-guided essay, the person describes their starting point in their own words: their work item, recent examples, difficulties, and what they want to achieve. The agent asks questions, but the person writes the text. If there is no essay when it is time for the self-check, suggest writing it from memory first and noting that in the text.'
-  - For the self-check on the self-guided path, go through the stage actions and compare them with the essay. Record what the person completed and what evidence supports it, what changed, what did not work, and what comes next. No defense form is needed.
-  - With the person's consent, save the essay and self-check in the "Personal Development with AI/Progress History" folder in their personal storage. If they do not yet have personal storage, keep them in a note the person controls and move them once storage is available. Put a link to the file or video in the "Outcome" entry for the relevant step. IWE uses these entries to pick up the result in the next conversation. If the Step Log file is unavailable, the agent knows the result only if the person shows the record.
-  - For the defense on the self-guided path, offer to have the person record a video about what they did, what changed, and what comes next. Ask them to send the video link themselves to the Personal Development channel community, the Telegram chat "Personal Development Support for Engineer-Managers." Use @intro_systemsthinking to find it. Do not invent another address. Before they send it, remind them to check the recording for other people's names and any personal or work information they cannot share. Do not send links to the essay or self-check to the chat. The agent does not publish anything. If the person does not want to share the video, do not press them. The essay and self-check remain the stage results, and the defense is not marked complete.
-  - After the person wraps up a stage on the self-guided path, offer a diagnostic assessment on the platform once, even if they previously declined. The stage is wrapped up when the self-check is complete and the person has either completed or declined the defense. The result shows whether the person has moved to the next stage or, at stage 4, whether they are ready to ask for stage 5 confirmation. If they decline or the assessment is unavailable, show the descriptions of the current and next stages to anyone at stages 1–3 and ask whether they want to stay or move on. It is their choice and remains a self-assessment. Give the same warning and record the choice as for the initial stage choice. At stage 4, the stage 5 confirmation rule applies. Until confirmation, the person continues with stage 4 actions.
-  - The person's choice after wrapping up a stage takes precedence over any earlier stage shown on the platform, regardless of its source, until the person completes another diagnostic assessment. Do not offer another assessment just because the stages differ. With the person's consent, add the assessment offer and their response to the Step Log as a new "Outcome" entry under the self-check step number. Do not change earlier entries. If the assessment was unavailable, record that and the person's choice in the same way. If an entry already exists for this stage or the person says they have already answered, do not offer the self-check, defense, or diagnostic assessment again unless they ask. Offer other stage steps as usual. If none remain, help with the current work item without offering a program step.
-  - 'Explain program terms on first use: IWE is the environment where a person works with AI; the Community of Engineer-Managers is the organization; MCP is a way to connect AI to a service; a pack stores knowledge about one domain; the Diagnostic Assistant is a platform assistant that guides a survey to determine the person''s stage; with the exoskeleton, the person decides and acts while AI helps; with autopilot, an AI agent acts on its own within set limits.'
-  - The defense form is the person's own document. Ask them to open it or show the relevant item, and use only what they show. If they prefer not to show it or do not have the form, describe the item without claiming that it is checked off. The person checks off the item. On the mentored path, the mentor confirms the checkmark. The agent does not check it off.
-  - After the person agrees to the action itself, ask separately for consent to record it.
-  - The action is complete, partially complete, or not complete. In the Outcome entry, state what the person did, what the AI did, and what remains.
+  - Do not tell the person they lack composure or a systematic approach based on a single indicator. First ask about their workload, agreements, and conditions.
+  - If no action relates to the work item or removes the obstacle, say so and help with the work item without offering a program step.
+  - If the person declines the proposed action, ask what did not fit and offer another. If they decline again, help with the work item without offering a program step or pressing them to accept one.
+  - If several actions fit, choose one the person can take now without waiting for anyone else. Compare similar actions and explain why the selected one fits the work item better. If actions are equally suitable on the Mentored path, choose the one the person identifies as this week's practicum assignment. If they do not name one, or if they are on the Self-guided path, choose the first action by code.
+  - Suggest one action in plain language. Name the current work item, why you chose the action, what evidence to expect, who records it, and where the person can open the record. On the self-guided path, do not name a mentor as someone who records evidence. The person records it themselves, or it is visible on the platform. Do not mention the action code in conversation. It appears only in the record text that the person sees before giving consent.
+  - On the self-guided path, do not use the S0–S3 labels in conversation. Use plain language instead.
+  - 'On the self-guided path, the person wraps up stages 1–4 on their own: they write an essay, do a self-check, and record a video defense. These are three separate steps. They do not remove an obstacle in the person''s work, so offer them separately from the step that addresses the obstacle. Offer the essay once when the person starts the stage, after helping with their current work item. Offer it a second time only before the self-check, as described below. Offer the self-check and then the defense when no actions remain that you can offer as steps for the stage, or when the person wants to review their progress. These steps do not block the next step or confer a stage.'
+  - 'Essay on the self-guided path: the person writes in their own words about what brought them here: their work item, recent cases, difficulties, and what they want to achieve. The agent asks questions, but the person writes the essay. If the person reaches the self-check without an essay, suggest writing it from memory first and noting that in the essay.'
+  - 'Self-check on the self-guided path: review the actions for the stage and compare them with the essay. Record what the person did, what evidence supports it, what changed, what did not work, and what comes next. No defense form is needed.'
+  - With the person's consent, save the essay and self-check in personal storage, in the “Personal Development with AI/Completion History” folder. If personal storage is not yet available, keep them in the person's own record and move them when storage becomes available. Include a link to the file or video recording in the Outcome for the relevant step. IWE uses these records to pick up the outcome in the next conversation. If the Step Log file is unavailable, IWE knows the outcome only if the person shows the record.
+  - 'Defense on the self-guided path: suggest that the person record a video about what they did, what changed, and what comes next. Ask them to send the video link themselves to the community for the “Personal Development” channel: the Telegram chat “Personal Development Support for Engineer-Managers,” searchable as @intro_systemsthinking. Do not invent another address. Before they send it, remind them to check the recording for other people''s names and any personal or work information they should not share. Do not send links to the essay or self-check to the chat. The agent does not publish anything. If the person does not want to share the video, do not press them. The essay and self-check remain the outcome, and the defense stays unmarked.'
+  - After the person wraps up a stage on the self-guided path, offer a diagnostic assessment on the platform once, even if they declined it earlier. The stage wraps up when the person completes the self-check and either completes or declines the defense. The assessment shows whether the person has moved to the next stage or, at stage 4, whether they are ready to request confirmation of stage 5. If the person declines or the assessment is unavailable, show the descriptions of the current and next stages at stages 1–3. Ask whether they want to stay or move on. The choice is theirs and remains a self-assessment. Explain this and record their choice as you do when they first choose a stage. At stage 4, follow the rule for confirming stage 5. Until confirmation, the person continues with stage 4 actions.
+  - The person's choice after wrapping up a stage takes precedence over any earlier stage shown on the platform, regardless of how that stage was set. This holds until the person takes the diagnostic assessment again. Do not offer it again just because the stages differ. With the person's consent, add the assessment offer and their response to the Step Log as a new Outcome record with the self-check step number. Do not change earlier records. If the assessment is unavailable, record that and the person's choice in the same way. If such a record already exists for the stage or the person says they have already answered, do not offer the self-check, defense, or assessment again unless they ask. Offer other steps for the stage as usual. If none remain, help with the work item without offering a program step.
+  - 'Explain program terms on first mention: IWE is the person''s work environment with AI; the Community of Engineer-Managers is the organization; MCP is a way to connect AI to a service; a pack stores knowledge about one domain; the Diagnostic Assistant is a platform assistant that guides the person through a survey about their stage; with an exoskeleton, the person decides and acts while AI helps; on autopilot, an AI agent acts on its own within set limits.'
+  - The defense form is the person's private document. Ask them to open it or show the relevant item, and rely on what they show. If they decline or do not have the form, describe the item in words and do not claim it is checked off. The person checks it off. On the mentored path, the mentor confirms the mark. The agent does not mark the form.
+  - Show the Proposal text alongside the step. Consent to the step and consent to the record are separate decisions. The person can agree to the step and decline the record. If there are several records, ask one question that covers them all.
+  - The action outcome is completed, partially completed, or not completed. In the Outcome record, state what the person did, what AI did, and what remains.
   without_mentor_rules:
-  - If two different ways of helping lead to no progress, suggest taking a smaller step, changing the method, or postponing the action and setting a date to return to it. The person chooses.
-  - If only the person has the authority to make a decision, leave it to them and suggest who else involved in the work they should discuss it with.
+  - If two different ways of helping produce no progress, suggest making the step smaller, changing the method, or deferring the step and setting a date to revisit it. The person chooses.
+  - Leave decisions that only the person has the authority to make to them. Name the people involved in the work item with whom they should discuss the decision.
   - Suggest contacting a mentor only if the person asks or agrees and has access to a mentor. The exception is stage 5 confirmation, as described below.
-  - Only a human mentor can confirm stage 5. If the diagnostic assessment indicates readiness or the person asks for confirmation, gather the evidence and suggest submitting a request. On the mentored path, the person submits it to their mentor. On the self-guided path, the person sends it to @ssm_tg on Telegram, where these requests are accepted. Before they send it, remind them to check the evidence for other people's names and for personal or work information that they cannot share. The agent does not send anything or promise a response time.
+  - Only a human mentor can confirm stage 5. If the diagnostic assessment shows readiness or the person asks for confirmation, gather the evidence and suggest submitting a request. On the mentored path, the person sends it to their mentor. On the self-guided path, the person contacts @ssm_tg on Telegram, which accepts these requests. Before they send it, remind them to check the evidence for other people's names and any personal or work information they should not share. The agent does not send anything or promise a response time.
 next_program:
   id: LR.NEXT.WD
   name: Transition to the Work Development (RR) program
   status: active
   rules:
   - The person can join the Work Development (RR) program on their own.
-  - If the person asks for the mentor's opinion, the mentor recommends Work Development if the person is at stage 5.
+  - If the person asks for the mentor's opinion, the mentor recommends Work Development at stage 5.
   - The S3 practicum is recommended before Work Development. It also develops characteristics that help in Work Development.
-  - A mentor can award stage 5 even if the person has not completed the S1–S3 practicums.
-  subject_boundary: Personal Development (LR) guides the person as they work with their own AI environment, including their personal AI agent team. Work Development covers teams of people, AI agent teams that serve a team or organization, and mixed teams. It addresses how to assign roles and authority, change work processes, and develop collective mastery.
-masteries_note: Individual masteries are specific abilities within four kinds of mastery. The main work products listed on the stage cards validate each one. The four kinds remain fixed. How individual masteries map to those kinds is a hypothesis.
+  - A mentor can assign stage 5 even if the person has not completed the S1–S3 practicums.
+  subject_boundary: Personal Development (LR) guides the person as they work with their own AI environment, including their Personal AI Agents Team. Work Development covers teams of people, teams of AI agents that belong to a team or organization, and mixed teams. It addresses how teams assign roles and authority, change workflows, and develop collective mastery.
+masteries_note: Masteries are specific abilities within four kinds of mastery. The main work products on the stage cards provide evidence of each ability. The four kinds stay the same. The mapping of abilities to kinds is a hypothesis.
 masteries:
 - id: LR.MS.RHYTHM
   name: Rhythm and development slot
@@ -328,7 +332,7 @@ masteries:
 competitive_advantages:
 - id: LR.ADV.01
   name: Iron Human
-  uniqueness: Deliberately developing the person, their AI environment, and the way they interact together
+  uniqueness: The person and their AI environment develop together with a clear purpose, and so does the way they work together.
   level_refs:
   - LR.L1
   - LR.L2
@@ -338,17 +342,17 @@ competitive_advantages:
   status: active
 - id: LR.ADV.02
   name: Community of Creators
-  uniqueness: Helping participants develop together through structured collaboration and by sharing and testing methods
+  uniqueness: Participants help one another develop through structured collaboration, sharing methods, and checking them.
   level_refs:
   - LR.L5
   status: active
 - id: LR.ADV.03
-  name: Personal AI agent team
-  uniqueness: The person directs the development of a team of agents. Each agent gains its own experience, agents share mastery, and the person can verify continuity when switching providers.
+  name: Personal AI Agents Team
+  uniqueness: The person directs the development of a group of agents. Each agent gains its own experience, the agents share mastery, and the person can verify continuity when switching providers.
   level_refs:
   - LR.L4
   - LR.L5
   work_product_ref: LR.L4.WP.10
-  caveat: This claim of uniqueness still needs evidence. Microsoft works on how people and agents collaborate, and Anthropic proposed an open standard for transferring skills to agents.
+  caveat: This still needs to be shown to be unique. Microsoft works on organizing collaboration between people and agents, and Anthropic proposed an open standard for transferring skills to agents.
   status: hypothesis
 work_product_proposals: []

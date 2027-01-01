@@ -1,22 +1,22 @@
-engine_commit: d73a2243ed74ec99ed621e95f26d9e8c8c8c4c35
-generated_at: '2026-12-29T08:31:44Z'
+engine_commit: a49c3cd50e1c85e17753c445357a1b04aced248d
+generated_at: '2027-01-01T08:44:35Z'
 files:
   personal-development/model/additions/LR.ADD.01-role-choice.yaml: 0964e095c8bdc5f63ee051e45d471e18e9834f74edf9392774d36f5803a8d622
   personal-development/model/additions/LR.ADD.02-actions.yaml: 03fe5afd25d3011a580df8af0d2c091bcc2628c8e4170c085e63039b8876983e
-  personal-development/model/additions/LR.ADD.03-actions-facts.yaml: 7b5e330a4a0d5d3908f403034361359f573bb824a338c6ab4fce2ad2796de571
+  personal-development/model/additions/LR.ADD.03-actions-facts.yaml: 81e0dda5df9690c1395078e2cee4c6eb04b625ed6b2dde80511038f1b227114e
   personal-development/model/additions/LR.ADD.04-actions-practicums-iwe.yaml: e634549fb9a652e683d69ce7c708f3d22d98b7ee2fecea47b19bac0add5681bc
   personal-development/model/additions/LR.ADD.05-actions-defense-blanks.yaml: 95a77db6c3d4862f5f53f03e8d2ab6ff4a594720e47f48d7844ce3a2ba0ebf3e
   personal-development/model/catalogs/sa-cat-001.yaml: 074f1347d5fcb46c0e5c674d07aa8977ea2f305332af7b22fda8f294fc8cb55c
   personal-development/model/catalogs/sources.yaml: 2e9f959f1e8e54f36a192ad41dc16b17699056233007614b1dae13d69404e004
   personal-development/model/core.yaml: 79a2ccfaa9541ee721cf5c52fe4e421f62e516aa61920410dc68f445361b3481
   personal-development/model/iwe-capabilities.yaml: e12b5882c6950e6d9e45f48e1cb34dc08387568f628dfe330bf9e6a1ddd70942
-  personal-development/model/levels/L1.yaml: c296b9d03ba60f7268a64dd0cd2eacdb1dfd1fbf42dad979e0ab460518ffc65a
+  personal-development/model/levels/L1.yaml: 096311ea23411e4761f407edec977e92350628e9f05c65f4eb966cfb80481165
   personal-development/model/levels/L2.yaml: acf97c8e1d153718de1504bc5d6704433507809334a54c7397c63cbdb828c6dc
-  personal-development/model/levels/L3.yaml: ff7238cbc516fda08f83ef0c63f7a14944963b48537c77dcdee4f2c244bb5ed0
-  personal-development/model/levels/L4.yaml: 8f707d91e03fd72b6d67da9925d6a8b884dd9b12a2d805107507f62276ccef48
+  personal-development/model/levels/L3.yaml: b297cd91219e6abb31ee1a560c069d38b1b3b38715ee4893c2bb5eba6704e63e
+  personal-development/model/levels/L4.yaml: 493c380589a87d419e382973999aae5f1b386390c988aed94723111be6fa20ff
   personal-development/model/levels/L5.yaml: c240d6c97a429fd9574bc5bfa2e5c8fcb1633ca5267c9f7faa09288e4e974326
-  personal-development/model/practicums.yaml: de6fec3bece6e4867102cc8d07a821de8a6c71b785e36e02f7168c88703373df
-  personal-development/model/program.yaml: c549581c66cc79eecd40b1828a5baad815720faca10d8765dedec43fbf11421a
+  personal-development/model/practicums.yaml: f454104fa757ff782444364d11935fe1038aea353c99aba6033ae38dff6c988d
+  personal-development/model/program.yaml: 88d7ed49f24c379c05a0559d0efeaf8dc35cfd3b8d673776b5bc1808ec93be5b
   personal-development/model/reference-cases.yaml: 0487856b59d89bd2ae811423231c38c06cffdfb925bfbb5090b0d5d8cdeb9226
   personal-development/trainer/bank/250318/no-training.yaml: b507c79f03778e34d1603e0d770d7d16e1cce880a2f345ffff19f7e541abf88f
   personal-development/trainer/bank/250318/oil.yaml: 10dfe6f8403f95ef8fc10e59111437fe8faa6cd829aebea40fc120b3a7845871
@@ -163,8 +163,8 @@ terms:
   15f0b4c808dff5364f02d7380dbd8fcd96310cc17bfa3860b4badf2a5da31add: systemic thinking
   1671edd7f9009bcbf731006d7546a33b6e30435e54bb9fa8d61eebe8b6b0d839: Development follows
     an evolutionary rhythm, not a project sprint
-  16eb0a47c66d8acfe724753abc7bfedfd1b96456c184f89dc0be24eeb8781741: Mission and professional
-    position documents
+  16eb0a47c66d8acfe724753abc7bfedfd1b96456c184f89dc0be24eeb8781741: Mission and Professional
+    Position Documents
   16eb97f4bfc022472695c55cdc700c976badf6c89cf3267e718437b9ee5d2625: The person names
     the work product, role, and method before starting work (time accounting ritual)
   172b8f69b6134a0ffdd20942c2007a0f6a10019cd50bca54a254b93de9e7b014: stock and flow
@@ -262,8 +262,7 @@ terms:
     of learning”
   2571f5f6d89d73814090ee7c89f6a73cbf0ede408512b0fc30b3772ac127d54f: Attention Leaks
     List
-  26414547356417f679ed027c2e10a5555a2cc190880122ff489c6e1e7950af67: Leisure Practices
-    List
+  26414547356417f679ed027c2e10a5555a2cc190880122ff489c6e1e7950af67: My Leisure Practices
   266e78c4c7ef93311620c0e705c9f24a3577d395a365a73227bf06ca8cc4b9c2: Stakeholder maps
     for your own work projects
   26af76b439f6834c23ff3780e5c03949d8f227121e62cc4c67f1aae5e6a55aa6: The participant
@@ -314,7 +313,7 @@ terms:
   2febc1884ea4ab54bffc664ad1df9035e9118fc48c2333468894db676456431b: I have a Project
     Closing Document
   2fee816490dd725e84d27dee8f45decb54b1415455b4f50b30a5920a9332b6dd: Secrets Guard
-  3066c6a184214de93f166ce9eba6f2a7d6b0d6c0d4dea84b5d0673904e1df351: Record Routing
+  3066c6a184214de93f166ce9eba6f2a7d6b0d6c0d4dea84b5d0673904e1df351: Records Routing
     Map
   31cab5ac71eec93e91570a721137451507c523c566bc1e92a942e5cdf2aa7aab: “No quick response
     means it does not work” → “How soon could I first see a result?”
@@ -344,7 +343,7 @@ terms:
   3370d9b804279b197c4ff31f8b70aa788ce41133c3bd9a6b169a07b7c1e2a040: working under
     pressure
   3393f92253269250cdb12ecdb014f6373fab4db652d7302f7bdcadc8d603fe2c: Personal AI Environment
-    Profile
+    Passport
   33990c909e118ab7837b705026857fd0a61fe0d8849bc9f116f3afa91261ee0f: Supersystem
   33b73f7d77da7dba442caf12866bcc7849851eff232cf300e744e36cb94289aa: modelling
   33df92ca4de9ba6dc0794b2c92e7f507a30a7635bab312604ca982f89e866c3f: Review cadence
@@ -362,8 +361,8 @@ terms:
     of Personal Systems
   361c08ba2b676e12fd40eacebff7e17377e49a3f101cdc29321c9ce697cbe3f0: Acknowledges what
     they release and gives themselves credit
-  36232740c4e0696eafed2a23396d0f0e4a7c9f1747dff9fae5bffa872359c3bf: Personal AI agent
-    team
+  36232740c4e0696eafed2a23396d0f0e4a7c9f1747dff9fae5bffa872359c3bf: Personal AI Agents
+    Team
   3625de7bb3fc2157c77a462149f018a2d465e41c881d65e0212d7e548c6a35c4: Each week the
     participant shows an increment to the recipient or mentor and records what they
     showed, to whom, and what changed
@@ -968,8 +967,8 @@ terms:
     Then they update the environment
   a86cebc2e8124a309fd27870ec938e3dbd12b12e124915f559455525eeb7f522: I apply the Style
     Change method in my work
-  a8aade7fcb7e2e018a95f473a86ae4a6495930ab8e456025bb97333ef1297354: Project Systems
-    Map
+  a8aade7fcb7e2e018a95f473a86ae4a6495930ab8e456025bb97333ef1297354: Map of Personal
+    Project Systems
   a900803ded44200120c495ababb32aa1ca329ea8d38458658533db00d84996c6: The participant
     finds a suitable state and place for work
   a9753ef4a1bdf9658e6065d481d83907f46587449a4590b51a529452133a7909: skin in the game
@@ -1171,7 +1170,7 @@ terms:
   d16ef40683638148a852557eedcd90e79ec54fe3939ffb64ce7c0b1fa14e0811: systems thinking
   d1b374cf92ce550fa71808368434b60e616d33136e96fd55f2c864e053f43333: The participant
     reproduces the result for the recipient in the rebuilt environment
-  d22d9f158ba434a6dfc40c7e5331a43a2def2205007f3f9485bbe6d6a3b47459: Hypothesis Log
+  d22d9f158ba434a6dfc40c7e5331a43a2def2205007f3f9485bbe6d6a3b47459: Hypotheses Journal
   d29417810ccbb4f7497f536085aab78f081dc13629d7dcaf8f0da4e5153ccad7: The system identifies
     the person as new or returning
   d32e49f6b8c2a733d11b160d05a00d14cdbf532771cc881908851782ee2acb8f: method
