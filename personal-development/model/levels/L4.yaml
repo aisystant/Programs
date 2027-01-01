@@ -8,31 +8,31 @@ portrait:
   hard:
   - Projects get in each other's way
   - Work stops as soon as they turn their attention elsewhere
-  - The environment depends on a single tool
+  - Their environment depends on a single tool
   typical_situations:
   - Looks for a way to hand off some services to an agent
-  - Builds dashboards and services, but it is unclear who needs what
+  - Builds dashboards and services, but it is unclear who needs which ones
   - Rebuilds everything when a service changes
-  within_reach: Runs several of their own projects as one program, with people and a team of their own AI agents
+  within_reach: Several of their own projects run as one program, with people and a team of their own AI agents working together
 state:
   id: LR.L4.NORM
   status: active
   now:
     source_ref: PD.FORM.089
-    note: 'Stage 4 follows a two-path rule: use the higher result from activity or diagnostics. See PD.FORM.089 §13.3–§13.3b and §5.1 for thresholds. The model does not repeat them.'
+    note: 'Two paths lead to stage 4: activity and diagnostics. The higher result determines the stage. See PD.FORM.089 §13.3–§13.3b and §5.1 for the thresholds. The model does not repeat them.'
   future:
-    note: A 0–5 scale with three markers.
+    note: A 0–5 scale with three marked points.
 ai_environment:
   id: LR.L4.AI
   status: in preparation
-  relation: I design and develop my AI environment, use systems thinking to build my own team of AI agents, and organize the work of people and agents in my projects
-  environment: My own recoverable environment keeps work going through failures and model changes. An agent runs a service under supervision.
+  relation: I design and develop my own AI environment, use systems thinking to build a team of my own AI agents, and organize the work of people and agents across my projects
+  environment: I have a recoverable setup that can withstand a failure or a model change. An agent runs a service under supervision.
 mastery_focus:
   note: The shares of attention match those set for the S3 practicum. For the independent path at stage 4, they are a guideline and a hypothesis.
 impacts:
 - id: LR.L4.ACT.01
   performer: Personal mentor
-  does: Helps the participant develop a stakeholder map for their projects, check roles and expectations, verify handoffs, and update agreements
+  does: Helps the participant develop stakeholder maps for their projects, check roles and expectations, verify handoffs, and update agreements
   mastery_ref: LR.MK.SELF_DEVELOP
   via: S3 practicum, weeks 1, 2, 5, and 9
   status: in preparation
@@ -50,19 +50,19 @@ impacts:
   status: in preparation
 - id: LR.L4.ACT.04
   performer: Personal mentor
-  does: Reviews which agents act as assistants and which run on autopilot. Sets up a test of how the environment handles a failure and a model change.
+  does: Reviews which agents act as assistants and which run on autopilot. Sets up a test to see how the environment handles a failure and a model change.
   mastery_ref: LR.MK.ENV_MANAGE
   via: S3 practicum, weeks 5–6
   status: in preparation
 - id: LR.L4.ACT.05
   performer: Personal mentor
-  does: Guides the participant in reproducing the result and handing off one service to an agent under supervision
+  does: Guides the participant through reproducing a result and handing off one service to an agent under supervision
   mastery_ref: LR.MK.ENV_DEVELOP
   via: S3 practicum, week 7
   status: in preparation
 - id: LR.L4.ACT.06
   performer: Personal mentor
-  does: Helps the participant document their method in the Method Library and pass it on to someone else
+  does: Helps the participant document their own method in the Method Library and pass it on to someone else
   mastery_ref: LR.MK.ENV_DEVELOP
   via: S3 practicum, weeks 8–9
   status: in preparation
@@ -74,16 +74,16 @@ impacts:
   status: in preparation
 stuck:
 - id: LR.L4.STUCK.01
-  sign: Projects compete for the same time slots and miss their deadlines one after another
-  hint: Bring all projects into one view and identify the primary constraint across them
+  sign: Projects compete for the same time slots and miss deadlines one after another
+  hint: Put all projects in one view and identify the primary constraint across them
   status: in preparation
 - id: LR.L4.STUCK.02
   sign: Project work stops without human supervision
-  hint: Assign one kind of recurring work to an agent, have it follow your method, and check the result
+  hint: Hand off one type of recurring work to an agent. Have it follow your method and check the result.
   status: in preparation
 - id: LR.L4.STUCK.03
   sign: The environment depends on a single AI provider
-  hint: Describe the architecture of your environment and test switching to another model
+  hint: Describe your environment's architecture and test whether it can switch to another model
   status: in preparation
 transition:
   id: LR.TR.L4-L5
@@ -91,9 +91,9 @@ transition:
   status: in preparation
   rule_now:
     source_ref: PD.FORM.089
-    note: 'Only a human mentor can award stage 5. The Diagnostician can determine whether the participant meets the criteria. The award requires all of the following: five mandatory diagnostic components scored at 5 and no more than six months old; a Proactive profile with five characteristics (clarity, agency, composure, regularity, and ability to produce) each rated at least 4 with at least medium confidence (PD.FORM.093 §7.1); and a recent verified change with a coverage score of at least 2 (PD.FORM.093 §7.2). The activity path does not qualify anyone for stage 5. See PD.FORM.089 §5.2. The rule has approval, but the calculation currently uses only the diagnostic component. It does not yet use the profile or verify the change.'
+    note: 'Only a human mentor awards stage 5. The Diagnostician can determine whether the participant meets it. The rule requires all of the following: a score of 5 on each of the five mandatory diagnostic assessments, all no more than six months old; a score of at least 4 with at least medium confidence on each of the five characteristics of the Proactive profile (clarity, agency, composure, regularity, and ability to produce) (PD.FORM.093 §7.1); and a recent confirmed change with a scope score of at least 2 (PD.FORM.093 §7.2). The activity path does not lead to stage 5. See PD.FORM.089 §5.2. The rule is approved, but the calculation currently uses only the diagnostic assessments. It does not yet account for the profile or confirmation of the change.'
   shows_with_practicum:
-    note: Testing a persistent agent at the S3 practicum defense is not a condition for advancement. Only a human mentor can award stage 5.
+    note: Testing a persistent agent at the S3 practicum defense is not a requirement for advancing. Only a human mentor awards stage 5.
     from_ref: LR.PR.S3
 practicum_ref: LR.PR.S3
 roles:
@@ -107,13 +107,13 @@ key_work_products:
 - id: LR.L4.WP.01
   name: Personal AI Environment Architecture Diagram
   self_name: I have a Personal AI Environment Architecture Diagram
-  self_evidence: I describe the parts of my environment, how they connect, and why I made my design decisions. I restored the environment or switched AI providers without losing work.
+  self_evidence: I describe the parts of my environment, how they connect, and why I made my decisions. I have restored the environment or switched AI providers without losing work.
   wp_ref: PD.WP.028
   mastery_refs:
   - LR.MS.SYSTEMS
   grows_from_ref: LR.L3.WP.04
   done_when:
-  - The description covers the parts of the environment, how they connect, and the reasons behind the decisions
+  - The participant describes the parts of the environment, how they connect, and why they made their decisions
   - The participant restores the environment or switches AI providers without losing work
   verification:
     mode: practicum_defense
@@ -123,44 +123,44 @@ key_work_products:
 - id: LR.L4.WP.02
   name: Personal Constraints Map
   self_name: I have a map of constraints on my activities
-  self_evidence: I bring all my projects into one view and identify the primary constraint across them. I record what I changed to remove it and whether the change helped.
+  self_evidence: I put all my projects in one view and identify the primary constraint across them. I record what I changed to remove it and whether things improved.
   wp_ref: PD.WP.034
   mastery_refs:
   - LR.MS.CONSTRAINTS
   no_blocking_meme: true
   done_when:
-  - One view brings together all projects and identifies the primary constraint across them
-  - The record shows what changed to remove the constraint and whether the change helped
+  - The participant puts all projects in one view and identifies the primary constraint across them
+  - The participant records what they changed to remove the constraint and whether things improved
   verification:
     mode: mentor
-    evidence: review at an S3 practicum meeting
+    evidence: Review at an S3 practicum meeting
     affects_level: false
   status: hypothesis
 - id: LR.L4.WP.03
   name: Mission and Professional Position Documents
   self_name: I have written down my mission and professional stance (Lifework)
-  self_evidence: I write down my mission and professional position. I used them to choose projects in my latest strategizing cycle.
+  self_evidence: I have written down my mission and professional position. I used them to select projects in my latest strategizing cycle.
   wp_ref: PD.WP.038
   mastery_refs:
   - LR.MS.AGENCY
   grows_from_ref: LR.L3.WP.06
   done_when:
   - The participant writes down their mission and professional position
-  - The participant used their mission and professional position to choose projects in the latest strategizing cycle
+  - The participant uses their mission and professional position to select projects in the latest strategizing cycle
   verification:
     mode: mentor
-    evidence: review at an S3 practicum meeting
+    evidence: Review at an S3 practicum meeting
     affects_level: false
   status: hypothesis
 - id: LR.L4.WP.04
   name: Map of Personal Project Systems
-  self_name: I have a Project Systems Map
-  self_evidence: For the system I am creating in the project, I describe the supersystem, system environment, stakeholders, and concept of use. I check the description with the recipient.
+  self_name: I have a Map of Personal Project Systems
+  self_evidence: For the system I am creating in the project, I describe its supersystem, environment, stakeholders, and concept of use. I check the description with the recipient.
   wp_ref: PD.WP.037
   mastery_refs:
   - LR.MS.SYSTEMS
   done_when:
-  - For the system the participant is creating in the project, the description covers the supersystem, system environment, stakeholders, and concept of use
+  - The participant describes the supersystem, environment, stakeholders, and concept of use for the system they are creating in the project
   - The participant checks the description with the recipient
   verification:
     mode: practicum_defense
@@ -170,29 +170,29 @@ key_work_products:
 - id: LR.L4.WP.05
   name: Project Closing Document
   self_name: I have a Project Closing Document
-  self_evidence: My Project Closing Document records how the project ended, what I did, the result, and what to carry forward
+  self_evidence: I close the project with a document that records how it ended, what I did, what result I achieved, and what to carry forward
   wp_ref: PD.WP.022
   mastery_refs:
   - LR.MS.PLANNING
   - LR.MS.AGENCY
   no_blocking_meme: true
   done_when:
-  - The Project Closing Document records how the project ended, what the participant did, the result, and what to carry forward
+  - The participant closes the project with a document that records how it ended, what they did, what result they achieved, and what to carry forward
   verification:
     mode: assessor_data
-    evidence: closed projects in the activity data
+    evidence: Closed projects in the activity data
     affects_level: true
   status: hypothesis
 - id: LR.L4.WP.06
   name: Architecture Decision Record
   self_name: I have an Architecture Decision Record
-  self_evidence: For one decision about my AI environment or a project, I record the options, the criteria, and why I chose one option
+  self_evidence: For one decision about my AI environment or a project, I record the options, the criteria, and why I chose that option
   wp_ref: PD.WP.030
   mastery_refs:
   - LR.MS.SYSTEMS
   no_blocking_meme: true
   done_when:
-  - For one decision about their AI environment or a project, the participant records the options, the criteria, and why they chose one option
+  - For one decision about their AI environment or a project, the participant records the options, the criteria, and why they chose that option
   verification:
     mode: practicum_defense
     evidence: S3 practicum defense
@@ -201,23 +201,23 @@ key_work_products:
 - id: LR.L4.WP.07
   name: Outcome Verification Plan
   self_name: I have a result verification plan
-  self_evidence: For both a project and an agent's recurring work, I record how to verify the result and who accepts it
+  self_evidence: For a project and for an agent's recurring work, I record how to check the result and who accepts it
   wp_ref: PD.WP.031
   mastery_refs:
   - LR.MS.SYSTEMS
   - LR.MS.DELEGATION
   no_blocking_meme: true
   done_when:
-  - For both a project and an agent's recurring work, the participant records how to verify the result and who accepts it
+  - For a project and for an agent's recurring work, the participant records how to check the result and who accepts it
   verification:
     mode: mentor
-    evidence: review at an S3 practicum meeting
+    evidence: Review at an S3 practicum meeting
     affects_level: false
   status: hypothesis
 - id: LR.L4.WP.08
   name: Stakeholder maps for your own work projects
   self_name: I have stakeholder maps for all my work projects
-  self_evidence: I record the roles, expectations, and handoffs for each work project. I update the maps based on what happens and show which agreement changed and why.
+  self_evidence: For each work project, I record roles, expectations, and handoffs. I update the maps based on what happens and show which agreement changed and why.
   wp_ref: PD.WP.026
   mastery_refs:
   - LR.MS.AGENCY
@@ -225,27 +225,27 @@ key_work_products:
   no_blocking_meme: true
   done_when:
   - Each work project has a map that shows roles, expectations, and handoffs
-  - The participant updates the maps based on what happens. They record which agreement or handoff changed and why.
+  - The participant updates the maps based on what happens and records which agreement or handoff changed and why
   verification:
     mode: practicum_defense
-    evidence: work project maps and the agreement that changed, presented at the S3 practicum defense
+    evidence: Maps for the work projects and a changed agreement shown at the S3 practicum defense
     affects_level: false
   status: hypothesis
 - id: LR.L4.WP.09
   name: Plan for all work products for the month
   self_name: I have a plan for all my work products for the month
-  self_evidence: I list the work products for the month across all my projects and work items and identify the project for each. I check the plan against last month's results.
+  self_evidence: I list the month's work products across all my projects and activities and link each one to its project. I check the plan against last month's results.
   wp_ref: PD.WP.021
   mastery_refs:
   - LR.MS.PLANNING
   grows_from_ref: LR.L3.WP.05
   no_blocking_meme: true
   done_when:
-  - The plan lists the work products for the month across all projects and work items and identifies the project for each
+  - The participant lists the month's work products across all projects and activities and links each one to its project
   - The participant checks the plan against last month's results
   verification:
     mode: mentor
-    evidence: review with the mentor of the monthly plan and how it compares with last month's results.
+    evidence: Review with a mentor of the monthly plan and how it compares with last month's results.
     affects_level: false
   status: in preparation
 - id: LR.L4.WP.10
@@ -258,28 +258,28 @@ key_work_products:
   - LR.MS.SYSTEMS
   no_blocking_meme: true
   done_when:
-  - The team design follows the description and architecture of the participant's AI environment. It specifies each agent's role, method, authority, and how to check its work.
+  - The participant designs the team based on the description and architecture of their AI environment. For each agent, they specify its role, method, authority, and how to check its work.
   - The agents work under human supervision and keep working after a change of model or AI provider
   verification:
     mode: practicum_defense
-    evidence: S3 practicum defense; on the independent path, a review with the mentor
+    evidence: S3 practicum defense; for the independent path, a review with a mentor
     affects_level: false
   status: hypothesis
 - id: LR.L4.WP.11
   name: Records Routing Map
-  self_name: 'I have a Record Routing Map: what gets recorded, where, and by whom'
-  self_evidence: For each kind of material, I identify where to store it and who records it. The map pointed to the right place for three recent records.
+  self_name: 'I have a Records Routing Map: what gets recorded, where, and by whom'
+  self_evidence: For each kind of material, I specify where I store it and who records it. The map pointed to the right place for three recent records.
   wp_ref: PD.WP.054
   mastery_refs:
   - LR.MS.ENV_OPERATING
   - LR.MS.SYSTEMS
   no_blocking_meme: true
   done_when:
-  - For each kind of material, the map identifies where to store it and who records it
-  - The participant checks the map against three recent records
+  - For each kind of material, the participant specifies where it goes and who records it
+  - The participant tests the map on three recent records
   verification:
     mode: mentor
-    evidence: map review at an S3 practicum meeting, week 3
+    evidence: Map review at an S3 practicum meeting, week 3
     affects_level: false
   status: hypothesis
 - id: LR.L4.WP.12
@@ -292,10 +292,10 @@ key_work_products:
   no_blocking_meme: true
   done_when:
   - The draft explains who the method is for, what difficulty it addresses, and what changed
-  - The participant removes other people's data. Publication is optional.
+  - The participant removes other people's data. Publishing is optional.
   verification:
     mode: mentor
-    evidence: draft review at an S3 practicum meeting, week 8
+    evidence: Draft review at an S3 practicum meeting, week 8
     affects_level: false
   status: hypothesis
 worldview:
@@ -459,7 +459,7 @@ required:
   checked_by:
   - assessor_data
   - mentor_defense
-  evidence: Records from IWE, the learning system, the club, or the bot qualify if they identify the author, participant, time, and original source. The evidence must include the completed project work products and a separate, explicit confirmation from the recipient that they accept the agreed result of that specific project. Submitting an assignment or reacting to a post does not by itself confirm acceptance. Without these links, the Assessor shows "no data".
+  evidence: Records from IWE, the learning system, the club, or the bot qualify if they identify the author, participant, timestamp, and original source. The evidence must include the completed project work products and a separate, explicit confirmation from the recipient that they accept the agreed result of that specific project. Submitting an assignment or reacting to a post does not by itself confirm acceptance. Without these links, the Assessor displays "no data".
   status: in preparation
 - id: LR.L4.REQ.06
   kind: work_product
@@ -468,7 +468,7 @@ required:
   checked_by:
   - assessor_data
   - mentor_defense
-  evidence: Records from IWE, the learning system, the club, or the bot qualify if they identify the author, participant, time, and original source. To check completeness, the evidence must identify the week and version of the revised plan and list current work items across all projects. Until the check is possible, the Assessor shows "no data".
+  evidence: Records from IWE, the learning system, the club, or the bot qualify if they identify the author, participant, timestamp, and original source. To check completeness, the Assessor needs the week and version of the revised plan, along with a list of current work items across all projects. Until the Assessor can check completeness, it displays "no data".
   status: in preparation
 checklist:
 - id: LR.L4.REQ.02
@@ -476,22 +476,22 @@ checklist:
   ref: LMS.M.043
   name: The person uses Style Change (replacing one method by a trigger) in their work
   self_name: I apply the Style Change method in my work
-  self_evidence: For at least three cycles in a row, I notice the old style, choose a method, sustain the change, and check the result
+  self_evidence: For at least three cycles in a row, I notice the previous style, choose a method, sustain the change, and check the result
   checked_by:
   - assessor_data
   - mentor_defense
-  evidence: at least three consecutive cycles in which the participant notices the old style, chooses a method, sustains the change, and checks the result
+  evidence: At least three consecutive cycles in which the person notices the previous style, chooses a method, sustains the change, and checks the result
   status: hypothesis
 - id: LR.L4.REQ.01
   kind: attitude
   name: The person enjoys what they do
   self_name: I went deeper into a part of my work that I enjoy, without anyone asking me to
-  self_evidence: I show this part of my work and say what I enjoy about it
+  self_evidence: I show this part of my work and explain what I enjoy about it
   checked_by:
   - assessor_texts
   - diagnost
   - mentor_defense
-  evidence: evidence of enthusiasm in written work, answers to the Diagnostician, or the defense; at stages 1–4, this is a recommendation, not a requirement for advancement
+  evidence: Evidence of engagement in written work, in answers to the Diagnostician, or at the practicum defense. At stages 1–4, this is a recommendation and does not block advancement.
   status: hypothesis
 - id: LR.L4.REQ.05
   kind: mastery
@@ -502,5 +502,5 @@ checklist:
   checked_by:
   - assessor_data
   - mentor_defense
-  evidence: stage 3 work products that demonstrate agency mastery
+  evidence: Stage 3 work products that demonstrate agency mastery
   status: hypothesis

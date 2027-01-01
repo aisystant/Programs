@@ -1,5 +1,5 @@
 engine_commit: a49c3cd50e1c85e17753c445357a1b04aced248d
-generated_at: '2027-01-01T08:44:35Z'
+generated_at: '2027-01-01T10:08:03Z'
 files:
   personal-development/model/additions/LR.ADD.01-role-choice.yaml: 0964e095c8bdc5f63ee051e45d471e18e9834f74edf9392774d36f5803a8d622
   personal-development/model/additions/LR.ADD.02-actions.yaml: 03fe5afd25d3011a580df8af0d2c091bcc2628c8e4170c085e63039b8876983e
@@ -10,10 +10,10 @@ files:
   personal-development/model/catalogs/sources.yaml: 2e9f959f1e8e54f36a192ad41dc16b17699056233007614b1dae13d69404e004
   personal-development/model/core.yaml: 79a2ccfaa9541ee721cf5c52fe4e421f62e516aa61920410dc68f445361b3481
   personal-development/model/iwe-capabilities.yaml: e12b5882c6950e6d9e45f48e1cb34dc08387568f628dfe330bf9e6a1ddd70942
-  personal-development/model/levels/L1.yaml: 096311ea23411e4761f407edec977e92350628e9f05c65f4eb966cfb80481165
+  personal-development/model/levels/L1.yaml: ed3faec4ad7ff2fc6436113b70aef20af64f9b8fdfe08ed1ecba620d8f37ead5
   personal-development/model/levels/L2.yaml: acf97c8e1d153718de1504bc5d6704433507809334a54c7397c63cbdb828c6dc
-  personal-development/model/levels/L3.yaml: b297cd91219e6abb31ee1a560c069d38b1b3b38715ee4893c2bb5eba6704e63e
-  personal-development/model/levels/L4.yaml: 493c380589a87d419e382973999aae5f1b386390c988aed94723111be6fa20ff
+  personal-development/model/levels/L3.yaml: 7799714181788339739a191666fb32ea7e8c417435cbaa313debd5ec3ba8da9e
+  personal-development/model/levels/L4.yaml: 45caf2c5f49aa3397ded0f8aa97f0aef16cb39400394430ff9e06631309cd337
   personal-development/model/levels/L5.yaml: c240d6c97a429fd9574bc5bfa2e5c8fcb1633ca5267c9f7faa09288e4e974326
   personal-development/model/practicums.yaml: f454104fa757ff782444364d11935fe1038aea353c99aba6033ae38dff6c988d
   personal-development/model/program.yaml: 88d7ed49f24c379c05a0559d0efeaf8dc35cfd3b8d673776b5bc1808ec93be5b
@@ -382,8 +382,8 @@ terms:
   37cf7fea73822d2fc5478b4cfa296f4b6357e65c64bb2da14e28d2173743c5e9: The participant
     keeps notes
   38aa2b3a5945e9ebb18e7ba3fcf45fd92e4a4df73e7c9e7ffdd51323cf8363ba: Break
-  38fca7e95675ffa757dd08835ff34ec66c0e1176d37db0a05206f135369cf7e5: I have a Project
-    Systems Map
+  38fca7e95675ffa757dd08835ff34ec66c0e1176d37db0a05206f135369cf7e5: I have a Map of
+    Personal Project Systems
   39ba9fe7977d0f2474405644c3c925f64f9d05b22a885d796c40a6adc6b1101e: Work spans several
     sessions
   39c7af11549f543fc6078b525c068f0200e5aeb3d3c18a27cb460d31c0750fc1: Program result
@@ -886,8 +886,8 @@ terms:
   9b8debb860c91b54885dce2b1c56355642821678716fec5c4a29bdd68031b7d0: Assistant in the
     Visionary role
   9bd0dc51deb1cccf7815a630e4f9af58e468c89bd4d6cfd3710f8ef85ba566b4: plan
-  9c499bc7361bcde38ce2aa82b98c9d3a2994cfa573eccaf927aa6c7a91bf4169: I keep a Hypothesis
-    Log
+  9c499bc7361bcde38ce2aa82b98c9d3a2994cfa573eccaf927aa6c7a91bf4169: I keep a Hypotheses
+    Journal
   9c9a9152cb8e0e04b2df4e08754c5a3b02c6baf008979d695570eb14097db6df: Rhythmicity
   9cab5239cdfc35a819ea180c0eafbe8a194c0a81970c2599c989cbd693b330ba: The club account
     is linked to the Community of Engineer-Managers account
@@ -1082,8 +1082,8 @@ terms:
   c08e6e571417c628340d9000726015694e66714f0876ffc2a586c04805e387cf: 'Case: “constraint
     → intervention → before and after.” Distinguish what I found myself from what
     AI suggested'
-  c1095ea6a6a7a1bf91fb3d5f8f372b98dbf10bceb7277337c7b83a84804136b0: I have a Leisure
-    Practices List
+  c1095ea6a6a7a1bf91fb3d5f8f372b98dbf10bceb7277337c7b83a84804136b0: I have a list
+    of My Leisure Practices
   c1111c2ed5d20208782d5057dc614139ddad986e1fdfe8d92b8d030bdbb28ad9: 'Sign-in through
     any surface: bot, AI chat, VS Code, or browser dashboard'
   c14976eef4d3368662e5aff879f9504ba002668450e316528fd0406018dbbe0f: elements
@@ -1243,7 +1243,7 @@ terms:
     mastery grow by looking at the tasks I can now take on”
   e0faa2b6570f5ea28e6649da08acc93fd1c7a50819e16749d6322bcd7e089072: Practice Session
     15
-  e1771f4d08e136de9849e6eacbd098fccd762ad9aafd02ad8156025b48c76f77: 'I have a Record
+  e1771f4d08e136de9849e6eacbd098fccd762ad9aafd02ad8156025b48c76f77: 'I have a Records
     Routing Map: what gets recorded, where, and by whom'
   e1f45a220c8ad62321fea7fb5720204203a0d4d156809ba49fa7496b79207bb5: The participant
     examines the project from the perspectives of an entrepreneur, an engineer, and
@@ -1295,7 +1295,7 @@ terms:
     and agreements
   ed22fce175e951481b9b72ba0db89e35a1c359a62593590aab540312f4c34dc7: System promise
   ed270036f8f283a83474a37f7eb9437a9bdcaa151d9cbd4b47e4b28b99ef2477: I have a Personal
-    AI Environment Profile
+    AI Environment Passport
   ee90d32f02445fd8ac558c0884bffe0d30709b1c49fb2042e55801e1facadf8c: The day goes through
     Opening, Work, and Closing
   efa68ad15da558cd1c02e22ae5530ffd8300e2f55714bec86ac4de72935b89c9: The person obtains
