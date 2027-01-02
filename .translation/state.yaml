@@ -1,5 +1,5 @@
 engine_commit: a49c3cd50e1c85e17753c445357a1b04aced248d
-generated_at: '2027-01-01T10:08:03Z'
+generated_at: '2027-01-02T08:26:03Z'
 files:
   personal-development/model/additions/LR.ADD.01-role-choice.yaml: 0964e095c8bdc5f63ee051e45d471e18e9834f74edf9392774d36f5803a8d622
   personal-development/model/additions/LR.ADD.02-actions.yaml: 03fe5afd25d3011a580df8af0d2c091bcc2628c8e4170c085e63039b8876983e
@@ -11,9 +11,9 @@ files:
   personal-development/model/core.yaml: 79a2ccfaa9541ee721cf5c52fe4e421f62e516aa61920410dc68f445361b3481
   personal-development/model/iwe-capabilities.yaml: e12b5882c6950e6d9e45f48e1cb34dc08387568f628dfe330bf9e6a1ddd70942
   personal-development/model/levels/L1.yaml: ed3faec4ad7ff2fc6436113b70aef20af64f9b8fdfe08ed1ecba620d8f37ead5
-  personal-development/model/levels/L2.yaml: acf97c8e1d153718de1504bc5d6704433507809334a54c7397c63cbdb828c6dc
+  personal-development/model/levels/L2.yaml: b48d75f100b270cd56d62bdf6b4a17adab63a8c9a9ccb2530e2d6d759e88e203
   personal-development/model/levels/L3.yaml: 7799714181788339739a191666fb32ea7e8c417435cbaa313debd5ec3ba8da9e
-  personal-development/model/levels/L4.yaml: 45caf2c5f49aa3397ded0f8aa97f0aef16cb39400394430ff9e06631309cd337
+  personal-development/model/levels/L4.yaml: 4940b9db37408df910102da363e5542ec9bd6090b1fb63d3aaf39f0721cff6c7
   personal-development/model/levels/L5.yaml: c240d6c97a429fd9574bc5bfa2e5c8fcb1633ca5267c9f7faa09288e4e974326
   personal-development/model/practicums.yaml: f454104fa757ff782444364d11935fe1038aea353c99aba6033ae38dff6c988d
   personal-development/model/program.yaml: 88d7ed49f24c379c05a0559d0efeaf8dc35cfd3b8d673776b5bc1808ec93be5b
@@ -1091,8 +1091,8 @@ terms:
     Diagram: methods, data, tools, access, and human and agent roles'
   c19e2cba8e151a8b94d6c0eaf122a8b7c7c30aee47e75aa8adfb0f46e48b584f: The participant
     chooses how to enter the role
-  c1ed26ea89b6f3ddb830426ca889685d40f626ebf43cca4127e83c90e92ba1ae: I have a result
-    verification plan
+  c1ed26ea89b6f3ddb830426ca889685d40f626ebf43cca4127e83c90e92ba1ae: I have an Outcome
+    Verification Plan
   c27760a6b6c8d7ef44534a26ddc4a43312bd073d29d4150f36aee2600dcdadba: The subscription
     is active
   c2c4390abb8432c48b15cafdaf1447450e92f0a0276dc516841a4f6f876fa47d: I have a Lifework
@@ -1302,8 +1302,8 @@ terms:
     access keys and makes their first call to the Community of Engineer-Managers server
     with an active subscription
   efb869eaea07e60f95d58b7b283da49534dd556a509b14cf04868803dea01498: Concept of use
-  efd06191acb19768c3e2eb5a809980c06120cd6e8b5ec042f8a83309e91640fa: I have a map of
-    constraints on my activities
+  efd06191acb19768c3e2eb5a809980c06120cd6e8b5ec042f8a83309e91640fa: I have a Personal
+    Constraints Map
   f04654f285201e093ebd1e2ca4dd388bef2137ab345a947705e35285453a75ef: role
   f04d811d59b202ce153bed6f46e2b88e6ac0c0a15d42a42b45ea01cec2ed032a: Lessons run on
     a regular cycle
@@ -1313,8 +1313,8 @@ terms:
     thinking to my work, my AI environment, myself, and my community
   f22f50d8714a79b03d0115fe0a35cb6599fa4cd696c3b483c24c13b85d8404fe: Template-based
     IWE runs in VS Code in a personal repository and passes a first-session check
-  f23e80b2bdf7df4ad2c232653d032db6731dbfa566e3a0ddeb91a6e16d88cb30: I have an environment
-    checklist
+  f23e80b2bdf7df4ad2c232653d032db6731dbfa566e3a0ddeb91a6e16d88cb30: I have a Workplace
+    Checklist
   f3f267d4e02178ad645a061969f0f912e814224ef51293db01a56cfe5641ac98: planning
   f420de667c47cd9a763f4390be836ff9f934e137b900c3741f977122d079f991: 'The person sees
     and tries the points and rewards feature: what earns them and where to view them'
@@ -1325,7 +1325,7 @@ terms:
   f54332691b9619d74e4889c01a72cbb83bda72b583f4ed738fa68037927b9b0f: Measure of the
     result
   f580492af1cf57eb35fbe57bfc2fc430670793b661547f48a240de45cce82831: I have written
-    down my mission and professional stance (Lifework)
+    down my mission and professional position (Lifework)
   f5d3d5982499bfcfa6ae9583e7723d8d188d5a0bd3e613b6d8d2884ceb28998e: Self-development
     and learning
   f5e36a11b70d980b6044a3d4eac1c26afccbfa8ee23b71fd623c260c172befbc: The participant
